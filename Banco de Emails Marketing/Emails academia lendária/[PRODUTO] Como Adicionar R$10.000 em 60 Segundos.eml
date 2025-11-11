@@ -1,0 +1,1074 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:850b:b0:668:933f:b0c9 with SMTP id cg11csp3316687pxc;
+        Mon, 13 Oct 2025 08:16:45 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IFBe/n7qPC2mtKKvMiK0hCAqpE6MoansyQWdC9U7lPgOwPsVW16LKQhuEVxZ8/cKKV+SdVR
+X-Received: by 2002:a05:6a00:812:b0:782:7052:5167 with SMTP id d2e1a72fcca58-79384f489bfmr27816999b3a.6.1760368604945;
+        Mon, 13 Oct 2025 08:16:44 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1760368604; cv=none;
+        d=google.com; s=arc-20240605;
+        b=kUTbhHP+dUcuXCCWOCDyarYkmnUTyiQrY9E5ZRkKVxKCLsfVrN+xolXgFcrtOQSpSH
+         bm8ObuLgG1jRmcgrxw5dQS0sfXFVSP6omeSm7aOZIBXvfmgwz+bTLvd9Nlft6+PC45rV
+         mFDXfQWPSLJzPyY/nTkLVy8zVwf/oeZ+3XGzNii1TArReIk6pZ+0MvMZEMMk4y2598vP
+         gDxjokYPz8v3HVadj1mSfnaSgfIxgMqyhW6OvKFAVOWwIV/F0GxUTj26/+oXO4+rYmnl
+         HVbYgw107/v/Pp2XcoJxKG6H13fvptfod+K75uR4xRdyA5ZB+YhjMOCrHFJIx/4a0l8g
+         N6bQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=reply-to:date:message-id:to:from:subject:mime-version:sender
+         :dkim-signature:dkim-signature;
+        bh=1m69y8wMsJe2MbfTpM15K7f0urO9vNVr71KhUAN0h/8=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=dyVXpvUA25tHGZTwKtRnxEyGwYsJYsddCR5lTCvP6sjge83NmzXX8w+oW+JVD0hI7L
+         F2l7JaM/mDNIBN1/lh810zibEJX85eg5kGUMT7yrZs4a7rbEARTw1ndRQTHZxw80Hw96
+         Q0ciKgl5X37nQrycLeSr9+J/TLtM4DQKCMzvHTTBEFYXmvSp709PKeWY9WxD8vEHFlVj
+         V5BF8lHD7ZuXgWJSYK71F78DuJTqqCkvh5qcog6HVELTICVe5NgR06pSdXNlsH85LkPV
+         LDU2v6tWnpUt/TzBh7ELvjzHJ52040PrwfjOeTgCGxplv0U8gjF9yGz3EvYBsfU0G8Gt
+         D7BQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=nWHkg0If;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=YmExhly9;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.105 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+Return-Path: <bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so>
+Received: from c105.c09224bb.usw1.send.mailgun.net (c105.c09224bb.usw1.send.mailgun.net. [198.244.59.105])
+        by mx.google.com with UTF8SMTPS id d2e1a72fcca58-7992d0e2655si7011961b3a.507.2025.10.13.08.16.44
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Mon, 13 Oct 2025 08:16:44 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.105 as permitted sender) client-ip=198.244.59.105;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=nWHkg0If;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=YmExhly9;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.105 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=notification.circle.so; q=dns/txt; s=pdk1; t=1760368603; x=1760375803;
+ h=reply-to: date: message-id: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=1m69y8wMsJe2MbfTpM15K7f0urO9vNVr71KhUAN0h/8=;
+ b=nWHkg0IfM9YFYwETtagpgDZBkiAzyq9AYPPFtQnvtFVW6XQD1s3M2ih4eBl5eGEWAI/ucWhGQJWd2G/4sUL7N6Mb8F5PTu2X+QT8hFAt2MSh2y48iv09fapzZrGjkHTVGPIU1XO/oR0Q7CvJP6dDzkGnCeq3pwJAkn4ioTlmMm1Y3WitKbGfWiAAJgADfN5+usMgJ3EyQSbHWra3iVbTtwsF/XOJHgUXtDcBt8mym7FEmFdA7R7mZE7/cUbQcTkdWg6M1EPNKR4WHz/+XLnEh42r+X2SW/0aRv9O8pIC2B2EOSmhgOnw5wmkcFy338yYVSH3181ngI0LNOQKdn6C3w==
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1760368603; x=1760375803;
+ h=reply-to: date: message-id: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=1m69y8wMsJe2MbfTpM15K7f0urO9vNVr71KhUAN0h/8=;
+ b=YmExhly9BZ8hNqGR/Zkn9TVK7CMGVHHGHA5eG7wXU5gvGThlw65/6Iq1L13z8FYOEvSIHWepnGgdZOfkoU0Ue1Ip5+eXQnL33oZfBKFqyD4ADDArCOE6cov6uZA3Jw/OLf1xY4KtPulNejl/1tfdZdBzoUTMZxJpQb9p3+zv9cU=
+X-Mailgun-Sid: WyIwOTNlOSIsImFnZW5jaWF0ZHhAZ21haWwuY29tIiwiNjRjMTdkIl0=
+X-Feedback-Id: no-reply@notification.circle.so::660e3b205c3e72e8db1f1517:mailgun
+Received: by 51598760463a295393ccce425d7c92b8e50bef50129fee47e39b36661f349c20 with HTTP
+ id 68ed17dbf23ee290eaf54ce6; Mon, 13 Oct 2025 15:16:43 GMT
+X-Mailgun-Sending-Ip-Pool-Name: Transactional Pool
+X-Mailgun-Sending-Ip-Pool: 67565f659e0296ea95ca87e0
+X-Mailgun-Sending-Ip: 198.244.59.105
+Sender: no-reply@notification.circle.so
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="6b4881631c08cadcbbb7eaaf50a4bf339aba9fb1b43070a33c2c89816933"
+Subject: [PRODUTO] Como Adicionar R$10.000 em 60 Segundos
+From: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <no-reply@notification.circle.so>
+To: agenciatdx@gmail.com
+message-id: <68ed17db56600_1269c778340954b@deployment-background-default-549f79688-vhdhb.mail>
+date: Mon, 13 Oct 2025 15:16:43 +0000
+reply-to: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <suporte@vidalendaria.com.br>
+x-mailgun-variables: {"community_id":87301}
+
+--6b4881631c08cadcbbb7eaaf50a4bf339aba9fb1b43070a33c2c89816933
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+-->
+
+-----------------------------------------------------------------
+[PRODUTO] Como Adicionar R$10.000 em 60 Segundos=20
+( https://email.notification.circle.so/c/eJwUzjEOpDAMQNHTQGfkhOBAkWIbrjEycY=
+BoAY8yYbRz-xX9l_6Lep73levvlSWMvkfTSiAXjZc2BeMJexoJ-3YPTKsZJsNkB5qQ2E3RW1yd4=
+yhDb_s2BxqTGC_LQIT4Mpam6P3YO5wGtzQOJb0P_Z3pqrBw_LsVvS8BSSvfR4XBTaufaBzhu8u-=
+dCfnoz3CXuv70_R_Gjs3do76eIUldd8sfKRLuGTuop7dUp6gsfPBixauWrKCJMjc2PldVO6qEPV=
+UYMkx68UFChgERIR0AiF80nZfop-2BN7SFTNX-dc43B7MM2m_wf4PAAD__5C4Yfs )
+
+-----------------------------------------------------------------
+
+
+( https://email.notification.circle.so/c/eJwUzjEOpDAMQNHTQGfkhOBAkWIbrjEycY=
+BoAY8yYbRz-xX9l_6Lep73levvlSWMvkfTSiAXjZc2BeMJexoJ-3YPTKsZJsNkB5qQ2E3RW1yd4=
+yhDb_s2BxqTGC_LQIT4Mpam6P3YO5wGtzQOJb0P_Z3pqrBw_LsVvS8BSSvfR4XBTaufaBzhu8u-=
+dCfnoz3CXuv70_R_Gjs3do76eIUldd8sfKRLuGTuop7dUp6gsfPBixauWrKCJMjc2PldVO6qEPV=
+UYMkx68UFChgERIR0AiF80nZfop-2BN7SFTNX-dc43B7MM2m_wf4PAAD__5C4Yfs )
+
+
+ENRICO MKOA=20
+( https://email.notification.circle.so/c/eJwUzkuOhCAQgOHTwE7DywIWLGbjNToFVS=
+oZHx0HzfTtO-6__PnLsW3XXtvnVSkFb5WWlMAV7Uly0h6UhQDKyiUhoOOIQ-TJaa9UzoWZwdhBm=
+YgGZU0QmLSnPAAo9dIGYvE-WKfi4LJwivi9Hp-N99ZlLL_zeVw7dcQTXmvrBhcnHyGE7l5oyf2G=
+dZVrWlp7_wn7I8wozFiO55eQuL8r4co74VmxL8fW51OY8XrQlKPTBuWZcOa9VGz0L5yan-RD5Z3=
+MNwAA__8fbU5Z )
+
+Posted in
+Laborat=C3=B3rio de IA=20
+( https://email.notification.circle.so/c/eJwUzkuOhCAQgOHTwE7DywIWLGbjNToFVS=
+oZHx0HzfTtO-6__PnLsW3XXtvnVSkFb5WWlMAV7Uly0h6UhQDKyiUhoOOIQ-TJaa9UzoWZwdhBm=
+YgGZU0QmLSnPAAo9dIGYvE-WKfi4LJwivi9Hp-N99ZlLL_zeVw7dcQTXmvrBhcnHyGE7l5oyf2G=
+dZVrWlp7_wn7I8wozFiO55eQuL8r4co74VmxL8fW51OY8XrQlKPTBuWZcOa9VGz0L5yan-RD5Z3=
+MNwAA__8fbU5Z )
+
+-->
+
+Ou talvez em menos tempo.
+
+Voc=C3=AA pode colocar R$10.000 no seu produto com um ajuste de 60
+segundos.
+Mas provavelmente vai preferir passar os pr=C3=B3ximos 6 meses
+tentando rodar tr=C3=A1fego.
+
+Esses dias fiz uma consultoria r=C3=A1pida.
+
+Minha cliente estava travada numa d=C3=BAvida que todo mundo passa, eu
+inclusive j=C3=A1 passei (v=C3=A1rias vezes):
+
+------------------------------------------------
+=E2=80=9CPreciso captar mais leads=E2=80=A6 gerar mais demanda=E2=80=A6=E2=
+=80=9D
+------------------------------------------------
+
+A=C3=AD eu soltei uma pergunta:
+
+=E2=80=9CSe hoje voc=C3=AA ganhasse 1 milh=C3=A3o por cliente, estaria sati=
+sfeita
+com a demanda atual?=E2=80=9D
+
+Ela riu.
+
+E respondeu que sim.
+
+Foi a=C3=AD que tudo virou.
+
+* Ela j=C3=A1 tem uma base de clientes.
+
+* Ela j=C3=A1 tem um produto validado.
+
+* Ela j=C3=A1 entrega resultado real.
+
+Ou seja, por que correr atr=C3=A1s de mais gente se voc=C3=AA ainda n=C3=A3=
+o
+extraiu o m=C3=A1ximo de valor da base que j=C3=A1 tem?
+
+Antes de correr pra fora, olha pra dentro
+
+Fomos direto analisar o produto.
+
+Identificamos:
+
+* As dores que ele resolve
+
+* As dores que ele cria
+
+Sim, todo produto gera uma nova dor.
+
+Voc=C3=AA resolve uma coisa... e cria outra.
+
+Aumentou os carros no lava-r=C3=A1pido? Agora o dono precisa contratar
+gente.
+
+Entregou uma IA de prospec=C3=A7=C3=A3o? Agora o cliente precisa contratar
+mais closers.
+
+A maioria ignora isso.
+
+Os bons cobram por resolver isso.
+
+Exemplo pr=C3=A1tico (que voc=C3=AA pode adaptar agora):
+
+Se eu entrego uma IA-SDR pro meu cliente, eu posso:
+
+* Vender uma IA Closer sob demanda (alto valor, alto custo)
+
+* Oferecer um treinamento pronto pros closers atuais (valor
+m=C3=A9dio, custo baixo)
+
+* Parceria com RH que contrata closers e entrego isso como b=C3=B4nus
+(aumento meu ticket)
+
+* S=C3=B3 indicar um RH e pegar comiss=C3=A3o (renda passiva)
+
+Resultado:
+
+Eu resolvo o problema novo que eu mesmo criei.
+
+E com isso:
+
+* Aumento o valor percebido
+
+* Aumento a convers=C3=A3o
+
+E ainda posso subir o ticket, sem parecer caro.
+
+---------------------------------------------------
+Olha como a oferta se transforma com poucas linhas:
+---------------------------------------------------
+
+Programa Acelera=C3=A7=C3=A3o Comercial
+-----------------------------
+
+Inclui o nosso SDR-Mestre, sua IA de prospec=C3=A7=C3=A3o ativa via
+LinkedIn:
+
+=E2=9C=94 24h de prospec=C3=A7=C3=A3o di=C3=A1ria
+
+=E2=9C=94 Mensagens personalizadas
+
+=E2=9C=94 Pitch moldado pro seu lead
+
+=E2=9C=94 An=C3=A1lise estrat=C3=A9gica de perfil
+
+Mas n=C3=A3o para a=C3=AD.
+
+Nos 90 dias seguintes voc=C3=AA recebe:
+
+=E2=9E=95 Treinamento de Closers (interno): acompanhamento para seu time
+atual
+
+=E2=9E=95 RH Sniper: Nosso escrit=C3=B3rio parceiro ira encontrar seus  nov=
+os
+Closers
+
+=E2=9E=95 SOP Closer: Manual de Convers=C3=A3o para seus closers convertere=
+m
++70% dos novos leads com um guia pr=C3=A1tico.
+
+Ticket anterior (s=C3=B3 sdr): R$ 10.000
+
+Ticket otimizado (sdr + otimiza=C3=A7=C3=B5es): R$ 20.000
+
+[obs.: valores estimados, quando voc=C3=AA vai adicionar entregaveis
+no seu produto deve analisar o custo x benef=C3=ADcio de cada
+entregavel, o objetivo =C3=A9 que tenha uma entrega barata para voce e
+gere muito valor para o cliente.]
+
+Percebe?
+
+A entrega virou um ecossistema.
+
+E o ticket pode subir tranquilo.
+
+Dica de Ouro (que ningu=C3=A9m te conta):
+------------------------------------
+
+Seu produto resolve uma dor.
+
+Mas =C3=A9 a dor que ele cria que te deixa rico.
+
+Essa =C3=A9 a sua mina de ouro.
+
+E tem mais=E2=80=A6
+
+No caso dessa cliente, a gente ainda descobriu que ela entregava
+o dobro do necess=C3=A1rio pra gerar o mesmo resultado.
+
+Ajustamos.
+
+O que aconteceu?
+
+Tempo de entrega caiu pela metade
+
+Lucro dobrou
+
+Cliente continuou amando
+
+Conclus=C3=A3o real:
+
+Voc=C3=AA n=C3=A3o precisa de tr=C3=A1fego pra fazer caixa r=C3=A1pido.
+
+Precisa de uma lupa dentro da sua pr=C3=B3pria entrega.
+
+A maioria quer mais leads.
+
+Mas o que eles realmente precisam =C3=A9 melhorar o que j=C3=A1 vendem.
+
+Como sempre, espero que esse 1 minuto de leitura tenha gerado
+valor pra voc=C3=AA.
+
+Abs,
+
+Enrico Mkoa
+
+P.S.
+
+Tem cliente, mas sente que ainda t=C3=A1 ganhando pouco com eles?
+
+Talvez sua entrega tenha ouro escondido, e voc=C3=AA nem percebeu.
+
+Se quiser trocar uma ideia sobre isso, comenta aqui seu caso que
+te dou minha opini=C3=A3o!
+
+View post=20
+( https://email.notification.circle.so/c/eJwUzjEOpDAMQNHTQGfkhOBAkWIbrjEycY=
+BoAY8yYbRz-xX9l_6Lep73levvlSWMvkfTSiAXjZc2BeMJexoJ-3YPTKsZJsNkB5qQ2E3RW1yd4=
+yhDb_s2BxqTGC_LQIT4Mpam6P3YO5wGtzQOJb0P_Z3pqrBw_LsVvS8BSSvfR4XBTaufaBzhu8u-=
+dCfnoz3CXuv70_R_Gjs3do76eIUldd8sfKRLuGTuop7dUp6gsfPBixauWrKCJMjc2PldVO6qEPV=
+UYMkx68UFChgERIR0AiF80nZfop-2BN7SFTNX-dc43B7MM2m_wf4PAAD__5C4Yfs )
+
+
+Change notification settings=20
+( https://email.notification.circle.so/c/eJxUz8uOmzAAheGnMbtEvoBNFiymJR61Uh=
+y1ygyFTeTbgMEGRCAqfvoqy-rszur_9BTCNrp1vztT5IxAlJiCphoxk9gCMQoJzSkkSVdIpLKcZ=
+EhlJmMqldRk9jWNMCJEocQVNLcGMaMySiG8I0xPmrGcpPCUpQqk0NjZT3uw43pQUg_tMm2jORj7=
+JTe_HrL09MVONM8Pz8506hik84kvunWdH4C8AcwB5np69Rpp7PHpjPR2NHJx8qincFQLwHzelHc=
+aYL6Nj0099OKUBYQ_Bjff_7vKddkswHSdBjsCUtaV8SqIuf7ze7Dnb6Oq-Ky-Z73CkF1LHS_lmY=
+mSh-b2Y7--iyBiHZt-iHV1JnX42V1vnW_KForqs79E34v42V_KOjYV96L62EX5axfv3Iubjk3_k=
+Yr4FkVf40ubLIVs7aidXM1fkML2JX-JkmeB_wUAAP__BeGJiQ )
+
+
+Unsubscribe from all emails=20
+( https://email.notification.circle.so/c/eJwUz8GOoyAYAOCn0VsbFAQ9eJhdy2Q3Kc=
+1uOuPqZQL8VLGgxmqz8vSTvsH36cn7bbTr_mWhzBlGSQwlJTphEJsyYRRhmlOE4740eQE3SZIk1=
+0xrInGmKGREYmSMZlkW25LmBhIGKqMUoa8kpYVmLMcEFRlREUFgZjft3ozrQUl975ZpG-EA5iY3=
+tx4yUtxYQfP88OyhV0cvrYtd2a_r_IjwW5TyKOV6enlBgjk-LUhnRpCLlUc9-aNaopTPm3JWRyn=
+fxsemHnqxykSYr9PdjBGumhqc8mJu_v29m9OPUdV8Vj-zQaWIXSodztWJiYr79vprv7wLL0IT2u=
+EemvqEG_-7v1x711YdEvXncA5uEOFzOFdNaGvuRP2xi-rPLt65E1cd2uGDiPAWxNCk5y5eStmZU=
+Vu5wv-IoO71e7njZ5l-BwAA__-qboBY )
+--6b4881631c08cadcbbb7eaaf50a4bf339aba9fb1b43070a33c2c89816933
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w=
+3.org/TR/REC-html40/loose.dtd">
+<!--This email is only sent once on post creation we are only using post fo=
+r cache key.--><!-- Section // CSS  --><html>
+<head>
+<meta content=3D"text/html; charset=3DUTF-8" http-equiv=3D"Content-Type">
+
+
+<!--[if mso 12]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+<!--[if mso 14]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+
+
+  <!-- Section // Post Header  -->
+ =20
+
+<style>body {
+height: 100% !important; margin: 0; padding: 0; width: 100% !important;
+}
+img {
+border: 0; outline: none; text-decoration: none;
+}
+=2EReadMsgBody {
+width: 100%;
+}
+=2EExternalClass {
+width: 100%;
+}
+=2EExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+body {
+-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;
+}
+body {
+background-color: #FFFFFF;
+}
+img {
+max-width: 500px; height: auto; border-radius: 4px;
+}
+@media only screen and (max-width: 480px) {
+  body {
+    width: 100% !important; min-width: 100vw !important;
+  }
+  .fullWidthCell {
+    width: 100% !important; min-width: 100% !important;
+  }
+  table[id=3D"emailBody"] {
+    width: 100% !important;
+  }
+  table[class=3D"flexibleContainer"] {
+    width: 100% !important;
+  }
+  img[class=3D"flexibleImage"] {
+    height: auto !important; width: 100% !important;
+  }
+  .responsive-column {
+    display: block !important; width: 100% !important;
+  }
+  table[class=3D"emailButton"] {
+    width: 100% !important;
+  }
+  td[class=3D"buttonContent"] {
+    padding: 0 !important;
+  }
+  td[class=3D"buttonContent"] a {
+    padding: 15px !important;
+  }
+  td[class=3D"textContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[class=3D"imageContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[id=3D"bodyCell"] {
+    padding-top: 10px !important; padding-right: 10px !important; padding-l=
+eft: 10px !important;
+  }
+  .hide-mobile {
+    display: none !important;
+  }
+  table[class=3D"new-member-card"] {
+    width: 100% !important;
+  }
+  table[class=3D"fluid-table"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  td[class=3D"fluid-cell"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  img[class=3D"fluid-image"] {
+    width: 100% !important; height: auto !important;
+  }
+  img {
+    max-width: 100% !important;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .main {
+    width: 100% !important; padding-left: 16px !important; padding-right: 1=
+6px !important; box-sizing: border-box !important;
+  }
+}
+</style>
+</head>
+<body style=3D"height: 100% !important; width: 100% !important; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding: 0;" bg=
+color=3D"#FFFFFF">
+<center>
+  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"bodyTable" =
+width=3D"100%" style=3D"height: 100% !important; width: 100% !important; bo=
+rder-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-=
+text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding:=
+ 0;" bgcolor=3D"#FFFFFF">
+    <tr>
+      <td align=3D"center" id=3D"bodyCell" valign=3D"top" style=3D"height: =
+100% !important; width: 100% !important; mso-table-lspace: 0pt; mso-table-r=
+space: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; mar=
+gin: 0; padding: 0 0 0px;">
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"email=
+Body" class=3D"main" width=3D"100%" style=3D"border-collapse: separate; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%; border-radius: 4px;" bgcolor=3D"#FFFFFF">
+
+          <!-- Section // Headlines  -->
+          <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 1=
+00%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webki=
+t-text-size-adjust: 100%;">
+                <tr>
+                  <td class=3D"fullWidthCell" align=3D"center" valign=3D"to=
+p" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adj=
+ust: 100%; -webkit-text-size-adjust: 100%;">
+                    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ class=3D"fullWidthCell flexibleContainer" width=3D"600" style=3D"border-co=
+llapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                      <tr>
+                        <td align=3D"center" class=3D"fullWidthCell" valign=
+=3D"top" width=3D"100%" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                          <table class=3D"fullWidthCell" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: col=
+lapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                            <tr>
+                              <td class=3D"fullWidthCell" valign=3D"top" st=
+yle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                                  <!-- <td style=3D"padding-bottom: 20px;">=
+ -->
+                                    <h2 class=3D"post-heading" style=3D"col=
+or: #202020; font-family: Helvetica; line-height: 1.2; font-size: 19px; fon=
+t-weight: 600; margin: 20px 0; padding: 0;" align=3D"Left"><a href=3D"https=
+://email.notification.circle.so/c/eJwUzjEOpDAMQNHTQGfkhOBAkWIbrjEycYBoAY8yY=
+bRz-xX9l_6Lep73levvlSWMvkfTSiAXjZc2BeMJexoJ-3YPTKsZJsNkB5qQ2E3RW1yd4yhDb_s2=
+BxqTGC_LQIT4Mpam6P3YO5wGtzQOJb0P_Z3pqrBw_LsVvS8BSSvfR4XBTaufaBzhu8u-dCfnoz3=
+CXuv70_R_Gjs3do76eIUldd8sfKRLuGTuop7dUp6gsfPBixauWrKCJMjc2PldVO6qEPVUYMkx68=
+UFChgERIR0AiF80nZfop-2BN7SFTNX-dc43B7MM2m_wf4PAAD__5C4Yfs" style=3D"-ms-tex=
+t-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-decoration: none;=
+ color: #242424;">[PRODUTO] Como Adicionar R$10.000 em 60 Segundos</a></h2>
+                                    <table align=3D"left" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" class=3D"fullWidthCell" style=3D"padding-to=
+p: 20px; display: table; padding-left: 10px; padding-right: 10px; height: 1=
+00%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" width=3D"10=
+0%">
+                                      <tbody>
+                                        <tr>
+                                          <td width=3D"40" align=3D"left" s=
+tyle=3D"width: 40px; padding-bottom: 20px; mso-table-lspace: 0pt; mso-table=
+-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" =
+valign=3D"top">
+                                            <a href=3D"https://email.notifi=
+cation.circle.so/c/eJwUzjEOpDAMQNHTQGfkhOBAkWIbrjEycYBoAY8yYbRz-xX9l_6Lep73=
+levvlSWMvkfTSiAXjZc2BeMJexoJ-3YPTKsZJsNkB5qQ2E3RW1yd4yhDb_s2BxqTGC_LQIT4Mpa=
+m6P3YO5wGtzQOJb0P_Z3pqrBw_LsVvS8BSSvfR4XBTaufaBzhu8u-dCfnoz3CXuv70_R_Gjs3do=
+76eIUldd8sfKRLuGTuop7dUp6gsfPBixauWrKCJMjc2PldVO6qEPVUYMkx68UFChgERIR0AiF80=
+nZfop-2BN7SFTNX-dc43B7MM2m_wf4PAAD__5C4Yfs" style=3D"text-decoration: none;=
+ -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                                                <div class=3D"user__profile=
+-image" data-controller=3D"profile-image" data-name=3D"ENRICO MKOA"><img sr=
+c=3D"https://app.circle.so/rails/active_storage/representations/redirect/ey=
+JfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRVVnRndZPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvY=
+l9pZCJ9fQ=3D=3D--a80f949cee163d9681d71510144973dcadaad590/eyJfcmFpbHMiOnsib=
+WVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2RkhKbGMybDZaVjkwYjE5=
+c2FXMXBkRnNIYVFJc0FXa0NMQUU2Q25OaGRtVnlld1k2Q25OMGNtbHdWQT09IiwiZXhwIjpudWx=
+sLCJwdXIiOiJ2YXJpYXRpb24ifX0=3D--86d5a93b1fb9d9a40ce4e61c041294c46ab790a5/f=
+reepik__retouch__78265.png" style=3D"outline: none; text-decoration: none; =
+-ms-interpolation-mode: bicubic; width: 40px; max-width: 40px; height: 40px=
+; max-height: 40px; border-radius: 100%; object-fit: cover; display: block;=
+ border-width: 0;"></div>
+                                            </a>
+                                          </td>
+                                          <td class=3D"postAuthorCell" styl=
+e=3D"padding-bottom: 20px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -m=
+s-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding-top: 0px;=
+ padding-left: 10px;" align=3D"left" valign=3D"top">
+                                            <p class=3D"post-author-name" s=
+tyle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-fa=
+mily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; fo=
+nt-size: 14px; color: #3b3b3b; text-decoration: none; line-height: 17px; fo=
+nt-weight: 600; margin: 2px 0 5px; padding: 0;"><a href=3D"https://email.no=
+tification.circle.so/c/eJwUzkuOhCAQgOHTwE7DywIWLGbjNToFVSoZHx0HzfTtO-6__PnL=
+sW3XXtvnVSkFb5WWlMAV7Uly0h6UhQDKyiUhoOOIQ-TJaa9UzoWZwdhBmYgGZU0QmLSnPAAo9dI=
+GYvE-WKfi4LJwivi9Hp-N99ZlLL_zeVw7dcQTXmvrBhcnHyGE7l5oyf2GdZVrWlp7_wn7I8wozF=
+iO55eQuL8r4co74VmxL8fW51OY8XrQlKPTBuWZcOa9VGz0L5yan-RD5Z3MNwAA__8fbU5Z" sty=
+le=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-deco=
+ration: none; color: #3b3b3b;">ENRICO MKOA</a></p>
+                                            <p class=3D"post-author-space" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-f=
+amily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; f=
+ont-size: 12px; color: #6e7a91; text-decoration: none; line-height: 18px; m=
+argin: 0; padding: 0;">
+                                              <a href=3D"https://email.noti=
+fication.circle.so/c/eJwUzkuOhCAQgOHTwE7DywIWLGbjNToFVSoZHx0HzfTtO-6__PnLsW=
+3XXtvnVSkFb5WWlMAV7Uly0h6UhQDKyiUhoOOIQ-TJaa9UzoWZwdhBmYgGZU0QmLSnPAAo9dIGY=
+vE-WKfi4LJwivi9Hp-N99ZlLL_zeVw7dcQTXmvrBhcnHyGE7l5oyf2GdZVrWlp7_wn7I8wozFiO=
+55eQuL8r4co74VmxL8fW51OY8XrQlKPTBuWZcOa9VGz0L5yan-RD5Z3MNwAA__8fbU5Z" style=
+=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-decora=
+tion: none; color: #6e7a91; line-height: 16px; display: block; overflow: hi=
+dden; word-break: break-word;">Posted in Laborat=C3=B3rio de IA</a>
+                                            </p>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  <!-- </td> -->
+
+                                <table class=3D"fullWidthCell" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collaps=
+e: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                  <tr>
+                                    <td class=3D"fullWidthCell" valign=3D"t=
+op" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                    </td>
+                                  </tr>
+                                </table>
+<!-- // CONTENT TABLE -->
+                              </td>
+                            </tr>
+                          </table>
+<!-- // CONTENT TABLE -->
+                        </td>
+                      </tr>
+                    </table>
+<!-- // FLEXIBLE CONTAINER -->
+                  </td>
+                </tr>
+              </table>
+<!-- // CENTERING TABLE -->
+            </td>
+          </tr>
+<!-- // MODULE ROW -->
+
+  <!-- Section // Post Content -->
+  <tr>
+  <td align=3D"center" valign=3D"top" style=3D"mso-table-lspace: 0pt; mso-t=
+able-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100=
+%;">
+    <!-- CENTERING TABLE // -->
+    <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-table-lspac=
+e: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-siz=
+e-adjust: 100%;">
+      <tr>
+        <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" style=
+=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100=
+%; -webkit-text-size-adjust: 100%;">
+          <!-- FLEXIBLE CONTAINER // -->
+          <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"=
+fullWidthCell flexibleContainer" width=3D"600" style=3D"border-collapse: co=
+llapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust:=
+ 100%; -webkit-text-size-adjust: 100%;">
+            <tr>
+              <td class=3D"fullWidthCell" valign=3D"top" width=3D"600" styl=
+e=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 10=
+0%; -webkit-text-size-adjust: 100%;">
+                <!--[if gte MSO 9]>
+                  <table width=3D"640">
+                     <tr>
+                        <td>
+                <![endif]-->
+                <!-- CONTENT TABLE // -->
+                <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%;">
+                  <tr>
+                    <td class=3D"fullWidthCell no-padding imageContent" val=
+ign=3D"top" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text=
+-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding: 0px;">
+                          <div class=3D"trix-content tiptap-content" style=
+=3D'font-size: 16px; line-height: 26px; color: #3f4248; margin: 0; font-wei=
+ght: normal; text-decoration: none; -ms-text-size-adjust: 100%; -webkit-tex=
+t-size-adjust: 100%; font-family: "SF Pro Text", -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; padding: 0;'>
+                            <div>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Ou talvez em menos tempo.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Voc=C3=AA pode colocar R$10.000 no =
+seu produto com um ajuste de 60 segundos.<br>Mas provavelmente vai preferir=
+ passar os pr=C3=B3ximos 6 meses tentando rodar tr=C3=A1fego.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Esses dias fiz uma consultoria r=C3=
+=A1pida.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Minha cliente estava travada numa d=
+=C3=BAvida que todo mundo passa, eu inclusive j=C3=A1 passei (v=C3=A1rias v=
+ezes):</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><em>=E2=80=9CPreciso captar mais leads=E2=80=A6 gerar mais demanda=E2=
+=80=A6=E2=80=9D</em></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A=C3=AD eu soltei uma pergunta:</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">=E2=80=9CSe hoje voc=C3=AA ganhasse=
+ 1 milh=C3=A3o por cliente, estaria satisfeita com a demanda atual?=E2=80=
+=9D</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Ela riu.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">E respondeu que sim.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Foi a=C3=AD que tudo virou.</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Ela j=C3=A1 tem uma base de clientes=
+=2E</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Ela j=C3=A1 tem um produto validado.=
+</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Ela j=C3=A1 entrega resultado real.<=
+/p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Ou seja, por que correr atr=C3=A1s =
+de mais gente se voc=C3=AA ainda n=C3=A3o extraiu o m=C3=A1ximo de valor da=
+ base que j=C3=A1 tem?</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Antes de correr pra fora, olha pra =
+dentro</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Fomos direto analisar o produto.</p=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Identificamos:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">As dores que ele resolve</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">As dores que ele cria</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Sim, todo produto gera uma nova dor=
+=2E</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Voc=C3=AA resolve uma coisa... e cr=
+ia outra.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><em>Aumentou os carros no lava-r=C3=
+=A1pido? </em><u>Agora o dono precisa contratar gente.</u></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><em>Entregou uma IA de prospec=C3=
+=A7=C3=A3o? </em><u>Agora o cliente precisa contratar mais closers.</u></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A maioria ignora isso.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Os bons cobram por resolver isso.</=
+p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Exemplo pr=C3=A1tico (que v=
+oc=C3=AA pode adaptar agora):</strong></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Se eu entrego uma IA-SDR pro meu cl=
+iente, eu posso:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Vender uma IA Closer sob demanda (al=
+to valor, alto custo)</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Oferecer um treinamento pronto pros =
+closers atuais (valor m=C3=A9dio, custo baixo)</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Parceria com RH que contrata closers=
+ e entrego isso como b=C3=B4nus (aumento meu ticket)</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">S=C3=B3 indicar um RH e pegar comiss=
+=C3=A3o (renda passiva)</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Resultado:</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><u>Eu resolvo o problema novo que e=
+u mesmo criei.</u></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">E com isso:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Aumento o valor percebido</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Aumento a convers=C3=A3o</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">E ainda posso subir o ticket, sem p=
+arecer caro.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">Olha como a oferta se transforma com poucas linhas:</h2>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><em><u>Programa Acelera=C3=A7=C3=A3o Comercial</u></em></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Inclui o nosso SDR-Mestre, sua IA d=
+e prospec=C3=A7=C3=A3o ativa via LinkedIn:</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">=E2=9C=94 24h de prospec=C3=A7=C3=
+=A3o di=C3=A1ria</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">=E2=9C=94 Mensagens personalizadas<=
+/p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">=E2=9C=94 Pitch moldado pro seu lea=
+d</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">=E2=9C=94 An=C3=A1lise estrat=C3=A9=
+gica de perfil</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Mas n=C3=A3o para a=C3=AD.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Nos 90 dias seguintes voc=C3=AA rec=
+ebe:</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">=E2=9E=95 Treinamento de Closers (i=
+nterno): acompanhamento para seu time atual</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">=E2=9E=95 RH Sniper: Nosso escrit=
+=C3=B3rio parceiro ira encontrar seus  novos Closers</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">=E2=9E=95 SOP Closer: Manual de Con=
+vers=C3=A3o para seus closers converterem +70% dos novos leads com um guia =
+pr=C3=A1tico.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Ticket anterior (s=C3=B3 sdr): R$ 1=
+0.000</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Ticket otimizado (sdr + otimiza=C3=
+=A7=C3=B5es): R$ 20.000</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">[<em>obs.: valores estimados, quand=
+o voc=C3=AA vai adicionar entregaveis no seu produto deve analisar o custo =
+x benef=C3=ADcio de cada entregavel, o objetivo =C3=A9 que tenha uma entreg=
+a barata para voce e gere muito valor para o cliente.]</em></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Percebe?</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A entrega virou um ecossistema.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">E o ticket pode subir tranquilo.</p=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft">Dica de Ouro (que ningu=C3=A9m te conta):</h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Seu produto resolve uma dor.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Mas =C3=A9 a dor que ele cria que t=
+e deixa rico.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Essa =C3=A9 a sua mina de ouro.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">E tem mais=E2=80=A6</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">No caso dessa cliente, a gente aind=
+a descobriu que ela entregava o dobro do necess=C3=A1rio pra gerar o mesmo =
+resultado.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Ajustamos.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>O que aconteceu?</strong></=
+p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Tempo de entrega caiu pela metade</=
+p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Lucro dobrou</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Cliente continuou amando</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong> Conclus=C3=A3o real:</stro=
+ng></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Voc=C3=AA n=C3=A3o precisa de tr=C3=
+=A1fego pra fazer caixa r=C3=A1pido.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Precisa de uma lupa dentro da sua p=
+r=C3=B3pria entrega.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A maioria quer mais leads.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Mas o que eles realmente precisam =
+=C3=A9 melhorar o que j=C3=A1 vendem.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Como sempre, espero que esse 1 minu=
+to de leitura tenha gerado valor pra voc=C3=AA.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Abs,</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Enrico Mkoa</p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">P.S.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Tem cliente, mas sente que ainda t=
+=C3=A1 ganhando pouco com eles?</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Talvez sua entrega tenha ouro escon=
+dido, e voc=C3=AA nem percebeu.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Se quiser trocar uma ideia sobre is=
+so, comenta aqui seu caso que te dou minha opini=C3=A3o!</p>
+</div>
+                          </div>
+                          <p style=3D"-ms-text-size-adjust: 100%; -webkit-t=
+ext-size-adjust: 100%; margin: 1em 0;">
+                            <a class=3D"btn-primary" href=3D"https://email.=
+notification.circle.so/c/eJwUzjEOpDAMQNHTQGfkhOBAkWIbrjEycYBoAY8yYbRz-xX9l_=
+6Lep73levvlSWMvkfTSiAXjZc2BeMJexoJ-3YPTKsZJsNkB5qQ2E3RW1yd4yhDb_s2BxqTGC_LQ=
+IT4Mpam6P3YO5wGtzQOJb0P_Z3pqrBw_LsVvS8BSSvfR4XBTaufaBzhu8u-dCfnoz3CXuv70_R_=
+Gjs3do76eIUldd8sfKRLuGTuop7dUp6gsfPBixauWrKCJMjc2PldVO6qEPVUYMkx68UFChgERIR=
+0AiF80nZfop-2BN7SFTNX-dc43B7MM2m_wf4PAAD__5C4Yfs" style=3D'-ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%; margin-top: 1rem !important; he=
+ight: 38px !important; line-height: 39px !important; padding-left: 20px !im=
+portant; padding-right: 20px !important; color: #FFFFFF !important; backgro=
+und-color: #242424 !important; border-radius: 6px !important; font-size: 15=
+px !important; text-decoration: none !important; font-weight: 600 !importan=
+t; text-align: center !important; display: inline-block !important; cursor:=
+ pointer !important; font-family: "SF Pro Text", -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important;'>View post</a>
+                          </p>
+                    </td>
+                  </tr>
+                </table>
+<!-- // CONTENT TABLE -->
+                <!--[if gte MSO 9]>
+                      </td>
+                    </tr>
+                  </table>
+                <![endif]-->
+              </td>
+            </tr>
+          </table>
+<!-- // FLEXIBLE CONTAINER -->
+        </td>
+      </tr>
+    </table>
+<!-- // CENTERING TABLE -->
+  </td>
+</tr>
+<!-- // MODULE ROW -->
+
+
+
+
+
+
+  <!-- Section // Footer  -->
+            <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"padding-bottom: 24px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -=
+ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"font-family-mailer-v2" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0" width=3D"600" style=3D"width: 600px; padding-top=
+: 48px; border-spacing: 0; border-collapse: collapse; mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: 100%; font-family: 'SF UI Text', 'SF Pro Text', -apple-system, BlinkMac=
+SystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-=
+serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Colo=
+r Emoji' !important;">
+  <tr>
+    <td height=3D"1" style=3D"border-bottom-width: 1px; border-bottom-color=
+: #D2D7DB; border-bottom-style: solid; line-height: 1px; font-size: 1px; ms=
+o-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -we=
+bkit-text-size-adjust: 100%;">=C2=A0</td>
+  </tr>
+  <tr>
+    <td style=3D"padding-bottom: 48px; padding-top: 48px; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-=
+adjust: 100%;" align=3D"left">
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJxUz8uOmzAAheGnMbtEvoBNFiymJ=
+R61Uhy1ygyFTeTbgMEGRCAqfvoqy-rszur_9BTCNrp1vztT5IxAlJiCphoxk9gCMQoJzSkkSVdI=
+pLKcZEhlJmMqldRk9jWNMCJEocQVNLcGMaMySiG8I0xPmrGcpPCUpQqk0NjZT3uw43pQUg_tMm2=
+jORj7JTe_HrL09MVONM8Pz8506hik84kvunWdH4C8AcwB5np69Rpp7PHpjPR2NHJx8qincFQLwH=
+zelHcaYL6Nj0099OKUBYQ_Bjff_7vKddkswHSdBjsCUtaV8SqIuf7ze7Dnb6Oq-Ky-Z73CkF1LH=
+S_lmYmSh-b2Y7--iyBiHZt-iHV1JnX42V1vnW_KForqs79E34v42V_KOjYV96L62EX5axfv3Iub=
+jk3_kYr4FkVf40ubLIVs7aidXM1fkML2JX-JkmeB_wUAAP__BeGJiQ">Change notification=
+ settings</a>
+      =C2=A0=C2=A0
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJwUz8GOoyAYAOCn0VsbFAQ9eJhdy=
+2Q3Kc1uOuPqZQL8VLGgxmqz8vSTvsH36cn7bbTr_mWhzBlGSQwlJTphEJsyYRRhmlOE4740eQE3=
+SZIk10xrInGmKGREYmSMZlkW25LmBhIGKqMUoa8kpYVmLMcEFRlREUFgZjft3ozrQUl975ZpG-E=
+A5iY3tx4yUtxYQfP88OyhV0cvrYtd2a_r_IjwW5TyKOV6enlBgjk-LUhnRpCLlUc9-aNaopTPm3=
+JWRynfxsemHnqxykSYr9PdjBGumhqc8mJu_v29m9OPUdV8Vj-zQaWIXSodztWJiYr79vprv7wLL=
+0IT2uEemvqEG_-7v1x711YdEvXncA5uEOFzOFdNaGvuRP2xi-rPLt65E1cd2uGDiPAWxNCk5y5e=
+StmZUVu5wv-IoO71e7njZ5l-BwAA__-qboBY">Unsubscribe from all emails</a>
+    </td>
+  </tr>
+
+
+  <tr>
+    <td style=3D"padding-bottom: 48px; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" alig=
+n=3D"left">
+      <a href=3D"https://email.notification.circle.so/c/eJw0z02OrCAUxfHV4Mw=
+KnxccMHhJxW1UkHtV8kSJQqVr9x2709PfGfxz4pFz21P9vBJ6ZxUXHXrQUVjsyAsLXIEDrrrVBw=
+3akglawywicILJoUIrY5glF0OXPDhCYXEyAJy_hIQhWuuU5oPRE9McqWzHJ9Ne-ynE_8t5tB17p=
+Dm0rfZGD7MdwLn-veI6PXJIW7f5tdZyMfWPyZHJMZRyPUIpGz3ikZkc2_WrTI4xnXGj_u9TontK=
+KAwfwAiQhqmx1fy6jnZGYup50Y7LmZBJuD0TppaZetJP-vRhoT2mUPGLab7ceEe7t5ffAQAA__-=
+5xmKz" style=3D"display: inline-block; -ms-text-size-adjust: 100%; -webkit-=
+text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+140px; height: 47px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/6c42=
+c3c0-55b0-40e8-aed0-6e7921f1649c/498x167.png" alt=3D"">
+      </a>
+      <a href=3D"https://email.notification.circle.so/c/eJwcjUuOhCAUAE8DOw0=
+_ARcsJplwjQ6891rJoBilO9O3nzir2lSqoG3bay_98ygYvNNCcgzWgHTIKUhnhbbeCs3XQDLPfk=
+b0Jk0ZjFPCC1KUBRiYSAIvwXpC6TBP1grxkMrO4JzXRsyTycwIpKO2z0Z7H3KCn-Vsrx0HpGd61=
+T5MZn662Xo_vFdc87ilUnkNa-_HxfQXU5GpeNT0GZfWlkojtI2pePV2ElMxHcfFVETqqdSL6ViQ=
+6e-rjVBOuO1_8DOkhXYoqeMvM2K5L3eJv4P6CwAA__8wFVVQ" style=3D"display: inline-=
+block; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+153px; height: 45px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/5bf6=
+c9e4-17ee-4017-80e3-0984088995f5/153x45.png" alt=3D"">
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+
+            </td>
+          </tr>
+
+        </table>
+<!-- // EMAIL CONTAINER -->
+      </td>
+    </tr>
+  </table>
+</center>
+
+
+
+
+<img width=3D"1" height=3D"1" alt=3D"" src=3D"https://email.notification.ci=
+rcle.so/o/eJwUyEuOgzAMANDTNDuqfG1nkbNUwXYgGgKjCqrh9qNuHx9jXHs_71eXQhisM1Igs=
+kMxWhyCDUBgg1lL8oDoI0UMQTMncBKEfdPgfEvUTC9AKg5lTgDWvpyHzIgUos0pzo9oRX-34x66=
+n9Nc-Wd5H9cuk2ir13ZOKeaGGYimzyrr_By1b-Zd6qI793rK3yPa5YtPPob5FP8fAAD__ysjOQs=
+"></body>
+</html>
+
+--6b4881631c08cadcbbb7eaaf50a4bf339aba9fb1b43070a33c2c89816933--

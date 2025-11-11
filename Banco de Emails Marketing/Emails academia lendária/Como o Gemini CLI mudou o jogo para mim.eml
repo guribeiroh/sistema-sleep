@@ -1,0 +1,781 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:f504:b0:670:f42f:46e5 with SMTP id ib4csp189782pxc;
+        Tue, 4 Nov 2025 18:11:05 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IGC0jV61nOeLNUtFttjahV4FHtxugXTplXhDMR8idZAl4yw2npQ+ZshpRly2qIrURKpUecI
+X-Received: by 2002:a17:90b:4ccf:b0:340:ec6f:5ac5 with SMTP id 98e67ed59e1d1-341a6c2c048mr1311751a91.2.1762308664804;
+        Tue, 04 Nov 2025 18:11:04 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762308664; cv=none;
+        d=google.com; s=arc-20240605;
+        b=O240d/+rxEKS/WShhJdR1w82kAUFkVvPb88cLJ/IptbGzDoHFCBBah46htWEnxGdLc
+         v3Cyudy4Hm5XUAMWw/ien0xbVnk+1LPO5JwFkLphKpKFUFdYJqp6GuFWOIsNS5nlF6SF
+         yKflarSCZjPEM52yiiNbytcliWmm0MTHFs8IkKT813dUws33TxdYRV2/vPWtyF2tp7vm
+         LLiZU8yqypuoRn/6g1b+QoKlqo2wwk/13NQ5XvK6KeOIIoGo773EKAQcuhg4d9zghFZB
+         yXZ2rRpJ+BPG4P+fbazKZGH2zJPNzReKYz27gew+l6zzNtmQIyqqlshSbDBzIrsnslat
+         9gzQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=message-id:date:reply-to:to:from:subject:mime-version:sender
+         :dkim-signature:dkim-signature;
+        bh=tZbFVB1ZkLOpCCTrL5/kKddGUQiV4tcr5QnTgkjtyNE=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=NfqpgzgJiyos5/6wEPuLIraAnufT/EB6UQaXMUVnrOqcSLaYOubBlizUTiKpjbD/pB
+         b0u5Yn9oZc+WMmlSJs2Gj0irn43ilaLO7AXkHY14ddn6LCqNN6c5q8B9vs6t4I+Plj8C
+         vThYBYxlsJS8kLS3G4CkmMQsY6+Y+kAJ4/cvxG4VQa3haXMz+ZcNEkLi26otu38Izb6R
+         yxMQo4exH/bBEosIYfMnVfFA6cHHA8yRbqJCinNJR4KsN3jhZsY1HUV6WsmMWoQ85hJE
+         3/ozTAMDYXE5S/HRmLkApKoKamlLtt6UBGfud7nXODnlWh+dNALE+t84qQfelydzFwlW
+         GPMA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=OrYNNR9x;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=txpKqE+0;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.200 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+Return-Path: <bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so>
+Received: from c200.c09224bb.usw1.send.mailgun.net (c200.c09224bb.usw1.send.mailgun.net. [198.244.59.200])
+        by mx.google.com with UTF8SMTPS id 41be03b00d2f7-b93b7751bd7si7666026a12.66.2025.11.04.18.11.04
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Tue, 04 Nov 2025 18:11:04 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.200 as permitted sender) client-ip=198.244.59.200;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=OrYNNR9x;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=txpKqE+0;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.200 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=notification.circle.so; q=dns/txt; s=pdk1; t=1762308664; x=1762315864;
+ h=Message-Id: Date: Reply-To: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=tZbFVB1ZkLOpCCTrL5/kKddGUQiV4tcr5QnTgkjtyNE=;
+ b=OrYNNR9xECqLJNZ6UZrBrTG0uWVHOdh/SyvjOZb6qQSHQ+9nHQMRQ6GTcTsAgLpMk89FI+BmSuuWioyxWdlzJ23aHYqQ6sMP7pw0d7krvaVe7LWmJDYNwdSttws0HwdTz4OYb95e9QyobNrum7bD+VSWd7VKDegpeowcKCK5eGvoWWh94fhrbLImqjroFSNGbFLieZWFn6cJN35HZR95W54ZUIxtNsQtX//lT78KePx60JmXARWBgrFUcJYCghhJHVPLHBAdvRWqwgdO9IWbNVHwtpTvNgT3AKlUMbOqEVGDIFxZHytZxSpWIaZdi1G7LpCmBKK80b9zeAE4o7nv5A==
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1762308664; x=1762315864;
+ h=Message-Id: Date: Reply-To: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=tZbFVB1ZkLOpCCTrL5/kKddGUQiV4tcr5QnTgkjtyNE=;
+ b=txpKqE+0g1s5Nb9ZTKrK6Kiqq3vR2CgRNCuMP3j9H/XdZTEN0daq46XnI93GNZR55kohRWxzK1gAK19UIu2rjaPM275VVyTEEiFN0nb2Ccl2gdK2xyvmk5U8sATdBC+Kxl6Wu41w/CqvvNh3Rc1B2vx1YwjORbmtrCbzQA4fNEo=
+X-Mailgun-Sid: WyIwOTNlOSIsImFnZW5jaWF0ZHhAZ21haWwuY29tIiwiNjRjMTdkIl0=
+X-Feedback-Id: no-reply@notification.circle.so::660e3b205c3e72e8db1f1517:mailgun
+Received: by d289f765f14e5608cb645070f82ee5e910008d965632e6b9849e713c22b33070 with HTTP
+ id 690ab238eee16e97de42c444; Wed, 05 Nov 2025 02:11:04 GMT
+X-Mailgun-Sending-Ip-Pool-Name: Transactional Pool
+X-Mailgun-Sending-Ip-Pool: 67565f659e0296ea95ca87e0
+X-Mailgun-Sending-Ip: 198.244.59.200
+Sender: no-reply@notification.circle.so
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="092f49ed974d8cb8ea9d2d2c98b7c119fa1d9ea4210cebd0345c01fefbff"
+Subject: Como o Gemini CLI mudou o jogo para mim
+From: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <no-reply@notification.circle.so>
+To: agenciatdx@gmail.com
+X-Mailgun-Variables: {"community_id":87301}
+Reply-To: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <suporte@vidalendaria.com.br>
+Date: Wed, 05 Nov 2025 02:11:04 +0000
+Message-Id: <690ab238e67e_12153f578560464f@deployment-background-default-55f66749b4-46glv.mail>
+
+--092f49ed974d8cb8ea9d2d2c98b7c119fa1d9ea4210cebd0345c01fefbff
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+-->
+
+-----------------------------------------------------------------
+Como o Gemini CLI mudou o jogo para mim=20
+( https://email.notification.circle.so/c/eJwkzsGOrCAQheGnkV0ZQARdsLibfo1OQa=
+HNHbA6DJrpt5-Y2Z_z54tc63nk_nlm8oubpBLkrYnKkUheOasnuVhrxMuroCMpFbRZMUVtZuWCc=
+WGNAYPcTBTZ21Vi0NOSrEtPpdU8bbNbZiuNNdtgJKV34U9NR4eA8WtvfB4ElDY8S4d53qx1Zg0G=
+jN3LNVbMRRT_6v39PUz_Bv0Y9CPyDSakNF6ZsKSDsGUcI9cxtHsw6EfBwA07t8xACTL-HRkY9lT=
+zkSGWDPUkPoHhP-8Mb2wINVfRPO7piBk7_QxG7rfirovL698AAAD__zFWYZw )
+
+-----------------------------------------------------------------
+
+
+( https://email.notification.circle.so/c/eJwkzsGOrCAQheGnkV0ZQARdsLibfo1OQa=
+HNHbA6DJrpt5-Y2Z_z54tc63nk_nlm8oubpBLkrYnKkUheOasnuVhrxMuroCMpFbRZMUVtZuWCc=
+WGNAYPcTBTZ21Vi0NOSrEtPpdU8bbNbZiuNNdtgJKV34U9NR4eA8WtvfB4ElDY8S4d53qx1Zg0G=
+jN3LNVbMRRT_6v39PUz_Bv0Y9CPyDSakNF6ZsKSDsGUcI9cxtHsw6EfBwA07t8xACTL-HRkY9lT=
+zkSGWDPUkPoHhP-8Mb2wINVfRPO7piBk7_QxG7rfirovL698AAAD__zFWYZw )
+
+
+Eduardo Nunes dos
+Santos Paulo ( https://email.notification.circle.so/c/eJwUzk2urCAQQOHVwEwDx=
+a8DBm_iNjoFVdrkoXa8aG7v_sb5yclXjm279tq_r0opBqO0pORt0YEkJx08GBW9t_KdSIMrsVgo=
+LpvJEmiXVdYctTYKEWRNflKYwUT2gV8atDOLC9F5Zb1dhFXEn3Z8N977kLH8X8_j2mkgXvBqfXB=
+u8T7YKdvB-rXd44a1yZbevX9-hPknYBYwl-MBExKPdyVsvBOeFcdybGM-BcyXgDlCDKbwJM-EK-=
+-lYqdfYdX6LJ9U3gn-AgAA___B8E1n )=20
+
+Posted in
+Laborat=C3=B3rio de IA=20
+( https://email.notification.circle.so/c/eJwUzk2urCAQQOHVwEwDxa8DBm_iNjoFVd=
+rkoXa8aG7v_sb5yclXjm279tq_r0opBqO0pORt0YEkJx08GBW9t_KdSIMrsVgoLpvJEmiXVdYct=
+TYKEWRNflKYwUT2gV8atDOLC9F5Zb1dhFXEn3Z8N977kLH8X8_j2mkgXvBqfXBu8T7YKdvB-rXd=
+44a1yZbevX9-hPknYBYwl-MBExKPdyVsvBOeFcdybGM-BcyXgDlCDKbwJM-EK--lYqdfYdX6LJ9=
+U3gn-AgAA___B8E1n )
+
+-->
+
+Introdu=C3=A7=C3=A3o: Da Curiosidade =C3=A0 Automa=C3=A7=C3=A3o
+--------------------------------------
+
+A fa=C3=ADsca acendeu de forma inesperada, assistindo a uma live do
+Alan sobre "Claude code". A ideia de interagir com uma
+intelig=C3=AAncia artificial diretamente no terminal, de forma crua e
+poderosa, me capturou. J=C3=A1 imaginou ter um assistente inteligente
+bem ali, na ponta dos seus dedos? Eu queria "sentir o gostinho",
+ver se aquilo fazia sentido para mim, mas sem custos ou grandes
+compromissos. Foi assim que instalei o Gemini CLI. O que come=C3=A7ou
+como um experimento curioso, rapidamente se tornou fasc=C3=ADnio.
+
+E aqui vai um detalhe importante: eu n=C3=A3o sou programador. Meu
+conhecimento era o b=C3=A1sico do b=C3=A1sico. A barreira de entrada que eu
+imaginava ser um muro, come=C3=A7ou a parecer mais um degrau. Para
+tornar a experi=C3=AAncia mais visual, instalei o Visual Studio Code
+e, com a ajuda de Pedro Val=C3=A9rio, no Chat Lend=C3=A1rio, comecei a dar
+forma a uma solu=C3=A7=C3=A3o para um problema real e antigo: minha ca=C3=
+=B3tica
+biblioteca digital com mais de 600 PDFs desorganizados.
+
+O resultado foi o que eu s=C3=B3 posso descrever como um passe de
+m=C3=A1gica. Usando o Gemini CLI, constru=C3=ADmos um agente que, ao ser
+apontado para uma simples pasta, catalogou e organizou centenas
+de livros em segundos. Consegue imaginar o tempo que isso me
+poupou? O que levaria dias de trabalho manual e tedioso,
+aconteceu no tempo de um caf=C3=A9. Foi nesse momento que eu entendi:
+isso muda o jogo. E =C3=A9 apenas o come=C3=A7o.
+
+O Projeto: Automa=C3=A7=C3=A3o Inteligente em A=C3=A7=C3=A3o
+----------------------------------------
+
+Mas como essa "m=C3=A1gica" funciona na pr=C3=A1tica? Por tr=C3=A1s dela, e=
+xiste
+um agente, que ensinamos a executar uma tarefa perfeitamente.
+
+O processo =C3=A9 pr=C3=A1tico e seguro:
+
+Primeiro, ele =C3=A9 cauteloso: a primeira coisa que faz =C3=A9 criar uma
+c=C3=B3pia de seguran=C3=A7a de todos os livros. Seguran=C3=A7a em primeiro
+lugar, sempre! Nada =C3=A9 arriscado ou perdido.
+
+Depois, ele age como um bibliotec=C3=A1rio digital: l=C3=AA cada arquivo
+para descobrir seu verdadeiro t=C3=ADtulo e autor. Com essa
+informa=C3=A7=C3=A3o, ele renomeia o PDF para um formato limpo e
+padronizado, como `NOME DO LIVRO - Autor.pdf`.
+
+No final, ele me entrega um relat=C3=B3rio simples, mostrando tudo o
+que foi feito. =C3=89 a automa=C3=A7=C3=A3o com total transpar=C3=AAncia e =
+controle,
+transformando o caos em uma biblioteca organizada com um =C3=BAnico
+comando. N=C3=A3o =C3=A9 incr=C3=ADvel como a tecnologia pode simplificar n=
+ossa
+vida?
+
+Conclus=C3=A3o: O Futuro do Trabalho =C3=A9 Colaborativo
+----------------------------------------------
+
+Minha jornada com o Gemini CLI e a automa=C3=A7=C3=A3o da minha biblioteca
+de PDFs =C3=A9 apenas um pequeno vislumbre do que =C3=A9 poss=C3=ADvel. Par=
+a
+mim, que n=C3=A3o sou programador, essa experi=C3=AAncia foi uma revela=C3=
+=A7=C3=A3o.
+Ela desmistifica a ideia de que a intelig=C3=AAncia artificial =C3=A9 algo
+distante ou exclusivo para especialistas. Pelo contr=C3=A1rio, ela se
+mostra uma ferramenta poderosa e acess=C3=ADvel, capaz de amplificar
+nossas capacidades e transformar tarefas tediosas em processos
+eficientes.
+
+Como o Alan sempre diz: O futuro do trabalho, n=C3=A3o =C3=A9 sobre
+m=C3=A1quinas substituindo humanos, mas sobre humanos e m=C3=A1quinas
+colaborando.
+
+O Gemini CLI, para mim, =C3=A9 a personifica=C3=A7=C3=A3o dessa colabora=C3=
+=A7=C3=A3o: um
+assistente incans=C3=A1vel que me ajuda a construir, a aprender e a
+inovar. E voc=C3=AA, est=C3=A1 pronto para essa nova era? Se voc=C3=AA, com=
+o eu,
+tem tarefas repetitivas que consomem seu tempo, ou simplesmente
+tem curiosidade sobre o potencial da IA no seu dia a dia, meu
+conselho =C3=A9 simples: teste. Instale o Gemini CLI, comece com um
+pequeno projeto. Voc=C3=AA pode se surpreender com o que =C3=A9 capaz de
+criar. Isso, de fato, muda o jogo.
+
+Meu pr=C3=B3ximo passo? transcrever v=C3=ADdeos e retirar frameworks para
+cria=C3=A7=C3=A3o de mais agentes colaborativos.
+
+View post=20
+( https://email.notification.circle.so/c/eJwkzsGOrCAQheGnkV0ZQARdsLibfo1OQa=
+HNHbA6DJrpt5-Y2Z_z54tc63nk_nlm8oubpBLkrYnKkUheOasnuVhrxMuroCMpFbRZMUVtZuWCc=
+WGNAYPcTBTZ21Vi0NOSrEtPpdU8bbNbZiuNNdtgJKV34U9NR4eA8WtvfB4ElDY8S4d53qx1Zg0G=
+jN3LNVbMRRT_6v39PUz_Bv0Y9CPyDSakNF6ZsKSDsGUcI9cxtHsw6EfBwA07t8xACTL-HRkY9lT=
+zkSGWDPUkPoHhP-8Mb2wINVfRPO7piBk7_QxG7rfirovL698AAAD__zFWYZw )
+
+
+Change notification settings=20
+( https://email.notification.circle.so/c/eJxUz8uOmzAYQOGnMbtExjZ2WLCYlmHUSn=
+HUKjMUNpEvP8RgLiIQFT99lWW3Z3U-Mw3DNrp1vzmbnQTFcWQzzkwsbARZLDih-MQ5i-6ZiQUDC=
+tQ2wFIssFGUx5AmhsVg0hhHLuMpVprQE3ABt5jECW0ScUo4Zpw1iGELs5_2Acb1oJXp22XaRnuw=
+0KjNr4ckaTgXLNXswHjrn8dBOR_57L6u8wPRN0QKRAozvYatsnB8Oqs8jFYtTh3NNBz1gkgxb9o=
+7g0ixjY9NP8ziNCBaPHo33_5L-bpsgAhfpx5GRPOqtF4Pcq7-_O7h_duoy2LW35NOEywuuQnn_F=
+3IvBjq64_98iEHGapQd32oyndaDT_vl-vd13mLZfnVnYPvZPjqznkV6rLwsvzcZf5rlx-Fl1cT6=
+u6TyfAWZFeRcxstmWphNE6t9i9iuH3JX6LomZF_AQAA__9HAomX )
+
+
+Unsubscribe from all emails=20
+( https://email.notification.circle.so/c/eJwUz0uOmzAAANDTwC6R8RcWLKYlHrVSHL=
+XKDIXNyD-IiQ2IQFR8-lFu8J6eQthGt-5fzpQ5QyBLTUmxzphJbZkxChHIKcXprQQdK2hBi4xkh=
+ElSWA2MQgTm2HaQEZK6khZAKohyS5n9ymBGUEdYTijAFHcJBsbOftqDHdeDkvreL9M2moOxndz8=
+eiCko5ThQuEDpr1_HoN0PvXlbV3nR4LeEsgTyPX0Ahtp7PHpjPR2NHJx8qincFRLAvm8Ke90Avk=
+2Pjb10ItTNkF8ne52TFDV1MarIObm39-7Pf0YVc1n9ZMMCgJ2qXQ8VycmKh7a66_98i6CiE1sh3=
+ts6hNqwu_b5XrzbdUDUX8O5-gHET-Hc9XEtuZe1B-7qP7s4p17cdWxHT6wiG9RDA089-lSyt6O2=
+snV_E8w6F-_lzt9lvA7AAD__3VNf04 )
+--092f49ed974d8cb8ea9d2d2c98b7c119fa1d9ea4210cebd0345c01fefbff
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w=
+3.org/TR/REC-html40/loose.dtd">
+<!--This email is only sent once on post creation we are only using post fo=
+r cache key.--><!-- Section // CSS  --><html>
+<head>
+<meta content=3D"text/html; charset=3DUTF-8" http-equiv=3D"Content-Type">
+
+
+<!--[if mso 12]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+<!--[if mso 14]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+
+
+  <!-- Section // Post Header  -->
+ =20
+
+<style>body {
+height: 100% !important; margin: 0; padding: 0; width: 100% !important;
+}
+img {
+border: 0; outline: none; text-decoration: none;
+}
+=2EReadMsgBody {
+width: 100%;
+}
+=2EExternalClass {
+width: 100%;
+}
+=2EExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+body {
+-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;
+}
+body {
+background-color: #FFFFFF;
+}
+img {
+max-width: 500px; height: auto; border-radius: 4px;
+}
+@media only screen and (max-width: 480px) {
+  body {
+    width: 100% !important; min-width: 100vw !important;
+  }
+  .fullWidthCell {
+    width: 100% !important; min-width: 100% !important;
+  }
+  table[id=3D"emailBody"] {
+    width: 100% !important;
+  }
+  table[class=3D"flexibleContainer"] {
+    width: 100% !important;
+  }
+  img[class=3D"flexibleImage"] {
+    height: auto !important; width: 100% !important;
+  }
+  .responsive-column {
+    display: block !important; width: 100% !important;
+  }
+  table[class=3D"emailButton"] {
+    width: 100% !important;
+  }
+  td[class=3D"buttonContent"] {
+    padding: 0 !important;
+  }
+  td[class=3D"buttonContent"] a {
+    padding: 15px !important;
+  }
+  td[class=3D"textContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[class=3D"imageContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[id=3D"bodyCell"] {
+    padding-top: 10px !important; padding-right: 10px !important; padding-l=
+eft: 10px !important;
+  }
+  .hide-mobile {
+    display: none !important;
+  }
+  table[class=3D"new-member-card"] {
+    width: 100% !important;
+  }
+  table[class=3D"fluid-table"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  td[class=3D"fluid-cell"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  img[class=3D"fluid-image"] {
+    width: 100% !important; height: auto !important;
+  }
+  img {
+    max-width: 100% !important;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .main {
+    width: 100% !important; padding-left: 16px !important; padding-right: 1=
+6px !important; box-sizing: border-box !important;
+  }
+}
+</style>
+</head>
+<body style=3D"height: 100% !important; width: 100% !important; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding: 0;" bg=
+color=3D"#FFFFFF">
+<center>
+  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"bodyTable" =
+width=3D"100%" style=3D"height: 100% !important; width: 100% !important; bo=
+rder-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-=
+text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding:=
+ 0;" bgcolor=3D"#FFFFFF">
+    <tr>
+      <td align=3D"center" id=3D"bodyCell" valign=3D"top" style=3D"height: =
+100% !important; width: 100% !important; mso-table-lspace: 0pt; mso-table-r=
+space: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; mar=
+gin: 0; padding: 0 0 0px;">
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"email=
+Body" class=3D"main" width=3D"100%" style=3D"border-collapse: separate; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%; border-radius: 4px;" bgcolor=3D"#FFFFFF">
+
+          <!-- Section // Headlines  -->
+          <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 1=
+00%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webki=
+t-text-size-adjust: 100%;">
+                <tr>
+                  <td class=3D"fullWidthCell" align=3D"center" valign=3D"to=
+p" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adj=
+ust: 100%; -webkit-text-size-adjust: 100%;">
+                    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ class=3D"fullWidthCell flexibleContainer" width=3D"600" style=3D"border-co=
+llapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                      <tr>
+                        <td align=3D"center" class=3D"fullWidthCell" valign=
+=3D"top" width=3D"100%" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                          <table class=3D"fullWidthCell" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: col=
+lapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                            <tr>
+                              <td class=3D"fullWidthCell" valign=3D"top" st=
+yle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                                  <!-- <td style=3D"padding-bottom: 20px;">=
+ -->
+                                    <h2 class=3D"post-heading" style=3D"col=
+or: #202020; font-family: Helvetica; line-height: 1.2; font-size: 19px; fon=
+t-weight: 600; margin: 20px 0; padding: 0;" align=3D"Left"><a href=3D"https=
+://email.notification.circle.so/c/eJwkzsGOrCAQheGnkV0ZQARdsLibfo1OQaHNHbA6D=
+Jrpt5-Y2Z_z54tc63nk_nlm8oubpBLkrYnKkUheOasnuVhrxMuroCMpFbRZMUVtZuWCcWGNAYPc=
+TBTZ21Vi0NOSrEtPpdU8bbNbZiuNNdtgJKV34U9NR4eA8WtvfB4ElDY8S4d53qx1Zg0GjN3LNVb=
+MRRT_6v39PUz_Bv0Y9CPyDSakNF6ZsKSDsGUcI9cxtHsw6EfBwA07t8xACTL-HRkY9lTzkSGWDP=
+UkPoHhP-8Mb2wINVfRPO7piBk7_QxG7rfirovL698AAAD__zFWYZw" style=3D"-ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%; text-decoration: none; col=
+or: #242424;">Como o Gemini CLI mudou o jogo para mim</a></h2>
+                                    <table align=3D"left" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" class=3D"fullWidthCell" style=3D"padding-to=
+p: 20px; display: table; padding-left: 10px; padding-right: 10px; height: 1=
+00%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" width=3D"10=
+0%">
+                                      <tbody>
+                                        <tr>
+                                          <td width=3D"40" align=3D"left" s=
+tyle=3D"width: 40px; padding-bottom: 20px; mso-table-lspace: 0pt; mso-table=
+-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" =
+valign=3D"top">
+                                            <a href=3D"https://email.notifi=
+cation.circle.so/c/eJwkzsGOrCAQheGnkV0ZQARdsLibfo1OQaHNHbA6DJrpt5-Y2Z_z54tc=
+63nk_nlm8oubpBLkrYnKkUheOasnuVhrxMuroCMpFbRZMUVtZuWCcWGNAYPcTBTZ21Vi0NOSrEt=
+PpdU8bbNbZiuNNdtgJKV34U9NR4eA8WtvfB4ElDY8S4d53qx1Zg0GjN3LNVbMRRT_6v39PUz_Bv=
+0Y9CPyDSakNF6ZsKSDsGUcI9cxtHsw6EfBwA07t8xACTL-HRkY9lTzkSGWDPUkPoHhP-8Mb2wIN=
+VfRPO7piBk7_QxG7rfirovL698AAAD__zFWYZw" style=3D"text-decoration: none; -ms=
+-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                                                <div class=3D"user__profile=
+-image" data-controller=3D"profile-image" data-name=3D"Eduardo Nunes dos Sa=
+ntos Paulo"><img src=3D"https://app.circle.so/rails/active_storage/represen=
+tations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRzJGV1FJPSIsImV4cCI6bn=
+VsbCwicHVyIjoiYmxvYl9pZCJ9fQ=3D=3D--f6124005d4430bd9e36b16d33f6a1bbc8786900=
+e/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2R=
+khKbGMybDZaVjkwYjE5c2FXMXBkRnNIYVFJc0FXa0NMQUU2Q25OaGRtVnlld1k2Q25OMGNtbHdW=
+QT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=3D--67365f61f655fbc86c65a51=
+f2e9992ab818c41cd/Captura%20de%20tela%202024-03-08%20135208.jpg" style=3D"o=
+utline: none; text-decoration: none; -ms-interpolation-mode: bicubic; width=
+: 40px; max-width: 40px; height: 40px; max-height: 40px; border-radius: 100=
+%; object-fit: cover; display: block; border-width: 0;"></div>
+                                            </a>
+                                          </td>
+                                          <td class=3D"postAuthorCell" styl=
+e=3D"padding-bottom: 20px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -m=
+s-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding-top: 0px;=
+ padding-left: 10px;" align=3D"left" valign=3D"top">
+                                            <p class=3D"post-author-name" s=
+tyle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-fa=
+mily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; fo=
+nt-size: 14px; color: #3b3b3b; text-decoration: none; line-height: 17px; fo=
+nt-weight: 600; margin: 2px 0 5px; padding: 0;"><a href=3D"https://email.no=
+tification.circle.so/c/eJwUzk2urCAQQOHVwEwDxa8DBm_iNjoFVdrkoXa8aG7v_sb5yclX=
+jm279tq_r0opBqO0pORt0YEkJx08GBW9t_KdSIMrsVgoLpvJEmiXVdYctTYKEWRNflKYwUT2gV8=
+atDOLC9F5Zb1dhFXEn3Z8N977kLH8X8_j2mkgXvBqfXBu8T7YKdvB-rXd44a1yZbevX9-hPknYB=
+Ywl-MBExKPdyVsvBOeFcdybGM-BcyXgDlCDKbwJM-EK--lYqdfYdX6LJ9U3gn-AgAA___B8E1n"=
+ style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-=
+decoration: none; color: #3b3b3b;">Eduardo Nunes dos Santos Paulo</a></p>
+                                            <p class=3D"post-author-space" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-f=
+amily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; f=
+ont-size: 12px; color: #6e7a91; text-decoration: none; line-height: 18px; m=
+argin: 0; padding: 0;">
+                                              <a href=3D"https://email.noti=
+fication.circle.so/c/eJwUzk2urCAQQOHVwEwDxa8DBm_iNjoFVdrkoXa8aG7v_sb5yclXjm=
+279tq_r0opBqO0pORt0YEkJx08GBW9t_KdSIMrsVgoLpvJEmiXVdYctTYKEWRNflKYwUT2gV8at=
+DOLC9F5Zb1dhFXEn3Z8N977kLH8X8_j2mkgXvBqfXBu8T7YKdvB-rXd44a1yZbevX9-hPknYBYw=
+l-MBExKPdyVsvBOeFcdybGM-BcyXgDlCDKbwJM-EK--lYqdfYdX6LJ9U3gn-AgAA___B8E1n" s=
+tyle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-de=
+coration: none; color: #6e7a91; line-height: 16px; display: block; overflow=
+: hidden; word-break: break-word;">Posted in Laborat=C3=B3rio de IA</a>
+                                            </p>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  <!-- </td> -->
+
+                                <table class=3D"fullWidthCell" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collaps=
+e: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                  <tr>
+                                    <td class=3D"fullWidthCell" valign=3D"t=
+op" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                    </td>
+                                  </tr>
+                                </table>
+<!-- // CONTENT TABLE -->
+                              </td>
+                            </tr>
+                          </table>
+<!-- // CONTENT TABLE -->
+                        </td>
+                      </tr>
+                    </table>
+<!-- // FLEXIBLE CONTAINER -->
+                  </td>
+                </tr>
+              </table>
+<!-- // CENTERING TABLE -->
+            </td>
+          </tr>
+<!-- // MODULE ROW -->
+
+  <!-- Section // Post Content -->
+  <tr>
+  <td align=3D"center" valign=3D"top" style=3D"mso-table-lspace: 0pt; mso-t=
+able-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100=
+%;">
+    <!-- CENTERING TABLE // -->
+    <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-table-lspac=
+e: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-siz=
+e-adjust: 100%;">
+      <tr>
+        <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" style=
+=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100=
+%; -webkit-text-size-adjust: 100%;">
+          <!-- FLEXIBLE CONTAINER // -->
+          <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"=
+fullWidthCell flexibleContainer" width=3D"600" style=3D"border-collapse: co=
+llapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust:=
+ 100%; -webkit-text-size-adjust: 100%;">
+            <tr>
+              <td class=3D"fullWidthCell" valign=3D"top" width=3D"600" styl=
+e=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 10=
+0%; -webkit-text-size-adjust: 100%;">
+                <!--[if gte MSO 9]>
+                  <table width=3D"640">
+                     <tr>
+                        <td>
+                <![endif]-->
+                <!-- CONTENT TABLE // -->
+                <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%;">
+                  <tr>
+                    <td class=3D"fullWidthCell no-padding imageContent" val=
+ign=3D"top" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text=
+-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding: 0px;">
+                          <div class=3D"trix-content tiptap-content" style=
+=3D'font-size: 16px; line-height: 26px; color: #3f4248; margin: 0; font-wei=
+ght: normal; text-decoration: none; -ms-text-size-adjust: 100%; -webkit-tex=
+t-size-adjust: 100%; font-family: "SF Pro Text", -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; padding: 0;'>
+                            <div>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft">Introdu=C3=A7=C3=A3o: Da Curiosidade =C3=A0 Automa=C3=A7=C3=A3o</h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A fa=C3=ADsca acendeu de forma ines=
+perada, assistindo a uma live do Alan sobre "Claude code". A ideia de inter=
+agir com uma intelig=C3=AAncia artificial diretamente no terminal, de forma=
+ crua e poderosa, me capturou. <strong>J=C3=A1 imaginou ter um assistente i=
+nteligente bem ali, na ponta dos seus dedos?</strong> Eu queria "sentir o g=
+ostinho", ver se aquilo fazia sentido para mim, mas sem custos ou grandes c=
+ompromissos. Foi assim que instalei o Gemini CLI. O que come=C3=A7ou como u=
+m experimento curioso, rapidamente se tornou fasc=C3=ADnio.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">E aqui vai um detalhe importante: e=
+u n=C3=A3o sou programador. Meu conhecimento era o b=C3=A1sico do b=C3=A1si=
+co. A barreira de entrada que eu imaginava ser um muro, come=C3=A7ou a pare=
+cer mais um degrau. Para tornar a experi=C3=AAncia mais visual, instalei o =
+Visual Studio Code e, com a ajuda de Pedro Val=C3=A9rio, no Chat Lend=C3=A1=
+rio, comecei a dar forma a uma solu=C3=A7=C3=A3o para um problema real e an=
+tigo: minha ca=C3=B3tica biblioteca digital com mais de 600 PDFs desorganiz=
+ados.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">O resultado foi o que eu s=C3=B3 po=
+sso descrever como um passe de m=C3=A1gica. Usando o Gemini CLI, constru=C3=
+=ADmos um agente que, ao ser apontado para uma simples pasta, catalogou e o=
+rganizou centenas de livros em segundos. <strong>Consegue imaginar o tempo =
+que isso me poupou?</strong> O que levaria dias de trabalho manual e tedios=
+o, aconteceu no tempo de um caf=C3=A9. Foi nesse momento que eu entendi: is=
+so muda o jogo. E =C3=A9 apenas o come=C3=A7o.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft">O Projeto: Automa=C3=A7=C3=A3o Inteligente em A=C3=A7=C3=A3o</h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Mas como essa "m=C3=A1gica" funcion=
+a na pr=C3=A1tica? Por tr=C3=A1s dela, existe um agente, que ensinamos a ex=
+ecutar uma tarefa perfeitamente.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">O processo =C3=A9 pr=C3=A1tico e se=
+guro:</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Primeiro, ele =C3=A9 cauteloso: a p=
+rimeira coisa que faz =C3=A9 criar uma c=C3=B3pia de seguran=C3=A7a de todo=
+s os livros. <strong>Seguran=C3=A7a em primeiro lugar, sempre!</strong> Nad=
+a =C3=A9 arriscado ou perdido.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Depois, ele age como um bibliotec=
+=C3=A1rio digital: l=C3=AA cada arquivo para descobrir seu verdadeiro t=C3=
+=ADtulo e autor. Com essa informa=C3=A7=C3=A3o, ele renomeia o PDF para um =
+formato limpo e padronizado, como `NOME DO LIVRO - Autor.pdf`.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">No final, ele me entrega um relat=
+=C3=B3rio simples, mostrando tudo o que foi feito. =C3=89 a automa=C3=A7=C3=
+=A3o com total transpar=C3=AAncia e controle, transformando o caos em uma b=
+iblioteca organizada com um =C3=BAnico comando. <strong>N=C3=A3o =C3=A9 inc=
+r=C3=ADvel como a tecnologia pode simplificar nossa vida?</strong></p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft">Conclus=C3=A3o: O Futuro do Trabalho =C3=A9 Colaborativo</h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Minha jornada com o Gemini CLI e a =
+automa=C3=A7=C3=A3o da minha biblioteca de PDFs =C3=A9 apenas um pequeno vi=
+slumbre do que =C3=A9 poss=C3=ADvel. Para mim, que n=C3=A3o sou programador=
+, essa experi=C3=AAncia foi uma revela=C3=A7=C3=A3o. Ela desmistifica a ide=
+ia de que a intelig=C3=AAncia artificial =C3=A9 algo distante ou exclusivo =
+para especialistas. Pelo contr=C3=A1rio, ela se mostra uma ferramenta poder=
+osa e acess=C3=ADvel, capaz de amplificar nossas capacidades e transformar =
+tarefas tediosas em processos eficientes.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Como o Alan sempre diz: O futuro do=
+ trabalho, n=C3=A3o =C3=A9 sobre m=C3=A1quinas substituindo humanos, mas so=
+bre humanos e m=C3=A1quinas colaborando. </p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">O Gemini CLI, para mim, =C3=A9 a pe=
+rsonifica=C3=A7=C3=A3o dessa colabora=C3=A7=C3=A3o: um assistente incans=C3=
+=A1vel que me ajuda a construir, a aprender e a inovar. <strong>E voc=C3=AA=
+, est=C3=A1 pronto para essa nova era?</strong> Se voc=C3=AA, como eu, tem =
+tarefas repetitivas que consomem seu tempo, ou simplesmente tem curiosidade=
+ sobre o potencial da IA no seu dia a dia, meu conselho =C3=A9 simples: tes=
+te. Instale o Gemini CLI, comece com um pequeno projeto. Voc=C3=AA pode se =
+surpreender com o que =C3=A9 capaz de criar. Isso, de fato, muda o jogo.</p=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Meu pr=C3=B3ximo passo? transcrever=
+ v=C3=ADdeos e retirar frameworks para cria=C3=A7=C3=A3o de mais agentes co=
+laborativos. </p>
+</div>
+                          </div>
+                          <p style=3D"-ms-text-size-adjust: 100%; -webkit-t=
+ext-size-adjust: 100%; margin: 1em 0;">
+                            <a class=3D"btn-primary" href=3D"https://email.=
+notification.circle.so/c/eJwkzsGOrCAQheGnkV0ZQARdsLibfo1OQaHNHbA6DJrpt5-Y2Z=
+_z54tc63nk_nlm8oubpBLkrYnKkUheOasnuVhrxMuroCMpFbRZMUVtZuWCcWGNAYPcTBTZ21Vi0=
+NOSrEtPpdU8bbNbZiuNNdtgJKV34U9NR4eA8WtvfB4ElDY8S4d53qx1Zg0GjN3LNVbMRRT_6v39=
+PUz_Bv0Y9CPyDSakNF6ZsKSDsGUcI9cxtHsw6EfBwA07t8xACTL-HRkY9lTzkSGWDPUkPoHhP-8=
+Mb2wINVfRPO7piBk7_QxG7rfirovL698AAAD__zFWYZw" style=3D'-ms-text-size-adjust=
+: 100%; -webkit-text-size-adjust: 100%; margin-top: 1rem !important; height=
+: 38px !important; line-height: 39px !important; padding-left: 20px !import=
+ant; padding-right: 20px !important; color: #FFFFFF !important; background-=
+color: #242424 !important; border-radius: 6px !important; font-size: 15px !=
+important; text-decoration: none !important; font-weight: 600 !important; t=
+ext-align: center !important; display: inline-block !important; cursor: poi=
+nter !important; font-family: "SF Pro Text", -apple-system, BlinkMacSystemF=
+ont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, =
+"Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji=
+" !important;'>View post</a>
+                          </p>
+                    </td>
+                  </tr>
+                </table>
+<!-- // CONTENT TABLE -->
+                <!--[if gte MSO 9]>
+                      </td>
+                    </tr>
+                  </table>
+                <![endif]-->
+              </td>
+            </tr>
+          </table>
+<!-- // FLEXIBLE CONTAINER -->
+        </td>
+      </tr>
+    </table>
+<!-- // CENTERING TABLE -->
+  </td>
+</tr>
+<!-- // MODULE ROW -->
+
+
+
+
+
+
+  <!-- Section // Footer  -->
+            <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"padding-bottom: 24px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -=
+ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"font-family-mailer-v2" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0" width=3D"600" style=3D"width: 600px; padding-top=
+: 48px; border-spacing: 0; border-collapse: collapse; mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: 100%; font-family: 'SF UI Text', 'SF Pro Text', -apple-system, BlinkMac=
+SystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-=
+serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Colo=
+r Emoji' !important;">
+  <tr>
+    <td height=3D"1" style=3D"border-bottom-width: 1px; border-bottom-color=
+: #D2D7DB; border-bottom-style: solid; line-height: 1px; font-size: 1px; ms=
+o-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -we=
+bkit-text-size-adjust: 100%;">=C2=A0</td>
+  </tr>
+  <tr>
+    <td style=3D"padding-bottom: 48px; padding-top: 48px; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-=
+adjust: 100%;" align=3D"left">
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJxUz8uOmzAYQOGnMbtExjZ2WLCYl=
+mHUSnHUKjMUNpEvP8RgLiIQFT99lWW3Z3U-Mw3DNrp1vzmbnQTFcWQzzkwsbARZLDih-MQ5i-6Z=
+iQUDCtQ2wFIssFGUx5AmhsVg0hhHLuMpVprQE3ABt5jECW0ScUo4Zpw1iGELs5_2Acb1oJXp22X=
+aRnuw0KjNr4ckaTgXLNXswHjrn8dBOR_57L6u8wPRN0QKRAozvYatsnB8Oqs8jFYtTh3NNBz1gk=
+gxb9o7g0ixjY9NP8ziNCBaPHo33_5L-bpsgAhfpx5GRPOqtF4Pcq7-_O7h_duoy2LW35NOEywuu=
+Qnn_F3IvBjq64_98iEHGapQd32oyndaDT_vl-vd13mLZfnVnYPvZPjqznkV6rLwsvzcZf5rlx-F=
+l1cT6u6TyfAWZFeRcxstmWphNE6t9i9iuH3JX6LomZF_AQAA__9HAomX">Change notificati=
+on settings</a>
+      =C2=A0=C2=A0
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJwUz0uOmzAAANDTwC6R8RcWLKYlH=
+rVSHLXKDIXNyD-IiQ2IQFR8-lFu8J6eQthGt-5fzpQ5QyBLTUmxzphJbZkxChHIKcXprQQdK2hB=
+i4xkhElSWA2MQgTm2HaQEZK6khZAKohyS5n9ymBGUEdYTijAFHcJBsbOftqDHdeDkvreL9M2moO=
+xndz8eiCko5ThQuEDpr1_HoN0PvXlbV3nR4LeEsgTyPX0Ahtp7PHpjPR2NHJx8qincFRLAvm8Ke=
+90Avk2Pjb10ItTNkF8ne52TFDV1MarIObm39-7Pf0YVc1n9ZMMCgJ2qXQ8VycmKh7a66_98i6Ci=
+E1sh3ts6hNqwu_b5XrzbdUDUX8O5-gHET-Hc9XEtuZe1B-7qP7s4p17cdWxHT6wiG9RDA089-lS=
+yt6O2snV_E8w6F-_lzt9lvA7AAD__3VNf04">Unsubscribe from all emails</a>
+    </td>
+  </tr>
+
+
+  <tr>
+    <td style=3D"padding-bottom: 48px; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" alig=
+n=3D"left">
+      <a href=3D"https://email.notification.circle.so/c/eJw0z0GOrCAUheHV4Mw=
+KXOCCAwYvqbgNg3C1yAM1CpWu3XfsTk-_M_hzwl5K21L9TCk6ayQXXXSogjCxIycMguQWUXUvx7=
+01iyc7eMWVMSiMXaSGGWbOKQLvksOB-xmkJTQ0CRBaLtpYjVyhWpjikY68fwpttZ99-L-ee9tiH=
+2nxLdde6wXRqGFWvcI1vx_Fp9xl96r1uJj8x2BkMPrjuB7-ODI9wl4YjO36VQZjSGfI1P-dSnRP=
+KQrNB9QCQTM5tlqma29nICafF21xPVNkgLcXiqkVJp_0kz6dX2kLydf4xRRfb7yj3dvBdwAAAP_=
+_hjNiUQ" style=3D"display: inline-block; -ms-text-size-adjust: 100%; -webki=
+t-text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+140px; height: 47px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/6c42=
+c3c0-55b0-40e8-aed0-6e7921f1649c/498x167.png" alt=3D"">
+      </a>
+      <a href=3D"https://email.notification.circle.so/c/eJwcjUFuwyAQAF8DN1u=
+w4IUcOFSq-EaEYSGo2Fg2iZrfV-lpLqOZ2LftudfxvtfkrFFC8uRQR2kSJycNghIWUfOHs_G2Ct=
+I55TWhRGnRaGWCoGwySABeHd5EWEFZQkN3CXJReTF2QaFRZ6ZFoqP190b7mNYQf8rZn3uaEuXwb=
+GNaloxo9G3Vk8bSXvMWauPNPcY4Lqa-GHgG_mjhPZfeS6M59o2Bv0Y_iYEPx3Ex8IlGqO1iytfE=
+1PfV51jP-LH_wU8XCu2xhpF-mRblc_mU-MvBXwAAAP__HRhU-w" style=3D"display: inlin=
+e-block; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+153px; height: 45px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/5bf6=
+c9e4-17ee-4017-80e3-0984088995f5/153x45.png" alt=3D"">
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+
+            </td>
+          </tr>
+
+        </table>
+<!-- // EMAIL CONTAINER -->
+      </td>
+    </tr>
+  </table>
+</center>
+
+
+
+
+<img width=3D"1" height=3D"1" alt=3D"" src=3D"https://email.notification.ci=
+rcle.so/o/eJwUyEtuwyAQANDThJ0jPvMhC84SDczgohq7iuyouX3V7WvHnNc-zs9zaMmcfHBaC=
+FpgdVYCU0w-E4H7KootMFbAWrOIQWZMXXo2DVZ9ZDcKPbzUmLIR2zPEgKkjZyQPBP0GXu1nOz7T=
+9nOp0r7X13Htuqh1ubZzQexEDI8KC9C6ve9TxuZeRVbb25BTf2_g13-8t2O6d4l_AQAA___rhTo=
+c"></body>
+</html>
+
+--092f49ed974d8cb8ea9d2d2c98b7c119fa1d9ea4210cebd0345c01fefbff--

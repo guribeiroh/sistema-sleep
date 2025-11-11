@@ -1,0 +1,860 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:f504:b0:670:f42f:46e5 with SMTP id ib4csp2609892pxc;
+        Sat, 8 Nov 2025 14:00:31 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IGHedsr4nFU7uBR98b92bbMyFGj06rLMQQC26IfuC/2joV8bBuqDyCWoFT70A8C12EMBbCA
+X-Received: by 2002:a05:6214:401b:b0:87c:a721:42f1 with SMTP id 6a1803df08f44-882386eab2fmr51195896d6.52.1762639230942;
+        Sat, 08 Nov 2025 14:00:30 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762639230; cv=none;
+        d=google.com; s=arc-20240605;
+        b=SruOrhVz8vHCqsZtzlTNMH8YY8cekv7v1s0bwfIDP9Mct8bPIiEZVJahn8jk1UehWg
+         4AaDOnnheIluuIK+VTDsa7j7WEzDuFfy/yC+NfUBmKenAQzFWoHcAOJbMEZox4WDnuTL
+         l3Jqil56sYEgrtpBdU0trJs6lHAeKOw0x7QnDRsTXdbd1EImqM4abVc4cGgc+LStO4JT
+         JK3p70yxGwq8EMpfusioWMzvGaKDNfvcPhNDiu5zQUxU63DUGl1Wzxo5aMdnNP9/HDGc
+         XfSrIXVbQ0rrJ4fT6zT1JHWGfXEdpGFwLv0TPtFUvaTyl6rVCAX5GBTr+RaILX22Xz6w
+         2++A==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:list-unsubscribe:list-unsubscribe-post:mime-version
+         :subject:message-id:to:reply-to:from:date:cfbl-address
+         :dkim-signature:dkim-signature;
+        bh=jMpeGKV6acvFjEvZqcqhWDnP+3FmXpbuJmwxqI4/daQ=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=JujKUYpPXgH/U7iEp4VLTWTv21xCBfh6ONoNnE+7mEJhVAeNCeDowryPU6///9lBUx
+         rs3AASyZCmKljz+B2AaYuN++YV1qF8e9h+3yKNOIhNEBr5WNhLl9VHVqzTy/+9duTtWS
+         rELvjTpe54T7w/+smzJ3WWE0o9UFoYTU8Zn9geqnvW8T9WhgYslbZQice1/EQbzSkyKD
+         BsCY0eFQZh6SxQqGUwtKy8KN3d+Pci9Kz9qEA3Ni+Y2rvcPB2ZYQlVgWOjzKBmiDBUxE
+         j5XGUnrDiOIDzW09GmBtUGyVvolkeGcm9DCvMU3tJYkHoTaSOatIQxKdPMvwfzXvRXjd
+         CK4A==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@priscilazillo.com header.s=acdkim1 header.b=IpkL7pDE;
+       dkim=pass header.i=@acems2.com header.s=acdkim1 header.b=RuuMGo8K;
+       spf=pass (google.com: domain of bounce-914593-3658-341022-agenciatdx=gmail.com@em-914593.priscilazillo.com designates 52.128.40.121 as permitted sender) smtp.mailfrom="bounce-914593-3658-341022-agenciatdx=gmail.com@em-914593.priscilazillo.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=priscilazillo.com
+Return-Path: <bounce-914593-3658-341022-agenciatdx=gmail.com@em-914593.priscilazillo.com>
+Received: from s6.csa1.acemsc4.com (s6.csa1.acemsc4.com. [52.128.40.121])
+        by mx.google.com with ESMTPS id 6a1803df08f44-88238bb0554si8438936d6.829.2025.11.08.14.00.30
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Sat, 08 Nov 2025 14:00:30 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce-914593-3658-341022-agenciatdx=gmail.com@em-914593.priscilazillo.com designates 52.128.40.121 as permitted sender) client-ip=52.128.40.121;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@priscilazillo.com header.s=acdkim1 header.b=IpkL7pDE;
+       dkim=pass header.i=@acems2.com header.s=acdkim1 header.b=RuuMGo8K;
+       spf=pass (google.com: domain of bounce-914593-3658-341022-agenciatdx=gmail.com@em-914593.priscilazillo.com designates 52.128.40.121 as permitted sender) smtp.mailfrom="bounce-914593-3658-341022-agenciatdx=gmail.com@em-914593.priscilazillo.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=priscilazillo.com
+X-KumoRef: eyJfQF8iOiJcXF8vIiwicmVjaXBpZW50IjoiYWdlbmNpYXRkeEBnbWFpbC5jb20ifQ==
+DKIM-Signature: v=1; a=rsa-sha256; d=priscilazillo.com; s=acdkim1; c=relaxed/relaxed;
+	bh=jMpeGKV6acvFjEvZqcqhWDnP+3FmXpbuJmwxqI4/daQ=;
+	h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id:
+		list-unsubscribe:list-unsubscribe-post; t=1762639228; x=1762725628;
+	b=IpkL7pDE4cFyqfNO/OzaD0g6jepC7UA4AHtmt/Iz8iXxcp7SqlReZdrOZgRqVMdpGMg7MOKZp
+	9UHsYEv00oXSgG99ubmM4kHiuWIY6vK2Qar1tZU8hbNgRLDV3hQzgvq04KfS1IqSMHE5YUhhObJ
+	nUXAmz5zG+NScDfYM9NoFrvNTqg0PqPSVM49QInxncFaYIPFXGYfF8PTUR0uFPZllpuYGzhLAMo
+	L7xTNKfBBNlqe9iydmJrivaOjuGmq/II/Np79GWRhB+kwAyMPqduU7xZhfvoLHm2m1iWP2nkaOn
+	uFyvDE0MSlfpPXQLkxxF0gisK6bT2za38SLmTfjhBJeg==;
+DKIM-Signature: v=1; a=rsa-sha256; d=acems2.com; s=acdkim1; c=relaxed/relaxed;
+	bh=jMpeGKV6acvFjEvZqcqhWDnP+3FmXpbuJmwxqI4/daQ=;
+	h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id:
+		list-unsubscribe:list-unsubscribe-post; t=1762639228; x=1762725628;
+	b=RuuMGo8KiPVrVjtQAonmC1wH+n6p9/ZfDM7jpYBaF+aj46k6NwN6oPoTlnOtI60S8yvNNgdI0
+	TB3YZrHe9uEzE/W6dKNvsohzIqTEC2PCyTjob37sz+MZod8OfwvUepCSnO6lPqvJ3DnWG1wKdao
+	5HnlOobNgIJs3SeqFHB5dhALM2hezohxTWqVwhNF9hMdnklPEEf7t8fRzsDFXJFCTvtkr3jpIhH
+	0PaGK5PBm/09jQ7Cw3ADvq5q8cM01iMavf5pSpIUY+Qw70ZIWedwOGC3OVBKf27e25uyXEfTfmk
+	FTsnIDg4SP6VVP9+shn0mAxU0QXTbHMDAPQpiYVXTjnQ==;
+CFBL-Address: fbl-report@acems1.com; report=arf
+X-Mailer: ActiveCampaign Mailer
+Received: from cell-4-6fb8788c48-62gqs (10.65.91.227)
+  by acems1.com (KumoMTA 10.13.180.106) 
+  with ESMTP id 561f94c3bcee11f09c6f0ea17068a89d for <agenciatdx@gmail.com>;
+  Sat, 8 Nov 2025 22:00:28 +0000
+Date: Sat, 8 Nov 2025 22:00:28 +0000 (GMT)
+From: Priscila Zillo <contato@priscilazillo.com>
+Reply-To: 
+	reply-priscilazillooficial.activehosted.3658.8088.341022@s6.csa1.acemsd1.com
+To: agenciatdx@gmail.com
+Message-ID: <1553939709.11238536.1762639228111@cell-4-6fb8788c48-62gqs>
+Subject: =?UTF-8?Q?Est=C3=A1_quase_na_hora_de_falarmos_de_Black_Friday?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_11238535_102399863.1762639228111"
+X-DKIM-Options: s=acdkim1
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Virtual-Mta: s6.csa1.acemsc2.com
+X-250ok-CID: 914593-3658
+List-Unsubscribe: <https://priscilazillooficial.activehosted.com/box.php?nl=56&c=3658&m=8088&s=18bdf979703618e429760d6a7923aadc&funcml=unsub2&luha=1>,<mailto:unsubscribe-e55bf414babe71e3dd7a7113b0beebc4-3658-18bdf979703618e429760d6a7923aadc@s6.csa1.acemsd1.com>
+Feedback-ID: 914593:activecampaign
+X-Sending-Engine: Hedwig PCS
+X-Report-Abuse: Please report abuse to abuse@activecampaign.com
+X-mid: YWdlbmNpYXRkeEBnbWFpbC5jb20gLCBjMzY1OCAsIG04MDg4ICwgczM1MDQzNQ==
+
+------=_Part_11238535_102399863.1762639228111
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Daqui a pouco, =C3=A0s 20h, no YouTube.Falta pouco para a nossa Live de hoj=
+e, Gustavo.
+
+A partir das 20h (hor=C3=A1rio de Bras=C3=ADlia), estarei AO VIVO no YouTub=
+e para compartilhar com voc=C3=AA tudo o que aprendi, ao longo da =C3=BAlti=
+ma d=C3=A9cada no digital, sobre como usar a Black Friday para vender mais =
+=E2=80=94 e como escolher melhor o que comprar.
+
+J=C3=A1 adianto que esta Live ser=C3=A1 decisiva para que voc=C3=AA consiga=
+ multiplicar seus ganhos durante essa =C3=A9poca.=20
+
+Por isso, recomendo que voc=C3=AA clique no o bot=C3=A3o abaixo e j=C3=A1 d=
+eixe o link de transmiss=C3=A3o aberto.
+
+ ABRIR LINK DE TRANSMISS=C3=83O https://priscilazillo.permalinks.com.br/liv=
+e/175=20
+
+Nos vemos =C3=A0s 20h em ponto.
+
+Com carinho,=20
+Priscila Zillo Sobral.
+
+https://www.facebook.com/zillopriscila/?locale=3Dpt_BR=20
+
+=C2=A0
+
+https://twitter.com/ZilloPriscila=20
+
+=C2=A0
+
+https://www.youtube.com/@PriscilaZillo/videos=20
+
+=C2=A0
+
+https://www.instagram.com/priscila_zillo/=20
+
+=C2=A0
+
+https://bastidoresdodigital.com.br/lista-de-espera
+_________________
+
+Enviado para: agenciatdx@gmail.com
+
+Cancelar a inscri=C3=A7=C3=A3o:
+http://priscilazillooficial.activehosted.com/proc.php?c=3D3658&m=3D8088&s=
+=3D18bdf979703618e429760d6a7923aadc&d=3D350435&v=3D2&nl=3D56&act=3Dunsub
+
+Priscila Zillo, Avenida Queiroz Filho, 1560, Torre Rouxinol Vila Hamburgues=
+a, S=C3=A3o Paulo - SP, 05319-000, Brasil
+------=_Part_11238535_102399863.1762639228111
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta http-equiv=3D"Content-Language" content=3D"pt-br">
+<meta name=3D"format-detection" content=3D"telephone=3Dno">
+<meta name=3D"format-detection" content=3D"date=3Dno">
+<meta name=3D"format-detection" content=3D"address=3Dno">
+<meta name=3D"format-detection" content=3D"email=3Dno">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, minimal-ui, initia=
+l-scale=3D1.0, maximum-scale=3D1.0, user-scalable=3D0;">
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+<title></title>
+<style data-ac-keep=3D"true"> .ExternalClass { width: 100%; background: inh=
+erit; background-color: inherit; } .ExternalClass, .ExternalClass p, .Exter=
+nalClass span, .ExternalClass font, .ExternalClass td, .ExternalClass div {=
+ line-height: 100%; } .ExternalClass p, .ExternalClass ul, .ExternalClass o=
+l { Margin: 0; } .undoreset div p, .undoreset p { margin-bottom: 20px; } di=
+v[class^=3D"aolmail_divbody"] { overflow: auto; } [owa] #ac-footer { paddin=
+g: 20px 0px !important; background: inherit; background-color: inherit; } a=
+[x-apple-data-detectors] { color: inherit !important; text-decoration: none=
+ !important; font-size: inherit !important; font-family: inherit !important=
+; font-weight: inherit !important; line-height: inherit !important; } @-ms-=
+viewport { width: device-width; } </style>
+<style data-ac-keep=3D"true">
+@media only screen and (max-width: 600px) { /*-----------------------------=
+--------------------------------------------*\ Abandoned Cart widget \*----=
+--------------------------------------------------------------------*/ .td_=
+abandoned-cart img {display: block;padding-right: 0 !important;padding-bott=
+om: 0 !important;width: 100% !important;max-width: 100% !important;height: =
+auto !important;} body { padding: 0!important; font-size:1em!important; } *=
+ { -webkit-box-sizing: border-box; -moz-box-sizing: border-box; box-sizing:=
+ border-box; } *[class].divbody {-webkit-text-size-adjust:none !important;}=
+ *[class].td_picture img {width:auto !important;} *[class].td_text { line-h=
+eight: 110%; } *[class].td_button { width: auto; } /* Collapse all block el=
+ements */ :not(.body) table { display: block!important; float:none!importan=
+t; border-collapse:collapse !important; width:100% !important; min-width:10=
+0% !important; clear:both!important; } :not(.body) thead, :not(.body) tbody=
+, :not(.body) tr { display:block!important; float:none!important; width:100=
+% !important; } :not(.body) th, :not(.body) td, :not(.body) p { display:blo=
+ck!important; float:none!important; width:100% !important; clear:both!impor=
+tant; } /* Remove browser default styling for elements */ ul, ol { margin-l=
+eft: 20px; margin-bottom: 10px; margin-top: 10px; -webkit-margin-before: 0;=
+ -webkit-margin-after: 0; -webkit-padding-start: 0; } /* Set default height=
+ for spacer once collapse */ *[class].spacer { height: auto!important; } a[=
+href^=3Ddate]{ color:inherit !important; text-decoration:none !important;} =
+a[href^=3Dtelephone]{ color:inherit !important; text-decoration:none !impor=
+tant;} a[href^=3Daddress]{ color:inherit !important; text-decoration:none !=
+important;} a[href^=3Demail]{ color:inherit !important; text-decoration:non=
+e !important;} /* Default table cell height */ td[height=3D"0"]{height:0px!=
+important;font-size:0px!important;line-height:0px!important;} /*-----------=
+--------------------------------------------------------------*\ Product Wi=
+dget \*--------------------------------------------------------------------=
+-----*/ .td_product div, .td_product .products-display { float: none !impor=
+tant; display: block !important; width: 100% !important; Margin-bottom: 20p=
+x !important; } .td_product img { width: 100% !important; max-width: 100% !=
+important; } /* Default social icons */ *[class].ac-social-icon-16 {width:1=
+6px !important; height:16px !important;} *[class].ac-social-icon-24 {width:=
+24px !important; height:24px !important;} *[class].ac-social-icon-28 {width=
+:28px !important; height:28px !important;} *[class].__ac_social_icons { mar=
+gin-right: 0px !important; } }
+</style>
+<style data-ac-keep=3D"true"> @media only screen and (max-width: 320px) { #=
+layout-row20723 img { width: 100% !important; height: auto !important; max-=
+width: 320px !important; } #layout-row20725 img { width: 100% !important; h=
+eight: auto !important; max-width: 320px !important; } div.divbody { paddin=
+g: 20px !important; } table, tbody, td, .divbody { display: table !importan=
+t; width: 100% !important; max-width: 100% !important; } .td_rss .rss-item =
+img.iphone_large_image { width: auto !important; } u + .body { display: tab=
+le !important; width: 100vw !important; min-width: 100vw !important; } u + =
+.body table { display: table !important; width: 100% !important; min-width:=
+ 100% !important; } u + .body td { display: block !important; width: 100% !=
+important; min-width: 100% !important; } u + .body img { display: inline-bl=
+ock !important; margin: auto !important; width: auto !important; vertical-a=
+lign: bottom !important; } u + .body center { display: block !important; ma=
+rgin: auto !important; width: 100% !important; min-width: 100% !important; =
+text-align: center !important; } u + .body table._ac_social_table, u + .bod=
+y table._ac_social_table td, u + .body table._ac_social_table div, u + .bod=
+y table._ac_social_table a { display: inline-block !important; margin: auto=
+ !important; width: auto !important; min-width: auto !important; text-align=
+: center !important; } u + .body table._ac_social_table img { display: inli=
+ne-block !important; margin: auto !important; width: 32px !important; min-w=
+idth: 32px !important; max-width: 32px !important; }
+}
+@media only screen and (max-width: 375px) { #layout-row20723 img { width: 1=
+00% !important; height: auto !important; max-width: 375px !important; } #la=
+yout-row20725 img { width: 100% !important; height: auto !important; max-wi=
+dth: 375px !important; } div.divbody { padding: 20px !important; } table, t=
+body, td, .divbody { display: table !important; width: 100% !important; max=
+-width: 100% !important; } .td_rss .rss-item img.iphone_large_image { width=
+: auto !important; } u + .body { display: table !important; width: 100vw !i=
+mportant; min-width: 100vw !important; } u + .body table { display: table !=
+important; width: 100% !important; min-width: 100% !important; } u + .body =
+td { display: block !important; width: 100% !important; min-width: 100% !im=
+portant; } u + .body img { display: inline-block !important; margin: auto !=
+important; width: auto !important; vertical-align: bottom !important; } u +=
+ .body center { display: block !important; margin: auto !important; width: =
+100% !important; min-width: 100% !important; text-align: center !important;=
+ } u + .body table._ac_social_table, u + .body table._ac_social_table td, u=
+ + .body table._ac_social_table div, u + .body table._ac_social_table a { d=
+isplay: inline-block !important; margin: auto !important; width: auto !impo=
+rtant; min-width: auto !important; text-align: center !important; } u + .bo=
+dy table._ac_social_table img { display: inline-block !important; margin: a=
+uto !important; width: 32px !important; min-width: 32px !important; max-wid=
+th: 32px !important; }
+}
+@media only screen and (max-width: 414px) { #layout-row20723 img { width: 1=
+00% !important; height: auto !important; max-width: 414px !important; } #la=
+yout-row20725 img { width: 100% !important; height: auto !important; max-wi=
+dth: 414px !important; } div.divbody { padding: 20px !important; } table, t=
+body, td, .divbody { display: table !important; width: 100% !important; max=
+-width: 100% !important; } .td_rss .rss-item img.iphone_large_image { width=
+: auto !important; } u + .body { display: table !important; width: 100vw !i=
+mportant; min-width: 100vw !important; } u + .body table { display: table !=
+important; width: 100% !important; min-width: 100% !important; } u + .body =
+td { display: block !important; width: 100% !important; min-width: 100% !im=
+portant; } u + .body img { display: inline-block !important; margin: auto !=
+important; width: auto !important; vertical-align: bottom !important; } u +=
+ .body center { display: block !important; margin: auto !important; width: =
+100% !important; min-width: 100% !important; text-align: center !important;=
+ } u + .body table._ac_social_table, u + .body table._ac_social_table td, u=
+ + .body table._ac_social_table div, u + .body table._ac_social_table a { d=
+isplay: inline-block !important; margin: auto !important; width: auto !impo=
+rtant; min-width: auto !important; text-align: center !important; } u + .bo=
+dy table._ac_social_table img { display: inline-block !important; margin: a=
+uto !important; width: 32px !important; min-width: 32px !important; max-wid=
+th: 32px !important; }
+}
+@media only screen and (max-width: 667px) { #layout-row20723 img { width: 1=
+00% !important; height: auto !important; max-width: 667px !important; } #la=
+yout-row20725 img { width: 100% !important; height: auto !important; max-wi=
+dth: 667px !important; } div.divbody { padding: 20px !important; } table, t=
+body, td, .divbody { display: table !important; width: 100% !important; max=
+-width: 100% !important; } .td_rss .rss-item img.iphone_large_image { width=
+: auto !important; } u + .body { display: table !important; width: 100vw !i=
+mportant; min-width: 100vw !important; } u + .body table { display: table !=
+important; width: 100% !important; min-width: 100% !important; } u + .body =
+td { display: block !important; width: 100% !important; min-width: 100% !im=
+portant; } u + .body img { display: inline-block !important; margin: auto !=
+important; width: auto !important; vertical-align: bottom !important; } u +=
+ .body center { display: block !important; margin: auto !important; width: =
+100% !important; min-width: 100% !important; text-align: center !important;=
+ } u + .body table._ac_social_table, u + .body table._ac_social_table td, u=
+ + .body table._ac_social_table div, u + .body table._ac_social_table a { d=
+isplay: inline-block !important; margin: auto !important; width: auto !impo=
+rtant; min-width: auto !important; text-align: center !important; } u + .bo=
+dy table._ac_social_table img { display: inline-block !important; margin: a=
+uto !important; width: 32px !important; min-width: 32px !important; max-wid=
+th: 32px !important; }
+} </style><!--[if !mso]><!-- webfonts --> <!--<![endif]--> <!--[if lt mso 1=
+2]> <![endif]--> <!--[if gte mso 9]>
+<xml> <o:OfficeDocumentSettings> <o:AllowPNG/> <o:PixelsPerInch>96</o:Pixel=
+sPerInch> </o:OfficeDocumentSettings>
+</xml>
+<![endif]-->
+</head>
+<body id=3D"ac-designer" class=3D"body" style=3D"font-family: Arial; line-h=
+eight: 1.1; margin: 0px; background-color: #FFFFFF; width: 100%; text-align=
+: center;">
+<div style=3D"display: none !important; padding: 0; height: 1px; font-size:=
+ 1px; background-color: inherit !important; opacity: 0; color: transparent;=
+ mso-line-height-rule: exactly; line-height:1px; mso-hide:all;">
+Daqui a pouco, =C3=A0s 20h, no YouTube.=20
+<div style=3D"display: none; max-height: 0px; overflow: hidden;">
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C
+</div>
+</div>
+<div class=3D"divbody" style=3D"margin: 0px; outline: none; padding: 0px; c=
+olor: #000000; font-family: arial; line-height: 1.1; width: 100%; backgroun=
+d-color: #FFFFFF; background: #FFFFFF; text-align: center;">
+<table class=3D"template-table" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" align=3D"left" style=3D"-ms-text-size-adjust: auto; -=
+webkit-text-size-adjust: 100%; border-collapse: collapse; font-size: 14px; =
+min-width: auto; mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-c=
+olor: #FFFFFF; background: #FFFFFF;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td align=3D"center" valign=3D"top" width=3D"100%" style=3D"mso-line-height=
+-rule: exactly;">
+<table class=3D"template-table" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"650" bgcolor=3D"#FFFFFF" style=3D"-ms-text-size-adjust: aut=
+o; -webkit-text-size-adjust: 100%; border-collapse: collapse; font-size: 14=
+px; min-width: auto; mso-table-lspace: 0pt; mso-table-rspace: 0pt; max-widt=
+h: 650px;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout_table_818351c2aa0bb1249e3a6fa2acff23937a698f96" valign=3D"=
+top" align=3D"center" width=3D"650" style=3D"mso-line-height-rule: exactly;=
+">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" class=3D"layout lay=
+out-table root-table" width=3D"650" style=3D"-ms-text-size-adjust: auto; -w=
+ebkit-text-size-adjust: 100%; border-collapse: collapse; font-size: 14px; m=
+in-width: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-margin20723" valign=3D"top" style=3D"mso-line-height-r=
+ule: exactly;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: collapse; font-size: 14px; min-width: 100%; mso-table-lspace: 0pt; m=
+so-table-rspace: 0pt;">
+<tr id=3D"layout-row20723" class=3D"layout layout-row widget _widget_pictur=
+e " align=3D"left" style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-padding20723" valign=3D"top" style=3D"mso-line-height-=
+rule: exactly;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: collapse; font-size: 14px; min-width: 100%; mso-table-lspace: 0pt; m=
+so-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td class=3D"image-td" align=3D"left" valign=3D"top" width=3D"650" style=3D=
+"mso-line-height-rule: exactly;"><img src=3D"https://content.app-us1.com/cd=
+n-cgi/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,width=3D650,d=
+pr=3D2/KxOvn/2025/05/05/c1e67524-ad79-4beb-af02-a5ff88291643.png?r=3D635773=
+342" width=3D"650" style=3D"display: block; border: none; outline: none; wi=
+dth: 650px; opacity: 1; max-width: 100%;"></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-margin20726" valign=3D"top" style=3D"mso-line-height-r=
+ule: exactly; padding: 10px;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: initial !important; font-size: 14px; min-width: 100%; mso-table-lspa=
+ce: 0pt; mso-table-rspace: 0pt;">
+<tr id=3D"layout-row20726" class=3D"layout layout-row widget _widget_text s=
+tyle20726" style=3D"mso-line-height-rule: exactly; margin: 0; padding: 0;">
+<td id=3D"layout-row-padding20726" valign=3D"top" style=3D"mso-line-height-=
+rule: exactly; padding: 0px;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: collapse; font-size: 14px; min-width: 100%; mso-table-lspace: 0pt; m=
+so-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"text_div20683" class=3D"td_text td_block" valign=3D"top" align=3D=
+"left" width=3D"630" style=3D"line-height: 140%; mso-line-height-rule: exac=
+tly; margin: 0; outline: none; padding: 0; color: inherit; font-size: 12px;=
+ font-weight: inherit; line-height: 1.4; text-decoration: inherit; font-fam=
+ily: arial;">
+<div style=3D"line-height: 140%; margin: 0; outline: none; padding: 0; colo=
+r: inherit; font-size: inherit; font-weight: inherit; line-height: 1.4; tex=
+t-decoration: inherit; mso-line-height-rule: exactly;" data-line-height=3D"=
+1.4">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit;">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit;">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit; text-align: justify;">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: 16px; font-weight: inherit; line-height: inherit; text-decoration: inhe=
+rit; text-align: left;">
+<span style=3D"color: #000000; font-size: inherit; font-weight: 400; line-h=
+eight: inherit; text-decoration: inherit; font-family: arial;" class=3D""> =
+<b style=3D"margin: 0; outline: none; padding: 0; font-weight: normal;"><sp=
+an style=3D"color: #000000; font-size: 16px; font-weight: 400; line-height:=
+ inherit; text-decoration: inherit; font-family: arial; font-style: normal;=
+"> <b style=3D"margin: 0; outline: none; padding: 0; font-weight: normal;">=
+<span style=3D"color: #000000; font-size: 16px; font-weight: 400; line-heig=
+ht: inherit; text-decoration: inherit; font-family: arial; font-style: norm=
+al;"> <b style=3D"margin: 0; outline: none; padding: 0; font-weight: normal=
+;"><span style=3D"color: #000000; font-size: 16px; font-weight: 400; line-h=
+eight: inherit; text-decoration: inherit; font-family: arial; font-style: n=
+ormal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-weight: nor=
+mal;"><span style=3D"color: #000000; font-size: 16px; font-weight: 700; lin=
+e-height: inherit; text-decoration: inherit; font-family: arial; font-style=
+: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-weight: =
+normal;"><span style=3D"color: #000000; font-size: 16px; font-weight: 400; =
+line-height: inherit; text-decoration: inherit; font-family: arial; font-st=
+yle: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-weigh=
+t: normal;"><span style=3D"color: #000000; font-size: 16px; font-weight: 70=
+0; line-height: inherit; text-decoration: inherit; font-family: arial; font=
+-style: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-we=
+ight: normal;"><span style=3D"color: #000000; font-size: 16px; font-weight:=
+ 700; line-height: inherit; text-decoration: inherit; font-family: arial; f=
+ont-style: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font=
+-weight: normal;">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit;"></div><b style=3D"margin: 0; outline: none; padding: 0; font-weigh=
+t: normal;">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit; text-align: left;">
+<b style=3D"margin: 0; outline: none; padding: 0; font-weight: normal;" cla=
+ss=3D""></b>
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit;">
+<b style=3D"margin: 0; outline: none; padding: 0; font-weight: normal;" cla=
+ss=3D""><span style=3D"color: #000000; font-size: 16px; font-weight: 400; l=
+ine-height: inherit; text-decoration: inherit; font-family: arial; font-sty=
+le: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-weight=
+: normal;"><span style=3D"color: #000000; font-size: 16px; font-weight: 400=
+; line-height: inherit; text-decoration: inherit; font-family: arial; font-=
+style: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-wei=
+ght: normal;"><span style=3D"color: #000000; font-size: 16px; font-weight: =
+400; line-height: inherit; text-decoration: inherit; font-family: arial; fo=
+nt-style: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-=
+weight: normal;"><span style=3D"color: #000000; font-size: 16px; font-weigh=
+t: 400; line-height: inherit; text-decoration: inherit; font-family: arial;=
+ font-style: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; fo=
+nt-weight: normal;"></b></span></b></span></b></span></b></span></b>
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit; text-align: justify;">
+<b style=3D"margin: 0; outline: none; padding: 0; font-weight: normal;" cla=
+ss=3D""><span style=3D"color: #000000; font-size: 16px; font-weight: 700; l=
+ine-height: inherit; text-decoration: inherit; font-family: arial; font-sty=
+le: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-weight=
+: normal;"><span style=3D"color: #000000; font-size: 16px; font-weight: 400=
+; line-height: inherit; text-decoration: inherit; font-family: arial; font-=
+style: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-wei=
+ght: normal;"><span style=3D"color: #000000; font-size: 16px; font-weight: =
+400; line-height: inherit; text-decoration: inherit; font-family: arial; fo=
+nt-style: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-=
+weight: normal;"><span style=3D"color: #000000; font-size: 16px; font-weigh=
+t: 400; line-height: inherit; text-decoration: inherit; font-family: arial;=
+ font-style: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; fo=
+nt-weight: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font=
+-weight: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-w=
+eight: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-wei=
+ght: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; font-weigh=
+t: normal;"><span style=3D"color: #000000; font-size: 16px; font-weight: 40=
+0; line-height: inherit; text-decoration: inherit; font-family: arial; font=
+-style: normal;">Falta pouco para a nossa Live de hoje, Gustavo.</span><br>=
+<br><span style=3D"color: #000000; font-size: 16px; font-weight: 400; line-=
+height: inherit; text-decoration: inherit; font-family: arial; font-style: =
+normal;">A partir das 20h (hor=C3=A1rio de Bras=C3=ADlia), estarei AO VIVO =
+no YouTube para compartilhar com voc=C3=AA tudo o que aprendi, ao longo da =
+=C3=BAltima d=C3=A9cada no digital, sobre como</span><span style=3D"color: =
+#000000; font-size: 16px; font-weight: 700; line-height: inherit; text-deco=
+ration: inherit; font-family: arial; font-style: normal;"> usar a Black Fri=
+day para vender mais =E2=80=94 e como escolher melhor o que comprar.</span>=
+<br><br><span style=3D"color: #000000; font-size: 16px; font-weight: 400; l=
+ine-height: inherit; text-decoration: inherit; font-family: arial; font-sty=
+le: normal;">J=C3=A1 adianto que esta Live ser=C3=A1 decisiva para que voc=
+=C3=AA consiga multiplicar seus ganhos durante essa =C3=A9poca. </span><br>=
+<br><span style=3D"color: #000000; font-size: 16px; font-weight: 400; line-=
+height: inherit; text-decoration: inherit; font-family: arial; font-style: =
+normal;">Por isso, recomendo que voc=C3=AA clique no o bot=C3=A3o abaixo e =
+j=C3=A1 deixe o link de transmiss=C3=A3o aberto.</span></b></b></b></b></b>=
+</span></b></span></b></span></b><br></span></b>
+</div>
+</div>
+</div></b></b></span></b></span></b></span></b></span></b></span></b></span=
+></b></span></b></span>
+</div>
+</div>
+</div>
+</div>
+</div><!--[if (gte mso 12)&(lte mso 15) ]>
+<style data-ac-keep=3D"true" data-ac-inline=3D"false"> #text_div20683, #tex=
+t_div20683 div { line-height: 140% !important; };
+</style>
+<![endif]--></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-margin20727" valign=3D"top" style=3D"mso-line-height-r=
+ule: exactly; padding: 5px;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: initial !important; font-size: 14px; min-width: 100%; mso-table-lspa=
+ce: 0pt; mso-table-rspace: 0pt;">
+<tr id=3D"layout-row20727" class=3D"layout layout-row widget _widget_button=
+ style20727" style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-padding20727" valign=3D"top" style=3D"mso-line-height-=
+rule: exactly; padding: 10px;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: collapse; font-size: 14px; min-width: 100%; mso-table-lspace: 0pt; m=
+so-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td class=3D"td_button td_block customizable" valign=3D"top" align=3D"left"=
+ width=3D"620" style=3D"mso-line-height-rule: exactly;">
+<div class=3D"button-wrapper" style=3D"margin: 0; outline: none; padding: 0=
+; text-align: center;">
+<!--[if mso]> <v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:=
+w=3D"urn:schemas-microsoft-com:office:word" href=3D"https://priscilazilloof=
+icial.acemlnb.com/lt.php?x=3D4lZy~GDEKaLNEHV.0NHFUuZs3KEkidf1k-VjYaHKKnKcD8=
+4t-0y7xeNw1HAjjUA0_ueglPLGJ3Wh95R50_MYVOa-132kjdH" style=3D"v-text-anchor:m=
+iddle; width:311px; height:60px; font-weight: bold;" arcsize=3D"6%" strokec=
+olor=3D"#d6b063" strokeweight=3D"1pt" fillcolor=3D"#d6b063" o:button=3D"tru=
+e" o:allowincell=3D"true" o:allowoverlap=3D"false" > <v:textbox inset=3D"2p=
+x,2px,2px,2px"> <center style=3D"color:#ffffff;font-family:Arial; font-size=
+:16px; font-weight: bold;line-height: 1.1;">&#128279; ABRIR LINK DE TRANSMI=
+SS=C3=83O</center> </v:textbox> </v:roundrect>
+<![endif]--> <a href=3D"https://priscilazillooficial.acemlnb.com/lt.php?x=
+=3D4lZy~GDEKaLNEHV.0NHFUuZs3KEkidf1k-VjYaHKKnKcD84t-0y7xeNw1HAjjUA0_ueglPLG=
+J3Wh95R50_MYVOa-132kjdH" style=3D"margin: 0; outline: none; padding: 12px; =
+color: #ffffff; background: #d6b063; background-color: #d6b063; border-radi=
+us: 3px; font-family: Arial; font-size: 16px; display: inline-block; line-h=
+eight: 1.1; text-align: center; text-decoration: none; mso-hide: all;"> <sp=
+an style=3D"color:#ffffff;font-family:Arial;font-size:16px;font-weight: bol=
+d;"> =F0=9F=94=97 ABRIR LINK DE TRANSMISS=C3=83O </span> </a>
+</div></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-margin20728" valign=3D"top" style=3D"mso-line-height-r=
+ule: exactly; padding: 10px;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: initial !important; font-size: 14px; min-width: 100%; mso-table-lspa=
+ce: 0pt; mso-table-rspace: 0pt;">
+<tr id=3D"layout-row20728" class=3D"layout layout-row widget _widget_text s=
+tyle20728" style=3D"mso-line-height-rule: exactly; margin: 0; padding: 0;">
+<td id=3D"layout-row-padding20728" valign=3D"top" style=3D"mso-line-height-=
+rule: exactly; padding: 0px;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: collapse; font-size: 14px; min-width: 100%; mso-table-lspace: 0pt; m=
+so-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"text_div20685" class=3D"td_text td_block" valign=3D"top" align=3D=
+"left" width=3D"630" style=3D"line-height: 140%; mso-line-height-rule: exac=
+tly; margin: 0; outline: none; padding: 0; color: inherit; font-size: 12px;=
+ font-weight: inherit; line-height: 1.4; text-decoration: inherit; font-fam=
+ily: arial;">
+<div style=3D"line-height: 140%; margin: 0; outline: none; padding: 0; colo=
+r: inherit; font-size: inherit; font-weight: inherit; line-height: 1.4; tex=
+t-decoration: inherit; mso-line-height-rule: exactly;" data-line-height=3D"=
+1.4">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit;">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit;">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit; text-align: justify;">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: 16px; font-weight: inherit; line-height: inherit; text-decoration: inhe=
+rit; text-align: left;">
+<span style=3D"color: #000000; font-size: inherit; font-weight: inherit; li=
+ne-height: inherit; text-decoration: inherit; font-family: arial;" class=3D=
+""> <span style=3D"color: #000000; font-size: 16px; font-weight: inherit; l=
+ine-height: inherit; text-decoration: inherit; font-family: arial; font-sty=
+le: normal;"> <span style=3D"color: #000000; font-size: 16px; font-weight: =
+inherit; line-height: inherit; text-decoration: inherit; font-family: arial=
+; font-style: normal;"> <span style=3D"color: #000000; font-size: 16px; fon=
+t-weight: inherit; line-height: inherit; text-decoration: inherit; font-fam=
+ily: arial; font-style: normal;"> <span style=3D"color: #000000; font-size:=
+ 16px; font-weight: inherit; line-height: inherit; text-decoration: inherit=
+; font-family: arial; font-style: normal;"> <span style=3D"color: #000000; =
+font-size: 16px; font-weight: inherit; line-height: inherit; text-decoratio=
+n: inherit; font-family: arial; font-style: normal;"> <span style=3D"color:=
+ #000000; font-size: 16px; font-weight: inherit; line-height: inherit; text=
+-decoration: inherit; font-family: arial; font-style: normal;"> <span style=
+=3D"color: #000000; font-size: 16px; font-weight: inherit; line-height: inh=
+erit; text-decoration: inherit; font-family: arial; font-style: normal;">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: bold; line-height: inherit; text-decoration: inhe=
+rit;"></div>
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit; text-align: left;">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit;">
+<span style=3D"color: #000000; font-size: 16px; font-weight: inherit; line-=
+height: inherit; text-decoration: inherit; font-family: arial; font-style: =
+normal;"> <span style=3D"color: #000000; font-size: 16px; font-weight: inhe=
+rit; line-height: inherit; text-decoration: inherit; font-family: arial; fo=
+nt-style: normal;"> <span style=3D"color: #000000; font-size: 16px; font-we=
+ight: inherit; line-height: inherit; text-decoration: inherit; font-family:=
+ arial; font-style: normal;"> <span style=3D"color: #000000; font-size: 16p=
+x; font-weight: inherit; line-height: inherit; text-decoration: inherit; fo=
+nt-family: arial; font-style: normal;">
+<div style=3D"margin: 0; outline: none; padding: 0; color: inherit; font-si=
+ze: inherit; font-weight: inherit; line-height: inherit; text-decoration: i=
+nherit; text-align: justify;">
+<span style=3D"color: #000000; font-size: 16px; font-weight: inherit; line-=
+height: inherit; text-decoration: inherit; font-family: arial; font-style: =
+normal;"><span style=3D"color: #000000; font-size: 16px; font-weight: inher=
+it; line-height: inherit; text-decoration: inherit; font-family: arial; fon=
+t-style: normal;"> <span style=3D"color: #000000; font-size: 16px; font-wei=
+ght: inherit; line-height: inherit; text-decoration: inherit; font-family: =
+arial; font-style: normal;"> <b style=3D"margin: 0; outline: none; padding:=
+ 0; font-weight: normal;"> <b style=3D"margin: 0; outline: none; padding: 0=
+; font-weight: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; =
+font-weight: normal;"> <b style=3D"margin: 0; outline: none; padding: 0; fo=
+nt-weight: normal;"><span style=3D"color: #000000; font-size: 16px; font-we=
+ight: 400; line-height: inherit; text-decoration: inherit; font-family: ari=
+al; font-style: normal;">Nos vemos =C3=A0s 20h em ponto.</span><br><br><spa=
+n style=3D"color: #000000; font-size: 16px; font-weight: 400; line-height: =
+inherit; text-decoration: inherit; font-family: arial; font-style: normal;"=
+>Com carinho, </span><br><span style=3D"color: #000000; font-size: 16px; fo=
+nt-weight: 400; line-height: inherit; text-decoration: inherit; font-family=
+: arial; font-style: normal;">Priscila Zillo Sobral.</span></b></b></b></b>=
+</span></span><br></span>
+</div></span></span></span></span>
+</div>
+</div></span></span></span></span></span></span></span></span>
+</div>
+</div>
+</div>
+</div>
+</div><!--[if (gte mso 12)&(lte mso 15) ]>
+<style data-ac-keep=3D"true" data-ac-inline=3D"false"> #text_div20685, #tex=
+t_div20685 div { line-height: 140% !important; };
+</style>
+<![endif]--></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-margin20724" valign=3D"top" style=3D"mso-line-height-r=
+ule: exactly; padding: 5px;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: initial !important; font-size: 14px; min-width: 100%; mso-table-lspa=
+ce: 0pt; mso-table-rspace: 0pt;">
+<tr id=3D"layout-row20724" class=3D"layout layout-row widget _widget_social=
+ style20724" style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-padding20724" valign=3D"top" style=3D"mso-line-height-=
+rule: exactly; padding: 5px;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: collapse; font-size: 14px; min-width: 100%; mso-table-lspace: 0pt; m=
+so-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td style=3D"mso-line-height-rule: exactly;">
+<table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" style=3D"-ms-text=
+-size-adjust: auto; -webkit-text-size-adjust: 100%; border-collapse: collap=
+se; font-size: 14px; min-width: 100%; mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td width=3D"650" align=3D"left" style=3D"mso-line-height-rule: exactly;">
+<center style=3D"margin: 0; outline: none; padding: 0; font-size: 0px;">
+<table class=3D"_ac_social_table" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" style=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: =
+100%; border-collapse: collapse; font-size: 0; min-width: auto!important; m=
+so-table-lspace: 0pt; mso-table-rspace: 0pt; margin: auto!important; displa=
+y: inline-block!important; text-align: center!important;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td align=3D"center" valign=3D"middle" width=3D"34" style=3D"mso-line-heigh=
+t-rule: exactly; display: inline-block!important; font-size: 0; width: 34px=
+!important;">
+<div class=3D"__ac_social_icons" style=3D"margin: 0; outline: none; padding=
+: 0;">
+<a href=3D"https://priscilazillooficial.acemlnb.com/lt.php?x=3D4lZy~GDEKaLN=
+EHV.0NHFUuZs3KEkidf1k-VjYaHKKnKcD84t-0y7xeNw1HAjjUA0_ueglPLGJ3Wh95R50_MYVOa=
+-132kjdL" id=3D"facebook" class=3D"__ac_social_icon_link" style=3D"margin: =
+0; outline: none; padding: 0; color: #045FB4;"><img src=3D"https://priscila=
+zillooficial.img-us3.com/_social_/flat-light-round-facebook.png" border=3D"=
+0" alt=3D"Facebook" width=3D"34" style=3D"border: none;"></a>
+</div></td>
+<td width=3D"10" style=3D"mso-line-height-rule: exactly; display: inline-bl=
+ock!important; font-size: 0; width: 10px!important;">&nbsp;</td>
+<td align=3D"center" valign=3D"middle" width=3D"34" style=3D"mso-line-heigh=
+t-rule: exactly; display: inline-block!important; font-size: 0; width: 34px=
+!important;">
+<div class=3D"__ac_social_icons" style=3D"margin: 0; outline: none; padding=
+: 0;">
+<a href=3D"https://priscilazillooficial.acemlnb.com/lt.php?x=3D4lZy~GDEKaLN=
+EHV.0NHFUuZs3KEkidf1k-VjYaHKKnKcD84t-0y7xeNw1HAjjUA0_ueglPLGJ3Wh95R50_MYVOa=
+-132kjdP" id=3D"twitter" class=3D"__ac_social_icon_link" style=3D"margin: 0=
+; outline: none; padding: 0; color: #045FB4;"><img src=3D"https://priscilaz=
+illooficial.img-us3.com/_social_/flat-light-round-twitter.png" border=3D"0"=
+ alt=3D"Twitter" width=3D"34" style=3D"border: none;"></a>
+</div></td>
+<td width=3D"10" style=3D"mso-line-height-rule: exactly; display: inline-bl=
+ock!important; font-size: 0; width: 10px!important;">&nbsp;</td>
+<td align=3D"center" valign=3D"middle" width=3D"34" style=3D"mso-line-heigh=
+t-rule: exactly; display: inline-block!important; font-size: 0; width: 34px=
+!important;">
+<div class=3D"__ac_social_icons" style=3D"margin: 0; outline: none; padding=
+: 0;">
+<a href=3D"https://priscilazillooficial.acemlnb.com/lt.php?x=3D4lZy~GDEKaLN=
+EHV.0NHFUuZs3KEkidf1k-VjYaHKKnKcD84t-0y7xeNw1HAjjUA0_ueglPLGJ3Wh95R50_MYVOa=
+-132kjdT" id=3D"youtube" class=3D"__ac_social_icon_link" style=3D"margin: 0=
+; outline: none; padding: 0; color: #045FB4;"><img src=3D"https://priscilaz=
+illooficial.img-us3.com/_social_/flat-light-round-youtube.png" border=3D"0"=
+ alt=3D"Youtube" width=3D"34" style=3D"border: none;"></a>
+</div></td>
+<td width=3D"10" style=3D"mso-line-height-rule: exactly; display: inline-bl=
+ock!important; font-size: 0; width: 10px!important;">&nbsp;</td>
+<td align=3D"center" valign=3D"middle" width=3D"34" style=3D"mso-line-heigh=
+t-rule: exactly; display: inline-block!important; font-size: 0; width: 34px=
+!important;">
+<div class=3D"__ac_social_icons" style=3D"margin: 0; outline: none; padding=
+: 0;">
+<a href=3D"https://priscilazillooficial.acemlnb.com/lt.php?x=3D4lZy~GDEKaLN=
+EHV.0NHFUuZs3KEkidf1k-VjYaHKKnKcD84t-0y7xeNw1HAjjUA0_ueglPLGJ3Wh95R50_MYVOa=
+-132kjdX" id=3D"instagram" class=3D"__ac_social_icon_link" style=3D"margin:=
+ 0; outline: none; padding: 0; color: #045FB4;"><img src=3D"https://priscil=
+azillooficial.img-us3.com/_social_/flat-light-round-instagram.png" border=
+=3D"0" alt=3D"Instagram" width=3D"34" style=3D"border: none;"></a>
+</div></td>
+<td width=3D"10" style=3D"mso-line-height-rule: exactly; display: inline-bl=
+ock!important; font-size: 0; width: 10px!important;">&nbsp;</td>
+<td align=3D"center" valign=3D"middle" width=3D"34" style=3D"mso-line-heigh=
+t-rule: exactly; display: inline-block!important; font-size: 0; width: 34px=
+!important;">
+<div class=3D"__ac_social_icons" style=3D"margin: 0; outline: none; padding=
+: 0;">
+<a href=3D"https://priscilazillooficial.acemlnb.com/lt.php?x=3D4lZy~GDEKaLN=
+EHV.0NHFUuZs3KEkidf1k-VjYaHKKnKcD84t-0y7xeNw1HAjjUA0_ueglPLGJ3Wh95R50_MYVOa=
+-132kjdb" id=3D"website" class=3D"__ac_social_icon_link" style=3D"margin: 0=
+; outline: none; padding: 0; color: #045FB4;"><img src=3D"https://priscilaz=
+illooficial.img-us3.com/_social_/flat-light-round-website.png" border=3D"0"=
+ alt=3D"Website" width=3D"34" style=3D"border: none;"></a>
+</div></td>
+</tr>
+</table>
+</center></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+<tr style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-margin20725" valign=3D"top" style=3D"mso-line-height-r=
+ule: exactly;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: collapse; font-size: 14px; min-width: 100%; mso-table-lspace: 0pt; m=
+so-table-rspace: 0pt;">
+<tr id=3D"layout-row20725" class=3D"layout layout-row widget _widget_pictur=
+e " align=3D"left" style=3D"mso-line-height-rule: exactly;">
+<td id=3D"layout-row-padding20725" valign=3D"top" style=3D"mso-line-height-=
+rule: exactly;">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"-ms-text-size-adjust: auto; -webkit-text-size-adjust: 100%; border-col=
+lapse: collapse; font-size: 14px; min-width: 100%; mso-table-lspace: 0pt; m=
+so-table-rspace: 0pt;">
+<tr style=3D"mso-line-height-rule: exactly;">
+<td class=3D"image-td" align=3D"left" valign=3D"top" width=3D"650" style=3D=
+"mso-line-height-rule: exactly;"><img src=3D"https://content.app-us1.com/cd=
+n-cgi/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,width=3D650,d=
+pr=3D2/KxOvn/2025/04/23/a24951d8-2d3b-4ae4-8e21-cf6fc1594ca3.png?r=3D834416=
+90" width=3D"650" style=3D"display: block; border: none; outline: none; wid=
+th: 650px; opacity: 1; max-width: 100%;"></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table>
+</div>
+<br>
+<div id=3D"ac-footer" style=3D"clear:both;background-color:inherit;backgrou=
+nd:inherit;min-width:100%;mso-table-lspace:0pt;mso-table-rspace:0pt;padding=
+:20px;color:#000000;font-size:11px;font-family:arial,helvetica,sans-serif;l=
+ine-height:140%;line-height:1.4;text-align:center;box-sizing:border-box;">
+<center>
+Enviado para:<span style=3D"font-size:11px;font-family:arial,helvetica,sans=
+-serif;font-weight:normal;text-decoration:none;outline:none;">agenciatdx@gm=
+ail.com</span>
+<br>
+<br><a href=3D"http://priscilazillooficial.activehosted.com/proc.php?c=3D36=
+58&m=3D8088&s=3D18bdf979703618e429760d6a7923aadc&d=3D350435&v=3D2&nl=3D56&a=
+ct=3Dunsub" style=3D"font-size:11px;font-family:arial,helvetica,sans-serif;=
+font-weight:bold;text-decoration:underline;"><span style=3D"font-weight:bol=
+d;text-decoration:underline;">Cancelar a inscri=C3=A7=C3=A3o</span></a>
+<br>
+<br>
+Priscila Zillo, Avenida Queiroz Filho, 1560, Torre Rouxinol Vila Hamburgues=
+a, S=C3=A3o Paulo - SP, 05319-000, Brasil
+</center>
+</div>
+<br>
+<img src=3D"https://priscilazillooficial.acemlnb.com/lt.php?x=3D4TZi05PJJnk=
+KHhVpyNM5hBZ023Uni_H0ju1kY5LMJFaZEpKqztPHUxGcAK.RvETxkuUzXnZ2Z-GbT8jt~xu8jl=
+GoQHQgk_dgy~EhYHb" border=3D"0" width=3D"1" height=3D"1" style=3D"display:b=
+lock;width:1px!important;min-width:1px!important;max-width:1px!important;he=
+ight:1px!important;border:0;overflow:hidden;"/>
+</body>
+</html>
+------=_Part_11238535_102399863.1762639228111--

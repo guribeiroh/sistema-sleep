@@ -1,0 +1,535 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:4394:b0:670:f42f:46e5 with SMTP id mk20csp7293pxb;
+        Mon, 3 Nov 2025 15:03:45 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IFqSuxRUrGF1F6YeZLEehVHKSEFWffnnG72GnELaPJr2CCwvn1WZUe3shyqWyjLcw5xqdPw
+X-Received: by 2002:a05:622a:4c88:b0:4eb:a10c:de05 with SMTP id d75a77b69052e-4ed31005ebamr183734451cf.55.1762211025379;
+        Mon, 03 Nov 2025 15:03:45 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762211025; cv=none;
+        d=google.com; s=arc-20240605;
+        b=MhNGE9gjC/bYtbzHHN3MJAut+f7csK8tTeRWb82ILeeXoUiis25+I5vJzgaxR4Wx5u
+         GZfkZuy3yuXoN2oYWc1DhPfncIFj8QtDaqBI1wDkmw74oppRtMdpxS7tl46IOF+WTNIO
+         Pf0f2F24PkK3J6StgLLaHSuFlSSJYFJhRzCn8PrZMW8GpYGuhNwfIB9zTI9/A5zO5HTO
+         Hkr/zc3pKhSyDK03CrqtdhlIKQqARdfZ9sUXa3kWytfmMAHxUR3GoFOppATCV2oZZTer
+         5dg0bKbONT7cTuebm5pY6RCVGZPiR4Bqw40hVhGnXv+ZySk0c0QtzGZvoDp8YCVHwvRC
+         CzwA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:list-unsubscribe:list-unsubscribe-post:mime-version
+         :subject:message-id:to:from:date:cfbl-address:dkim-signature
+         :dkim-signature;
+        bh=nP/B+Z7R5f6oPSn2MyHlu4w3n8LvrV4kDQM9bLszP1U=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=WhigydUGMTETnVJzP66dXiF4FJU8pmg4RBZ3K2TpjIfgfV47yQgY0HUL2j5Dy1AtDk
+         9oTFaFBKXlnFIU6Q58l7uNgxMlOIfsq0hsz3PLlHeOWE5pS3sJ7X+RMQ1ZdAvu4gX6Ky
+         jpKz2rop5KtT0JwJINV2VrMuw7ZDUun0B8+BKaoOvjn2dV06jpgS0PCGOqxqPdYjbjxJ
+         jk1vhjXOYFUvsJJLigsPqhMLjNCW2AQz3Esj3+Eo0yJbMZ3HGfQYuX+3stbCD6j1cJny
+         TqwRd5NEJLG9Ql34QP9/vPbwXeFHYfmDWNTkbRxM34a5xVSPcrX9e9ch3h9o8ehxgqRY
+         tfIg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@h1editora.com header.s=acdkim1 header.b=i3HdjzQs;
+       dkim=pass header.i=@acems2.com header.s=acdkim1 header.b=My4YDt9i;
+       spf=pass (google.com: domain of bounce-3920661-221-5062-agenciatdx=gmail.com@em-3920661.h1editora.com designates 52.128.43.105 as permitted sender) smtp.mailfrom="bounce-3920661-221-5062-agenciatdx=gmail.com@em-3920661.h1editora.com";
+       dmarc=pass (p=REJECT sp=NONE dis=NONE) header.from=h1editora.com
+Return-Path: <bounce-3920661-221-5062-agenciatdx=gmail.com@em-3920661.h1editora.com>
+Received: from mail105.use1.acems2.com (mail105.use1.acems2.com. [52.128.43.105])
+        by mx.google.com with ESMTPS id af79cd13be357-8ac007a10b8si343759885a.175.2025.11.03.15.03.45
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 03 Nov 2025 15:03:45 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce-3920661-221-5062-agenciatdx=gmail.com@em-3920661.h1editora.com designates 52.128.43.105 as permitted sender) client-ip=52.128.43.105;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@h1editora.com header.s=acdkim1 header.b=i3HdjzQs;
+       dkim=pass header.i=@acems2.com header.s=acdkim1 header.b=My4YDt9i;
+       spf=pass (google.com: domain of bounce-3920661-221-5062-agenciatdx=gmail.com@em-3920661.h1editora.com designates 52.128.43.105 as permitted sender) smtp.mailfrom="bounce-3920661-221-5062-agenciatdx=gmail.com@em-3920661.h1editora.com";
+       dmarc=pass (p=REJECT sp=NONE dis=NONE) header.from=h1editora.com
+X-KumoRef: eyJfQF8iOiJcXF8vIiwicmVjaXBpZW50IjoiYWdlbmNpYXRkeEBnbWFpbC5jb20ifQ==
+DKIM-Signature: v=1; a=rsa-sha256; d=h1editora.com; s=acdkim1; c=relaxed/relaxed;
+	bh=nP/B+Z7R5f6oPSn2MyHlu4w3n8LvrV4kDQM9bLszP1U=;
+	h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id:
+		list-unsubscribe:list-unsubscribe-post; t=1762211018; x=1762297418;
+	b=i3HdjzQsSI1JrRGCK3KLOQp82eXEFEkpVuYpx7ulgRYnGz16Z6yVGg1FU0PTc+N/xQpGLtGxh
+	bXy1N9FKeHoDjEOiozlj0NVTFNCYpG3pLMewwSqzs32joaBxkjLjCUqn3pVLfe61iOabFrmCyEw
+	OAq6l7hFtBbE1+fZC/vmsiBkVqBkY7DKAQ4bo01vAliRTeccNddsowimp9oQ4QkcohgyF85O8bB
+	6xEPjf0G2+urIs4+/qHX+Btf2g992YmbCOZg+jw3/duSVN0zpj6/hDpyOwXd4HLanKWVcDyzNqo
+	/0bXAT5AY1uiCgxlkM9pM23j+I3I97zm6AAE3PoV4E2Q==;
+DKIM-Signature: v=1; a=rsa-sha256; d=acems2.com; s=acdkim1; c=relaxed/relaxed;
+	bh=nP/B+Z7R5f6oPSn2MyHlu4w3n8LvrV4kDQM9bLszP1U=;
+	h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id:
+		list-unsubscribe:list-unsubscribe-post; t=1762211018; x=1762297418;
+	b=My4YDt9ilVIH9ewtL0UeoOaN0dQctrwAUQB3I77Qpaa54L1/MjTx0ReS87MUd2s6vUIktUZ7/
+	rf7HMTax9PZxdeXzYgJ9DptshOslqesJvuGo9f2o1hwEYyHyUDLF2xa0txUnJy/91c3yFvkGTkN
+	MQX1k1GCfvewAEPQiUMcb7zhALvyoovo9ptm2UnnukmtqNP97QNRd1cBj0iaEEA4HiqNCC1whlB
+	LiOF0rD0SlYSE6zl/OhWdaCgHZF8mHT+Ar8a2Ub24DYQ+SKHm/26+ifDyncOKbNDJ5ntIIlR/B5
+	A8HwLoKo83Tp/pPA/QIOxD2U7ZcK6T1QpgqE1u0pyYoQ==;
+CFBL-Address: fbl-report@acems1.com; report=arf
+X-Mailer: ActiveCampaign Mailer
+Received: from cell-3-b756767c-nrxfc (10.65.64.32)
+  by acems1.com (KumoMTA 10.13.181.60) 
+  with ESMTP id 55428460b90911f0843e0e3c6ae768f7 for <agenciatdx@gmail.com>;
+  Mon, 3 Nov 2025 23:03:38 +0000
+Date: Mon, 3 Nov 2025 23:03:38 +0000 (GMT)
+From: H1 Editora <contato@h1editora.com>
+To: agenciatdx@gmail.com
+Message-ID: <1797206075.666961.1762211018429@cell-3-b756767c-nrxfc>
+Subject: =?UTF-8?Q?Assunto_=F0=9F=93=9A_BlackBook_H1_?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_666960_827003413.1762211018429"
+X-DKIM-Options: s=acdkim1
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Virtual-Mta: camp-use1-b-c2-105-109
+X-250ok-CID: 3920661-221
+List-Unsubscribe: <https://h1editora.activehosted.com/box.php?nl=3&c=221&m=192&s=fd3e06625d0f75de5757e0c207dc60ad&funcml=unsub2&luha=1>,<mailto:unsubscribe-1fa99b2fba1c563409e9588d276dc609-221-fd3e06625d0f75de5757e0c207dc60ad@mail105.use1.acems2.com>
+Feedback-ID: 3920661:activecampaign
+X-Sending-Engine: Hedwig PCS
+X-Report-Abuse: Please report abuse to abuse@activecampaign.com
+X-mid: YWdlbmNpYXRkeEBnbWFpbC5jb20gLCBjMjIxICwgbTE5MiAsIHMxODY5MQ==
+
+------=_Part_666960_827003413.1762211018429
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Save the date
+
+
+https://links.h1editora.com/bf-2025-email-banner=20
+
+Gustavo,
+
+****muita gente espera por esse momento.
+
+E ele =C3=A9 realmente o mais importante do ano.
+
+A melhor oportunidade.
+
+As melhores condi=C3=A7=C3=B5es.
+
+Os menores pre=C3=A7os.
+
+Seja para completar a sua estante, seja para come=C3=A7ar a sua cole=C3=A7=
+=C3=A3o.
+
+**Prepare sua lista de desejos. A BlackBook da H1 est=C3=A1 chegando.**
+
+Toque no bot=C3=A3o abaixo e veja como voc=C3=AA pode se preparar.
+
+Prepare-se para a BlackBook H1 https://www.instagram.com/p/DQnDzaCkZc6/
+
+https://www.instagram.com/h1editora/=20
+
+https://www.facebook.com/h1editora=20
+
+https://www.youtube.com/@h1editora?sub_confirmation=3D1=20
+
+https://www.linkedin.com/company/h1editora/=20
+
+Compre https://h1editora.com/ | Contato mailto:contato@h1editora.com| Supor=
+te mailto:suporte@h1editora.com
+
+Enviado para: agenciatdx@gmail.com
+
+Sair da Lista http://h1editora.activehosted.com/proc.php?c=3D221&m=3D192&s=
+=3Dfd3e06625d0f75de5757e0c207dc60ad&d=3D18691&v=3D2&nl=3D3&act=3Dunsub
+
+H1 Editora, Pra=C3=A7a dos Expedicion=C3=A1rios, 19, sala 63, Santos - SP, =
+11065-500, Brasil
+------=_Part_666960_827003413.1762211018429
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, minimal-ui, initia=
+l-scale=3D1.0, maximum-scale=3D1.0, user-scalable=3D0;">
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+<meta name=3D"format-detection" content=3D"telephone=3Dno, date=3Dno, email=
+=3Dno, address=3Dno">
+<meta name=3D"x-apple-disable-message-reformatting">
+<title></title><!--[if (mso 16)]><style type=3D"text/css"> a { text-decorat=
+ion: none; }=20
+</style><![endif]--><!--[if gte mso 9]><style> sup { font-size: 100% !impor=
+tant; } </style><![endif]--><!--[if gte mso 9]><noscript>
+<xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG></o:AllowPNG>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+</noscript><![endif]--><!--[if gte mso 9]><style>sup { font-size: 100% !imp=
+ortant; }</style><![endif]--><!--[if mso]><xml>
+<w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com:office:word">
+<w:DontUseAdvancedTypographyReadingMail></w:DontUseAdvancedTypographyReadin=
+gMail>
+</w:WordDocument>
+</xml><![endif]--><!--[if !mso]><!-- -->
+<link href=3D"https://fonts.googleapis.com/css?family=3DOpen+Sans:400,400i,=
+700,700i" rel=3D"stylesheet">
+<link href=3D"https://fonts.googleapis.com/css?family=3DRoboto:400,400i,700=
+,700i" rel=3D"stylesheet"><!--<![endif]-->
+<style type=3D"text/css">#outlook a {=09padding:0;}.es-button {=09mso-style=
+-priority:100!important;=09text-decoration:none!important;}a[x-apple-data-d=
+etectors] {=09color:inherit!important;=09text-decoration:none!important;=09=
+font-size:inherit!important;=09font-family:inherit!important;=09font-weight=
+:inherit!important;=09line-height:inherit!important;}.es-desk-hidden {=09di=
+splay:none;=09float:left;=09overflow:hidden;=09width:0;=09max-height:0;=09l=
+ine-height:0;=09mso-hide:all;}@media only screen and (max-width:600px) {p, =
+ul li, ol li, a { line-height:150%!important } h1, h2, h3, h1 a, h2 a, h3 a=
+ { line-height:120%!important } h1 { font-size:30px!important; text-align:i=
+nherit } h2 { font-size:26px!important; text-align:inherit } h3 { font-size=
+:20px!important; text-align:inherit } .es-header-body h1 a, .es-content-bod=
+y h1 a, .es-footer-body h1 a { font-size:30px!important } .es-header-body h=
+2 a, .es-content-body h2 a, .es-footer-body h2 a { font-size:26px!important=
+ } .es-header-body h3 a, .es-content-body h3 a, .es-footer-body h3 a { font=
+-size:20px!important } .es-menu td a { font-size:13px!important } .es-heade=
+r-body p, .es-header-body ul li, .es-header-body ol li, .es-header-body a {=
+ font-size:16px!important } .es-content-body p, .es-content-body ul li, .es=
+-content-body ol li, .es-content-body a { font-size:16px!important } .es-fo=
+oter-body p, .es-footer-body ul li, .es-footer-body ol li, .es-footer-body =
+a { font-size:16px!important } .es-infoblock p, .es-infoblock ul li, .es-in=
+foblock ol li, .es-infoblock a { font-size:12px!important } *[class=3D"gmai=
+l-fix"] { display:none!important } .es-m-txt-c, .es-m-txt-c h1, .es-m-txt-c=
+ h2, .es-m-txt-c h3 { text-align:center!important } .es-m-txt-r, .es-m-txt-=
+r h1, .es-m-txt-r h2, .es-m-txt-r h3 { text-align:right!important } .es-m-t=
+xt-l, .es-m-txt-l h1, .es-m-txt-l h2, .es-m-txt-l h3 { text-align:left!impo=
+rtant } .es-m-txt-r img, .es-m-txt-c img, .es-m-txt-l img { display:inline!=
+important } .es-button-border { display:inline-block!important } a.es-butto=
+n, button.es-button { display:inline-block!important; font-size:16px!import=
+ant } .es-adaptive table, .es-left, .es-right { width:100%!important } .ac-=
+footer, .es-content table, .es-header table, .es-footer table, .es-content,=
+ .es-footer, .es-header { width:100%!important; max-width:600px!important }=
+ .ac-footer td, .ac-footer p, .es-adapt-td { display:block!important; width=
+:100%!important } .adapt-img { width:100%!important; height:auto!important =
+} .es-m-p0 { padding:0px!important } .es-m-p0r { padding-right:0px!importan=
+t } .es-m-p0l { padding-left:0px!important } .es-m-p0t { padding-top:0px!im=
+portant } .es-m-p0b { padding-bottom:0!important } .es-m-p20b { padding-bot=
+tom:20px!important } .es-mobile-hidden, .es-hidden { display:none!important=
+ } tr.es-desk-hidden, td.es-desk-hidden, table.es-desk-hidden { width:auto!=
+important; overflow:visible!important; float:none!important; max-height:inh=
+erit!important; line-height:inherit!important } tr.es-desk-hidden { display=
+:table-row!important } table.es-desk-hidden { display:table!important } td.=
+es-desk-menu-hidden { display:table-cell!important } .es-menu td { width:1%=
+!important } .es-adapt-td { display:block!important; width:100%!important }=
+ table.es-table-not-adapt, .esd-block-html table { width:auto!important } t=
+able.es-social { display:inline-block!important } table.es-social td { disp=
+lay:inline-block!important } .es-desk-hidden { display:table-row!important;=
+ width:auto!important; overflow:visible!important; max-height:inherit!impor=
+tant } }@media screen and (max-width:384px) {.mail-message-content { width:=
+414px!important } }</style>
+</head>
+<body class=3D"es-wrapper-color" lang=3D"und" style=3D"font-family:'open sa=
+ns', 'helvetica neue', helvetica, arial, sans-serif;width:100%;-webkit-text=
+-size-adjust:100%;-ms-text-size-adjust:100%;padding:0;Margin:0;background-c=
+olor:#FFFFFF">
+<div style=3D"display: none !important; padding: 0; height: 1px; font-size:=
+ 1px; background-color: inherit !important; opacity: 0; color: transparent;=
+ mso-line-height-rule: exactly; line-height:1px; mso-hide:all;">
+Save the date=20
+<div style=3D"display: none; max-height: 0px; overflow: hidden;">
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C
+</div>
+</div>
+<table class=3D"es-wrapper" width=3D"100%" cellspacing=3D"0" cellpadding=3D=
+"0" role=3D"none" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border=
+-collapse:collapse;border-spacing:0px;padding:0;Margin:0;width:100%;backgro=
+und-repeat:repeat;background-position:center top;height:100%;background-col=
+or:#FFFFFF">
+<tr>
+<td valign=3D"top" style=3D"padding:0;Margin:0">
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"es-content" align=3D"ce=
+nter" role=3D"none" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;bord=
+er-collapse:collapse;border-spacing:0px;table-layout:fixed !important;width=
+:100%">
+<tr>
+<td align=3D"center" style=3D"padding:0;Margin:0">
+<table class=3D"es-content-body" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" bgcolor=3D"#ffffff" style=3D"mso-table-lspace:0pt;mso-table-rspa=
+ce:0pt;border-collapse:collapse;border-spacing:0px;background-color:#ffffff=
+;width:650px" role=3D"none">
+<tr>
+<td align=3D"left" style=3D"padding:0;Margin:0">
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"none" sty=
+le=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;bo=
+rder-spacing:0px">
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"padding:0;Margin:0;width:650px=
+">
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentat=
+ion" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:col=
+lapse;border-spacing:0px">
+<tr>
+<td align=3D"center" style=3D"padding:0;Margin:0;font-size:0px"><a target=
+=3D"_blank" href=3D"https://h1editora.acemlnb.com/lt.php?x=3D4lZy~GE7VXPO5p=
+J_ydA7UBZy2aBVjNXzkPovjnLDJITM6H0q_Ey7xOFz2nUh-RVfjDZo2XLFIoGa758KyuxGVelz"=
+ style=3D"-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-=
+height-rule:exactly;text-decoration:none;color:#2660F5;font-size:16px"><img=
+ class=3D"adapt-img" src=3D"https://content.app-us1.com/cdn-cgi/image/width=
+=3D650,dpr=3D2,fit=3Dscale-down,format=3Dauto,onerror=3Dredirect/pxpxza/202=
+5/10/30/f6648e1a-cc34-4397-9413-26e6dafc617d.jpeg" alt=3D"" style=3D"displa=
+y:block;border:0;outline:none;text-decoration:none;-ms-interpolation-mode:b=
+icubic" data-cf-ir-is-resized=3D"true" width=3D"650"></a></td>
+</tr>
+<tr>
+<td align=3D"left" style=3D"padding:0;Margin:0;padding-top:10px;padding-bot=
+tom:20px">
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#333333;font-size:16px">=
+Gustavo,<strong> </strong>muita gente espera por esse momento.</p><br>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#333333;font-size:16px">=
+E ele =C3=A9 realmente o mais importante do ano.</p><br>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#333333;font-size:16px">=
+A melhor oportunidade.</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#333333;font-size:16px">=
+As melhores condi=C3=A7=C3=B5es.</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#333333;font-size:16px">=
+Os menores pre=C3=A7os.</p><br>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#333333;font-size:16px">=
+Seja para completar a sua estante, seja para come=C3=A7ar a sua cole=C3=A7=
+=C3=A3o.</p><br>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#333333;font-size:16px">=
+<b>Prepare sua lista de desejos. A BlackBook da H1 est=C3=A1 chegando.</b><=
+/p><br>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#333333;font-size:16px">=
+Toque no bot=C3=A3o abaixo e veja como voc=C3=AA pode se preparar.</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#333333;font-size:16px;d=
+isplay:none"><br></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#333333;font-size:16px;d=
+isplay:none"><br></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:helvetica, 'helvetica neue', ari=
+al, verdana, sans-serif;line-height:24px;color:#333333;font-size:16px;displ=
+ay:none"><br></p></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table>
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"es-content" align=3D"ce=
+nter" role=3D"none" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;bord=
+er-collapse:collapse;border-spacing:0px;table-layout:fixed !important;width=
+:100%">
+<tr>
+<td align=3D"center" style=3D"padding:0;Margin:0">
+<table class=3D"es-content-body" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" bgcolor=3D"#FFFFFF" role=3D"none" style=3D"mso-table-lspace:0pt;=
+mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;background=
+-color:#FFFFFF;width:650px">
+<tr>
+<td align=3D"left" style=3D"padding:0;Margin:0">
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"none" sty=
+le=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;bo=
+rder-spacing:0px">
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"padding:0;Margin:0;width:650px=
+">
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentat=
+ion" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:col=
+lapse;border-spacing:0px">
+<tr>
+<td align=3D"center" style=3D"padding:20px;Margin:0"><!--[if mso]><a href=
+=3D"https://h1editora.acemlnb.com/lt.php?x=3D4lZy~GE7VXPO5pJ_ydA7UBZy2aBVjN=
+XzkPovjnLDJITM6H0q_Ey7xOFz2nUh-RVfjDZo2XLFIoGa758KyuxGVuBr" target=3D"_blan=
+k" hidden>
+<v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:w=3D"urn:schem=
+as-microsoft-com:office:word" esdevVmlButton href=3D"https://h1editora.acem=
+lnb.com/lt.php?x=3D4lZy~GE7VXPO5pJ_ydA7UBZy2aBVjNXzkPovjnLDJITM6H0q_Ey7xOFz=
+2nUh-RVfjDZo2XLFIoGa758KyuxGVuBr"=20
+style=3D"height:41px; v-text-anchor:middle; width:329px" arcsize=3D"7%" str=
+oke=3D"f"  fillcolor=3D"#282831">
+<w:anchorlock></w:anchorlock>
+<center style=3D'color:#ffffff; font-family:"open sans", "helvetica neue", =
+helvetica, arial, sans-serif; font-size:15px; font-weight:700; line-height:=
+15px;  mso-text-raise:1px'>Prepare-se para a BlackBook H1</center>
+</v:roundrect></a>
+<![endif]--><!--[if !mso]><!-- --><span class=3D"msohide es-button-border" =
+style=3D"border-style:solid;border-color:#EFEFEF;background:#282831;border-=
+width:0px;display:inline-block;border-radius:3px;width:auto;mso-hide:all"><=
+a href=3D"https://h1editora.acemlnb.com/lt.php?x=3D4lZy~GE7VXPO5pJ_ydA7UBZy=
+2aBVjNXzkPovjnLDJITM6H0q_Ey7xOFz2nUh-RVfjDZo2XLFIoGa758KyuxGVuBr" class=3D"=
+es-button" target=3D"_blank" style=3D"mso-style-priority:100 !important;tex=
+t-decoration:none;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;m=
+so-line-height-rule:exactly;color:#ffffff;font-size:18px;display:inline-blo=
+ck;background:#282831;border-radius:3px;font-family:'open sans', 'helvetica=
+ neue', helvetica, arial, sans-serif;font-weight:bold;font-style:normal;lin=
+e-height:21.6px;width:auto;text-align:center;padding:10px;mso-padding-alt:0=
+;mso-border-alt:10px solid #282831">Prepare-se para a BlackBook H1</a> </sp=
+an><!--<![endif]--></td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding:0;Margin:0;padding-bottom:10px;paddin=
+g-top:15px;font-size:0">
+<table border=3D"0" width=3D"20%" height=3D"100%" cellpadding=3D"0" cellspa=
+cing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0pt;mso-table-rs=
+pace:0pt;border-collapse:collapse;border-spacing:0px">
+<tr>
+<td style=3D"padding:0;Margin:0;border-bottom:0px solid #cccccc;background:=
+none;height:0px;width:100%;margin:0px"></td>
+</tr>
+</table></td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding:10px;Margin:0;font-size:0px;backgroun=
+d-color:#ffffff" bgcolor=3D"#FFFFFF">
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"es-table-not-adapt es-s=
+ocial" role=3D"presentation" style=3D"mso-table-lspace:0pt;mso-table-rspace=
+:0pt;border-collapse:collapse;border-spacing:0px">
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"padding:0;Margin:0;padding-rig=
+ht:15px"><a target=3D"_blank" href=3D"https://h1editora.acemlnb.com/lt.php?=
+x=3D4lZy~GE7VXPO5pJ_ydA7UBZy2aBVjNXzkPovjnLDJITM6H0q_Ey7xOFz2nUh-RVfjDZo2XL=
+FIoGa758KyuxGVels" style=3D"-webkit-text-size-adjust:none;-ms-text-size-adj=
+ust:none;mso-line-height-rule:exactly;text-decoration:none;color:#2660F5;fo=
+nt-size:16px"><img title=3D"Instagram" src=3D"https://stripo.app-us1.com/st=
+atic/assets/img/social-icons/circle-black/instagram-circle-black.png" alt=
+=3D"Instagram" width=3D"32" height=3D"32" style=3D"display:block;border:0;o=
+utline:none;text-decoration:none;-ms-interpolation-mode:bicubic"></a></td>
+<td align=3D"center" valign=3D"top" style=3D"padding:0;Margin:0;padding-rig=
+ht:15px"><a target=3D"_blank" href=3D"https://h1editora.acemlnb.com/lt.php?=
+x=3D4lZy~GE7VXPO5pJ_ydA7UBZy2aBVjNXzkPovjnLDJITM6H0q_Ey7xOFz2nUh-RVfjDZo2XL=
+FIoGa758KyuxGVelt" style=3D"-webkit-text-size-adjust:none;-ms-text-size-adj=
+ust:none;mso-line-height-rule:exactly;text-decoration:none;color:#2660F5;fo=
+nt-size:16px"><img title=3D"Facebook" src=3D"https://stripo.app-us1.com/sta=
+tic/assets/img/social-icons/circle-black/facebook-circle-black.png" alt=3D"=
+Fb" width=3D"32" height=3D"32" style=3D"display:block;border:0;outline:none=
+;text-decoration:none;-ms-interpolation-mode:bicubic"></a></td>
+<td align=3D"center" valign=3D"top" style=3D"padding:0;Margin:0;padding-rig=
+ht:15px"><a target=3D"_blank" href=3D"https://h1editora.acemlnb.com/lt.php?=
+x=3D4lZy~GE7VXPO5pJ_ydA7UBZy2aBVjNXzkPovjnLDJITM6H0q_Ey7xOFz2nUh-RVfjDZo2XL=
+FIoGa758KyuxGVelu" style=3D"-webkit-text-size-adjust:none;-ms-text-size-adj=
+ust:none;mso-line-height-rule:exactly;text-decoration:none;color:#2660F5;fo=
+nt-size:16px"><img title=3D"YouTube" src=3D"https://stripo.app-us1.com/stat=
+ic/assets/img/social-icons/circle-black/youtube-circle-black.png" alt=3D"Yt=
+" width=3D"32" height=3D"32" style=3D"display:block;border:0;outline:none;t=
+ext-decoration:none;-ms-interpolation-mode:bicubic"></a></td>
+<td align=3D"center" valign=3D"top" style=3D"padding:0;Margin:0"><a target=
+=3D"_blank" href=3D"https://h1editora.acemlnb.com/lt.php?x=3D4lZy~GE7VXPO5p=
+J_ydA7UBZy2aBVjNXzkPovjnLDJITM6H0q_Ey7xOFz2nUh-RVfjDZo2XLFIoGa758KyuxGVelv"=
+ style=3D"-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-=
+height-rule:exactly;text-decoration:none;color:#2660F5;font-size:16px"><img=
+ title=3D"LinkedIn" src=3D"https://stripo.app-us1.com/static/assets/img/soc=
+ial-icons/circle-black/linkedin-circle-black.png" alt=3D"In" width=3D"32" h=
+eight=3D"32" style=3D"display:block;border:0;outline:none;text-decoration:n=
+one;-ms-interpolation-mode:bicubic"></a></td>
+</tr>
+</table></td>
+</tr>
+<tr>
+<td align=3D"center" bgcolor=3D"#FFFFFF" style=3D"padding:0;Margin:0">
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:18px;color:#282831;font-size:12px">=
+<a href=3D"https://h1editora.acemlnb.com/lt.php?x=3D4lZy~GE7VXPO5pJ_ydA7UBZ=
+y2aBVjNXzkPovjnLDJITM6H0q_Ey7xOFz2nUh-RVfjDZo2XLFIoGa758KyuxGVelw" target=
+=3D"_blank" style=3D"-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;text-decoration:none;color:#2660F5;font-size=
+:12px"><span style=3D"color:#282831">Compre</span></a><span style=3D"color:=
+#282831"> | </span><a href=3D"mailto:contato@h1editora.com" target=3D"_blan=
+k" style=3D"-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-lin=
+e-height-rule:exactly;text-decoration:none;color:#2660F5;font-size:12px"><s=
+pan style=3D"color:#282831">Contato </span></a><span style=3D"color:#282831=
+">| </span><a href=3D"mailto:suporte@h1editora.com" target=3D"_blank" style=
+=3D"-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height=
+-rule:exactly;text-decoration:none;color:#2660F5;font-size:12px"><span styl=
+e=3D"color:#282831">Suporte</span></a></p></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table>
+<table class=3D"es-footer ac-footer" cellspacing=3D"0" cellpadding=3D"0" al=
+ign=3D"center" role=3D"none" style=3D"mso-table-lspace:0pt;mso-table-rspace=
+:0pt;border-collapse:collapse;border-spacing:0px;table-layout:fixed !import=
+ant;width:100%;background-color:inherit;background-repeat:repeat;background=
+-position:center top">
+<tr>
+<td align=3D"center" class=3D"es-footer-body" style=3D"padding:0;Margin:0;b=
+ackground-color:#808080;padding-top:20px;padding-bottom:20px;background:inh=
+erit;font-family:inherit;font-size:12px;color:inherit">
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:inherit;line-height:150%;color:i=
+nherit;font-size:inherit">Enviado para: agenciatdx@gmail.com</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:18px;color:#333333;font-size:12px">=
+<br></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:18px;color:#333333;font-size:12px">=
+<a style=3D"-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-lin=
+e-height-rule:exactly;text-decoration:none;color:inherit;font-size:inherit;=
+font-family:inherit;font-weight:inherit" href=3D"http://h1editora.activehos=
+ted.com/proc.php?c=3D221&m=3D192&s=3Dfd3e06625d0f75de5757e0c207dc60ad&d=3D1=
+8691&v=3D2&nl=3D3&act=3Dunsub" target=3D"_blank">Sair da Lista</a></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:18px;color:#333333;font-size:12px">=
+<br></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:18px;color:#333333;font-size:12px">=
+<span class=3D"perstag_address" style=3D"color:inherit;font-family:inherit;=
+font-size:inherit">H1 Editora, Pra=C3=A7a dos Expedicion=C3=A1rios, 19, sal=
+a 63, Santos - SP, 11065-500, Brasil</span></p></td>
+</tr>
+</table>
+<br>
+<img src=3D"https://h1editora.acemlnb.com/lt.php?x=3D4TZiznLFIuHch40v__68U.=
+Zx1nFUiAT1kxlkYHfIJIWZDX75zw-6VeCcAO3U_N~2k-4wzLd2I-HVUsu5_Ql4jVNs3X8Sxgtfj=
+J" border=3D"0" width=3D"1" height=3D"1" style=3D"display:block;width:1px!i=
+mportant;min-width:1px!important;max-width:1px!important;height:1px!importa=
+nt;border:0;overflow:hidden;"/>
+</body>
+</html>
+------=_Part_666960_827003413.1762211018429--

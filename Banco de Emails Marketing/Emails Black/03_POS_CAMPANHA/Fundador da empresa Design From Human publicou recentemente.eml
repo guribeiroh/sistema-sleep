@@ -1,0 +1,1704 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:4394:b0:670:f42f:46e5 with SMTP id mk20csp31264pxb;
+        Mon, 3 Nov 2025 16:05:24 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IFDZxSxhEoxwxZ1ESMROFjPhm8L8S/oIrQE5iwnksL5cmGBWswf5ySsA92qWvKkEJBDfHYQ
+X-Received: by 2002:a05:620a:a97:b0:8b1:1ba7:fda9 with SMTP id af79cd13be357-8b11ba80113mr103851385a.57.1762214724268;
+        Mon, 03 Nov 2025 16:05:24 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762214724; cv=none;
+        d=google.com; s=arc-20240605;
+        b=YrcdzAj93v465wLkGIOZfb8myyuiMdnGj+hqm52JHD4eAh4JhD0hRaRgiv80e3XIGx
+         lHrAO0sFrvUoI9xi0TJqcBzyj3VEkeYOywhBB2CkDBLPta1upRxfHFtFNXDNaIzZyPeN
+         jMPmcUVpw4/et9l1sM40hI07Ez2S7sUsfTgweDkzU4p/Hsr84tGjstjau8igrqgEz3J0
+         crQ3wrCQ/ZVDEmfwWKilHoBc6Hf7JtoFmfNWa0UtIx5RKnNe5EqBgs1lzAwl7RRP3UVj
+         Z9jL1grYAnudGz7xXpO+QgPN+pZs91VwoIW5LlZ/7vzRCF5Xh0Ycb9VdmVaLqWfTh3IC
+         KrzA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=require-recipient-valid-since:feedback-id:list-unsubscribe-post
+         :list-unsubscribe:date:to:mime-version:subject:message-id:from
+         :dkim-signature:dkim-signature;
+        bh=Sx4B0ZsgeNwPUjjt4nxH1ceY/0V77/B4YJ8/lpMb5RM=;
+        fh=J+dnnMYDz55RwGmEfY8jMWheHjt/q5dOftLB2cyNPx8=;
+        b=JfaMZ4Wc+pg8Gv/HBPmpD4w0M6+kncD8NtAa+9pEvmwdWNDeYszUrZL8PJ6KvsyLNh
+         4o3c0aK6zxk6mImKuCB6JFgVcBsUjs2rHLsbSdtQfnhJFLufsILXZ/25dyQNIWPOjsaO
+         v9pg3A6jzjnCrvzRQCcy5v9W2QhFWrmskMayZ/djdFLpEcQk9mXLk6YBwykNJrGpc/sD
+         V/7dm2hRdrbYngGWHTK08vPLzNBnKswriTpc0bIhC4YvDlqyefu9lTNo9m6dt3/0yPDG
+         Has30ukLdJK/67kIyX1aFN8b4uL8mjrisEwwVB0Oigkc77EV5dvuwD87AKGaMGaUuLZk
+         AI0w==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@maile.linkedin.com header.s=d2048-202308-0e header.b=drMObsP8;
+       dkim=pass header.i=@linkedin.com header.s=d2048-202308-00 header.b=xJHoIkSn;
+       spf=pass (google.com: domain of m-1bugo9tx8n3fhnsyvo9mcfp6a4s1i7453cxuoivukb8qr072ru8quqv6pofao@bounce.linkedin.com designates 108.174.3.193 as permitted sender) smtp.mailfrom=m-1bugo9tx8n3fhnsyvo9mcfp6a4s1i7453cxuoivukb8qr072ru8quqv6pofao@bounce.linkedin.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=linkedin.com
+Return-Path: <m-1bugo9tx8n3fhnsyvo9mcfp6a4s1i7453cxuoivukb8qr072ru8quqv6pofao@bounce.linkedin.com>
+Received: from maile-aa.linkedin.com (maile-aa.linkedin.com. [108.174.3.193])
+        by mx.google.com with ESMTPS id af79cd13be357-8ac03c63c81si350468285a.833.2025.11.03.16.05.24
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 03 Nov 2025 16:05:24 -0800 (PST)
+Received-SPF: pass (google.com: domain of m-1bugo9tx8n3fhnsyvo9mcfp6a4s1i7453cxuoivukb8qr072ru8quqv6pofao@bounce.linkedin.com designates 108.174.3.193 as permitted sender) client-ip=108.174.3.193;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@maile.linkedin.com header.s=d2048-202308-0e header.b=drMObsP8;
+       dkim=pass header.i=@linkedin.com header.s=d2048-202308-00 header.b=xJHoIkSn;
+       spf=pass (google.com: domain of m-1bugo9tx8n3fhnsyvo9mcfp6a4s1i7453cxuoivukb8qr072ru8quqv6pofao@bounce.linkedin.com designates 108.174.3.193 as permitted sender) smtp.mailfrom=m-1bugo9tx8n3fhnsyvo9mcfp6a4s1i7453cxuoivukb8qr072ru8quqv6pofao@bounce.linkedin.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=linkedin.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=maile.linkedin.com;
+	s=d2048-202308-0e; t=1762214722;
+	bh=Sx4B0ZsgeNwPUjjt4nxH1ceY/0V77/B4YJ8/lpMb5RM=;
+	h=From:Subject:MIME-Version:Content-Type:To:Date:X-LinkedIn-Class:
+	 X-LinkedIn-Template:X-LinkedIn-fbl;
+	b=drMObsP8s4Ja6HfGjo+kAFGMJyPYR6xJraYrFcYc2ttlxT16Y1jXCRNs0cHGYmglU
+	 TH+J85P2xLxif4qxWGHtlksNzEQjOCEjAxZYnsK1yq8u9xGTaM0EdEbuaE5ZQeA1IN
+	 srAAnYAbkN4HKn4zpj+aLbhVsNCIdnK1uUrkXTolqD+u7kbPnm6MIUhXNJdIASR+KU
+	 TEzPBsNNNMibW9kf83c7yamD8hrRuIwumBPq7tMLMQKJjjds0TFli9Hf1nJtGbdLSO
+	 KRHM4UNE+z/abgSwnPgJ4Ws+2GdnlNVD9SEOLd9psia8KSuUlOFDCunJO35f0Po7YQ
+	 DBs+bAnwvVwOw==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=linkedin.com;
+	s=d2048-202308-00; t=1762214722;
+	bh=Sx4B0ZsgeNwPUjjt4nxH1ceY/0V77/B4YJ8/lpMb5RM=;
+	h=From:Subject:MIME-Version:Content-Type:To:Date:X-LinkedIn-Class:
+	 X-LinkedIn-Template:X-LinkedIn-fbl;
+	b=xJHoIkSn4TNh60rg+qmMlPkEFliYk6TGhZWhW5Ioy+4eeHpyUBCEs+Dq2APQb+gPS
+	 WBQzbTI6pENkN4g8hSdb3nRq2j45Cvgz2Y7vxno4LUGlRqPOB/VG8x0dv0URklw+Og
+	 PnpdtGWW8dXlBgke1Eewr+kRzDEZyeHneTFWAKvydPqaISBVoTo9JKmyiNIQEp3Vxs
+	 aLlmQBu4tCVP9I7UH3reXGzdWBlYu3GETKzE8usgnLdPoIQONIWLib+MRm5+duysa4
+	 8AD3RV3XI9QylJkxIHW8KLjvdRCuG7XDZDGQEghBPF1x5J+qjb4RifND1UoXAYVYrZ
+	 on8aUnyyKj/mA==
+From: LinkedIn <updates-noreply@linkedin.com>
+Message-ID: <1079470202.25218373.1762214722284@lva1-app104486.prod.linkedin.com>
+Subject: Fundador da empresa Design From Human publicou recentemente
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_25218368_1722023758.1762214722277"
+To: Gustavo Ribeiro <agenciatdx@gmail.com>
+Date: Tue, 4 Nov 2025 00:05:22 +0000 (UTC)
+X-LinkedIn-Class: EMAIL-DEFAULT
+X-LinkedIn-Template: email_network_conversations_01
+X-LinkedIn-fbl: m2-aszt7q274esf2iaxby5289w59ur0vzg6755syvq9ju5y3yjycbvzk95ggm7n424zth4ktrlai15i0zyzkwx8ga9p3pj5awtbp2wl0m
+X-LinkedIn-Id: cdlgfq-mhjt3spg-dp
+List-Unsubscribe: <https://www.linkedin.com/mysettings-api/settingsApiEmailSubscriptionPost?lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&midToken=AQH8zvNf_KqATA&midSig=2HL-5TG3S59Y01&trk=eml-email_network_conversations_01-oneClickUnsub-0-oneClickUnsub&trkEmail=eml-email_network_conversations_01-oneClickUnsub-0-oneClickUnsub-null-cdlgfq~mhjt3spg~dp-null-null&eid=cdlgfq-mhjt3spg-dp&loid=AQE0jWMMzTvq-wAAAZpMLrjGcUJEBxiMLVBfnxLuE30b4KkjSB4TyZb5aSJ3epscWKJrRT7BErzk9esDH-xUd9s69iFhc_lBcUT0JyO9APSXJWTHOsIqodP-B5Y>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: email_network_conversations_01:linkedin
+Require-Recipient-Valid-Since: agenciatdx@gmail.com; Fri, 21 Feb 2025 19:08:09 +0000
+
+------=_Part_25218368_1722023758.1762214722277
+Content-Type: text/plain;charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-ID: text-body
+
+Rian Dutra, MSc.compartilhou uma publica=C3=A7=C3=A3o: Quero entender seu c=
+omportamento de consumo no Mercado Livre.
+Topa me dizer quais foram suas =C3=BAltimas 3 compras?
+
+Eu come=C3=A7o:
+- Fantasia do P=C3=A2nico
+-=E2=80=A6
+Gostar Interesse Reconhecimento 44, 65 Coment=C3=A1rios
+Saiba mais: https://www.linkedin.com/comm/feed/update/urn:li:activity:73892=
+95605707214849?origin=3DNETWORK_CONVERSATIONS&lipi=3Durn%3Ali%3Apage%3Aemai=
+l_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&midToken=3D=
+AQH8zvNf_KqATA&midSig=3D2HL-5TG3S59Y01&trk=3Deml-email_network_conversation=
+s_01-network~post~cta~text-0-read~more&trkEmail=3Deml-email_network_convers=
+ations_01-network~post~cta~text-0-read~more-null-cdlgfq~mhjt3spg~dp-null-nu=
+ll&eid=3Dcdlgfq-mhjt3spg-dp&otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAx=
+Y2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE=
+1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D
+       =20
+
+
+
+         =20
+       =20
+
+          Thiago Finchcompartilhou uma publica=C3=A7=C3=A3o:=20
+Gostar Empatia Interesse 73, 3 Coment=C3=A1rios
+
+
+Saiba mais: https://www.linkedin.com/comm/feed/update/urn:li:activity:73901=
+15576590876673?origin=3DNETWORK_CONVERSATIONS&lipi=3Durn%3Ali%3Apage%3Aemai=
+l_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&midToken=3D=
+AQH8zvNf_KqATA&midSig=3D2HL-5TG3S59Y01&trk=3Deml-email_network_conversation=
+s_01-network~post~cta~text-0-read~more&trkEmail=3Deml-email_network_convers=
+ations_01-network~post~cta~text-0-read~more-null-cdlgfq~mhjt3spg~dp-null-nu=
+ll&eid=3Dcdlgfq-mhjt3spg-dp&otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAx=
+Y2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE=
+1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D
+       =20
+
+
+
+         =20
+       =20
+
+          Rafael Mayrink - Empres=C3=A1rio e CEO NP Digitalcompartilhou uma=
+ publica=C3=A7=C3=A3o: =C3=89 MUITO raro um podcast de Marketing & Neg=C3=
+=B3cios do Brasil ser de muito alto n=C3=ADvel.=20
+
+E isso tem um motivo:
+
+O pessoal conversa de forma muito=E2=80=A6
+Gostar Elogio 15, 8 Coment=C3=A1rios
+Saiba mais: https://www.linkedin.com/comm/feed/update/urn:li:activity:73894=
+12814731419648?origin=3DNETWORK_CONVERSATIONS&lipi=3Durn%3Ali%3Apage%3Aemai=
+l_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&midToken=3D=
+AQH8zvNf_KqATA&midSig=3D2HL-5TG3S59Y01&trk=3Deml-email_network_conversation=
+s_01-network~post~cta~text-0-read~more&trkEmail=3Deml-email_network_convers=
+ations_01-network~post~cta~text-0-read~more-null-cdlgfq~mhjt3spg~dp-null-nu=
+ll&eid=3Dcdlgfq-mhjt3spg-dp&otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAx=
+Y2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE=
+1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D
+       =20
+
+
+
+         =20
+       =20
+
+          Diego Santanacompartilhou uma publica=C3=A7=C3=A3o: =F0=9F=92=A1 =
+5 Hacks de CRM para potencializar sua Black Friday
+(que quase ningu=C3=A9m aplica mas funcionam absurdamente bem)
+
+CRM n=C3=A3o =C3=A9 s=C3=B3 sobre automa=C3=A7=C3=A3o.
+=C3=89=E2=80=A6
+Gostar Elogio Empatia 20, 1 Coment=C3=A1rio
+Saiba mais: https://www.linkedin.com/comm/feed/update/urn:li:activity:73892=
+69803577880576?origin=3DNETWORK_CONVERSATIONS&lipi=3Durn%3Ali%3Apage%3Aemai=
+l_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&midToken=3D=
+AQH8zvNf_KqATA&midSig=3D2HL-5TG3S59Y01&trk=3Deml-email_network_conversation=
+s_01-network~post~cta~text-0-read~more&trkEmail=3Deml-email_network_convers=
+ations_01-network~post~cta~text-0-read~more-null-cdlgfq~mhjt3spg~dp-null-nu=
+ll&eid=3Dcdlgfq-mhjt3spg-dp&otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAx=
+Y2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE=
+1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D
+       =20
+
+
+
+         =20
+       =20
+
+          Nilton Alvarescompartilhou uma publica=C3=A7=C3=A3o: Venha fazer =
+parte do time da Nahub Consultoria e EducaSEO
+
+Se voc=C3=AA busca um ambiente din=C3=A2mico, em constante crescimento, e g=
+osta de tomar decis=C3=B5es=E2=80=A6
+Gostar Elogio Empatia 37, 6 Coment=C3=A1rios
+Saiba mais: https://www.linkedin.com/comm/feed/update/urn:li:activity:73893=
+89880818216960?origin=3DNETWORK_CONVERSATIONS&lipi=3Durn%3Ali%3Apage%3Aemai=
+l_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&midToken=3D=
+AQH8zvNf_KqATA&midSig=3D2HL-5TG3S59Y01&trk=3Deml-email_network_conversation=
+s_01-network~post~cta~text-0-read~more&trkEmail=3Deml-email_network_convers=
+ations_01-network~post~cta~text-0-read~more-null-cdlgfq~mhjt3spg~dp-null-nu=
+ll&eid=3Dcdlgfq-mhjt3spg-dp&otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAx=
+Y2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE=
+1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D
+       =20
+
+
+Ver mais no LinkedIn:https://www.linkedin.com/comm/feed/?lipi=3Durn%3Ali%3A=
+page%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&=
+midToken=3DAQH8zvNf_KqATA&midSig=3D2HL-5TG3S59Y01&trk=3Deml-email_network_c=
+onversations_01-footer_promo-0-footer_see_all&trkEmail=3Deml-email_network_=
+conversations_01-footer_promo-0-footer_see_all-null-cdlgfq~mhjt3spg~dp-null=
+-null&eid=3Dcdlgfq-mhjt3spg-dp&otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkN=
+DAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1=
+MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D
+
+----------------------------------------
+
+Este e-mail foi enviado a Gustavo Ribeiro (CEO da Ag=C3=AAncia TDX  |  Estr=
+at=C3=A9gias Digitais)
+Saiba por que inclu=C3=ADmos isso: https://www.linkedin.com/help/linkedin/a=
+nswer/4788?lang=3Dpt&lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversat=
+ions_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&midToken=3DAQH8zvNf_KqATA&midSig=3D2=
+HL-5TG3S59Y01&trk=3Deml-email_network_conversations_01-SecurityHelp-0-textf=
+ooterglimmer&trkEmail=3Deml-email_network_conversations_01-SecurityHelp-0-t=
+extfooterglimmer-null-cdlgfq~mhjt3spg~dp-null-null&eid=3Dcdlgfq-mhjt3spg-dp=
+&otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODY=
+xNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMz=
+E3MWJkMzU3MjFkZTYyNCwxLDE%3D
+Voc=C3=AA est=C3=A1 recebendo e-mails sobre conversas na rede. Alguns conte=
+=C3=BAdos podem estar traduzidos automaticamente com base nas
+     <a href=3D"https://www.linkedin.com/mypreferences/d/language-for-trans=
+lation" target=3D"_blank" class=3D"link-no-visited-state" data-tracking-wil=
+l-navigate data-tracking-control-name=3D"email_network_conversations_conten=
+t_settings_link" style=3D"cursor: pointer; display: inline-block; text-deco=
+ration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; f=
+ont-weight: 600; color: #0a66c2;">suas configura=C3=A7=C3=B5es</a>.
+
+
+Cancelar inscri=C3=A7=C3=A3o: https://www.linkedin.com/comm/mypreferences/u=
+/emailunsub?action=3DupdateEmailSubscription&lipi=3Durn%3Ali%3Apage%3Aemail=
+_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&midToken=3DA=
+QH8zvNf_KqATA&midSig=3D2HL-5TG3S59Y01&trk=3Deml-email_network_conversations=
+_01-unsubscribe-0-textfooterglimmer&trkEmail=3Deml-email_network_conversati=
+ons_01-unsubscribe-0-textfooterglimmer-null-cdlgfq~mhjt3spg~dp-null-null&ei=
+d=3Dcdlgfq-mhjt3spg-dp&loid=3DAQE0jWMMzTvq-wAAAZpMLrjGcUJEBxiMLVBfnxLuE30b4=
+KkjSB4TyZb5aSJ3epscWKJrRT7BErzk9esDH-xUd9s69iFhc_lBcUT0JyO9APSXJWTHOsIqodP-=
+B5Y
+Ajuda: https://www.linkedin.com/help/linkedin/answer/67?lang=3Dpt&lipi=3Dur=
+n%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl=
+0A%3D%3D&midToken=3DAQH8zvNf_KqATA&midSig=3D2HL-5TG3S59Y01&trk=3Deml-email_=
+network_conversations_01-help-0-textfooterglimmer&trkEmail=3Deml-email_netw=
+ork_conversations_01-help-0-textfooterglimmer-null-cdlgfq~mhjt3spg~dp-null-=
+null&eid=3Dcdlgfq-mhjt3spg-dp&otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkND=
+AxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1M=
+mE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D
+
+=C2=A9 2025 LinkedIn Ireland Unlimited Company, Wilton Plaza, Wilton Place,=
+ Dublin 2 - Irlanda.LinkedIn =C3=A9 um nome comercial registrado da LinkedI=
+n Ireland Unlimited Company.
+LinkedIn e o logo do LinkedIn s=C3=A3o marcas registradas do LinkedIn.
+------=_Part_25218368_1722023758.1762214722277
+Content-Type: text/html;charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-ID: html-body
+
+<html xmlns=3D"http://www.w3.org/1999/xhtml" lang=3D"pt" xml:lang=3D"pt"> <=
+head> <meta http-equiv=3D"Content-Type" content=3D"text/html;charset=3Dutf-=
+8"> <meta name=3D"HandheldFriendly" content=3D"true"> <meta name=3D"viewpor=
+t" content=3D"width=3Ddevice-width; initial-scale=3D0.666667; user-scalable=
+=3D0"> <meta name=3D"viewport" content=3D"width=3Ddevice-width"> <title></t=
+itle> <style>
+              @media (max-width: 512px) { .mercado-container { width: 100% =
+!important; } }
+            </style> <style>
+            @media (max-width: 480px) { .inline-button, .inline-button tabl=
+e { display: none !important; }
+            .full-width-button, .full-width-button table { display: table !=
+important; } }
+          </style> <style>body {font-family: -apple-system, system-ui, Blin=
+kMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+            'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid S=
+ans', 'Apple Color Emoji', 'Segoe UI Emoji',
+            'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica=
+, Arial, sans-serif;}</style> <!--[if mso]><style type=3D"text/css"> </styl=
+e><![endif]--> <!--[if IE]><style type=3D"text/css"> </style><![endif]--> <=
+/head> <body dir=3D"ltr" class=3D"font-sans bg-color-background-canvas w-fu=
+ll m-0 p-0 pt-1" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adj=
+ust: 100%; margin: 0px; width: 100%; background-color: #f3f2f0; padding: 0p=
+x; padding-top: 8px; font-family: -apple-system, system-ui, BlinkMacSystemF=
+ont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Ox=
+ygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji',=
+ 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sa=
+ns-serif;"> <div class=3D"h-0 opacity-0 text-transparent invisible overflow=
+-hidden w-0 max-h-[0]" style=3D"visibility: hidden; height: 0px; max-height=
+: 0; width: 0px; overflow: hidden; opacity: 0; mso-hide: all;" data-email-p=
+reheader=3D"true">Quero entender seu comportamento de consumo no Mercado Li=
+vre. Topa me dizer=E2=80=A6</div> <div class=3D"h-0 opacity-0 text-transpar=
+ent invisible overflow-hidden w-0 max-h-[0]" style=3D"visibility: hidden; h=
+eight: 0px; max-height: 0; width: 0px; overflow: hidden; opacity: 0; mso-hi=
+de: all;"> =CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=
+=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0 =CD=8F=C2=A0=CD=
+=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=
+=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0 =CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=
+=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=
+=A0 =CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=
+=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0 =CD=8F=C2=A0=CD=8F=C2=
+=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=
+=CD=8F=C2=A0=CD=8F=C2=A0 =CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=
+=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0 =
+=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=
+=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0 =CD=8F=C2=A0=CD=8F=C2=A0=CD=
+=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=
+=C2=A0=CD=8F=C2=A0 =CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=
+=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0 =CD=8F=
+=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=
+=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0 =CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=
+=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=
+=CD=8F=C2=A0 =CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=
+=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0 =CD=8F=C2=A0=
+=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=
+=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0 =CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=
+=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=
+=C2=A0 =CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=
+=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0 =CD=8F=C2=A0=CD=8F=
+=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=A0=CD=8F=C2=
+=A0=CD=8F=C2=A0=CD=8F=C2=A0 </div> <table role=3D"presentation" valign=3D"t=
+op" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"512" align=3D=
+"center" class=3D"mercado-container w-[512px] max-w-[512px] mx-auto my-0 p-=
+0 " style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; ms=
+o-table-lspace: 0pt; mso-table-rspace: 0pt; margin-top: 0px; margin-bottom:=
+ 0px; margin-left: auto; margin-right: auto; width: 512px; max-width: 512px=
+; padding: 0px;"> <tbody> <tr> <td style=3D"-webkit-text-size-adjust: 100%;=
+ -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"=
+> <table role=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" width=3D"100%" class=3D"bg-color-background-container "=
+ style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; background-color: #ffffff;"> <tbod=
+y> <tr> <td class=3D"text-center p-3" style=3D"-webkit-text-size-adjust: 10=
+0%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; padding: 24px; text-align: center;"> <table role=3D"presentation" valign=
+=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" cl=
+ass=3D"min-w-full" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-a=
+djust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; min-width: 100%;=
+"> <tbody> <tr> <td align=3D"left" valign=3D"middle" style=3D"-webkit-text-=
+size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-t=
+able-rspace: 0pt;"> <a href=3D"https://www.linkedin.com/comm/feed/?lipi=3Du=
+rn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcT=
+l0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=
+=3Deml-email_network_conversations_01-header-0-home_glimmer_static_badging_=
+with_count&amp;trkEmail=3Deml-email_network_conversations_01-header-0-home_=
+glimmer_static_badging_with_count-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=
+=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2=
+U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1Z=
+jkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" cl=
+ass=3D"w-[84px]" style=3D"color: #0a66c2; cursor: pointer; display: inline-=
+block; text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size=
+-adjust: 100%; width: 84px;"> <img class=3D"h-[37px] w-[101px]" alt=3D"Link=
+edIn" src=3D"https://static.licdn.com/sc/h/2fp5x7ci191mxbdy1eynscn59" data-=
+test-header-static-badging-img style=3D"outline: none; text-decoration: non=
+e; -ms-interpolation-mode: bicubic; height: 37px; width: 101px;" width=3D"1=
+01" height=3D"37"> </a> </td> <td valign=3D"middle" align=3D"right" style=
+=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-l=
+space: 0pt; mso-table-rspace: 0pt;"> <table role=3D"presentation" valign=3D=
+"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"auto" data-=
+test-header-notification-badges style=3D"-webkit-text-size-adjust: 100%; -m=
+s-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <=
+tbody> <tr> <td align=3D"right" valign=3D"middle" class=3D"px-0.5" style=3D=
+"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspa=
+ce: 0pt; mso-table-rspace: 0pt; padding-left: 4px; padding-right: 4px;"> <a=
+ href=3D"https://www.linkedin.com/comm/messaging/?lipi=3Durn%3Ali%3Apage%3A=
+email_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;mid=
+Token=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_netw=
+ork_conversations_01-header-0-messaging_glimmer&amp;trkEmail=3Deml-email_ne=
+twork_conversations_01-header-0-messaging_glimmer-null-cdlgfq~mhjt3spg~dp-n=
+ull-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZG=
+JjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0N=
+jRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" targ=
+et=3D"_blank" class=3D"h-[25px]" style=3D"color: #0a66c2; cursor: pointer; =
+display: inline-block; text-decoration: none; -webkit-text-size-adjust: 100=
+%; -ms-text-size-adjust: 100%; height: 25px;"> <img alt=3D"Messaging icon" =
+src=3D"https://static.licdn.com/sc/h/4zo4b28tqisx2lerkp2qoioke" class=3D"h-=
+[25px]" style=3D"outline: none; text-decoration: none; -ms-interpolation-mo=
+de: bicubic; height: 25px;" height=3D"25"> </a> </td> <td align=3D"right" v=
+align=3D"middle" class=3D"px-0.5" style=3D"-webkit-text-size-adjust: 100%; =
+-ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; p=
+adding-left: 4px; padding-right: 4px;"> <a href=3D"https://www.linkedin.com=
+/comm/mynetwork/?lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations=
+_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=
+=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversations_01-header-0-my_=
+network_glimmer&amp;trkEmail=3Deml-email_network_conversations_01-header-0-=
+my_network_glimmer-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3=
+spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0M=
+DllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4=
+YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" class=3D"h-[25px]=
+" style=3D"color: #0a66c2; cursor: pointer; display: inline-block; text-dec=
+oration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; =
+height: 25px;"> <img alt=3D"Mynetwork icon" src=3D"https://static.licdn.com=
+/sc/h/90lul9r9eny8abld0lh202esc" class=3D"h-[25px]" style=3D"outline: none;=
+ text-decoration: none; -ms-interpolation-mode: bicubic; height: 25px;" hei=
+ght=3D"25"> </a> </td> <td align=3D"right" valign=3D"middle" class=3D"px-0.=
+5" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; padding-left: 4px; padding-right=
+: 4px;"> <a href=3D"https://www.linkedin.com/comm/notifications/?lipi=3Durn=
+%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0=
+A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=
+=3Deml-email_network_conversations_01-header-0-notifications_glimmer&amp;tr=
+kEmail=3Deml-email_network_conversations_01-header-0-notifications_glimmer-=
+null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=
+=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0=
+NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU=
+3MjFkZTYyNCwxLDE%3D" target=3D"_blank" class=3D"h-[25px]" style=3D"color: #=
+0a66c2; cursor: pointer; display: inline-block; text-decoration: none; -web=
+kit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; height: 25px;"> <im=
+g alt=3D"Notifications icon" src=3D"https://static.licdn.com/sc/h/eh1e9j5bs=
+zh6p379hn269p3ps" class=3D"h-[25px]" style=3D"outline: none; text-decoratio=
+n: none; -ms-interpolation-mode: bicubic; height: 25px;" height=3D"25"> </a=
+> </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> <=
+tr> <td class=3D"p-0 !pb-0 pb-3" style=3D"-webkit-text-size-adjust: 100%; -=
+ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; pa=
+dding: 0px; padding-bottom: 0px !important;"> <div> <table role=3D"presenta=
+tion" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=
+=3D"100%" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 10=
+0%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr> <td class=
+=3D"p-3 border-0 border-b-1 border-solid border-system-gray-30" style=3D"-w=
+ebkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt; border-width: 0; border-bottom-width: 1px; bor=
+der-style: solid; border-color: #e6e6e6; padding: 24px;"> <a href=3D"https:=
+//www.linkedin.com/comm/feed/update/urn:li:activity:7389295605707214849?ori=
+gin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_networ=
+k_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_K=
+qATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversations_=
+01-network~post-0-wrapper~link&amp;trkEmail=3Deml-email_network_conversatio=
+ns_01-network~post-0-wrapper~link-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=
+=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2=
+U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1Z=
+jkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" cl=
+ass=3D"w-full" data-test-id=3D"network-post-link" style=3D"color: #0a66c2; =
+cursor: pointer; display: inline-block; text-decoration: none; -webkit-text=
+-size-adjust: 100%; -ms-text-size-adjust: 100%; width: 100%;"> <table role=
+=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" width=3D"100%" style=3D"-webkit-text-size-adjust: 100%; -ms-text-siz=
+e-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr=
+> <td style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; =
+mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <table role=3D"presentation=
+" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; =
+mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr> <td style=3D"-=
+webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace=
+: 0pt; mso-table-rspace: 0pt;"> <a href=3D"https://www.linkedin.com/comm/fe=
+ed/update/urn:li:activity:7389295605707214849?origin=3DNETWORK_CONVERSATION=
+S&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETy=
+qqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3=
+S59Y01&amp;trk=3Deml-email_network_conversations_01-network_post-0-actor_ca=
+rd&amp;trkEmail=3Deml-email_network_conversations_01-network_post-0-actor_c=
+ard-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpT=
+oken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhj=
+MTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJ=
+kMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" class=3D"block" data-test-id=3D"=
+network-post-link" style=3D"color: #0a66c2; cursor: pointer; text-decoratio=
+n: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; displa=
+y: block;"> <table role=3D"presentation" valign=3D"top" border=3D"0" cellsp=
+acing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webkit-text-size-adj=
+ust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt;"> <tbody> <tr data-test-id=3D"actor-card-default"> <td class=3D"w=
+-[72px]" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100=
+%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 72px;" width=3D"72"=
+> <img class=3D"inline-block relative bg-color-entity-ghost-background clip=
+-path-circle-50 rounded-full w-6 h-6 !w-[72px] !h-[72px] !block" src=3D"htt=
+ps://media.licdn.com/dms/image/v2/D4D03AQH4t0ulTXQf9Q/profile-displayphoto-=
+shrink_400_400/profile-displayphoto-shrink_400_400/0/1723475424234?e=3D2147=
+483647&amp;v=3Dbeta&amp;t=3DG4Zp-b9feImuTPFTIqX2JtEVNXh0saDsUunnIG6f_54" al=
+t=3D"Rian Dutra, MSc." style=3D"outline: none; text-decoration: none; -ms-i=
+nterpolation-mode: bicubic; position: relative; border-radius: 9999px; back=
+ground-color: #eae6df; clip-path: circle(50%); display: block !important; h=
+eight: 72px !important; width: 72px !important;" width=3D"72" height=3D"72"=
+> </td> <td class=3D"pl-1" style=3D"-webkit-text-size-adjust: 100%; -ms-tex=
+t-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding-=
+left: 8px;"> <table role=3D"presentation" valign=3D"top" border=3D"0" cells=
+pacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webkit-text-size-ad=
+just: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rs=
+pace: 0pt;"> <tbody> <tr> <td class=3D"font-bold text-md leading-regular te=
+xt-system-gray-90" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-a=
+djust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-size: 16px;=
+ font-weight: 600; line-height: 1.25; color: #282828;"> Rian Dutra, MSc. </=
+td> </tr> <tr data-test-id=3D"actor-card-headline"> <td class=3D"text-sm le=
+ading-[16px] text-color-text-solid-secondary" style=3D"-webkit-text-size-ad=
+just: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rs=
+pace: 0pt; font-size: 14px; line-height: 16px; color: #666666;"> @designfro=
+mhuman | Autor de ENVIESADOS (best-seller) e=E2=80=A6 </td> </tr> </tbody> =
+</table> </td> </tr> </tbody> </table> </a> </td> <td class=3D"!w-[80px]" d=
+ata-test-id=3D"network-post-follow-cta" style=3D"-webkit-text-size-adjust: =
+100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: =
+0pt; width: 80px !important;" width=3D"80"> <table role=3D"presentation" va=
+lign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%=
+" class=3D"email-button " data-test-id=3D"email-button" style=3D"-webkit-te=
+xt-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; ms=
+o-table-rspace: 0pt;"> <tbody> <tr> <td valign=3D"middle" align=3D"middle" =
+style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-ta=
+ble-lspace: 0pt; mso-table-rspace: 0pt;"> <a href=3D"https://www.linkedin.c=
+om/comm/build-relation/people-follow/?entityName=3Driandutra&amp;entityUrn=
+=3DADoAAA6DXC4BTx5oAIaNfdD5VA-f5o92AyTa_mE&amp;lipi=3Durn%3Ali%3Apage%3Aema=
+il_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midTok=
+en=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network=
+_conversations_01-network_post-0-follow_cta&amp;trkEmail=3Deml-email_networ=
+k_conversations_01-network_post-0-follow_cta-null-cdlgfq~mhjt3spg~dp-null-n=
+ull&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQ=
+wNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNm=
+U1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D=
+"_blank" aria-label=3D"Seguir" class=3D"align-top no-underline " style=3D"c=
+olor: #0a66c2; cursor: pointer; display: inline-block; text-decoration: non=
+e; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; vertical-ali=
+gn: top; text-decoration-line: none;"> <table role=3D"presentation" valign=
+=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"auto" cl=
+ass=3D"border-separate " style=3D"-webkit-text-size-adjust: 100%; -ms-text-=
+size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-col=
+lapse: separate;"> <tbody> <tr> <td class=3D"btn-sm btn-tertiary-emphasis b=
+order-none button-link leading-regular !min-h-[auto] !shadow-none border-1 =
+border-solid" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust=
+: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; height: min-content; =
+border-radius: 24px; padding-top: 7px; padding-bottom: 7px; padding-left: 1=
+6px; padding-right: 16px; text-align: center; font-size: 14px; font-weight:=
+ 600; cursor: pointer; text-decoration-line: none; background-color: rgba(0=
+, 0, 0, 0); color: #0a66c2; border-width: 1px; border-style: none; line-hei=
+ght: 1.25; min-height: auto !important; box-shadow: 0 0 #0000, 0 0 #0000, 0=
+ 0 #0000 !important;"> <a href=3D"https://www.linkedin.com/comm/build-relat=
+ion/people-follow/?entityName=3Driandutra&amp;entityUrn=3DADoAAA6DXC4BTx5oA=
+IaNfdD5VA-f5o92AyTa_mE&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_con=
+versations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&=
+amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversations_01-ne=
+twork_post-0-follow_cta&amp;trkEmail=3Deml-email_network_conversations_01-n=
+etwork_post-0-follow_cta-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq=
+-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM=
+5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YT=
+ZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" tabindex=3D=
+"-1" aria-hidden=3D"true" class=3D"no-underline" style=3D"color: #0a66c2; c=
+ursor: pointer; display: inline-block; text-decoration: none; -webkit-text-=
+size-adjust: 100%; -ms-text-size-adjust: 100%; text-decoration-line: none;"=
+> <span class=3D"no-underline " style=3D"text-decoration-line: none;"> Segu=
+ir </span> </a> </td> </tr> </tbody> </table> </a> </td> </tr> </tbody> </t=
+able> </td> </tr> <tr> <td class=3D"pt-2 text-md leading-regular text-syste=
+m-gray-90" colspan=3D"2" style=3D"-webkit-text-size-adjust: 100%; -ms-text-=
+size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding-to=
+p: 16px; font-size: 16px; line-height: 1.25; color: #282828;"> <span data-t=
+est-id=3D"truncated-message-text"> Quero entender seu comportamento de cons=
+umo no Mercado Livre. Topa me dizer quais foram suas =C3=BAltimas 3=E2=80=
+=A6 </span> <a href=3D"https://www.linkedin.com/comm/feed/update/urn:li:act=
+ivity:7389295605707214849?origin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Al=
+i%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D=
+%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml=
+-email_network_conversations_01-truncated~share~message-0-see~more&amp;trkE=
+mail=3Deml-email_network_conversations_01-truncated~share~message-0-see~mor=
+e-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpTok=
+en=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMT=
+A0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkM=
+zU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" style=3D"color: #0a66c2; cursor: p=
+ointer; display: inline-block; text-decoration: none; -webkit-text-size-adj=
+ust: 100%; -ms-text-size-adjust: 100%;"> <span data-test-id=3D"truncated-me=
+ssage-see-more" class=3D"text-color-link font-bold" style=3D"font-weight: 6=
+00; color: #0a66c2;"> ver mais </span> </a> </td> </tr> <tr data-test-id=3D=
+"network-post-social-metadata"> <td class=3D"pt-2" style=3D"-webkit-text-si=
+ze-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-tab=
+le-rspace: 0pt; padding-top: 16px;"> <table role=3D"presentation" valign=3D=
+"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"auto" class=
+=3D"w-auto" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: =
+100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: auto;"> <tbody> =
+<tr> <td class=3D"pr-0.5" data-test-reaction=3D"LIKE" style=3D"-webkit-text=
+-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-=
+table-rspace: 0pt; padding-right: 4px;"> <img class=3D"block w-2 h-2" src=
+=3D"https://static.licdn.com/sc/h/91tdscn0h1aaoefui9crf11j6" alt=3D"Gostar"=
+ style=3D"outline: none; text-decoration: none; -ms-interpolation-mode: bic=
+ubic; display: block; height: 16px; width: 16px;" width=3D"16" height=3D"16=
+"> </td> <td class=3D"pr-0.5" data-test-reaction=3D"INTEREST" style=3D"-web=
+kit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0=
+pt; mso-table-rspace: 0pt; padding-right: 4px;"> <img class=3D"block w-2 h-=
+2" src=3D"https://static.licdn.com/sc/h/at8ruvxbj849prr0fshxnsh32" alt=3D"I=
+nteresse" style=3D"outline: none; text-decoration: none; -ms-interpolation-=
+mode: bicubic; display: block; height: 16px; width: 16px;" width=3D"16" hei=
+ght=3D"16"> </td> <td class=3D"pr-0.5" data-test-reaction=3D"APPRECIATION" =
+style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-ta=
+ble-lspace: 0pt; mso-table-rspace: 0pt; padding-right: 4px;"> <img class=3D=
+"block w-2 h-2" src=3D"https://static.licdn.com/sc/h/bud8l3bhm0ajpycdwjvaha=
+2l1" alt=3D"Reconhecimento" style=3D"outline: none; text-decoration: none; =
+-ms-interpolation-mode: bicubic; display: block; height: 16px; width: 16px;=
+" width=3D"16" height=3D"16"> </td> <td class=3D"text-sm leading-regular fo=
+nt-normal text-system-gray-70" data-test-id=3D"reactions-count" style=3D"-w=
+ebkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt; font-size: 14px; font-weight: 400; line-height=
+: 1.25; color: #666666;"> 44 </td> <td class=3D"px-0.5" data-test-id=3D"sep=
+arator" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%=
+; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding-left: 4px; padding-=
+right: 4px;">=C2=B7</td> <td class=3D"text-sm leading-regular font-normal t=
+ext-system-gray-70" data-test-id=3D"comments-count" style=3D"-webkit-text-s=
+ize-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-ta=
+ble-rspace: 0pt; font-size: 14px; font-weight: 400; line-height: 1.25; colo=
+r: #666666;"> 65 Coment=C3=A1rios </td> </tr> </tbody> </table> </td> </tr>=
+ <tr data-test-id=3D"read-more-cta-block"> <td class=3D"pt-3" colspan=3D"2"=
+ style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; padding-top: 24px;"> <table role=
+=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" width=3D"100%" class=3D"email-button w-full koshin__button-with-full=
+-width" data-test-id=3D"email-button" style=3D"-webkit-text-size-adjust: 10=
+0%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;"> <tbody> <tr> <td valign=3D"middle" align=3D"middle" style=
+=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-l=
+space: 0pt; mso-table-rspace: 0pt;"> <a href=3D"https://www.linkedin.com/co=
+mm/feed/update/urn:li:activity:7389295605707214849?origin=3DNETWORK_CONVERS=
+ATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B=
+bmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL=
+-5TG3S59Y01&amp;trk=3Deml-email_network_conversations_01-network~post~cta-0=
+-read~more&amp;trkEmail=3Deml-email_network_conversations_01-network~post~c=
+ta-0-read~more-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-=
+dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllY=
+WI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJm=
+ODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" aria-label=3D"Leia ma=
+is" class=3D"align-top no-underline " style=3D"color: #0a66c2; cursor: poin=
+ter; text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size-a=
+djust: 100%; vertical-align: top; text-decoration-line: none; width: 100% !=
+important; display: block !important;"> <table role=3D"presentation" valign=
+=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" cl=
+ass=3D"border-separate " style=3D"-webkit-text-size-adjust: 100%; -ms-text-=
+size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-col=
+lapse: separate; width: 100% !important;"> <tbody> <tr> <td class=3D"btn-md=
+ btn-secondary-emphasis border-color-brand button-link leading-regular !min=
+-h-[auto] !shadow-none border-1 border-solid" data-test-id=3D"read-more-cta=
+-below" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%=
+; mso-table-lspace: 0pt; mso-table-rspace: 0pt; height: min-content; border=
+-radius: 24px; padding-top: 12px; padding-bottom: 12px; padding-left: 24px;=
+ padding-right: 24px; text-align: center; font-size: 16px; font-weight: 600=
+; cursor: pointer; text-decoration-line: none; background-color: rgba(0, 0,=
+ 0, 0); color: #0a66c2; border-width: 1px; border-style: solid; border-colo=
+r: #0a66c2; line-height: 1.25; min-height: auto !important; box-shadow: 0 0=
+ #0000, 0 0 #0000, 0 0 #0000 !important;"> <a href=3D"https://www.linkedin.=
+com/comm/feed/update/urn:li:activity:7389295605707214849?origin=3DNETWORK_C=
+ONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations=
+_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=
+=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversations_01-network~post=
+~cta-0-read~more&amp;trkEmail=3Deml-email_network_conversations_01-network~=
+post~cta-0-read~more-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhj=
+t3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI=
+0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMj=
+g4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" tabindex=3D"-1"=
+ aria-hidden=3D"true" class=3D"no-underline" style=3D"color: #0a66c2; curso=
+r: pointer; text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text=
+-size-adjust: 100%; text-decoration-line: none; width: 100% !important; dis=
+play: block !important;"> <span class=3D"no-underline text-color-brand" sty=
+le=3D"color: #0a66c2; text-decoration-line: none;"> Leia mais </span> </a> =
+</td> </tr> </tbody> </table> </a> </td> </tr> </tbody> </table> </td> </tr=
+> </tbody> </table> </td> </tr> </tbody> </table> </a> </td> </tr> <tr> <td=
+ class=3D"p-3 border-0 border-b-1 border-solid border-system-gray-30" style=
+=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-l=
+space: 0pt; mso-table-rspace: 0pt; border-width: 0; border-bottom-width: 1p=
+x; border-style: solid; border-color: #e6e6e6; padding: 24px;"> <a href=3D"=
+https://www.linkedin.com/comm/feed/update/urn:li:activity:73901155765908766=
+73?origin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_=
+network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8=
+zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversa=
+tions_01-network~post-0-wrapper~link&amp;trkEmail=3Deml-email_network_conve=
+rsations_01-network~post-0-wrapper~link-null-cdlgfq~mhjt3spg~dp-null-null&a=
+mp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVk=
+NDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc=
+1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_bla=
+nk" class=3D"w-full" data-test-id=3D"network-post-link" style=3D"color: #0a=
+66c2; cursor: pointer; display: inline-block; text-decoration: none; -webki=
+t-text-size-adjust: 100%; -ms-text-size-adjust: 100%; width: 100%;"> <table=
+ role=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpa=
+dding=3D"0" width=3D"100%" style=3D"-webkit-text-size-adjust: 100%; -ms-tex=
+t-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody=
+> <tr> <td style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 1=
+00%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <table role=3D"present=
+ation" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" widt=
+h=3D"100%" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 1=
+00%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr> <td style=
+=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-l=
+space: 0pt; mso-table-rspace: 0pt;"> <a href=3D"https://www.linkedin.com/co=
+mm/feed/update/urn:li:activity:7390115576590876673?origin=3DNETWORK_CONVERS=
+ATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B=
+bmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL=
+-5TG3S59Y01&amp;trk=3Deml-email_network_conversations_01-network_post-0-act=
+or_card&amp;trkEmail=3Deml-email_network_conversations_01-network_post-0-ac=
+tor_card-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp=
+;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODY=
+xNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMz=
+E3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" class=3D"block" data-test-i=
+d=3D"network-post-link" style=3D"color: #0a66c2; cursor: pointer; text-deco=
+ration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; d=
+isplay: block;"> <table role=3D"presentation" valign=3D"top" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webkit-text-siz=
+e-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-tabl=
+e-rspace: 0pt;"> <tbody> <tr data-test-id=3D"actor-card-default"> <td class=
+=3D"w-[72px]" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust=
+: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 72px;" width=
+=3D"72"> <img class=3D"inline-block relative bg-color-entity-ghost-backgrou=
+nd clip-path-circle-50 rounded-full w-6 h-6 !w-[72px] !h-[72px] !block" src=
+=3D"https://media.licdn.com/dms/image/v2/D4D03AQEKlx7-9JjOqQ/profile-displa=
+yphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1709208495068?e=
+=3D2147483647&amp;v=3Dbeta&amp;t=3DgR1viDBghTW4kECbzeMWCyC-Jr-PcR-0CeF-9lbF=
+16o" alt=3D"Thiago Finch" style=3D"outline: none; text-decoration: none; -m=
+s-interpolation-mode: bicubic; position: relative; border-radius: 9999px; b=
+ackground-color: #eae6df; clip-path: circle(50%); display: block !important=
+; height: 72px !important; width: 72px !important;" width=3D"72" height=3D"=
+72"> </td> <td class=3D"pl-1" style=3D"-webkit-text-size-adjust: 100%; -ms-=
+text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; paddi=
+ng-left: 8px;"> <table role=3D"presentation" valign=3D"top" border=3D"0" ce=
+llspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webkit-text-size=
+-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table=
+-rspace: 0pt;"> <tbody> <tr> <td class=3D"font-bold text-md leading-regular=
+ text-system-gray-90" style=3D"-webkit-text-size-adjust: 100%; -ms-text-siz=
+e-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-size: 16=
+px; font-weight: 600; line-height: 1.25; color: #282828;"> Thiago Finch </t=
+d> </tr> <tr data-test-id=3D"actor-card-headline"> <td class=3D"text-sm lea=
+ding-[16px] text-color-text-solid-secondary" style=3D"-webkit-text-size-adj=
+ust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; font-size: 14px; line-height: 16px; color: #666666;"> Founder &am=
+p; Chairman da Bilhon | Marketing | Branding |=E2=80=A6 </td> </tr> </tbody=
+> </table> </td> </tr> </tbody> </table> </a> </td> </tr> <tr data-test-id=
+=3D"network-post-social-metadata"> <td class=3D"pt-2" style=3D"-webkit-text=
+-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-=
+table-rspace: 0pt; padding-top: 16px;"> <table role=3D"presentation" valign=
+=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"auto" cl=
+ass=3D"w-auto" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjus=
+t: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: auto;"> <tbod=
+y> <tr> <td class=3D"pr-0.5" data-test-reaction=3D"LIKE" style=3D"-webkit-t=
+ext-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; m=
+so-table-rspace: 0pt; padding-right: 4px;"> <img class=3D"block w-2 h-2" sr=
+c=3D"https://static.licdn.com/sc/h/91tdscn0h1aaoefui9crf11j6" alt=3D"Gostar=
+" style=3D"outline: none; text-decoration: none; -ms-interpolation-mode: bi=
+cubic; display: block; height: 16px; width: 16px;" width=3D"16" height=3D"1=
+6"> </td> <td class=3D"pr-0.5" data-test-reaction=3D"EMPATHY" style=3D"-web=
+kit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0=
+pt; mso-table-rspace: 0pt; padding-right: 4px;"> <img class=3D"block w-2 h-=
+2" src=3D"https://static.licdn.com/sc/h/evs2x5zfnz5g0xrc6u22treq2" alt=3D"E=
+mpatia" style=3D"outline: none; text-decoration: none; -ms-interpolation-mo=
+de: bicubic; display: block; height: 16px; width: 16px;" width=3D"16" heigh=
+t=3D"16"> </td> <td class=3D"pr-0.5" data-test-reaction=3D"INTEREST" style=
+=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-l=
+space: 0pt; mso-table-rspace: 0pt; padding-right: 4px;"> <img class=3D"bloc=
+k w-2 h-2" src=3D"https://static.licdn.com/sc/h/at8ruvxbj849prr0fshxnsh32" =
+alt=3D"Interesse" style=3D"outline: none; text-decoration: none; -ms-interp=
+olation-mode: bicubic; display: block; height: 16px; width: 16px;" width=3D=
+"16" height=3D"16"> </td> <td class=3D"text-sm leading-regular font-normal =
+text-system-gray-70" data-test-id=3D"reactions-count" style=3D"-webkit-text=
+-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-=
+table-rspace: 0pt; font-size: 14px; font-weight: 400; line-height: 1.25; co=
+lor: #666666;"> 73 </td> <td class=3D"px-0.5" data-test-id=3D"separator" st=
+yle=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-tabl=
+e-lspace: 0pt; mso-table-rspace: 0pt; padding-left: 4px; padding-right: 4px=
+;">=C2=B7</td> <td class=3D"text-sm leading-regular font-normal text-system=
+-gray-70" data-test-id=3D"comments-count" style=3D"-webkit-text-size-adjust=
+: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace=
+: 0pt; font-size: 14px; font-weight: 400; line-height: 1.25; color: #666666=
+;"> 3 Coment=C3=A1rios </td> </tr> </tbody> </table> </td> </tr> <tr data-t=
+est-id=3D"read-more-cta-block"> <td class=3D"pt-3" colspan=3D"1" style=3D"-=
+webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace=
+: 0pt; mso-table-rspace: 0pt; padding-top: 24px;"> <table role=3D"presentat=
+ion" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=
+=3D"100%" class=3D"email-button w-full koshin__button-with-full-width" data=
+-test-id=3D"email-button" style=3D"-webkit-text-size-adjust: 100%; -ms-text=
+-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 10=
+0%;"> <tbody> <tr> <td valign=3D"middle" align=3D"middle" style=3D"-webkit-=
+text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; =
+mso-table-rspace: 0pt;"> <a href=3D"https://www.linkedin.com/comm/feed/upda=
+te/urn:li:activity:7390115576590876673?origin=3DNETWORK_CONVERSATIONS&amp;l=
+ipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiI=
+t65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&=
+amp;trk=3Deml-email_network_conversations_01-network~post~cta-0-read~more&a=
+mp;trkEmail=3Deml-email_network_conversations_01-network~post~cta-0-read~mo=
+re-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpTo=
+ken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjM=
+TA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJk=
+MzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" aria-label=3D"Leia mais" class=3D=
+"align-top no-underline " style=3D"color: #0a66c2; cursor: pointer; text-de=
+coration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;=
+ vertical-align: top; text-decoration-line: none; width: 100% !important; d=
+isplay: block !important;"> <table role=3D"presentation" valign=3D"top" bor=
+der=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" class=3D"borde=
+r-separate " style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust:=
+ 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: separ=
+ate; width: 100% !important;"> <tbody> <tr> <td class=3D"btn-md btn-seconda=
+ry-emphasis border-color-brand button-link leading-regular !min-h-[auto] !s=
+hadow-none border-1 border-solid" data-test-id=3D"read-more-cta-below" styl=
+e=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-=
+lspace: 0pt; mso-table-rspace: 0pt; height: min-content; border-radius: 24p=
+x; padding-top: 12px; padding-bottom: 12px; padding-left: 24px; padding-rig=
+ht: 24px; text-align: center; font-size: 16px; font-weight: 600; cursor: po=
+inter; text-decoration-line: none; background-color: rgba(0, 0, 0, 0); colo=
+r: #0a66c2; border-width: 1px; border-style: solid; border-color: #0a66c2; =
+line-height: 1.25; min-height: auto !important; box-shadow: 0 0 #0000, 0 0 =
+#0000, 0 0 #0000 !important;"> <a href=3D"https://www.linkedin.com/comm/fee=
+d/update/urn:li:activity:7390115576590876673?origin=3DNETWORK_CONVERSATIONS=
+&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyq=
+qJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S=
+59Y01&amp;trk=3Deml-email_network_conversations_01-network~post~cta-0-read~=
+more&amp;trkEmail=3Deml-email_network_conversations_01-network~post~cta-0-r=
+ead~more-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp=
+;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODY=
+xNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMz=
+E3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" tabindex=3D"-1" aria-hidden=
+=3D"true" class=3D"no-underline" style=3D"color: #0a66c2; cursor: pointer; =
+text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust=
+: 100%; text-decoration-line: none; width: 100% !important; display: block =
+!important;"> <span class=3D"no-underline text-color-brand" style=3D"color:=
+ #0a66c2; text-decoration-line: none;"> Leia mais </span> </a> </td> </tr> =
+</tbody> </table> </a> </td> </tr> </tbody> </table> </td> </tr> <tr><td cl=
+ass=3D"h-2" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: =
+100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; height: 16px;" height=
+=3D"16"></td></tr> <tr> <td class=3D"rounded-md" data-test-id=3D"network-po=
+st-update-card" colspan=3D"1" style=3D"-webkit-text-size-adjust: 100%; -ms-=
+text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; borde=
+r-radius: 8px;"> <a href=3D"https://www.linkedin.com/comm/feed/update/urn:l=
+i:activity:7390115576590876673?origin=3DNETWORK_CONVERSATIONS&amp;lipi=3Dur=
+n%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl=
+0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=
+=3Deml-email_network_conversations_01-update~card-0-thumbnail~overlay~image=
+&amp;trkEmail=3Deml-email_network_conversations_01-update~card-0-thumbnail~=
+overlay~image-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-d=
+p&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYW=
+I4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmO=
+DBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" aria-label=3D"Saiba ma=
+is" class=3D"block w-full h-full" style=3D"color: #0a66c2; cursor: pointer;=
+ text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjus=
+t: 100%; display: block; height: 100%; width: 100%;"> <table role=3D"presen=
+tation" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" wid=
+th=3D"100%" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: =
+100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr> <td clas=
+s=3D"bg-cool-gray-20 rounded-md" style=3D"-webkit-text-size-adjust: 100%; -=
+ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; bo=
+rder-radius: 8px; background-color: #edf3f8;"> <table role=3D"presentation"=
+ valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"1=
+00%" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; m=
+so-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr> <td class=3D"bg=
+-center bg-no-repeat auto pt-[71%] pb-[71%] bg-system-gray-40" align=3D"cen=
+ter" data-test-id=3D"update-card-container" style=3D"-webkit-text-size-adju=
+st: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; background-color: #cfcfcf; background-position: center; background=
+-repeat: no-repeat; padding-top: 71%; padding-bottom: 71%; background-size:=
+ cover; background-image: url(&quot;https://media.licdn.com/dms/image/v2/D4=
+D10AQFrX0hTvWQXBg/image-shrink_1280/B4DZo729QnIAAM-/0/1761940855009?e=3D176=
+2822800&amp;v=3Dbeta&amp;t=3DWWOjsGfaYy_8nQ9VUm8QWjY5mjM8sPNF1OGmMZyqeKo&qu=
+ot;);"> <table role=3D"presentation" valign=3D"top" border=3D"0" cellspacin=
+g=3D"0" cellpadding=3D"0" width=3D"100%" class=3D"h-full" style=3D"-webkit-=
+text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; =
+mso-table-rspace: 0pt; height: 100%;" height=3D"100%"> <tbody> <tr> <td ali=
+gn=3D"center" class=3D"overflow-hidden" style=3D"-webkit-text-size-adjust: =
+100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: =
+0pt; overflow: hidden;"> <img class=3D"w-[448px] h-[252px] hidden hidden" s=
+rc=3D"https://media.licdn.com/dms/image/v2/D4D10AQFrX0hTvWQXBg/image-shrink=
+_1280/B4DZo729QnIAAM-/0/1761940855009?e=3D1762822800&amp;v=3Dbeta&amp;t=3DW=
+WOjsGfaYy_8nQ9VUm8QWjY5mjM8sPNF1OGmMZyqeKo" alt=3D"Visualizar imagem" style=
+=3D"outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; =
+display: none; height: 252px; width: 448px;" width=3D"448" height=3D"252"> =
+</td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </t=
+body> </table> </a> </td> </tr> </tbody> </table> </td> </tr> </tbody> </ta=
+ble> </a> </td> </tr> <tr> <td class=3D"p-3 border-0 border-b-1 border-soli=
+d border-system-gray-30" style=3D"-webkit-text-size-adjust: 100%; -ms-text-=
+size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-wid=
+th: 0; border-bottom-width: 1px; border-style: solid; border-color: #e6e6e6=
+; padding: 24px;"> <a href=3D"https://www.linkedin.com/comm/feed/update/urn=
+:li:activity:7389412814731419648?origin=3DNETWORK_CONVERSATIONS&amp;lipi=3D=
+urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANc=
+Tl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;tr=
+k=3Deml-email_network_conversations_01-network~post-0-wrapper~link&amp;trkE=
+mail=3Deml-email_network_conversations_01-network~post-0-wrapper~link-null-=
+cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMT=
+UwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0Y=
+TVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFk=
+ZTYyNCwxLDE%3D" target=3D"_blank" class=3D"w-full" data-test-id=3D"network-=
+post-link" style=3D"color: #0a66c2; cursor: pointer; display: inline-block;=
+ text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjus=
+t: 100%; width: 100%;"> <table role=3D"presentation" valign=3D"top" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webkit-=
+text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; =
+mso-table-rspace: 0pt;"> <tbody> <tr> <td style=3D"-webkit-text-size-adjust=
+: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace=
+: 0pt;"> <table role=3D"presentation" valign=3D"top" border=3D"0" cellspaci=
+ng=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webkit-text-size-adjust=
+: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace=
+: 0pt;"> <tbody> <tr> <td style=3D"-webkit-text-size-adjust: 100%; -ms-text=
+-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <a href=
+=3D"https://www.linkedin.com/comm/feed/update/urn:li:activity:7389412814731=
+419648?origin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_em=
+ail_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3D=
+AQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conv=
+ersations_01-network_post-0-actor_card&amp;trkEmail=3Deml-email_network_con=
+versations_01-network_post-0-actor_card-null-cdlgfq~mhjt3spg~dp-null-null&a=
+mp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVk=
+NDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc=
+1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_bla=
+nk" class=3D"block" data-test-id=3D"network-post-link" style=3D"color: #0a6=
+6c2; cursor: pointer; text-decoration: none; -webkit-text-size-adjust: 100%=
+; -ms-text-size-adjust: 100%; display: block;"> <table role=3D"presentation=
+" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; =
+mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr data-test-id=3D=
+"actor-card-default"> <td class=3D"w-[72px]" style=3D"-webkit-text-size-adj=
+ust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; width: 72px;" width=3D"72"> <img class=3D"inline-block relative b=
+g-color-entity-ghost-background clip-path-circle-50 rounded-full w-6 h-6 !w=
+-[72px] !h-[72px] !block" src=3D"https://media.licdn.com/dms/image/v2/D4D03=
+AQFFGmtizugoPQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shr=
+ink_400_400/0/1725394560732?e=3D2147483647&amp;v=3Dbeta&amp;t=3DumoH5n4mTt9=
+6tpv-IIe-BFACCRxGBcAI0fg7oeXnV4o" alt=3D"Rafael Mayrink - Empres=C3=A1rio e=
+ CEO NP Digital" style=3D"outline: none; text-decoration: none; -ms-interpo=
+lation-mode: bicubic; position: relative; border-radius: 9999px; background=
+-color: #eae6df; clip-path: circle(50%); display: block !important; height:=
+ 72px !important; width: 72px !important;" width=3D"72" height=3D"72"> </td=
+> <td class=3D"pl-1" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size=
+-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding-left: =
+8px;"> <table role=3D"presentation" valign=3D"top" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webkit-text-size-adjust: =
+100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: =
+0pt;"> <tbody> <tr> <td class=3D"font-bold text-md leading-regular text-sys=
+tem-gray-90" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust:=
+ 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-size: 16px; font-=
+weight: 600; line-height: 1.25; color: #282828;"> Rafael Mayrink - Empres=
+=C3=A1rio e CEO NP Digital </td> </tr> <tr data-test-id=3D"actor-card-headl=
+ine"> <td class=3D"text-sm leading-[16px] text-color-text-solid-secondary" =
+style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-ta=
+ble-lspace: 0pt; mso-table-rspace: 0pt; font-size: 14px; line-height: 16px;=
+ color: #666666;"> CEO NP Digital BR, Ag=C3=AAncia de Estrat=C3=A9gia em Ma=
+rketing=E2=80=A6 </td> </tr> </tbody> </table> </td> </tr> </tbody> </table=
+> </a> </td> <td class=3D"!w-[80px]" data-test-id=3D"network-post-follow-ct=
+a" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; width: 80px !important;" width=
+=3D"80"> <table role=3D"presentation" valign=3D"top" border=3D"0" cellspaci=
+ng=3D"0" cellpadding=3D"0" width=3D"100%" class=3D"email-button " data-test=
+-id=3D"email-button" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size=
+-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr>=
+ <td valign=3D"middle" align=3D"middle" style=3D"-webkit-text-size-adjust: =
+100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: =
+0pt;"> <a href=3D"https://www.linkedin.com/comm/build-relation/people-follo=
+w/?entityName=3Drafael-mayrink-ceo-np-digital&amp;entityUrn=3DADoAAAWFCS0Bh=
+NekscPO8VQeXK67qawA91Smt78&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network=
+_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_Kq=
+ATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversations_0=
+1-network_post-0-follow_cta&amp;trkEmail=3Deml-email_network_conversations_=
+01-network_post-0-follow_cta-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcd=
+lgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU=
+4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZG=
+Q5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" aria-la=
+bel=3D"Seguir" class=3D"align-top no-underline " style=3D"color: #0a66c2; c=
+ursor: pointer; display: inline-block; text-decoration: none; -webkit-text-=
+size-adjust: 100%; -ms-text-size-adjust: 100%; vertical-align: top; text-de=
+coration-line: none;"> <table role=3D"presentation" valign=3D"top" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"auto" class=3D"border-s=
+eparate " style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 10=
+0%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: separate=
+;"> <tbody> <tr> <td class=3D"btn-sm btn-tertiary-emphasis border-none butt=
+on-link leading-regular !min-h-[auto] !shadow-none border-1 border-solid" s=
+tyle=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-tab=
+le-lspace: 0pt; mso-table-rspace: 0pt; height: min-content; border-radius: =
+24px; padding-top: 7px; padding-bottom: 7px; padding-left: 16px; padding-ri=
+ght: 16px; text-align: center; font-size: 14px; font-weight: 600; cursor: p=
+ointer; text-decoration-line: none; background-color: rgba(0, 0, 0, 0); col=
+or: #0a66c2; border-width: 1px; border-style: none; line-height: 1.25; min-=
+height: auto !important; box-shadow: 0 0 #0000, 0 0 #0000, 0 0 #0000 !impor=
+tant;"> <a href=3D"https://www.linkedin.com/comm/build-relation/people-foll=
+ow/?entityName=3Drafael-mayrink-ceo-np-digital&amp;entityUrn=3DADoAAAWFCS0B=
+hNekscPO8VQeXK67qawA91Smt78&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_networ=
+k_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_K=
+qATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversations_=
+01-network_post-0-follow_cta&amp;trkEmail=3Deml-email_network_conversations=
+_01-network_post-0-follow_cta-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dc=
+dlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1Yj=
+U4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZ=
+GQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" tabind=
+ex=3D"-1" aria-hidden=3D"true" class=3D"no-underline" style=3D"color: #0a66=
+c2; cursor: pointer; display: inline-block; text-decoration: none; -webkit-=
+text-size-adjust: 100%; -ms-text-size-adjust: 100%; text-decoration-line: n=
+one;"> <span class=3D"no-underline " style=3D"text-decoration-line: none;">=
+ Seguir </span> </a> </td> </tr> </tbody> </table> </a> </td> </tr> </tbody=
+> </table> </td> </tr> <tr> <td class=3D"pt-2 text-md leading-regular text-=
+system-gray-90" colspan=3D"2" style=3D"-webkit-text-size-adjust: 100%; -ms-=
+text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; paddi=
+ng-top: 16px; font-size: 16px; line-height: 1.25; color: #282828;"> <span d=
+ata-test-id=3D"truncated-message-text"> =C3=89 MUITO raro um podcast de Mar=
+keting &amp; Neg=C3=B3cios do Brasil ser de muito alto n=C3=ADvel. E isso t=
+em um motivo: O=E2=80=A6 </span> <a href=3D"https://www.linkedin.com/comm/f=
+eed/update/urn:li:activity:7389412814731419648?origin=3DNETWORK_CONVERSATIO=
+NS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmET=
+yqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG=
+3S59Y01&amp;trk=3Deml-email_network_conversations_01-truncated~share~messag=
+e-0-see~more&amp;trkEmail=3Deml-email_network_conversations_01-truncated~sh=
+are~message-0-see~more-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-m=
+hjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5Z=
+DI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZj=
+Mjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" style=3D"colo=
+r: #0a66c2; cursor: pointer; display: inline-block; text-decoration: none; =
+-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;"> <span data-te=
+st-id=3D"truncated-message-see-more" class=3D"text-color-link font-bold" st=
+yle=3D"font-weight: 600; color: #0a66c2;"> ver mais </span> </a> </td> </tr=
+> <tr data-test-id=3D"network-post-social-metadata"> <td class=3D"pt-2" sty=
+le=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table=
+-lspace: 0pt; mso-table-rspace: 0pt; padding-top: 16px;"> <table role=3D"pr=
+esentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"=
+ width=3D"auto" class=3D"w-auto" style=3D"-webkit-text-size-adjust: 100%; -=
+ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; wi=
+dth: auto;"> <tbody> <tr> <td class=3D"pr-0.5" data-test-reaction=3D"LIKE" =
+style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-ta=
+ble-lspace: 0pt; mso-table-rspace: 0pt; padding-right: 4px;"> <img class=3D=
+"block w-2 h-2" src=3D"https://static.licdn.com/sc/h/91tdscn0h1aaoefui9crf1=
+1j6" alt=3D"Gostar" style=3D"outline: none; text-decoration: none; -ms-inte=
+rpolation-mode: bicubic; display: block; height: 16px; width: 16px;" width=
+=3D"16" height=3D"16"> </td> <td class=3D"pr-0.5" data-test-reaction=3D"PRA=
+ISE" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; m=
+so-table-lspace: 0pt; mso-table-rspace: 0pt; padding-right: 4px;"> <img cla=
+ss=3D"block w-2 h-2" src=3D"https://static.licdn.com/sc/h/adig5urqxi03qzuy6=
+iyjfm1b5" alt=3D"Elogio" style=3D"outline: none; text-decoration: none; -ms=
+-interpolation-mode: bicubic; display: block; height: 16px; width: 16px;" w=
+idth=3D"16" height=3D"16"> </td> <td class=3D"text-sm leading-regular font-=
+normal text-system-gray-70" data-test-id=3D"reactions-count" style=3D"-webk=
+it-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0p=
+t; mso-table-rspace: 0pt; font-size: 14px; font-weight: 400; line-height: 1=
+.25; color: #666666;"> 15 </td> <td class=3D"px-0.5" data-test-id=3D"separa=
+tor" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; m=
+so-table-lspace: 0pt; mso-table-rspace: 0pt; padding-left: 4px; padding-rig=
+ht: 4px;">=C2=B7</td> <td class=3D"text-sm leading-regular font-normal text=
+-system-gray-70" data-test-id=3D"comments-count" style=3D"-webkit-text-size=
+-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table=
+-rspace: 0pt; font-size: 14px; font-weight: 400; line-height: 1.25; color: =
+#666666;"> 8 Coment=C3=A1rios </td> </tr> </tbody> </table> </td> </tr> <tr=
+ data-test-id=3D"read-more-cta-block"> <td class=3D"pt-3" colspan=3D"2" sty=
+le=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table=
+-lspace: 0pt; mso-table-rspace: 0pt; padding-top: 24px;"> <table role=3D"pr=
+esentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"=
+ width=3D"100%" class=3D"email-button w-full koshin__button-with-full-width=
+" data-test-id=3D"email-button" style=3D"-webkit-text-size-adjust: 100%; -m=
+s-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; wid=
+th: 100%;"> <tbody> <tr> <td valign=3D"middle" align=3D"middle" style=3D"-w=
+ebkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt;"> <a href=3D"https://www.linkedin.com/comm/fee=
+d/update/urn:li:activity:7389412814731419648?origin=3DNETWORK_CONVERSATIONS=
+&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyq=
+qJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S=
+59Y01&amp;trk=3Deml-email_network_conversations_01-network~post~cta-0-read~=
+more&amp;trkEmail=3Deml-email_network_conversations_01-network~post~cta-0-r=
+ead~more-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp=
+;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODY=
+xNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMz=
+E3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" aria-label=3D"Leia mais" cl=
+ass=3D"align-top no-underline " style=3D"color: #0a66c2; cursor: pointer; t=
+ext-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust:=
+ 100%; vertical-align: top; text-decoration-line: none; width: 100% !import=
+ant; display: block !important;"> <table role=3D"presentation" valign=3D"to=
+p" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" class=3D=
+"border-separate " style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-a=
+djust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse:=
+ separate; width: 100% !important;"> <tbody> <tr> <td class=3D"btn-md btn-s=
+econdary-emphasis border-color-brand button-link leading-regular !min-h-[au=
+to] !shadow-none border-1 border-solid" data-test-id=3D"read-more-cta-below=
+" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-=
+table-lspace: 0pt; mso-table-rspace: 0pt; height: min-content; border-radiu=
+s: 24px; padding-top: 12px; padding-bottom: 12px; padding-left: 24px; paddi=
+ng-right: 24px; text-align: center; font-size: 16px; font-weight: 600; curs=
+or: pointer; text-decoration-line: none; background-color: rgba(0, 0, 0, 0)=
+; color: #0a66c2; border-width: 1px; border-style: solid; border-color: #0a=
+66c2; line-height: 1.25; min-height: auto !important; box-shadow: 0 0 #0000=
+, 0 0 #0000, 0 0 #0000 !important;"> <a href=3D"https://www.linkedin.com/co=
+mm/feed/update/urn:li:activity:7389412814731419648?origin=3DNETWORK_CONVERS=
+ATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B=
+bmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL=
+-5TG3S59Y01&amp;trk=3Deml-email_network_conversations_01-network~post~cta-0=
+-read~more&amp;trkEmail=3Deml-email_network_conversations_01-network~post~c=
+ta-0-read~more-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-=
+dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllY=
+WI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJm=
+ODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" tabindex=3D"-1" aria-=
+hidden=3D"true" class=3D"no-underline" style=3D"color: #0a66c2; cursor: poi=
+nter; text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size-=
+adjust: 100%; text-decoration-line: none; width: 100% !important; display: =
+block !important;"> <span class=3D"no-underline text-color-brand" style=3D"=
+color: #0a66c2; text-decoration-line: none;"> Leia mais </span> </a> </td> =
+</tr> </tbody> </table> </a> </td> </tr> </tbody> </table> </td> </tr> </tb=
+ody> </table> </td> </tr> </tbody> </table> </a> </td> </tr> <tr> <td class=
+=3D"p-3 border-0 border-b-1 border-solid border-system-gray-30" style=3D"-w=
+ebkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt; border-width: 0; border-bottom-width: 1px; bor=
+der-style: solid; border-color: #e6e6e6; padding: 24px;"> <a href=3D"https:=
+//www.linkedin.com/comm/feed/update/urn:li:activity:7389269803577880576?ori=
+gin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_networ=
+k_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_K=
+qATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversations_=
+01-network~post-0-wrapper~link&amp;trkEmail=3Deml-email_network_conversatio=
+ns_01-network~post-0-wrapper~link-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=
+=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2=
+U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1Z=
+jkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" cl=
+ass=3D"w-full" data-test-id=3D"network-post-link" style=3D"color: #0a66c2; =
+cursor: pointer; display: inline-block; text-decoration: none; -webkit-text=
+-size-adjust: 100%; -ms-text-size-adjust: 100%; width: 100%;"> <table role=
+=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" width=3D"100%" style=3D"-webkit-text-size-adjust: 100%; -ms-text-siz=
+e-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr=
+> <td style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; =
+mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <table role=3D"presentation=
+" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; =
+mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr> <td style=3D"-=
+webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace=
+: 0pt; mso-table-rspace: 0pt;"> <a href=3D"https://www.linkedin.com/comm/fe=
+ed/update/urn:li:activity:7389269803577880576?origin=3DNETWORK_CONVERSATION=
+S&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETy=
+qqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3=
+S59Y01&amp;trk=3Deml-email_network_conversations_01-network_post-0-actor_ca=
+rd&amp;trkEmail=3Deml-email_network_conversations_01-network_post-0-actor_c=
+ard-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpT=
+oken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhj=
+MTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJ=
+kMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" class=3D"block" data-test-id=3D"=
+network-post-link" style=3D"color: #0a66c2; cursor: pointer; text-decoratio=
+n: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; displa=
+y: block;"> <table role=3D"presentation" valign=3D"top" border=3D"0" cellsp=
+acing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webkit-text-size-adj=
+ust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt;"> <tbody> <tr data-test-id=3D"actor-card-default"> <td class=3D"w=
+-[72px]" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100=
+%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 72px;" width=3D"72"=
+> <img class=3D"inline-block relative bg-color-entity-ghost-background clip=
+-path-circle-50 rounded-full w-6 h-6 !w-[72px] !h-[72px] !block" src=3D"htt=
+ps://media.licdn.com/dms/image/v2/D4D03AQEqcmQm1bdQGw/profile-displayphoto-=
+shrink_400_400/B4DZPGw8WWHQAg-/0/1734206540743?e=3D2147483647&amp;v=3Dbeta&=
+amp;t=3DJef99SbaM9d5Iw4ckpnXCmIof37iEQ_Wam1Qom84mss" alt=3D"Diego Santana" =
+style=3D"outline: none; text-decoration: none; -ms-interpolation-mode: bicu=
+bic; position: relative; border-radius: 9999px; background-color: #eae6df; =
+clip-path: circle(50%); display: block !important; height: 72px !important;=
+ width: 72px !important;" width=3D"72" height=3D"72"> </td> <td class=3D"pl=
+-1" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; ms=
+o-table-lspace: 0pt; mso-table-rspace: 0pt; padding-left: 8px;"> <table rol=
+e=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpaddin=
+g=3D"0" width=3D"100%" style=3D"-webkit-text-size-adjust: 100%; -ms-text-si=
+ze-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <t=
+r> <td class=3D"font-bold text-md leading-regular text-system-gray-90" styl=
+e=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-=
+lspace: 0pt; mso-table-rspace: 0pt; font-size: 16px; font-weight: 600; line=
+-height: 1.25; color: #282828;"> Diego Santana </td> </tr> <tr data-test-id=
+=3D"actor-card-headline"> <td class=3D"text-sm leading-[16px] text-color-te=
+xt-solid-secondary" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-=
+adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-size: 14px=
+; line-height: 16px; color: #666666;"> E-Commerce Conversion and Growth Spe=
+cialist </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </a> </=
+td> <td class=3D"!w-[80px]" data-test-id=3D"network-post-follow-cta" style=
+=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-l=
+space: 0pt; mso-table-rspace: 0pt; width: 80px !important;" width=3D"80"> <=
+table role=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" c=
+ellpadding=3D"0" width=3D"100%" class=3D"email-button " data-test-id=3D"ema=
+il-button" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 1=
+00%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr> <td valig=
+n=3D"middle" align=3D"middle" style=3D"-webkit-text-size-adjust: 100%; -ms-=
+text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <a =
+href=3D"https://www.linkedin.com/comm/build-relation/people-follow/?entityN=
+ame=3Ddihsantanabr&amp;entityUrn=3DADoAAArKDX4BP8ufK4fxU7k4fbbRwhPm5XqJf_M&=
+amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyqq=
+JQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S5=
+9Y01&amp;trk=3Deml-email_network_conversations_01-network_post-0-follow_cta=
+&amp;trkEmail=3Deml-email_network_conversations_01-network_post-0-follow_ct=
+a-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpTok=
+en=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMT=
+A0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkM=
+zU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" aria-label=3D"Seguir" class=3D"ali=
+gn-top no-underline " style=3D"color: #0a66c2; cursor: pointer; display: in=
+line-block; text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text=
+-size-adjust: 100%; vertical-align: top; text-decoration-line: none;"> <tab=
+le role=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cell=
+padding=3D"0" width=3D"auto" class=3D"border-separate " style=3D"-webkit-te=
+xt-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; ms=
+o-table-rspace: 0pt; border-collapse: separate;"> <tbody> <tr> <td class=3D=
+"btn-sm btn-tertiary-emphasis border-none button-link leading-regular !min-=
+h-[auto] !shadow-none border-1 border-solid" style=3D"-webkit-text-size-adj=
+ust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; height: min-content; border-radius: 24px; padding-top: 7px; paddi=
+ng-bottom: 7px; padding-left: 16px; padding-right: 16px; text-align: center=
+; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration-line:=
+ none; background-color: rgba(0, 0, 0, 0); color: #0a66c2; border-width: 1p=
+x; border-style: none; line-height: 1.25; min-height: auto !important; box-=
+shadow: 0 0 #0000, 0 0 #0000, 0 0 #0000 !important;"> <a href=3D"https://ww=
+w.linkedin.com/comm/build-relation/people-follow/?entityName=3Ddihsantanabr=
+&amp;entityUrn=3DADoAAArKDX4BP8ufK4fxU7k4fbbRwhPm5XqJf_M&amp;lipi=3Durn%3Al=
+i%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D=
+%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml=
+-email_network_conversations_01-network_post-0-follow_cta&amp;trkEmail=3Dem=
+l-email_network_conversations_01-network_post-0-follow_cta-null-cdlgfq~mhjt=
+3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxM=
+TJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0=
+ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE=
+%3D" target=3D"_blank" tabindex=3D"-1" aria-hidden=3D"true" class=3D"no-und=
+erline" style=3D"color: #0a66c2; cursor: pointer; display: inline-block; te=
+xt-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: =
+100%; text-decoration-line: none;"> <span class=3D"no-underline " style=3D"=
+text-decoration-line: none;"> Seguir </span> </a> </td> </tr> </tbody> </ta=
+ble> </a> </td> </tr> </tbody> </table> </td> </tr> <tr> <td class=3D"pt-2 =
+text-md leading-regular text-system-gray-90" colspan=3D"2" style=3D"-webkit=
+-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt;=
+ mso-table-rspace: 0pt; padding-top: 16px; font-size: 16px; line-height: 1.=
+25; color: #282828;"> <span data-test-id=3D"truncated-message-text"> =F0=9F=
+=92=A1 5 Hacks de CRM para potencializar sua Black Friday (que quase ningu=
+=C3=A9m aplica mas funcionam absurdamente=E2=80=A6 </span> <a href=3D"https=
+://www.linkedin.com/comm/feed/update/urn:li:activity:7389269803577880576?or=
+igin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_netwo=
+rk_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_=
+KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversations=
+_01-truncated~share~message-0-see~more&amp;trkEmail=3Deml-email_network_con=
+versations_01-truncated~share~message-0-see~more-null-cdlgfq~mhjt3spg~dp-nu=
+ll-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJ=
+jMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0Nj=
+RkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" targe=
+t=3D"_blank" style=3D"color: #0a66c2; cursor: pointer; display: inline-bloc=
+k; text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adj=
+ust: 100%;"> <span data-test-id=3D"truncated-message-see-more" class=3D"tex=
+t-color-link font-bold" style=3D"font-weight: 600; color: #0a66c2;"> ver ma=
+is </span> </a> </td> </tr> <tr data-test-id=3D"network-post-social-metadat=
+a"> <td class=3D"pt-2" style=3D"-webkit-text-size-adjust: 100%; -ms-text-si=
+ze-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding-top:=
+ 16px;"> <table role=3D"presentation" valign=3D"top" border=3D"0" cellspaci=
+ng=3D"0" cellpadding=3D"0" width=3D"auto" class=3D"w-auto" style=3D"-webkit=
+-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt;=
+ mso-table-rspace: 0pt; width: auto;"> <tbody> <tr> <td class=3D"pr-0.5" da=
+ta-test-reaction=3D"LIKE" style=3D"-webkit-text-size-adjust: 100%; -ms-text=
+-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding-r=
+ight: 4px;"> <img class=3D"block w-2 h-2" src=3D"https://static.licdn.com/s=
+c/h/91tdscn0h1aaoefui9crf11j6" alt=3D"Gostar" style=3D"outline: none; text-=
+decoration: none; -ms-interpolation-mode: bicubic; display: block; height: =
+16px; width: 16px;" width=3D"16" height=3D"16"> </td> <td class=3D"pr-0.5" =
+data-test-reaction=3D"PRAISE" style=3D"-webkit-text-size-adjust: 100%; -ms-=
+text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; paddi=
+ng-right: 4px;"> <img class=3D"block w-2 h-2" src=3D"https://static.licdn.c=
+om/sc/h/adig5urqxi03qzuy6iyjfm1b5" alt=3D"Elogio" style=3D"outline: none; t=
+ext-decoration: none; -ms-interpolation-mode: bicubic; display: block; heig=
+ht: 16px; width: 16px;" width=3D"16" height=3D"16"> </td> <td class=3D"pr-0=
+.5" data-test-reaction=3D"EMPATHY" style=3D"-webkit-text-size-adjust: 100%;=
+ -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; =
+padding-right: 4px;"> <img class=3D"block w-2 h-2" src=3D"https://static.li=
+cdn.com/sc/h/evs2x5zfnz5g0xrc6u22treq2" alt=3D"Empatia" style=3D"outline: n=
+one; text-decoration: none; -ms-interpolation-mode: bicubic; display: block=
+; height: 16px; width: 16px;" width=3D"16" height=3D"16"> </td> <td class=
+=3D"text-sm leading-regular font-normal text-system-gray-70" data-test-id=
+=3D"reactions-count" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size=
+-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-size: 14p=
+x; font-weight: 400; line-height: 1.25; color: #666666;"> 20 </td> <td clas=
+s=3D"px-0.5" data-test-id=3D"separator" style=3D"-webkit-text-size-adjust: =
+100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: =
+0pt; padding-left: 4px; padding-right: 4px;">=C2=B7</td> <td class=3D"text-=
+sm leading-regular font-normal text-system-gray-70" data-test-id=3D"comment=
+s-count" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100=
+%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-size: 14px; font-weig=
+ht: 400; line-height: 1.25; color: #666666;"> 1 Coment=C3=A1rio </td> </tr>=
+ </tbody> </table> </td> </tr> <tr data-test-id=3D"read-more-cta-block"> <t=
+d class=3D"pt-3" colspan=3D"2" style=3D"-webkit-text-size-adjust: 100%; -ms=
+-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padd=
+ing-top: 24px;"> <table role=3D"presentation" valign=3D"top" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0" width=3D"100%" class=3D"email-button w-f=
+ull koshin__button-with-full-width" data-test-id=3D"email-button" style=3D"=
+-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspac=
+e: 0pt; mso-table-rspace: 0pt; width: 100%;"> <tbody> <tr> <td valign=3D"mi=
+ddle" align=3D"middle" style=3D"-webkit-text-size-adjust: 100%; -ms-text-si=
+ze-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <a href=3D=
+"https://www.linkedin.com/comm/feed/update/urn:li:activity:7389269803577880=
+576?origin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email=
+_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH=
+8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_convers=
+ations_01-network~post~cta-0-read~more&amp;trkEmail=3Deml-email_network_con=
+versations_01-network~post~cta-0-read~more-null-cdlgfq~mhjt3spg~dp-null-nul=
+l&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwN=
+GVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1=
+Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_=
+blank" aria-label=3D"Leia mais" class=3D"align-top no-underline " style=3D"=
+color: #0a66c2; cursor: pointer; text-decoration: none; -webkit-text-size-a=
+djust: 100%; -ms-text-size-adjust: 100%; vertical-align: top; text-decorati=
+on-line: none; width: 100% !important; display: block !important;"> <table =
+role=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpad=
+ding=3D"0" width=3D"100%" class=3D"border-separate " style=3D"-webkit-text-=
+size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-t=
+able-rspace: 0pt; border-collapse: separate; width: 100% !important;"> <tbo=
+dy> <tr> <td class=3D"btn-md btn-secondary-emphasis border-color-brand butt=
+on-link leading-regular !min-h-[auto] !shadow-none border-1 border-solid" d=
+ata-test-id=3D"read-more-cta-below" style=3D"-webkit-text-size-adjust: 100%=
+; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;=
+ height: min-content; border-radius: 24px; padding-top: 12px; padding-botto=
+m: 12px; padding-left: 24px; padding-right: 24px; text-align: center; font-=
+size: 16px; font-weight: 600; cursor: pointer; text-decoration-line: none; =
+background-color: rgba(0, 0, 0, 0); color: #0a66c2; border-width: 1px; bord=
+er-style: solid; border-color: #0a66c2; line-height: 1.25; min-height: auto=
+ !important; box-shadow: 0 0 #0000, 0 0 #0000, 0 0 #0000 !important;"> <a h=
+ref=3D"https://www.linkedin.com/comm/feed/update/urn:li:activity:7389269803=
+577880576?origin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail=
+_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=
+=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_c=
+onversations_01-network~post~cta-0-read~more&amp;trkEmail=3Deml-email_netwo=
+rk_conversations_01-network~post~cta-0-read~more-null-cdlgfq~mhjt3spg~dp-nu=
+ll-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJ=
+jMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0Nj=
+RkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" targe=
+t=3D"_blank" tabindex=3D"-1" aria-hidden=3D"true" class=3D"no-underline" st=
+yle=3D"color: #0a66c2; cursor: pointer; text-decoration: none; -webkit-text=
+-size-adjust: 100%; -ms-text-size-adjust: 100%; text-decoration-line: none;=
+ width: 100% !important; display: block !important;"> <span class=3D"no-und=
+erline text-color-brand" style=3D"color: #0a66c2; text-decoration-line: non=
+e;"> Leia mais </span> </a> </td> </tr> </tbody> </table> </a> </td> </tr> =
+</tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tbody> </tabl=
+e> </a> </td> </tr> <tr> <td class=3D"p-3 border-0 border-b-1 border-solid =
+border-system-gray-30" style=3D"-webkit-text-size-adjust: 100%; -ms-text-si=
+ze-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-width=
+: 0; border-bottom-width: 1px; border-style: solid; border-color: #e6e6e6; =
+padding: 24px;"> <a href=3D"https://www.linkedin.com/comm/feed/update/urn:l=
+i:activity:7389389880818216960?origin=3DNETWORK_CONVERSATIONS&amp;lipi=3Dur=
+n%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl=
+0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=
+=3Deml-email_network_conversations_01-network~post-0-wrapper~link&amp;trkEm=
+ail=3Deml-email_network_conversations_01-network~post-0-wrapper~link-null-c=
+dlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTU=
+wMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YT=
+VjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZ=
+TYyNCwxLDE%3D" target=3D"_blank" class=3D"w-full" data-test-id=3D"network-p=
+ost-link" style=3D"color: #0a66c2; cursor: pointer; display: inline-block; =
+text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust=
+: 100%; width: 100%;"> <table role=3D"presentation" valign=3D"top" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webkit-=
+text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; =
+mso-table-rspace: 0pt;"> <tbody> <tr> <td style=3D"-webkit-text-size-adjust=
+: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace=
+: 0pt;"> <table role=3D"presentation" valign=3D"top" border=3D"0" cellspaci=
+ng=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webkit-text-size-adjust=
+: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace=
+: 0pt;"> <tbody> <tr> <td style=3D"-webkit-text-size-adjust: 100%; -ms-text=
+-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <a href=
+=3D"https://www.linkedin.com/comm/feed/update/urn:li:activity:7389389880818=
+216960?origin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_em=
+ail_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3D=
+AQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conv=
+ersations_01-network_post-0-actor_card&amp;trkEmail=3Deml-email_network_con=
+versations_01-network_post-0-actor_card-null-cdlgfq~mhjt3spg~dp-null-null&a=
+mp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVk=
+NDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc=
+1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_bla=
+nk" class=3D"block" data-test-id=3D"network-post-link" style=3D"color: #0a6=
+6c2; cursor: pointer; text-decoration: none; -webkit-text-size-adjust: 100%=
+; -ms-text-size-adjust: 100%; display: block;"> <table role=3D"presentation=
+" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; =
+mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr data-test-id=3D=
+"actor-card-default"> <td class=3D"w-[72px]" style=3D"-webkit-text-size-adj=
+ust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; width: 72px;" width=3D"72"> <img class=3D"inline-block relative b=
+g-color-entity-ghost-background clip-path-circle-50 rounded-full w-6 h-6 !w=
+-[72px] !h-[72px] !block" src=3D"https://media.licdn.com/dms/image/v2/D4D03=
+AQEHAXpk_cTQQg/profile-displayphoto-shrink_400_400/B4DZSJCxkMHYAg-/0/173746=
+5994238?e=3D2147483647&amp;v=3Dbeta&amp;t=3D7oCFw0HaSYBBAjw6xyfzAyEPpV-Z3Sp=
+a9rWQZUdrtqY" alt=3D"Nilton Alvares" style=3D"outline: none; text-decoratio=
+n: none; -ms-interpolation-mode: bicubic; position: relative; border-radius=
+: 9999px; background-color: #eae6df; clip-path: circle(50%); display: block=
+ !important; height: 72px !important; width: 72px !important;" width=3D"72"=
+ height=3D"72"> </td> <td class=3D"pl-1" style=3D"-webkit-text-size-adjust:=
+ 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace:=
+ 0pt; padding-left: 8px;"> <table role=3D"presentation" valign=3D"top" bord=
+er=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webki=
+t-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt;"> <tbody> <tr> <td class=3D"font-bold text-md lead=
+ing-regular text-system-gray-90" style=3D"-webkit-text-size-adjust: 100%; -=
+ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; fo=
+nt-size: 16px; font-weight: 600; line-height: 1.25; color: #282828;"> Nilto=
+n Alvares </td> </tr> <tr data-test-id=3D"actor-card-headline"> <td class=
+=3D"text-sm leading-[16px] text-color-text-solid-secondary" style=3D"-webki=
+t-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt; font-size: 14px; line-height: 16px; color: #666666=
+;"> Fundador da Nahub Consultoria =E2=80=A2 EducaSEO =E2=80=A2 SEOcamp=E2=
+=80=A6 </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </a> </t=
+d> <td class=3D"!w-[80px]" data-test-id=3D"network-post-follow-cta" style=
+=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-l=
+space: 0pt; mso-table-rspace: 0pt; width: 80px !important;" width=3D"80"> <=
+table role=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" c=
+ellpadding=3D"0" width=3D"100%" class=3D"email-button " data-test-id=3D"ema=
+il-button" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 1=
+00%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <tr> <td valig=
+n=3D"middle" align=3D"middle" style=3D"-webkit-text-size-adjust: 100%; -ms-=
+text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <a =
+href=3D"https://www.linkedin.com/comm/build-relation/people-follow/?entityN=
+ame=3Dniltonalvares&amp;entityUrn=3DADoAACWZdRgB2EHIalLsNnXXiFc7t-MAaOnWg6M=
+&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyq=
+qJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S=
+59Y01&amp;trk=3Deml-email_network_conversations_01-network_post-0-follow_ct=
+a&amp;trkEmail=3Deml-email_network_conversations_01-network_post-0-follow_c=
+ta-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpTo=
+ken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjM=
+TA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJk=
+MzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" aria-label=3D"Seguir" class=3D"al=
+ign-top no-underline " style=3D"color: #0a66c2; cursor: pointer; display: i=
+nline-block; text-decoration: none; -webkit-text-size-adjust: 100%; -ms-tex=
+t-size-adjust: 100%; vertical-align: top; text-decoration-line: none;"> <ta=
+ble role=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cel=
+lpadding=3D"0" width=3D"auto" class=3D"border-separate " style=3D"-webkit-t=
+ext-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; m=
+so-table-rspace: 0pt; border-collapse: separate;"> <tbody> <tr> <td class=
+=3D"btn-sm btn-tertiary-emphasis border-none button-link leading-regular !m=
+in-h-[auto] !shadow-none border-1 border-solid" style=3D"-webkit-text-size-=
+adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-=
+rspace: 0pt; height: min-content; border-radius: 24px; padding-top: 7px; pa=
+dding-bottom: 7px; padding-left: 16px; padding-right: 16px; text-align: cen=
+ter; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration-li=
+ne: none; background-color: rgba(0, 0, 0, 0); color: #0a66c2; border-width:=
+ 1px; border-style: none; line-height: 1.25; min-height: auto !important; b=
+ox-shadow: 0 0 #0000, 0 0 #0000, 0 0 #0000 !important;"> <a href=3D"https:/=
+/www.linkedin.com/comm/build-relation/people-follow/?entityName=3Dniltonalv=
+ares&amp;entityUrn=3DADoAACWZdRgB2EHIalLsNnXXiFc7t-MAaOnWg6M&amp;lipi=3Durn=
+%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0=
+A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=
+=3Deml-email_network_conversations_01-network_post-0-follow_cta&amp;trkEmai=
+l=3Deml-email_network_conversations_01-network_post-0-follow_cta-null-cdlgf=
+q~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE=
+2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNT=
+hmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyN=
+CwxLDE%3D" target=3D"_blank" tabindex=3D"-1" aria-hidden=3D"true" class=3D"=
+no-underline" style=3D"color: #0a66c2; cursor: pointer; display: inline-blo=
+ck; text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size-ad=
+just: 100%; text-decoration-line: none;"> <span class=3D"no-underline " sty=
+le=3D"text-decoration-line: none;"> Seguir </span> </a> </td> </tr> </tbody=
+> </table> </a> </td> </tr> </tbody> </table> </td> </tr> <tr> <td class=3D=
+"pt-2 text-md leading-regular text-system-gray-90" colspan=3D"2" style=3D"-=
+webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace=
+: 0pt; mso-table-rspace: 0pt; padding-top: 16px; font-size: 16px; line-heig=
+ht: 1.25; color: #282828;"> <span data-test-id=3D"truncated-message-text"> =
+Venha fazer parte do time da Nahub Consultoria e EducaSEO Se voc=C3=AA busc=
+a um ambiente din=C3=A2mico, em constante=E2=80=A6 </span> <a href=3D"https=
+://www.linkedin.com/comm/feed/update/urn:li:activity:7389389880818216960?or=
+igin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_netwo=
+rk_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_=
+KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversations=
+_01-truncated~share~message-0-see~more&amp;trkEmail=3Deml-email_network_con=
+versations_01-truncated~share~message-0-see~more-null-cdlgfq~mhjt3spg~dp-nu=
+ll-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJ=
+jMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0Nj=
+RkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" targe=
+t=3D"_blank" style=3D"color: #0a66c2; cursor: pointer; display: inline-bloc=
+k; text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text-size-adj=
+ust: 100%;"> <span data-test-id=3D"truncated-message-see-more" class=3D"tex=
+t-color-link font-bold" style=3D"font-weight: 600; color: #0a66c2;"> ver ma=
+is </span> </a> </td> </tr> <tr data-test-id=3D"network-post-social-metadat=
+a"> <td class=3D"pt-2" style=3D"-webkit-text-size-adjust: 100%; -ms-text-si=
+ze-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding-top:=
+ 16px;"> <table role=3D"presentation" valign=3D"top" border=3D"0" cellspaci=
+ng=3D"0" cellpadding=3D"0" width=3D"auto" class=3D"w-auto" style=3D"-webkit=
+-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt;=
+ mso-table-rspace: 0pt; width: auto;"> <tbody> <tr> <td class=3D"pr-0.5" da=
+ta-test-reaction=3D"LIKE" style=3D"-webkit-text-size-adjust: 100%; -ms-text=
+-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding-r=
+ight: 4px;"> <img class=3D"block w-2 h-2" src=3D"https://static.licdn.com/s=
+c/h/91tdscn0h1aaoefui9crf11j6" alt=3D"Gostar" style=3D"outline: none; text-=
+decoration: none; -ms-interpolation-mode: bicubic; display: block; height: =
+16px; width: 16px;" width=3D"16" height=3D"16"> </td> <td class=3D"pr-0.5" =
+data-test-reaction=3D"PRAISE" style=3D"-webkit-text-size-adjust: 100%; -ms-=
+text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; paddi=
+ng-right: 4px;"> <img class=3D"block w-2 h-2" src=3D"https://static.licdn.c=
+om/sc/h/adig5urqxi03qzuy6iyjfm1b5" alt=3D"Elogio" style=3D"outline: none; t=
+ext-decoration: none; -ms-interpolation-mode: bicubic; display: block; heig=
+ht: 16px; width: 16px;" width=3D"16" height=3D"16"> </td> <td class=3D"pr-0=
+.5" data-test-reaction=3D"EMPATHY" style=3D"-webkit-text-size-adjust: 100%;=
+ -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; =
+padding-right: 4px;"> <img class=3D"block w-2 h-2" src=3D"https://static.li=
+cdn.com/sc/h/evs2x5zfnz5g0xrc6u22treq2" alt=3D"Empatia" style=3D"outline: n=
+one; text-decoration: none; -ms-interpolation-mode: bicubic; display: block=
+; height: 16px; width: 16px;" width=3D"16" height=3D"16"> </td> <td class=
+=3D"text-sm leading-regular font-normal text-system-gray-70" data-test-id=
+=3D"reactions-count" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size=
+-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-size: 14p=
+x; font-weight: 400; line-height: 1.25; color: #666666;"> 37 </td> <td clas=
+s=3D"px-0.5" data-test-id=3D"separator" style=3D"-webkit-text-size-adjust: =
+100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: =
+0pt; padding-left: 4px; padding-right: 4px;">=C2=B7</td> <td class=3D"text-=
+sm leading-regular font-normal text-system-gray-70" data-test-id=3D"comment=
+s-count" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100=
+%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-size: 14px; font-weig=
+ht: 400; line-height: 1.25; color: #666666;"> 6 Coment=C3=A1rios </td> </tr=
+> </tbody> </table> </td> </tr> <tr data-test-id=3D"read-more-cta-block"> <=
+td class=3D"pt-3" colspan=3D"2" style=3D"-webkit-text-size-adjust: 100%; -m=
+s-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; pad=
+ding-top: 24px;"> <table role=3D"presentation" valign=3D"top" border=3D"0" =
+cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" class=3D"email-button w-=
+full koshin__button-with-full-width" data-test-id=3D"email-button" style=3D=
+"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspa=
+ce: 0pt; mso-table-rspace: 0pt; width: 100%;"> <tbody> <tr> <td valign=3D"m=
+iddle" align=3D"middle" style=3D"-webkit-text-size-adjust: 100%; -ms-text-s=
+ize-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <a href=
+=3D"https://www.linkedin.com/comm/feed/update/urn:li:activity:7389389880818=
+216960?origin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3Aemail_em=
+ail_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3D=
+AQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conv=
+ersations_01-network~post~cta-0-read~more&amp;trkEmail=3Deml-email_network_=
+conversations_01-network~post~cta-0-read~more-null-cdlgfq~mhjt3spg~dp-null-=
+null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMj=
+QwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkN=
+mU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=
+=3D"_blank" aria-label=3D"Leia mais" class=3D"align-top no-underline " styl=
+e=3D"color: #0a66c2; cursor: pointer; text-decoration: none; -webkit-text-s=
+ize-adjust: 100%; -ms-text-size-adjust: 100%; vertical-align: top; text-dec=
+oration-line: none; width: 100% !important; display: block !important;"> <t=
+able role=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0" width=3D"100%" class=3D"border-separate " style=3D"-webkit-=
+text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; =
+mso-table-rspace: 0pt; border-collapse: separate; width: 100% !important;">=
+ <tbody> <tr> <td class=3D"btn-md btn-secondary-emphasis border-color-brand=
+ button-link leading-regular !min-h-[auto] !shadow-none border-1 border-sol=
+id" data-test-id=3D"read-more-cta-below" style=3D"-webkit-text-size-adjust:=
+ 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace:=
+ 0pt; height: min-content; border-radius: 24px; padding-top: 12px; padding-=
+bottom: 12px; padding-left: 24px; padding-right: 24px; text-align: center; =
+font-size: 16px; font-weight: 600; cursor: pointer; text-decoration-line: n=
+one; background-color: rgba(0, 0, 0, 0); color: #0a66c2; border-width: 1px;=
+ border-style: solid; border-color: #0a66c2; line-height: 1.25; min-height:=
+ auto !important; box-shadow: 0 0 #0000, 0 0 #0000, 0 0 #0000 !important;">=
+ <a href=3D"https://www.linkedin.com/comm/feed/update/urn:li:activity:73893=
+89880818216960?origin=3DNETWORK_CONVERSATIONS&amp;lipi=3Durn%3Ali%3Apage%3A=
+email_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;mid=
+Token=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_netw=
+ork_conversations_01-network~post~cta-0-read~more&amp;trkEmail=3Deml-email_=
+network_conversations_01-network~post~cta-0-read~more-null-cdlgfq~mhjt3spg~=
+dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYz=
+hjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZ=
+jk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" =
+target=3D"_blank" tabindex=3D"-1" aria-hidden=3D"true" class=3D"no-underlin=
+e" style=3D"color: #0a66c2; cursor: pointer; text-decoration: none; -webkit=
+-text-size-adjust: 100%; -ms-text-size-adjust: 100%; text-decoration-line: =
+none; width: 100% !important; display: block !important;"> <span class=3D"n=
+o-underline text-color-brand" style=3D"color: #0a66c2; text-decoration-line=
+: none;"> Leia mais </span> </a> </td> </tr> </tbody> </table> </a> </td> <=
+/tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tbody> <=
+/table> </a> </td> </tr> <tr> <td class=3D"pt-4 pb-2 px-3 bg-color-backgrou=
+nd-canvas" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 1=
+00%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #f3f2f=
+0; padding-left: 24px; padding-right: 24px; padding-bottom: 16px; padding-t=
+op: 32px;"> <table role=3D"presentation" valign=3D"top" border=3D"0" cellsp=
+acing=3D"0" cellpadding=3D"0" width=3D"100%" class=3D"email-button " data-t=
+est-id=3D"email-button" style=3D"-webkit-text-size-adjust: 100%; -ms-text-s=
+ize-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> <tbody> <=
+tr> <td valign=3D"middle" align=3D"middle" style=3D"-webkit-text-size-adjus=
+t: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspac=
+e: 0pt;"> <a href=3D"https://www.linkedin.com/comm/feed/?lipi=3Durn%3Ali%3A=
+page%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&=
+amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-ema=
+il_network_conversations_01-footer_promo-0-footer_see_all&amp;trkEmail=3Dem=
+l-email_network_conversations_01-footer_promo-0-footer_see_all-null-cdlgfq~=
+mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2Z=
+TQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThm=
+NGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCw=
+xLDE%3D" target=3D"_blank" aria-label=3D"Ver mais no LinkedIn" class=3D"ali=
+gn-top no-underline " style=3D"color: #0a66c2; cursor: pointer; display: in=
+line-block; text-decoration: none; -webkit-text-size-adjust: 100%; -ms-text=
+-size-adjust: 100%; vertical-align: top; text-decoration-line: none;"> <tab=
+le role=3D"presentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cell=
+padding=3D"0" width=3D"auto" class=3D"border-separate " style=3D"-webkit-te=
+xt-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; ms=
+o-table-rspace: 0pt; border-collapse: separate;"> <tbody> <tr> <td class=3D=
+"btn-md btn-primary border-color-brand button-link leading-regular !min-h-[=
+auto] !shadow-none border-1 border-solid" style=3D"-webkit-text-size-adjust=
+: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace=
+: 0pt; height: min-content; border-radius: 24px; padding-top: 12px; padding=
+-bottom: 12px; padding-left: 24px; padding-right: 24px; text-align: center;=
+ font-size: 16px; font-weight: 600; cursor: pointer; text-decoration-line: =
+none; background-color: #0a66c2; color: #ffffff; border-width: 1px; border-=
+style: solid; border-color: #0a66c2; line-height: 1.25; min-height: auto !i=
+mportant; box-shadow: 0 0 #0000, 0 0 #0000, 0 0 #0000 !important;"> <a href=
+=3D"https://www.linkedin.com/comm/feed/?lipi=3Durn%3Ali%3Apage%3Aemail_emai=
+l_network_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQ=
+H8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conver=
+sations_01-footer_promo-0-footer_see_all&amp;trkEmail=3Deml-email_network_c=
+onversations_01-footer_promo-0-footer_see_all-null-cdlgfq~mhjt3spg~dp-null-=
+null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMj=
+QwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkN=
+mU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=
+=3D"_blank" tabindex=3D"-1" aria-hidden=3D"true" class=3D"no-underline" sty=
+le=3D"color: #0a66c2; cursor: pointer; display: inline-block; text-decorati=
+on: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; text-=
+decoration-line: none;"> <span class=3D"no-underline text-white" style=3D"c=
+olor: #ffffff; text-decoration-line: none;"> Ver mais no LinkedIn </span> <=
+/a> </td> </tr> </tbody> </table> </a> </td> </tr> </tbody> </table> </td> =
+</tr> </tbody> </table> </div> </td> </tr> <tr> <td class=3D"bg-color-backg=
+round-canvas p-3" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-ad=
+just: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color:=
+ #f3f2f0; padding: 24px;"> <table role=3D"presentation" valign=3D"top" bord=
+er=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"-webki=
+t-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt;"> <tbody> <tr> <td class=3D"text-center pb-2" styl=
+e=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-=
+lspace: 0pt; mso-table-rspace: 0pt; padding-bottom: 16px; text-align: cente=
+r;"> <h2 class=3D"text-lg text-teal-80" style=3D"margin: 0; font-weight: 50=
+0; font-size: 20px; color: #114951;"> Baixe o novo aplicativo do LinkedIn p=
+ara computadores </h2> </td> </tr> <tr> <td class=3D"text-center pb-2" data=
+-test-id=3D"footer-app-store-icon" style=3D"-webkit-text-size-adjust: 100%;=
+ -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; =
+padding-bottom: 16px; text-align: center;"> <a href=3D"https://apps.microso=
+ft.com/store/detail/9WZDNCRFJ4Q7?launch=3Dtrue&amp;cid=3Dlinkedin_email_ups=
+ell&amp;mode=3Dfull" target=3D"_blank" rel=3D"noopener noreferrer" style=3D=
+"color: #0a66c2; cursor: pointer; display: inline-block; text-decoration: n=
+one; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;"> <img alt=
+=3D"Baixe da Microsoft" src=3D"https://static.licdn.com/sc/h/e4guuylx1rm28f=
+5yi719eos0o" class=3D"h-[40px] w-[112px]" style=3D"outline: none; text-deco=
+ration: none; -ms-interpolation-mode: bicubic; height: 40px; width: 112px;"=
+ width=3D"112" height=3D"40"> </a> </td> </tr> <tr> <td class=3D"text-cente=
+r pb-2" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%=
+; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding-bottom: 16px; text-=
+align: center;"> <h2 class=3D"text-md text-teal-80" style=3D"margin: 0; fon=
+t-weight: 500; font-size: 16px; color: #114951;"> Tamb=C3=A9m dispon=C3=ADv=
+el em dispositivos m=C3=B3veis </h2> </td> </tr> <tr> <td class=3D"text-cen=
+ter" data-test-id=3D"footer-app-store-icon" style=3D"-webkit-text-size-adju=
+st: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; text-align: center;"> <a href=3D"https://itunes.apple.com/us/app/l=
+inkedin/id288429040?pt=3D10746&amp;ct=3Dst_appsite_flagship&amp;mt=3D8" tar=
+get=3D"_blank" rel=3D"noopener noreferrer" style=3D"color: #0a66c2; cursor:=
+ pointer; display: inline-block; text-decoration: none; -webkit-text-size-a=
+djust: 100%; -ms-text-size-adjust: 100%;"> <img alt=3D"Baixe na App Store" =
+src=3D"https://static.licdn.com/sc/h/uslxhb1orpuqowrx33atnpsu" class=3D"h-[=
+40px] w-[120px] pr-1" style=3D"outline: none; text-decoration: none; -ms-in=
+terpolation-mode: bicubic; height: 40px; width: 120px; padding-right: 8px;"=
+ width=3D"120" height=3D"40"> </a> <a href=3D"https://play.google.com/store=
+/apps/details?id=3Dcom.linkedin.android&amp;referrer=3Dst_appsite_flagship"=
+ target=3D"_blank" rel=3D"noopener noreferrer" style=3D"color: #0a66c2; cur=
+sor: pointer; display: inline-block; text-decoration: none; -webkit-text-si=
+ze-adjust: 100%; -ms-text-size-adjust: 100%;"> <img alt=3D"Baixe no Google =
+Play" src=3D"https://static.licdn.com/sc/h/a460qa5pzdbqv5d5y7d8sbovh" class=
+=3D"h-[40px] w-[134px]" style=3D"outline: none; text-decoration: none; -ms-=
+interpolation-mode: bicubic; height: 40px; width: 134px;" width=3D"134" hei=
+ght=3D"40"> </a> </td> </tr> <tr> <td class=3D"py-2" style=3D"-webkit-text-=
+size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-t=
+able-rspace: 0pt; padding-top: 16px; padding-bottom: 16px;"><hr class=3D"bo=
+rder-none bg-[#e0dfdd] h-[1px]" style=3D"height: 1px; border-style: none; b=
+ackground-color: #e0dfdd;"></td> </tr> </tbody> </table> <table role=3D"pre=
+sentation" valign=3D"top" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" =
+width=3D"100%" class=3D"text-xs" style=3D"-webkit-text-size-adjust: 100%; -=
+ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; fo=
+nt-size: 12px;"> <tbody> <tr> <td class=3D"pb-1 m-0" data-test-id=3D"email-=
+footer__intended" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-ad=
+just: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt; margin: 0px; padd=
+ing-bottom: 8px;"> Este e-mail foi enviado a Gustavo Ribeiro (CEO da Ag=C3=
+=AAncia TDX | Estrat=C3=A9gias Digitais) </td> </tr> <tr> <td class=3D"pb-1=
+ m-0" style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; =
+mso-table-lspace: 0pt; mso-table-rspace: 0pt; margin: 0px; padding-bottom: =
+8px;"> <a href=3D"https://www.linkedin.com/help/linkedin/answer/4788?lang=
+=3Dpt&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations_01%3Bb=
+mETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-=
+5TG3S59Y01&amp;trk=3Deml-email_network_conversations_01-SecurityHelp-0-foot=
+erglimmer&amp;trkEmail=3Deml-email_network_conversations_01-SecurityHelp-0-=
+footerglimmer-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-d=
+p&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYW=
+I4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmO=
+DBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" class=3D"text-inherit =
+underline" style=3D"cursor: pointer; display: inline-block; text-decoration=
+: none; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; color: =
+inherit; text-decoration-line: underline;">Saiba por que inclu=C3=ADmos iss=
+o.</a> </td> </tr> <tr> <td class=3D"pb-1 m-0" style=3D"-webkit-text-size-a=
+djust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-r=
+space: 0pt; margin: 0px; padding-bottom: 8px;">Voc=C3=AA est=C3=A1 recebend=
+o e-mails sobre conversas na rede. Alguns conte=C3=BAdos podem estar traduz=
+idos automaticamente com base nas <a href=3D"https://www.linkedin.com/mypre=
+ferences/d/language-for-translation" target=3D"_blank" class=3D"link-no-vis=
+ited-state" data-tracking-will-navigate data-tracking-control-name=3D"email=
+_network_conversations_content_settings_link" style=3D"cursor: pointer; dis=
+play: inline-block; text-decoration: none; -webkit-text-size-adjust: 100%; =
+-ms-text-size-adjust: 100%; font-weight: 600; color: #0a66c2;">suas configu=
+ra=C3=A7=C3=B5es</a>.</td> </tr> <tr> <td class=3D"pb-1 m-0" style=3D"-webk=
+it-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-table-lspace: 0p=
+t; mso-table-rspace: 0pt; margin: 0px; padding-bottom: 8px;"> <a href=3D"ht=
+tps://www.linkedin.com/comm/mypreferences/u/emailunsub?action=3DupdateEmail=
+Subscription&amp;lipi=3Durn%3Ali%3Apage%3Aemail_email_network_conversations=
+_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=
+=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversations_01-unsubscribe-=
+0-footerGlimmer&amp;trkEmail=3Deml-email_network_conversations_01-unsubscri=
+be-0-footerGlimmer-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-mhjt3=
+spg-dp&amp;loid=3DAQE0jWMMzTvq-wAAAZpMLrjGcUJEBxiMLVBfnxLuE30b4KkjSB4TyZb5a=
+SJ3epscWKJrRT7BErzk9esDH-xUd9s69iFhc_lBcUT0JyO9APSXJWTHOsIqodP-B5Y" target=
+=3D"_blank" class=3D"text-inherit underline" style=3D"cursor: pointer; disp=
+lay: inline-block; text-decoration: none; -webkit-text-size-adjust: 100%; -=
+ms-text-size-adjust: 100%; color: inherit; text-decoration-line: underline;=
+">Cancelar inscri=C3=A7=C3=A3o</a> =C2=A0=C2=A0=C2=B7=C2=A0=C2=A0 <a href=
+=3D"https://www.linkedin.com/help/linkedin/answer/67?lang=3Dpt&amp;lipi=3Du=
+rn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BbmETyqqJQiiIt65ANcT=
+l0A%3D%3D&amp;midToken=3DAQH8zvNf_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=
+=3Deml-email_network_conversations_01-help-0-footerglimmer&amp;trkEmail=3De=
+ml-email_network_conversations_01-help-0-footerglimmer-null-cdlgfq~mhjt3spg=
+~dp-null-null&amp;eid=3Dcdlgfq-mhjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlY=
+zhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5ZDI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVk=
+Zjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZjMjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D"=
+ target=3D"_blank" data-test-help-link class=3D"text-inherit underline" sty=
+le=3D"cursor: pointer; display: inline-block; text-decoration: none; -webki=
+t-text-size-adjust: 100%; -ms-text-size-adjust: 100%; color: inherit; text-=
+decoration-line: underline;">Ajuda</a> </td> </tr> <tr> <td class=3D"pb-1" =
+style=3D"-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; mso-ta=
+ble-lspace: 0pt; mso-table-rspace: 0pt; padding-bottom: 8px;"> <a href=3D"h=
+ttps://www.linkedin.com/comm/feed/?lipi=3Durn%3Ali%3Apage%3Aemail_email_net=
+work_conversations_01%3BbmETyqqJQiiIt65ANcTl0A%3D%3D&amp;midToken=3DAQH8zvN=
+f_KqATA&amp;midSig=3D2HL-5TG3S59Y01&amp;trk=3Deml-email_network_conversatio=
+ns_01-footer-0-logoGlimmer&amp;trkEmail=3Deml-email_network_conversations_0=
+1-footer-0-logoGlimmer-null-cdlgfq~mhjt3spg~dp-null-null&amp;eid=3Dcdlgfq-m=
+hjt3spg-dp&amp;otpToken=3DMTUwMTE2ZTQxMTJlYzhjZGJjMjQwNGVkNDAxY2U1YjU4YmM5Z=
+DI0MDllYWI4ODYxNzhjMTA0NmQ0YTVjNThmNGY0ZDVkZjk0NjRkNmU1Zjc1MmE1ZjkwZGQ5YTZj=
+Mjg4YTJmODBhMzE3MWJkMzU3MjFkZTYyNCwxLDE%3D" target=3D"_blank" style=3D"colo=
+r: #0a66c2; cursor: pointer; display: inline-block; text-decoration: none; =
+-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;"> <img src=3D"h=
+ttps://static.licdn.com/sc/h/9ehe6n39fa07dc5edzv0rla4e" alt=3D"LinkedIn" cl=
+ass=3D"block h-[14px] w-[56px] image-rendering-crisp" style=3D"outline: non=
+e; text-decoration: none; image-rendering: -moz-crisp-edges; image-renderin=
+g: -o-crisp-edges; image-rendering: -webkit-optimize-contrast; image-render=
+ing: crisp-edges; -ms-interpolation-mode: nearest-neighbor; display: block;=
+ height: 14px; width: 56px;" width=3D"56" height=3D"14"> </a> </td> </tr> <=
+tr> <td data-test-copyright-text style=3D"-webkit-text-size-adjust: 100%; -=
+ms-text-size-adjust: 100%; mso-table-lspace: 0pt; mso-table-rspace: 0pt;"> =
+=C2=A9 2025 LinkedIn Ireland Unlimited Company, Wilton Plaza, Wilton Place,=
+ Dublin 2 - Irlanda. LinkedIn =C3=A9 um nome comercial registrado da Linked=
+In Ireland Unlimited Company. <span data-test-trademarks-text> LinkedIn e o=
+ logo do LinkedIn s=C3=A3o marcas registradas do LinkedIn. </span> </td> </=
+tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tbody> </=
+table> <img alt role=3D"presentation" src=3D"https://www.linkedin.com/emimp=
+/ip_WTJSc1oyWnhMVzFvYW5RemMzQm5MV1J3OlpXMWhhV3hmYm1WMGQyOXlhMTlqYjI1MlpYSnp=
+ZWFJwYjI1elh6QXg6.gif" style=3D"outline: none; text-decoration: none; -ms-i=
+nterpolation-mode: bicubic; width: 1px; height: 1px;" width=3D"1" height=3D=
+"1"> </body> </html>
+------=_Part_25218368_1722023758.1762214722277--
+

@@ -1,0 +1,636 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:a207:b0:670:f42f:46e5 with SMTP id fp7csp769198pxc;
+        Sun, 26 Oct 2025 06:05:41 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IHuVmM9bVxx3mkgV4OqSAFkMlJjUG2nb4UTTRLBnz5qicAcbge/IyNZzYP1so06swO9ELrG
+X-Received: by 2002:a05:620a:4694:b0:892:d3a:4f54 with SMTP id af79cd13be357-8920d3a52e2mr2864067485a.4.1761483941110;
+        Sun, 26 Oct 2025 06:05:41 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761483941; cv=none;
+        d=google.com; s=arc-20240605;
+        b=ZQgS9eU3pg+oy90ogSi5DknyMf8ozhVcffupGMrN/bsg+ooBid7N4AWQ7NVjnLktqJ
+         ghXF78/Fun5wtTqF8oSJDk8CR17zHQTMzY3T2euiD/PxlbYJg5uq3hNkIWeGYVf7n/O8
+         0rV46nQ01XBZg+hJh4+NfpldM8I+Smk8XASZd4mKgF3D0Wy66jOXv1iILlbBTBZC1Ay3
+         Rj115781gwTFpKfcoB60wgex3v4kcLPO0rWHSTZ7kdglJFjvmQU1ltslMkptrWbUqXNj
+         Xlacm1zftfOVtm4lscMvgpVi4N2JAHSdZCRH5YPwWO2mXYxoXeE09q0ly6qnFoYVlBy3
+         +haA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature
+         :dkim-signature;
+        bh=COPTcg4VOsgQjRA5HHDEFVXRWZjmsG0QY15BKUgL9QI=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=d3bktIue5FSx+EECsfxDiauXda1L+I53SjnGFwxq0jucQ9GSHuDNbJUoUzGFizlsUA
+         uKTr8os4RcSwTCbDQWMBRLFb3I9I3c7l+so82cwcb/oSISRKX7Rgpurjl6qIpnYOYlhF
+         wcnS3fQ4UOdyMgc1UdCaWDubQLwyYxO7seS6Aaa4aXMnfYkp7DfCy5kO8NypMQesyF49
+         s8C3IRhMc6pn6tBZcgNWZLccGoup6EsM5BQ4auda2XdQrDR9/E35/QMjEK0tzGhdBOmq
+         tg2MZHkD5DqYpGOyIJU0M5WlaR2j4naNd4sjGH6Sw0fTwmDLz7mIM7VBxSZw8yzv25ZB
+         tQvQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@diegosantana.me header.s=s1 header.b=dE4aLI8r;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=yJpMDcsL;
+       spf=pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 50.31.35.152 as permitted sender) smtp.mailfrom="bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=diegosantana.me
+Return-Path: <bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me>
+Received: from o503135152.outbound-mail.sendgrid.net (o503135152.outbound-mail.sendgrid.net. [50.31.35.152])
+        by mx.google.com with ESMTPS id af79cd13be357-89f46616f63si117923785a.695.2025.10.26.06.05.40
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sun, 26 Oct 2025 06:05:41 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 50.31.35.152 as permitted sender) client-ip=50.31.35.152;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@diegosantana.me header.s=s1 header.b=dE4aLI8r;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=yJpMDcsL;
+       spf=pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 50.31.35.152 as permitted sender) smtp.mailfrom="bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=diegosantana.me
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=diegosantana.me;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=s1; bh=COPTcg4VOsgQjRA5HHDEFVXRWZjmsG0QY15BKUgL9QI=;
+	b=dE4aLI8rppCM/ZhBN6/7rPS/8TrUBIiMPN7Z0lMvhg2lCvquQ63RiD3/g+SipRmDp027
+	7Pq7PEbvvlnj48DdG28QvzR1dmWu5sxymXvZ7aVsljj2kSUIqVwwAcsArWVli9fYp3BVEj
+	quecrTfb3lnqmMtxAUS5rXrZkz6wsRq5eHgyRtojbkVXdslphYAn37pundcxNq1mOCoGOy
+	yP7k4BgDR+Yu/Rmx3bqlp+N06w3jXwhSlOCkWC198B4hUR2uA+G0CGixHbzmm6pzgi4IPp
+	7Q84v/m3ciasXxBjUXg2v/GDzwg+CphRuJpwhHGbYqeUnLAxL7Aduu26h/9owkZg==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=smtpapi; bh=COPTcg4VOsgQjRA5HHDEFVXRWZjmsG0QY15BKUgL9QI=;
+	b=yJpMDcsLQFTpeBeS9ebCa7DM1lYFg5B+LPiod5fZ75i2y6rJwLN9JBJOLw6LJGFyISKF
+	FpQljjU60TgUVhEaOd0Kb0KiMT0iYAmOaiy2LcTUefGZ0D6U+XLtpdcwCyji70Ks9OPwQL
+	djfhR6NltX5IvSomrz8kxAyjJWiXBr194=
+Received: by recvd-695b55cd4d-hvbsw with SMTP id recvd-695b55cd4d-hvbsw-1-68FE1C8E-79
+	2025-10-26 13:05:18.304005435 +0000 UTC m=+12428458.978939430
+Received: from MTU0MDUxMDk (unknown)
+	by geopod-ismtpd-14 (SG) with HTTP
+	id 5vVHQvQ_TcOA8pZlz3aFlA
+	Sun, 26 Oct 2025 13:05:18.238 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=ad394f2c9552b96c9dc7373ddc2c37de969a893bbf09f59f3f1b8f734234
+Date: Sun, 26 Oct 2025 13:05:40 +0000 (UTC)
+From: Diego Santana <contato@diegosantana.me>
+Mime-Version: 1.0
+Message-ID: <5vVHQvQ_TcOA8pZlz3aFlA@geopod-ismtpd-14>
+Subject: Gustavo Ribeiro da =?UTF-8?B?Q29uY2Vpw6fDo28=?= vai perder o EDP na
+ Black Friday?
+Reply-To: contato@diegosantana.me
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Chttps=3A=2F=2Fapp=2Erdstation=2Ecom=2Ebr=2Funsubscribe=2Fone=5Fclick=2Fece67f1b-9?=
+ =?us-ascii?Q?885-4767-9c83-57bb89f470dc=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EF12CZe+b0FcKZG14e4IahyD3MKV8VALd0IIH3zlV9Z6KSX+l62NNDWTby?=
+ =?us-ascii?Q?SyxV1mfsAoiUk3Bx=2FQDqO3mrmnIiEfzEelA=2FSAk?=
+ =?us-ascii?Q?ZO0YsX2agbsgcyXjAXCcUFHZDyfx8NPFejCY+sv?=
+ =?us-ascii?Q?nLW9xPDjw1dCB8jUl5A3Vt2Jzlm88AKNhIitLiy?=
+ =?us-ascii?Q?CHp0644bz3pRlnr0rl1I+b82n8u8ITDZEO521P9?=
+ =?us-ascii?Q?=2Fs8ApdB8q82ODqLwO0df1tv99dQIau9UmmwGUGv?= =?us-ascii?Q?sPzh?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprCM2rNJ2WFf=2FtkKL?=
+ =?us-ascii?Q?iFgCDV=2F08Xs=2Fmuzk+c2dT3V=2FeD4gQoGnYI+7Nik?=
+ =?us-ascii?Q?Nq7DvJr0=2Fp3qkVqFNKGEj0jfV9ttpq5rWAIVRu4?=
+ =?us-ascii?Q?+ZEelB7xiC2VcvMVlaLtTRrqFK4rB6Jux7FrKiz?=
+ =?us-ascii?Q?Q=2Fq3CX1XoJRq2XJf+=2FJmwWkxZg8O+TFkjlU7Y+D?=
+ =?us-ascii?Q?oogsBk13yO54GKKrMdMClw7T296BskU4dZTyAPZ?=
+ =?us-ascii?Q?qoFG3YTMGZLUCAxSIS402F2wAnlMgiUAhcQg0cN?=
+ =?us-ascii?Q?LbrZVpGyLz2ohj=2F7UjFVbwH8S38V3yLX=2FKKPPpo?=
+ =?us-ascii?Q?j9HoJnpiwM+gJEUHIYJPh3Z2Xc9gzaRCWh2zeON?=
+ =?us-ascii?Q?AIMNEOU35dYExGUDlIdezs9UeNyMaILRT3cNDER?=
+ =?us-ascii?Q?JJmrXOt5PlzSksCPCXqPhnhcM2pN9szUgDkkHdH?=
+ =?us-ascii?Q?8nVSErp4HjyxIdesAahr7aQ=3D=3D?=
+To: agenciatdx@gmail.com
+X-Entity-ID: u001.FumtixojUQ38ZAtKnfBYtw==
+
+--ad394f2c9552b96c9dc7373ddc2c37de969a893bbf09f59f3f1b8f734234
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Visualizar este e-mail como=C2=A0p=C3=A1gina web [ https://t.rdsv2.net/ls/c=
+lick?upn=3Du001.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9I2jX8nqW8aOdaUn=
+zekPR3Ov81s9PLYv0uftK1EHRtrafwI0dqYUIRxHkRzTptE1evcRL4J65EclvkXavLtS-2Fa5wO=
+JWTPKHZPnjMoE6Vuu2O5MhesFuCDA9bY3UMFAJcPpVzsjStRVRy88n2cfqDeUnjkuQ_99JVOUU3=
+oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQI=
+wOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU91umzRQ2LoaFNF-2FZmCXrj=
+Vtx-2FC8LRQKF7-2FPvUpeAkapyz-2BWjDgys5eldT9Q4s1igoa5l7XJkfvooDJgy9vinMJ1a-2=
+FKnmqgPLPKItEnmRvQ7cA1MZqxbvDqDT-2BzzMZOZC06qR9q4b6lou7jv-2Ff-2Frb-2BHKCMqx=
+IXjkl9weKbLFg0dSlGWVSRdBS1T9FDIJfvI7ycN-2FJmTxK3YFnmwWOR5JHa7CvaJ4ElTlq4Vm1=
+JSPG3NKX0SkpBD1LT3rkMaXcMWlz8VAoILSa6FNi2H44-2F-2FTqJT0lTr0-2Fqtdpu7EJhPqyB=
+nwdAR-2Bc-2F-2B6fOInthVFIs-2B9agpCseAothhqdAbs-2FmTz8hgH9N2JQl-2FmRXM0L0I3y=
+BB3i3eS5sIW1QxUYT75derbEWLLExXKtwkBuFkJRhrLzMyFw5fYMjDu9HuJQdH9gxQaSUCWcVHU=
+9wgvrCljaJoktronMAzyM4R4sbAih7Bd7EROpfMo7ed1xfXiG2C9v3UPTRG5e2mBMOYYjOrzxrJ=
+N2c ]
+
+
+=E2=80=8A
+Ol=C3=A1, Gustavo=E2=80=8A
+  Black EDP =E2=80=93 E-Commerce de Performance        BLACK EDP =E2=80=A2 =
+Oferta por tempo limitado E-Commerce de Performance =E2=80=A2 EDP O program=
+a completo para planejar, executar e escalar seu e-commerce com previsibili=
+dade =E2=80=94 do tr=C3=A1fego =C3=A0 reten=C3=A7=C3=A3o.
+     Promo Black:
+  De R$ 997,00
+ POR R$ 498,50=20
+   Garantir minha vaga [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FP=
+jpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffAaWw4gbTaPff8CqneNXg-2B-2FHrGrXB9L2e8uA=
+gaPMKyFUpTqrl6Q9cdCVVJ1EF6GsxoIEBm5KG08UwJTbQHANabAL-2Ba1Sv68sAz1afPxGR6L-2=
+B1Q16s6jq3uBaTm5-2FToJWnZEVpnOn2bdvJNXB6kCIOeAjAgNrcGouzM9LZIvVhR2FdMtvr8ui=
+rmJWpJGLdtz6po3RgBKDZ5SH5wpGQphze0xnCov1-2Fx0KaiiSHTDEYfSJ4ccUAZsT-2FOiq44L=
+Q0KM4yShTxTUGFIe0X9ET1t9PqUWrSf9g7p2cLZeqAlAVirSqAuyu4P7TdmPUhplNgeee2MWGvW=
+R0YuASwxpzDi8E1eOISWExHveWCrozVfzu4sEjA-3D-3D1Ulj_99JVOUU3oFW5t6cgMCxYL1CZe=
+V1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm=
+8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU91umzRQ2LoaFNF-2FZmCXrjVtx-2FC8LRQKF7-2F=
+PvUpeAkapyz-2BWjDgys5eldT9Q4s1igoa5l7XJkfvooDJgy9vinMJ1a-2FKnmqgPLPKItEnmRv=
+Q7cA1MZqxbvDqDT-2BzzMZOZC06qR9q4b6lou7jv-2Ff-2Frb-2BHKCMqxIXjkl9weKbLFg0dSl=
+GWVSRdBS1T9FDIJfvI7ycN-2FJmTxK3YFnmwWOR5JHa7CvaJ4ElTlq4Vm1JSPG3NKX0SkpBD1LT=
+3rkMaXcMWlz8VAoILSa6FNi2H44-2F-2FTqJT0lTr0-2Fqtdpu7EJhPqyBnwdAR-2Bc-2F-2B6f=
+OInthVFIs-2B9agpCseAothhqdAbs-2FmTz8hgH9N2JQl-2FmRXM0L0I3yBB3je31YKR-2FYsd1=
+ZFcZGLlLJjgtgdTsQZAIoPn-2FPWWujE9jk2BceUx38yucTu-2BDuDy4BwhWHzwb1usID8-2Fal=
+3oyvT6nOcmfp4eDGWqWAQiret1RHiINfAqu-2BS4lr1rsNFUW11ib9i2tPQ57KzM3I9nE2C ]  =
+Ver detalhes no site [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjp=
+NtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffBo8DvZPVrbAuH2swIBthWGYxGZ_99JVOUU3oFW5t6=
+cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xm=
+mo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU91umzRQ2LoaFNF-2FZmCXrjVtx-2F=
+C8LRQKF7-2FPvUpeAkapyz-2BWjDgys5eldT9Q4s1igoa5l7XJkfvooDJgy9vinMJ1a-2FKnmqg=
+PLPKItEnmRvQ7cA1MZqxbvDqDT-2BzzMZOZC06qR9q4b6lou7jv-2Ff-2Frb-2BHKCMqxIXjkl9=
+weKbLFg0dSlGWVSRdBS1T9FDIJfvI7ycN-2FJmTxK3YFnmwWOR5JHa7CvaJ4ElTlq4Vm1JSPG3N=
+KX0SkpBD1LT3rkMaXcMWlz8VAoILSa6FNi2H44-2F-2FTqJT0lTr0-2Fqtdpu7EJhPqyBnwdAR-=
+2Bc-2F-2B6fOInthVFIs-2B9agpCseAothhqdAbs-2FmTz8hgH9N2JQl-2FmRXM0L0I3yBB3gFQ=
+RamolUyRaV5KlVnQem0UwMUVhbrQKqWEWTxVjhX-2F7dF4mHhe4dkXtvwkws6WaS05yzReh1JCc=
+sTUGGC1VZDAgctC6wO2uRxcF57uBEhQnN0WzC97lGM7uCPzEx4nLkKnhKGlI-2B4ERVOoqSqXgl=
+q ]=20
+    Condi=C3=A7=C3=A3o Black v=C3=A1lida enquanto durar o estoque de vagas.
+=20
+      O que =C3=A9 o EDP O EDP =C3=A9 um programa pr=C3=A1tico e orientado =
+a dados que re=C3=BAne m=C3=A9todo, checklists e frameworks para voc=C3=AA =
+dominar o 360=C2=B0 do e-commerce: planejamento, m=C3=ADdia, CRO, CRM, soci=
+al, log=C3=ADstica e mensura=C3=A7=C3=A3o. Conte=C3=BAdo aplic=C3=A1vel, se=
+m firula =E2=80=94 para voc=C3=AA implementar com o seu time j=C3=A1 na pr=
+=C3=B3xima semana.
+      O que voc=C3=AA vai aprender no EDP   Planejamento & m=C3=A9tricas (c=
+urva de vendas, metas por cen=C3=A1rio e governan=C3=A7a semanal).
+ ADS & Growth (Meta + Google): ADV amplo + Matriz Criativa + Remarketing, P=
+Max por categoria, Demand Gen e Search Institucional.
+ CRO, UX & Funil: remover obje=C3=A7=C3=B5es (pre=C3=A7o, frete, prazo, pro=
+va social) e otimizar PDP/checkout.
+ CRM & Reten=C3=A7=C3=A3o: r=C3=A9gua completa educar =E2=86=92 provar =E2=
+=86=92 vender =E2=86=92 reter e segmenta=C3=A7=C3=A3o por cluster.
+ Social & A=C3=A7=C3=B5es Criativas: jornada social, UGC, LiveShop e storyt=
+elling que converte.
+ =20
+      Insights que voc=C3=AA s=C3=B3 encontra no EDP   O p=C3=BAblico certo=
+ =C3=A9 o criativo certo =E2=80=94 simplifique a segmenta=C3=A7=C3=A3o e ve=
+n=C3=A7a pela Matriz Criativa.
+ Performance 360=C2=B0 =E2=80=94 m=C3=ADdia sem CRO, CRM e Social =C3=A9 ru=
+=C3=ADdo caro.
+ Frete & Prazo vendem tanto quanto pre=C3=A7o =E2=80=94 log=C3=ADstica como=
+ argumento.
+ AEO & IA =E2=80=94 como aparecer nas respostas (SGE/ChatGPT) e capturar in=
+ten=C3=A7=C3=A3o org=C3=A2nica.
+ P=C3=B3s-venda =C3=A9 reten=C3=A7=C3=A3o =E2=80=94 agradecimento, cashback=
+ e recompra orquestrada.
+ =20
+         Condi=C3=A7=C3=A3o Black EDP:
+  De R$ 997,00
+ POR R$ 498,50=20
+ Quero entrar no EDP agora [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio=
+-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffBo8DvZPVrbAuH2swIBthWGf9lM_99JVOUU3=
+oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQI=
+wOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU91umzRQ2LoaFNF-2FZmCXrj=
+Vtx-2FC8LRQKF7-2FPvUpeAkapyz-2BWjDgys5eldT9Q4s1igoa5l7XJkfvooDJgy9vinMJ1a-2=
+FKnmqgPLPKItEnmRvQ7cA1MZqxbvDqDT-2BzzMZOZC06qR9q4b6lou7jv-2Ff-2Frb-2BHKCMqx=
+IXjkl9weKbLFg0dSlGWVSRdBS1T9FDIJfvI7ycN-2FJmTxK3YFnmwWOR5JHa7CvaJ4ElTlq4Vm1=
+JSPG3NKX0SkpBD1LT3rkMaXcMWlz8VAoILSa6FNi2H44-2F-2FTqJT0lTr0-2Fqtdpu7EJhPqyB=
+nwdAR-2Bc-2F-2B6fOInthVFIs-2B9agpCseAothhqdAbs-2FmTz8hgH9N2JQl-2FmRXM0L0I3y=
+BB3g2RcClTmHxn82hr3Iwn8ptL2xe-2B-2BSju-2F4nT3gBWkyVxqAzBdJics57XPqMUPkPkn3h=
+n5eDwCZrGHiHYamGOMHT0pYNKM7mqpsybNfM4PrNjRhlLzjViInYHaUK8SUEG20tfF0ZRwsKrfu=
+7ogGUAIbi ]  Acessar o site oficial [ https://t.rdsv2.net/ls/click?upn=3Du0=
+01.Lufvio-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffBo8DvZPVrbAuH2swIBthWGSwvo=
+_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPo=
+izkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU91umzRQ2LoaFNF=
+-2FZmCXrjVtx-2FC8LRQKF7-2FPvUpeAkapyz-2BWjDgys5eldT9Q4s1igoa5l7XJkfvooDJgy9=
+vinMJ1a-2FKnmqgPLPKItEnmRvQ7cA1MZqxbvDqDT-2BzzMZOZC06qR9q4b6lou7jv-2Ff-2Frb=
+-2BHKCMqxIXjkl9weKbLFg0dSlGWVSRdBS1T9FDIJfvI7ycN-2FJmTxK3YFnmwWOR5JHa7CvaJ4=
+ElTlq4Vm1JSPG3NKX0SkpBD1LT3rkMaXcMWlz8VAoILSa6FNi2H44-2F-2FTqJT0lTr0-2Fqtdp=
+u7EJhPqyBnwdAR-2Bc-2F-2B6fOInthVFIs-2B9agpCseAothhqdAbs-2FmTz8hgH9N2JQl-2Fm=
+RXM0L0I3yBB3h9ftnmTf9TnvFtCLPe1W0yeIE0QPwziTyXH1O2V1SG6cYT1DDyPQXcP60uQmN3j=
+RzMynzZ1JPJQhTeHqB-2FYh6CH-2BVtJdlZrXDY8dyEjhv3c-2BZvWMHQRoLlZBSjzpUxTRlkgf=
+UK-2B429N-2BvJkih-2BcEBt ]=20
+ Vagas e valor promocional sujeitos =C3=A0 disponibilidade durante a campan=
+ha Black.
+         Voc=C3=AA recebeu este e-mail porque se cadastrou para conte=C3=BA=
+dos da Rocket / EDP.
+ Caso n=C3=A3o queira mais receber, responda com REMOVER.   =20
+=20
+
+Enviado por Diego Santana
+Travessa Manoel Ramos de Souza, 100 =E2=80=93 Sala 09, Florian=C3=B3polis/S=
+C, CEP 88058-180
+ Caso n=C3=A3o queira mais receber estes e-mails,=C2=A0 cancele sua inscri=
+=C3=A7=C3=A3o [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtuV2HE=
+bhL8XNJPt3MxqzSyO1MfDk1S9KP-2FH-2Fv8QfuchwWgakiGYRl1nJzWiFc3olU5ACSPML9dk1A=
+r2Gs3wDo64pUvucXS04hZ-2FhwMrorLGGDnhXKvT2Bbl6yNVTnC5yQJfRHS0kdquO1hULoIS-2B=
+z-2FqhHXaxuwEYnPTfqF5YobdW1aZ1vJgoYIX3vuwyC7qm3MicrrTt7-2Bg-3D-3D70vB_99JVO=
+UU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9=
+WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU91umzRQ2LoaFNF-2FZmC=
+XrjVtx-2FC8LRQKF7-2FPvUpeAkapyz-2BWjDgys5eldT9Q4s1igoa5l7XJkfvooDJgy9vinMJ1=
+a-2FKnmqgPLPKItEnmRvQ7cA1MZqxbvDqDT-2BzzMZOZC06qR9q4b6lou7jv-2Ff-2Frb-2BHKC=
+MqxIXjkl9weKbLFg0dSlGWVSRdBS1T9FDIJfvI7ycN-2FJmTxK3YFnmwWOR5JHa7CvaJ4ElTlq4=
+Vm1JSPG3NKX0SkpBD1LT3rkMaXcMWlz8VAoILSa6FNi2H44-2F-2FTqJT0lTr0-2Fqtdpu7EJhP=
+qyBnwdAR-2Bc-2F-2B6fOInthVFIs-2B9agpCseAothhqdAbs-2FmTz8hgH9N2JQl-2FmRXM0L0=
+I3yBB3jCJGK-2FcZgWTQ7NHPcr-2Bz2AdWL4zGPJcOC1SzQfeMpxpUNK4dyVZcuQMKNEYlIwY63=
+UJfkRH3-2FlTNF2iIfNY8n-2FvlVrJ5yjpEFFcniQSmudz148HkSMlmjJce1Md5beJ2u1Cd-2FK=
+u4IZzBivM7LcWnHU ].
+--ad394f2c9552b96c9dc7373ddc2c37de969a893bbf09f59f3f1b8f734234
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-micr=
+osoft-com:office:office" lang=3D"en">
+<head>
+<title></title>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1">
+<!--[if mso]>
+<xml><w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com:office:word"><w:D=
+ontUseAdvancedTypographyReadingMail/></w:WordDocument>
+<o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch><o:AllowPNG/=
+></o:OfficeDocumentSettings></xml>
+<![endif]--><!--[if !mso]><!--><link href=3D"https://fonts.googleapis.com/c=
+ss2?family=3DOpen+Sans:wght@400;700&amp;display=3Dswap" rel=3D"stylesheet" =
+type=3D"text/css">
+<!--<![endif]--><style>
+*{box-sizing:border-box}body{margin:0;padding:0}a[x-apple-data-detectors]{c=
+olor:inherit!important;text-decoration:inherit!important}#MessageViewBody a=
+{color:inherit;text-decoration:none}p{line-height:inherit}.desktop_hide,.de=
+sktop_hide table{mso-hide:all;display:none;max-height:0;overflow:hidden}.im=
+age_block img+div{display:none}sub,sup{font-size:75%;line-height:0} @media =
+(max-width:620px){.mobile_hide{display:none}.row-content{width:100%!importa=
+nt}.stack .column{width:100%;display:block}.mobile_hide{min-height:0;max-he=
+ight:0;max-width:0;overflow:hidden;font-size:0}.desktop_hide,.desktop_hide =
+table{display:table!important;max-height:none!important}}
+</style>
+<!--[if mso ]><style>sup, sub { font-size: 100% !important; } sup { mso-tex=
+t-raise:10% } sub { mso-text-raise:-10% }</style> <![endif]-->
+</head>
+<body class=3D"body" style=3D"background-color:#fff;margin:0;padding:0;-web=
+kit-text-size-adjust:none;text-size-adjust:none"> <img src=3D"https://t.rds=
+v2.net/wf/open?upn=3Du001.KDFe8QsWax5QgjE00t6WwsEJwV651BCOuks8FSw7sFm91VvYT=
+twRoKFTpVg6SnIg2YUzK0l1qx8PebfnDVismeTE7bpaAr4heBVzb718vZ9SCMKZ4yUSdvx2wFHA=
+jxbk-2FL0kcSu89gQEPNljH7A-2BCMtqBRwlA0hyZNEydhAJL5gkQua2UTbTBZ61VXt0cqsHjca=
+UjK8JI8XETSMbukg-2F1PdKL5haXBElCBpOBGWpkTyqH2RmoL7TJYDD8ca7QdMnKFIB91HtoYak=
+NvGPE7x3xG5hz6X0RhzApfVxY-2F7j7tRsOV5jdw8ZrViy6aQx-2F2AqFwnWlRjKWPo-2BrGU-2=
+FQ2UxteW3wspYI5w-2BsGjdCC1t-2BcAcTpjlItAlLh2ryo1tX1tpai3IcRQ4-2FBSYX0MYpkxR=
+Wugb1GNWQGZXmdB7Qp1lW5MeF52lWMQ1CbSS3KzmuzFBHzxngs-2ByLT0Fg4rL3UDdml0DxQPqm=
+urmG1gFPRJTMnmnVdclGEn1A4U3yIoWsDlXxyJW4WcEndKctJO0c1iG8dcs2EvyB-2FbFLmdTBw=
+RpI-2B2CaR9uI7X-2FOuHwFFgC8DB6SAicPW6xFv5aqRvvpCYLlBBD-2Bbh9aorhIQCz3h-2FD4=
+KsXYY5p2NSam-2FGs-2BbGbIXeb-2Bg3Qi6Dkex1EyBPeL4c2Yg-3D-3D" alt=3D"" width=
+=3D"1" height=3D"1" border=3D"0" style=3D"height:1px !important;width:1px !=
+important;border-width:0 !important;margin-top:0 !important;margin-bottom:0=
+ !important;margin-right:0 !important;margin-left:0 !important;padding-top:=
+0 !important;padding-bottom:0 !important;padding-right:0 !important;padding=
+-left:0 !important;"/>=20
+<table class=3D"nl-container" width=3D"100%" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;mso-ta=
+ble-rspace:0;background-color:#fff"><tbody><tr><td>
+<table class=3D"row row-1" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;border-rad=
+ius:0;color:#000;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td cl=
+ass=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-tabl=
+e-rspace:0;font-weight:400;text-align:left;padding-bottom:8px;padding-left:=
+32px;padding-right:32px;padding-top:40px;vertical-align:top">
+<table class=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=
+=3D"10" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0=
+;mso-table-rspace:0;word-break:break-word"><tr><td class=3D"pad"><div style=
+=3D"font-family:sans-serif"><div class style=3D"font-size:12px;font-family:=
+Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif;mso-line-height-alt:14.=
+399999999999999px;color:#555;line-height:1.2"><p style=3D"margin:0;font-siz=
+e:12px;text-align:center;mso-line-height-alt:14.399999999999999px">Visualiz=
+ar este e-mail como=C2=A0<a href=3D"https://t.rdsv2.net/ls/click?upn=3Du001=
+.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9I2jX8nqW8aOdaUnzekPR3Ov81s9PLY=
+v0uftK1EHRtrafwI0dqYUIRxHkRzTptE1evcRL4J65EclvkXavLtS-2Fa5wOJWTPKHZPnjMoE6V=
+uu2O5MhesFuCDA9bY3UMFAJcPpVzsjStRVRy88n2cfqDeUnb3eJ_99JVOUU3oFW5t6cgMCxYL1C=
+ZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwN=
+bm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU91umzRQ2LoaFNF-2FZmCXrjVtx-2FC8LRQKF7-=
+2FPvUpeAkapyz-2BWjDgys5eldT9Q4s1igoa5l7XJkfvooDJgy9vinMJ1a-2FKnmqgPLPKItEnm=
+RvQ7cA1MZqxbvDqDT-2BzzMZOZC06qR9q4b6lou7jv-2Ff-2Frb-2BHKCMqxIXjkl9weKbLFg0d=
+SlGWVSRdBS1T9FDIJfvI7ycN-2FJmTxK3YFnmwWOR5JHa7CvaJ4ElTlq4Vm1JSPG3NKX0SkpBD1=
+LT3rkMaXcMWlz8VAoILSa6FNi2H44-2F-2FTqJT0lTr0-2Fqtdpu7EJhPqyBnwdAR-2Bc-2F-2B=
+6fOInthVFIs-2B9agpCseAothhqdAbs-2FmTz8hgH9N2JQl-2FmRXM0L0I3yBB3hIJsJa4uXVM-=
+2FtqjFJL6JO8xMPECvSeQJR7-2BWW41qsYc2u6v4EdyikhmaG-2B87rQQ0rT4jP-2BqUjlkmsEN=
+2jtucRjXwlsFXmg59YbU-2F5mB311-2FqA-2FYhOrs-2FzO4sX4plCJp3wIJ8hfyvQX3kO20o4w=
+fcPY" target=3D"_blank" style=3D"text-decoration: underline; color: #555555=
+;" rel=3D"noopener">p=C3=A1gina web</a></p></div></div></td></tr></table>
+<div class=3D"spacer_block block-2" style=3D"height:24px;line-height:24px;f=
+ont-size:1px">=E2=80=8A</div>
+<table class=3D"heading_block block-3" width=3D"100%" border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace=
+:0;mso-table-rspace:0"><tr><td class=3D"pad" style=3D"text-align:center;wid=
+th:100%"><h3 style=3D"margin:0;color:#000;direction:ltr;font-family:Open Sa=
+ns,Helvetica Neue,Helvetica,Arial,sans-serif;font-size:16px;font-weight:700=
+;letter-spacing:normal;line-height:1.2;text-align:left;margin-top:0;margin-=
+bottom:0;mso-line-height-alt:19px"><strong>Ol=C3=A1, Gustavo</strong></h3><=
+/td></tr></table>
+<div class=3D"spacer_block block-4" style=3D"height:16px;line-height:16px;f=
+ont-size:1px">=E2=80=8A</div>
+<table class=3D"html_block block-5" width=3D"100%" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;=
+mso-table-rspace:0"><tr><td class=3D"pad"><div style=3D"font-family:Open Sa=
+ns,Helvetica Neue,Helvetica,Arial,sans-serif;text-align:center" align=3D"ce=
+nter">
+
+
+  <meta charset=3D"utf-8">
+  <title>Black EDP =E2=80=93 E-Commerce de Performance</title>
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1=
+">
+  <style>
+    body {margin:0;padding:0;background:#0b0c10;}
+    img {border:0;outline:none;text-decoration:none;display:block;max-width=
+:100%;}
+    table {border-collapse:collapse;}
+    a {text-decoration:none;}
+    .wrapper {width:100%;background:#0b0c10;padding:24px 0;}
+    .container {max-width:640px;margin:0 auto;background:#121419;color:#e6e=
+9ee;font-family:Arial,Helvetica,sans-serif;border-radius:16px;overflow:hidd=
+en;}
+    .section {padding:28px;}
+    .tag {display:inline-block;padding:6px 12px;border-radius:999px;font-si=
+ze:12px;letter-spacing:.3px;font-weight:bold;border:1px solid #2d3748;color=
+:#cbd5e1;}
+    .title {font-size:26px;line-height:1.25;margin:14px 0 6px;font-weight:8=
+00;color:#f8fafc;}
+    .subtitle {font-size:16px;color:#cbd5e1;margin:6px 0 0;}
+    .card {background:#0f1116;border:1px solid #22252f;border-radius:14px;p=
+adding:18px;margin-top:14px;}
+    .list {margin:10px 0 0 16px;padding:0;color:#d8dee9;}
+    .list li {margin:8px 0;}
+    .cta {display:inline-block;background:#ff6b00;color:#0b0c10 !important;=
+font-weight:900;padding:14px 22px;border-radius:12px}
+    .cta-outline {display:inline-block;border:1px solid #2d3748;color:#e6e9=
+ee;padding:10px 16px;border-radius:10px;font-weight:bold}
+    .price {font-size:28px;font-weight:900;color:#00e6a7;}
+    .strike {color:#94a3b8;text-decoration:line-through}
+    .grid2 {width:100%}
+    .grid2 td {vertical-align:top}
+    .footer {font-size:12px;color:#8b98a8;text-align:center;padding:18px 28=
+px 24px}
+    @media (max-width:640px){
+      .section {padding:22px;}
+      .title {font-size:22px;}
+    }
+  </style>
+
+
+  <div class=3D"wrapper">
+    <table role=3D"presentation" class=3D"container" width=3D"100%">
+      <!-- HERO -->
+      <tr>
+        <td class=3D"section" style=3D"background:linear-gradient(135deg,#0=
+f1116 0%,#141824 100%);">
+          <span class=3D"tag">BLACK EDP =E2=80=A2 Oferta por tempo limitado=
+</span>
+          <h1 class=3D"title">E-Commerce de Performance =E2=80=A2 EDP</h1>
+          <p class=3D"subtitle">O programa completo para planejar, executar=
+ e escalar seu e-commerce com previsibilidade =E2=80=94 do tr=C3=A1fego =C3=
+=A0 reten=C3=A7=C3=A3o.</p>
+          <div class=3D"card">
+            <table role=3D"presentation" width=3D"100%" class=3D"grid2">
+              <tr>
+                <td style=3D"padding-right:10px">
+                  <p style=3D"margin:0 0 8px;color:#cbd5e1">Promo Black:</p=
+>
+                  <p style=3D"margin:0">
+                    <span class=3D"strike">De R$ 997,00</span><br>
+                    <span class=3D"price">POR R$ 498,50</span>
+                  </p>
+                </td>
+                <td style=3D"text-align:right">
+                  <a href=3D"https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio=
+-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffAaWw4gbTaPff8CqneNXg-2B-2FHrGrXB9L2=
+e8uAgaPMKyFUpTqrl6Q9cdCVVJ1EF6GsxoIEBm5KG08UwJTbQHANabA7r1pSIlBj3CPr-2BNnum=
+RwNg-3D-3DFSkA_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfV=
+IzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU=
+91umzRQ2LoaFNF-2FZmCXrjVtx-2FC8LRQKF7-2FPvUpeAkapyz-2BWjDgys5eldT9Q4s1igoa5=
+l7XJkfvooDJgy9vinMJ1a-2FKnmqgPLPKItEnmRvQ7cA1MZqxbvDqDT-2BzzMZOZC06qR9q4b6l=
+ou7jv-2Ff-2Frb-2BHKCMqxIXjkl9weKbLFg0dSlGWVSRdBS1T9FDIJfvI7ycN-2FJmTxK3YFnm=
+wWOR5JHa7CvaJ4ElTlq4Vm1JSPG3NKX0SkpBD1LT3rkMaXcMWlz8VAoILSa6FNi2H44-2F-2FTq=
+JT0lTr0-2Fqtdpu7EJhPqyBnwdAR-2Bc-2F-2B6fOInthVFIs-2B9agpCseAothhqdAbs-2FmTz=
+8hgH9N2JQl-2FmRXM0L0I3yBB3hOqrs6zPlSenv7RtfcAXoMwH0NeoQJh29loQGIfTFNH95n-2F=
+sDwc1BrHO3KxXbNbBOEZ05-2BvZa7kxu19MgXOezCedXY4gip5V3AOp1WkJCWA5hh2X0hPoxvb8=
+a7afaSzhJ1bvHrTAl1CBaVlWOiw5E0" class=3D"cta">Garantir minha vaga</a>
+                  <div style=3D"margin-top:10px">
+                    <a href=3D"https://t.rdsv2.net/ls/click?upn=3Du001.Lufv=
+io-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffAaWw4gbTaPff8CqneNXg-2B-2FHrGrXB9=
+L2e8uAgaPMKyFUpTqrl6Q9cdCVVJ1EF6GsxoIEBm5KG08UwJTbQHANabA7r1pSIlBj3CPr-2BNn=
+umRwNg-3D-3D0U8a_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSb=
+fVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0=
+cU91umzRQ2LoaFNF-2FZmCXrjVtx-2FC8LRQKF7-2FPvUpeAkapyz-2BWjDgys5eldT9Q4s1igo=
+a5l7XJkfvooDJgy9vinMJ1a-2FKnmqgPLPKItEnmRvQ7cA1MZqxbvDqDT-2BzzMZOZC06qR9q4b=
+6lou7jv-2Ff-2Frb-2BHKCMqxIXjkl9weKbLFg0dSlGWVSRdBS1T9FDIJfvI7ycN-2FJmTxK3YF=
+nmwWOR5JHa7CvaJ4ElTlq4Vm1JSPG3NKX0SkpBD1LT3rkMaXcMWlz8VAoILSa6FNi2H44-2F-2F=
+TqJT0lTr0-2Fqtdpu7EJhPqyBnwdAR-2Bc-2F-2B6fOInthVFIs-2B9agpCseAothhqdAbs-2Fm=
+Tz8hgH9N2JQl-2FmRXM0L0I3yBB3hdUvmRTS9hfW6g5dRMVe4zRbTHIq1eaezoGbiDnGidkSUd9=
+C4TY-2FOsgtCBR6T5tLgNtWpKyJcXjIlBotiI06Ky-2FUHhzUKV3yEreHA3f3r-2FIRDugvdlAb=
+LFJq2nLhRTEjI9zuLaxNVzE3LDkvR76oZf" class=3D"cta-outline">Ver detalhes no s=
+ite</a>
+                  </div>
+                </td>
+              </tr>
+            </table>
+            <p style=3D"margin:14px 0 0;color:#94a3b8;font-size:12px">Condi=
+=C3=A7=C3=A3o Black v=C3=A1lida enquanto durar o estoque de vagas.</p>
+          </div>
+        </td>
+      </tr>
+
+      <!-- O que =C3=A9 o EDP -->
+      <tr>
+        <td class=3D"section">
+          <h2 class=3D"title" style=3D"font-size:20px">O que =C3=A9 o EDP</=
+h2>
+          <p style=3D"color:#cbd5e1;margin:8px 0 0">O EDP =C3=A9 um program=
+a pr=C3=A1tico e orientado a dados que re=C3=BAne <strong>m=C3=A9todo, chec=
+klists e frameworks</strong> para voc=C3=AA dominar o 360=C2=B0 do e-commer=
+ce: planejamento, m=C3=ADdia, CRO, CRM, social, log=C3=ADstica e mensura=C3=
+=A7=C3=A3o. Conte=C3=BAdo aplic=C3=A1vel, sem firula =E2=80=94 para voc=C3=
+=AA implementar com o seu time j=C3=A1 na pr=C3=B3xima semana.</p>
+        </td>
+      </tr>
+
+      <!-- O que vou aprender -->
+      <tr>
+        <td class=3D"section">
+          <h2 class=3D"title" style=3D"font-size:20px">O que voc=C3=AA vai =
+aprender no EDP</h2>
+          <div class=3D"card">
+            <ul class=3D"list">
+              <li>Planejamento &amp; m=C3=A9tricas (curva de vendas, metas =
+por cen=C3=A1rio e governan=C3=A7a semanal).</li>
+              <li>ADS &amp; Growth (Meta + Google): ADV amplo + Matriz Cria=
+tiva + Remarketing, PMax por categoria, Demand Gen e Search Institucional.<=
+/li>
+              <li>CRO, UX &amp; Funil: remover obje=C3=A7=C3=B5es (pre=C3=
+=A7o, frete, prazo, prova social) e otimizar PDP/checkout.</li>
+              <li>CRM &amp; Reten=C3=A7=C3=A3o: r=C3=A9gua completa <em>edu=
+car =E2=86=92 provar =E2=86=92 vender =E2=86=92 reter</em> e segmenta=C3=A7=
+=C3=A3o por cluster.</li>
+              <li>Social &amp; A=C3=A7=C3=B5es Criativas: jornada social, U=
+GC, LiveShop e storytelling que converte.</li>
+            </ul>
+          </div>
+        </td>
+      </tr>
+
+      <!-- Insights -->
+      <tr>
+        <td class=3D"section">
+          <h2 class=3D"title" style=3D"font-size:20px">Insights que voc=C3=
+=AA s=C3=B3 encontra no EDP</h2>
+          <div class=3D"card">
+            <ul class=3D"list">
+              <li>
+<strong>O p=C3=BAblico certo =C3=A9 o criativo certo</strong> =E2=80=94 sim=
+plifique a segmenta=C3=A7=C3=A3o e ven=C3=A7a pela Matriz Criativa.</li>
+              <li>
+<strong>Performance 360=C2=B0</strong> =E2=80=94 m=C3=ADdia sem CRO, CRM e =
+Social =C3=A9 ru=C3=ADdo caro.</li>
+              <li>
+<strong>Frete &amp; Prazo vendem</strong> tanto quanto pre=C3=A7o =E2=80=94=
+ log=C3=ADstica como argumento.</li>
+              <li>
+<strong>AEO &amp; IA</strong> =E2=80=94 como aparecer nas respostas (SGE/Ch=
+atGPT) e capturar inten=C3=A7=C3=A3o org=C3=A2nica.</li>
+              <li>
+<strong>P=C3=B3s-venda =C3=A9 reten=C3=A7=C3=A3o</strong> =E2=80=94 agradec=
+imento, cashback e recompra orquestrada.</li>
+            </ul>
+          </div>
+        </td>
+      </tr>
+
+      <!-- Pre=C3=A7o + CTA final -->
+      <tr>
+        <td class=3D"section" style=3D"padding-top:10px;padding-bottom:34px=
+;">
+          <table role=3D"presentation" width=3D"100%" class=3D"card">
+            <tr>
+              <td>
+                <p style=3D"margin:0 0 8px;color:#cbd5e1">Condi=C3=A7=C3=A3=
+o Black EDP:</p>
+                <p style=3D"margin:0 0 14px">
+                  <span class=3D"strike">De R$ 997,00</span><br>
+                  <span class=3D"price">POR R$ 498,50</span>
+                </p>
+                <a class=3D"cta" href=3D"https://t.rdsv2.net/ls/click?upn=
+=3Du001.Lufvio-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffAaWw4gbTaPff8CqneNXg-=
+2B-2FHrGrXB9L2e8uAgaPMKyFUpTqrl6Q9cdCVVJ1EF6GsxoIEBm5KG08UwJTbQHANabA7r1pSI=
+lBj3CPr-2BNnumRwNg-3D-3DUg6J_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHc=
+vFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK=
+-2Fv3TNc4yy0cU91umzRQ2LoaFNF-2FZmCXrjVtx-2FC8LRQKF7-2FPvUpeAkapyz-2BWjDgys5=
+eldT9Q4s1igoa5l7XJkfvooDJgy9vinMJ1a-2FKnmqgPLPKItEnmRvQ7cA1MZqxbvDqDT-2BzzM=
+ZOZC06qR9q4b6lou7jv-2Ff-2Frb-2BHKCMqxIXjkl9weKbLFg0dSlGWVSRdBS1T9FDIJfvI7yc=
+N-2FJmTxK3YFnmwWOR5JHa7CvaJ4ElTlq4Vm1JSPG3NKX0SkpBD1LT3rkMaXcMWlz8VAoILSa6F=
+Ni2H44-2F-2FTqJT0lTr0-2Fqtdpu7EJhPqyBnwdAR-2Bc-2F-2B6fOInthVFIs-2B9agpCseAo=
+thhqdAbs-2FmTz8hgH9N2JQl-2FmRXM0L0I3yBB3jxF78PDV8OvPrTEc-2FjvKnRKJHOXf8xhjJ=
+RgueVKYxcIhfNgBWLiCRXtfDRYWt1NmSs1NMQmmCxSNZDyQx-2BUX-2F2LStstoSEnR6GJ0iIWx=
+RwL-2BHhEq14-2Fpv-2F23ThpqtW2s8ef9B7Dc-2FVF6gWHS3Vgvqr" target=3D"_blank" r=
+el=3D"noopener">Quero entrar no EDP agora</a>
+                <div style=3D"margin-top:10px">
+                  <a class=3D"cta-outline" href=3D"https://t.rdsv2.net/ls/c=
+lick?upn=3Du001.Lufvio-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffAaWw4gbTaPff8=
+CqneNXg-2B-2FHrGrXB9L2e8uAgaPMKyFUpTqrl6Q9cdCVVJ1EF6GsxoIEBm5KG08UwJTbQHANa=
+bA7r1pSIlBj3CPr-2BNnumRwNg-3D-3DNRn6_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUM=
+D-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0=
+DCQ-2BwK-2Fv3TNc4yy0cU91umzRQ2LoaFNF-2FZmCXrjVtx-2FC8LRQKF7-2FPvUpeAkapyz-2=
+BWjDgys5eldT9Q4s1igoa5l7XJkfvooDJgy9vinMJ1a-2FKnmqgPLPKItEnmRvQ7cA1MZqxbvDq=
+DT-2BzzMZOZC06qR9q4b6lou7jv-2Ff-2Frb-2BHKCMqxIXjkl9weKbLFg0dSlGWVSRdBS1T9FD=
+IJfvI7ycN-2FJmTxK3YFnmwWOR5JHa7CvaJ4ElTlq4Vm1JSPG3NKX0SkpBD1LT3rkMaXcMWlz8V=
+AoILSa6FNi2H44-2F-2FTqJT0lTr0-2Fqtdpu7EJhPqyBnwdAR-2Bc-2F-2B6fOInthVFIs-2B9=
+agpCseAothhqdAbs-2FmTz8hgH9N2JQl-2FmRXM0L0I3yBB3ijUTVTrDctDZ66MtsO6U3YyDqbj=
+j1DDFpxtIZaTF-2FAiNlBvgbDVPn5kcKTeUtNiIvnNrInlTZS-2FzMxxo7wC-2BfjWzl0e-2Fjm=
+i5-2B-2FIWFrKEnusFcwMBV3-2Fdd2mKmFNcQpf-2FxINc1bLiXRAjvNqVEBWurt" target=3D=
+"_blank" rel=3D"noopener">Acessar o site oficial</a>
+                </div>
+                <p style=3D"margin:14px 0 0;color:#94a3b8;font-size:12px">V=
+agas e valor promocional sujeitos =C3=A0 disponibilidade durante a campanha=
+ Black.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Rodap=C3=A9 -->
+      <tr>
+        <td class=3D"footer">
+          Voc=C3=AA recebeu este e-mail porque se cadastrou para conte=C3=
+=BAdos da Rocket / EDP.<br>
+          Caso n=C3=A3o queira mais receber, responda com <strong>REMOVER</=
+strong>.
+        </td>
+      </tr>
+    </table>
+  </div>
+
+
+</div></td></tr></table>
+</td></tr></tbody></table></td></tr></tbody></table>
+<table class=3D"row row-2" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;border-rad=
+ius:0;color:#000;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td cl=
+ass=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-tabl=
+e-rspace:0;font-weight:400;text-align:left;padding-bottom:5px;padding-top:5=
+px;vertical-align:top"><table class=3D"empty_block block-1" width=3D"100%" =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" styl=
+e=3D"mso-table-lspace:0;mso-table-rspace:0"><tr><td class=3D"pad"><div></di=
+v></td></tr></table></td></tr></tbody></table></td></tr></tbody></table>
+<table class=3D"row row-3" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;color:#000=
+;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td class=3D"column co=
+lumn-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-table-rspace:0;font-=
+weight:400;text-align:left;border-bottom:0 solid transparent;border-left:0 =
+solid transparent;border-right:0 solid transparent;border-top:0 solid trans=
+parent;padding-bottom:5px;padding-top:5px;vertical-align:top"><table class=
+=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=3D"10" cell=
+spacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;mso-table-r=
+space:0;word-break:break-word"><tr><td class=3D"pad"><div style=3D"font-fam=
+ily:sans-serif"><div class style=3D"font-size:12px;font-family:Open Sans,He=
+lvetica Neue,Helvetica,Arial,sans-serif;mso-line-height-alt:14.399999999999=
+999px;color:#555;line-height:1.2"><p style=3D"margin:0;text-align:center;ms=
+o-line-height-alt:14.399999999999999px">Enviado por Diego Santana<br>Traves=
+sa Manoel Ramos de Souza, 100 =E2=80=93 Sala 09, Florian=C3=B3polis/SC, CEP=
+ 88058-180<br>
+Caso n=C3=A3o queira mais receber estes e-mails,=C2=A0 <a href=3D"https://t=
+.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9=
+KP-2FH-2Fv8QfuchwWgakiGYRl1nJzWiFc3olU5ACSPML9dk1Ar2Gs3wDo64pUvucXS04hZ-2Fh=
+wMrorLGGDnhXKvT2Bbl6yNVTnC5yQJfRHS0kdquO1hULoIS-2Bz-2FqhHXaxuwEYnPTfqF5Yobd=
+W1aZ1vJgoYIX3vuwyC7qm3MicrrTt7-2Bg-3D-3DatSk_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B=
+1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQd=
+ppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU91umzRQ2LoaFNF-2FZmCXrjVtx-2FC8LRQKF7-2FPvUpe=
+Akapyz-2BWjDgys5eldT9Q4s1igoa5l7XJkfvooDJgy9vinMJ1a-2FKnmqgPLPKItEnmRvQ7cA1=
+MZqxbvDqDT-2BzzMZOZC06qR9q4b6lou7jv-2Ff-2Frb-2BHKCMqxIXjkl9weKbLFg0dSlGWVSR=
+dBS1T9FDIJfvI7ycN-2FJmTxK3YFnmwWOR5JHa7CvaJ4ElTlq4Vm1JSPG3NKX0SkpBD1LT3rkMa=
+XcMWlz8VAoILSa6FNi2H44-2F-2FTqJT0lTr0-2Fqtdpu7EJhPqyBnwdAR-2Bc-2F-2B6fOInth=
+VFIs-2B9agpCseAothhqdAbs-2FmTz8hgH9N2JQl-2FmRXM0L0I3yBB3g2QI0rFQjjzg1k4E-2B=
+mrPPG35OOIe4aKRBK-2BC2rGzJcqWdkcOWvxj8zr-2FbM8tKM3tqL-2F4L9mBG8FrNYSeTvUTYP=
+mdNChMqVEYZKDU3RHsUwtLO6uScbKQ3OdDC-2BR12eckLKlscjnV2KM-2FeyqxFSB2XH" targe=
+t=3D"_blank" rel=3D"noopener" style=3D"text-decoration: underline; color: #=
+555555;">cancele sua inscri=C3=A7=C3=A3o</a>.</p></div></div></td></tr></ta=
+ble></td></tr></tbody></table></td></tr></tbody></table>
+</td></tr></tbody></table>
+<!-- End -->
+</body>
+</html>
+
+--ad394f2c9552b96c9dc7373ddc2c37de969a893bbf09f59f3f1b8f734234--

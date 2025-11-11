@@ -1,0 +1,320 @@
+function downloadCSV() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sheet = ss.getSheetByName("product new");
+  
+  // Obter os dados da planilha
+  var data = sheet.getDataRange().getValues();
+  
+  // Remover linhas vazias no final
+  while (data.length > 0 && data[data.length - 1].join("").trim() == "") {
+    data.pop();
+  }
+  
+  // Converter os dados em formato CSV
+  var csvContent = data.slice(1).map(row => row.join(",")).join("\n");
+  
+  // Criar um arquivo CSV
+  var csvFile = Utilities.newBlob(csvContent, "text/csv", "dados.csv");
+  
+  // Criar uma URL temporária para download
+  var downloadUrl = "data:text/csv;charset=utf-8," + encodeURIComponent(csvContent);
+  
+  // Exibir o modal de download
+  var htmlOutput = HtmlService.createHtmlOutputFromFile("download_modal").setWidth(400).setHeight(300);
+  SpreadsheetApp.getUi().showModalDialog(htmlOutput, "⚡");
+}
+
+
+function abrirFormulario() {
+  var html = HtmlService.createHtmlOutputFromFile('formulario')
+    .setWidth(800)
+    .setHeight(1200);
+  SpreadsheetApp.getUi().showModalDialog(html, 'Criação de conjuntos');
+}
+
+function adicionarDados(sku1, descricao1, sku2, descricao2, skuConjunto, descricaoConjunto) {
+  if (!sku1 || !descricao1 || !sku2 || !descricao2 || !skuConjunto || !descricaoConjunto) {
+    Logger.log('Erro: SKU ou descrição ausentes.');
+    return;
+  }
+
+  var ss = SpreadsheetApp.openById('1Gk2OSH3WpF0P3BgCWZew5QqoNq1Yi5c7tqHNOMDJ0UQ');
+  var sheet = ss.getSheetByName('product new');
+
+  if (!sheet) {
+    Logger.log('Planilha não encontrada. Verifique se o nome está correto.');
+    return;
+  }
+  
+  var lastRow = sheet.getLastRow() + 1;
+  
+  // Adicionar dados do primeiro produto
+  var firstProductRow = lastRow;
+  sheet.getRange('B' + firstProductRow).setValue(sku1);
+  sheet.getRange('C' + firstProductRow).setValue(descricao1);
+  sheet.getRange('D' + firstProductRow).setValue('PÇ');
+  sheet.getRange('E' + firstProductRow).setValue('6108.31.00');
+  sheet.getRange('F' + firstProductRow).setValue('0');
+  sheet.getRange('G' + firstProductRow).setValue('0');
+  sheet.getRange('J' + firstProductRow).setValue('Ativo');
+  sheet.getRange('Y' + firstProductRow).setValue('Pacote / Caixa');
+  sheet.getRange('Z' + firstProductRow).setValue('32');
+  sheet.getRange('AA' + firstProductRow).setValue('7');
+  sheet.getRange('AB' + firstProductRow).setValue('40');
+  sheet.getRange('AC' + firstProductRow).setValue('0');
+  sheet.getRange('AD' + firstProductRow).setValue('V');
+  sheet.getRange('AL' + firstProductRow).setValue('');
+  sheet.getRange('AM' + firstProductRow).setValue('');
+  sheet.getRange('AN' + firstProductRow).setValue('Sleep Sheep');
+  sheet.getRange('AO' + firstProductRow).setValue('7 dias');
+  
+  // Adicionar dados dos filhos para o primeiro produto
+  var firstProductChildRow = firstProductRow + 1;
+  var tamanhos = ['P', 'M', 'G', 'GG'];
+  for (var i = 0; i < tamanhos.length; i++) {
+    var filhoSku1 = sku1 + '-' + tamanhos[i];
+    var filhoDescricao1 = descricao1 + ' - ' + tamanhos[i];
+    sheet.getRange('B' + firstProductChildRow).setValue(filhoSku1);
+    sheet.getRange('C' + firstProductChildRow).setValue(filhoDescricao1);
+    sheet.getRange('D' + firstProductChildRow).setValue('PÇ');
+    sheet.getRange('E' + firstProductChildRow).setValue('6108.31.00');
+    sheet.getRange('F' + firstProductChildRow).setValue('0');
+    sheet.getRange('G' + firstProductChildRow).setValue('0');
+    sheet.getRange('J' + firstProductChildRow).setValue('Ativo');
+    sheet.getRange('Y' + firstProductChildRow).setValue('Pacote / Caixa');
+    sheet.getRange('Z' + firstProductChildRow).setValue('32');
+    sheet.getRange('AA' + firstProductChildRow).setValue('7');
+    sheet.getRange('AB' + firstProductChildRow).setValue('40');
+    sheet.getRange('AC' + firstProductChildRow).setValue('0');
+    sheet.getRange('AD' + firstProductChildRow).setValue('S');
+    sheet.getRange('AL' + firstProductChildRow).setValue(sku1);
+    sheet.getRange('AM' + firstProductChildRow).setValue('Tamanho:' + tamanhos[i] + '||');
+    sheet.getRange('AN' + firstProductChildRow).setValue('Sleep Sheep');
+    sheet.getRange('AO' + firstProductChildRow).setValue('7 dias');
+    firstProductChildRow++;
+  }
+
+  // Adicionar dados do segundo produto
+  var secondProductRow = firstProductChildRow;
+  sheet.getRange('B' + secondProductRow).setValue(sku2);
+  sheet.getRange('C' + secondProductRow).setValue(descricao2);
+  sheet.getRange('D' + secondProductRow).setValue('PÇ');
+  sheet.getRange('E' + secondProductRow).setValue('6108.31.00');
+  sheet.getRange('F' + secondProductRow).setValue('0');
+  sheet.getRange('G' + secondProductRow).setValue('0');
+  sheet.getRange('J' + secondProductRow).setValue('Ativo');
+  sheet.getRange('Y' + secondProductRow).setValue('Pacote / Caixa');
+  sheet.getRange('Z' + secondProductRow).setValue('32');
+  sheet.getRange('AA' + secondProductRow).setValue('7');
+  sheet.getRange('AB' + secondProductRow).setValue('40');
+  sheet.getRange('AC' + secondProductRow).setValue('0');
+  sheet.getRange('AD' + secondProductRow).setValue('V');
+  sheet.getRange('AL' + secondProductRow).setValue('');
+  sheet.getRange('AM' + secondProductRow).setValue('');
+  sheet.getRange('AN' + secondProductRow).setValue('Sleep Sheep');
+  sheet.getRange('AO' + secondProductRow).setValue('7 dias');
+  
+  // Adicionar dados dos filhos para o segundo produto
+  var secondProductChildRow = secondProductRow + 1;
+  for (var j = 0; j < tamanhos.length; j++) {
+    var filhoSku2 = sku2 + '-' + tamanhos[j];
+    var filhoDescricao2 = descricao2 + ' - ' + tamanhos[j];
+    sheet.getRange('B' + secondProductChildRow).setValue(filhoSku2);
+    sheet.getRange('C' + secondProductChildRow).setValue(filhoDescricao2);
+    sheet.getRange('D' + secondProductChildRow).setValue('PÇ');
+    sheet.getRange('E' + secondProductChildRow).setValue('6108.31.00');
+    sheet.getRange('F' + secondProductChildRow).setValue('0');
+    sheet.getRange('G' + secondProductChildRow).setValue('0');
+    sheet.getRange('J' + secondProductChildRow).setValue('Ativo');
+    sheet.getRange('Y' + secondProductChildRow).setValue('Pacote / Caixa');
+    sheet.getRange('Z' + secondProductChildRow).setValue('32');
+    sheet.getRange('AA' + secondProductChildRow).setValue('7');
+    sheet.getRange('AB' + secondProductChildRow).setValue('40');
+    sheet.getRange('AC' + secondProductChildRow).setValue('0');
+    sheet.getRange('AD' + secondProductChildRow).setValue('S');
+    sheet.getRange('AL' + secondProductChildRow).setValue(sku2);
+    sheet.getRange('AM' + secondProductChildRow).setValue('Tamanho:' + tamanhos[j] + '||');
+    sheet.getRange('AN' + secondProductChildRow).setValue('Sleep Sheep');
+    sheet.getRange('AO' + secondProductChildRow).setValue('7 dias');
+    secondProductChildRow++;
+  }
+
+  // Chamar a função para gerar os conjuntos após a adição dos produtos
+  gerarConjuntos(skuConjunto, descricaoConjunto, sku1, sku2, descricao1, descricao2);
+
+  Logger.log('Dados adicionados com sucesso!');
+}
+
+function gerarConjuntos(skuConjunto, descricaoConjunto, sku1, sku2, descricao1, descricao2) {
+  var ss = SpreadsheetApp.openById('1Gk2OSH3WpF0P3BgCWZew5QqoNq1Yi5c7tqHNOMDJ0UQ');
+  var sheet = ss.getSheetByName('product new');
+  var lastRow = sheet.getLastRow();
+  
+  var conjuntoSKU = skuConjunto;
+  var conjuntoDescricao = descricaoConjunto;
+  
+  var produtos = [
+    { sku: sku1, descricao: descricao1 },
+    { sku: sku2, descricao: descricao2 }
+  ];
+  
+  var tamanhos = ['P', 'M', 'G', 'GG'];
+  
+  var conjuntoFilhosSKU = [];
+  var conjuntoFilhosDescricao = [];
+  
+  produtos.forEach(function(produto) {
+    tamanhos.forEach(function(camisetaTamanho) {
+      tamanhos.forEach(function(shortsTamanho) {
+        var filhoSKU = conjuntoSKU + '-' + camisetaTamanho + '|' + shortsTamanho;
+        var filhoDescricao = conjuntoDescricao + ' - ' + camisetaTamanho + ' - ' + shortsTamanho;
+        
+        conjuntoFilhosSKU.push(filhoSKU);
+        conjuntoFilhosDescricao.push(filhoDescricao);
+      });
+    });
+  });
+  
+  var lastRow = sheet.getLastRow() + 1;
+    
+    // Adicionar dados do conjunto matriz
+    var conjuntoRow = lastRow;
+    sheet.getRange('B' + conjuntoRow).setValue(skuConjunto);
+    sheet.getRange('C' + conjuntoRow).setValue(descricaoConjunto);
+    sheet.getRange('D' + conjuntoRow).setValue('PÇ');
+    sheet.getRange('E' + conjuntoRow).setValue('6108.31.00');
+    sheet.getRange('F' + conjuntoRow).setValue('0');
+    sheet.getRange('G' + conjuntoRow).setValue('0');
+    sheet.getRange('J' + conjuntoRow).setValue('Ativo');
+    sheet.getRange('Y' + conjuntoRow).setValue('Pacote / Caixa');
+    sheet.getRange('Z' + conjuntoRow).setValue('32');
+    sheet.getRange('AA' + conjuntoRow).setValue('7');
+    sheet.getRange('AB' + conjuntoRow).setValue('40');
+    sheet.getRange('AC' + conjuntoRow).setValue('0');
+    sheet.getRange('AD' + conjuntoRow).setValue('V');
+    sheet.getRange('AL' + conjuntoRow).setValue('');
+    sheet.getRange('AM' + conjuntoRow).setValue('');
+    sheet.getRange('AN' + conjuntoRow).setValue('Sleep Sheep');
+    sheet.getRange('AO' + conjuntoRow).setValue('7 dias');
+    
+
+var conjuntoRow = lastRow + 1;
+
+// Itera sobre os conjuntos de tamanho
+for (var i = 0; i < tamanhos.length; i++) {
+  var camisetaTamanho = tamanhos[i];
+  for (var j = 0; j < tamanhos.length; j++) {
+    var shortsTamanho = tamanhos[j];
+    
+    var filhoSKU = conjuntoSKU + '-' + camisetaTamanho + '|' + shortsTamanho;
+    var filhoDescricao = conjuntoDescricao + ' - ' + camisetaTamanho + ' - ' + shortsTamanho;
+    
+    sheet.getRange('B' + conjuntoRow).setValue(filhoSKU);
+    sheet.getRange('C' + conjuntoRow).setValue(filhoDescricao);
+    sheet.getRange('D' + conjuntoRow).setValue('PÇ');
+    sheet.getRange('E' + conjuntoRow).setValue('6108.31.00');
+    sheet.getRange('F' + conjuntoRow).setValue('0');
+    sheet.getRange('G' + conjuntoRow).setValue('0');
+    sheet.getRange('J' + conjuntoRow).setValue('Ativo');
+    sheet.getRange('Y' + conjuntoRow).setValue('Pacote / Caixa');
+    sheet.getRange('Z' + conjuntoRow).setValue('32');
+    sheet.getRange('AA' + conjuntoRow).setValue('7');
+    sheet.getRange('AB' + conjuntoRow).setValue('40');
+    sheet.getRange('AC' + conjuntoRow).setValue('0');
+    sheet.getRange('AD' + conjuntoRow).setValue('K');
+    sheet.getRange('AL' + conjuntoRow).setValue(conjuntoSKU);
+    sheet.getRange('AM' + conjuntoRow).setValue('CAMISETA:' + camisetaTamanho + '||' + 'SHORTS:' + shortsTamanho + '||');
+    sheet.getRange('AN' + conjuntoRow).setValue('Sleep Sheep');
+    sheet.getRange('AO' + conjuntoRow).setValue('7 dias');
+    
+    conjuntoRow++;
+  }
+}
+
+
+
+
+  
+  Logger.log('Conjuntos gerados com sucesso!');
+}
+
+// Função para obter o próximo ID incremental
+function obterProximoId() {
+  var scriptProperties = PropertiesService.getScriptProperties();
+  var id = scriptProperties.getProperty('proximoId') || '1';
+  return parseInt(id);
+}
+
+// Função para atualizar o próximo ID incremental
+function atualizarProximoId(id) {
+  var scriptProperties = PropertiesService.getScriptProperties();
+  scriptProperties.setProperty('proximoId', id.toString());
+}
+
+function criarCSVPersonalizadoEImprimir() {
+  // Obter a planilha ativa
+  var planilha = SpreadsheetApp.getActiveSpreadsheet();
+  var abaCriacaoKits = planilha.getSheetByName('product new'); // Obtém a aba "product new"
+
+  // Obter o ID incremental
+  var id = obterProximoId();
+
+  // Gerar o nome do arquivo com base no ID
+  var nomeArquivo = 'Produtos_' + id + '.csv';
+
+  // Obter os dados da aba "product new", excluindo a linha de cabeçalho
+  var dados = abaCriacaoKits.getDataRange().offset(1, 0).getValues(); // Começa a leitura a partir da segunda linha
+
+  // Filtrar os dados para excluir linhas vazias
+  dados = dados.filter(function(row) {
+    return row.join('').trim() !== ''; // Verifica se a linha não está vazia
+  });
+
+  // Criar o conteúdo do arquivo CSV
+  var conteudoCSV = '';
+
+  // Adicionar os dados ao conteúdo do arquivo CSV
+  dados.forEach(function(row) {
+    conteudoCSV += row.join(',') + '\n'; // Transforma cada linha de dados em uma string separada por vírgula e adiciona uma quebra de linha
+  });
+
+  // Criar um novo arquivo do Google Drive na pasta desejada
+  var pastaId = '13txCVZgX9UYb3rHGAkFzqB7qvN6075AU'; // ID da pasta
+  var pasta = DriveApp.getFolderById(pastaId);
+  var novoArquivo = pasta.createFile(nomeArquivo, conteudoCSV, MimeType.CSV);
+
+  // Adicionar permissão total para o usuário específico
+  // var usuario = DriveApp.getFileById(novoArquivo.getId()).addEditor('pijamasleepsheep@gmail.com');
+
+  // Atualizar o ID incremental nas propriedades do script
+  atualizarProximoId(id + 1);
+
+  // Exibir mensagem de conclusão
+  SpreadsheetApp.getUi().alert('Arquivo CSV criado com sucesso: ' + nomeArquivo);
+}
+
+
+
+
+function apagarDadosAbaixoLinha2() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sheet = ss.getSheetByName("product new"); // Altere para o nome da sua aba
+  
+  var lastRow = sheet.getLastRow();
+  
+  if (lastRow > 2) {
+    var ui = SpreadsheetApp.getUi();
+    var response = ui.alert("Tem certeza de que deseja apagar todos os dados abaixo da linha 2?", ui.ButtonSet.YES_NO);
+    
+    if (response == ui.Button.YES) {
+      var range = sheet.getRange(3, 1, lastRow - 2, sheet.getLastColumn());
+      range.clearContent();
+      ui.alert("Os dados abaixo da linha 2 foram apagados com sucesso.");
+    } else {
+      ui.alert("Nenhum dado foi apagado.");
+    }
+  } else {
+    Logger.log("Não há dados para apagar abaixo da linha 2.");
+  }
+}
+

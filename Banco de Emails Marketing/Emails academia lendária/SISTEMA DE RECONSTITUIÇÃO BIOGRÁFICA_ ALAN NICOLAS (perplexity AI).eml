@@ -1,0 +1,2701 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a10:fe07:b0:670:f42f:46e5 with SMTP id hd7csp2864258pxb;
+        Tue, 21 Oct 2025 09:27:12 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IGqoHcmpugo3QLFkNdXqDqsG9VEjiQut/pnz51h8ls7m+S7qs1xIioD/OmmbkLlHn5RYJ25
+X-Received: by 2002:a17:903:b0d:b0:269:b65a:cbb2 with SMTP id d9443c01a7336-290cb27eebcmr214499835ad.47.1761064032472;
+        Tue, 21 Oct 2025 09:27:12 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761064032; cv=none;
+        d=google.com; s=arc-20240605;
+        b=g31qj3O50xy6w4jqGnkPP4bQYZ8YsOHtKfXYsnoD37vSCnnmbacSK2pkeIPQ6PoEB0
+         +KUwJ9iz61xpn2Rtpfp6G/TXOWRofJaiVZYWdxamfinD2m2r4m85dPbZf4df8tZ+AgZa
+         sPvzm72UlTXB7cpqcaAoFNOirAR7u/b9i5sZWgEQySx4BITYxpM7B0jn2ljlVgLYZ43o
+         6zNgat/IPXB03tfJCwmTmZuyA1Bc+BNceynTDiH4WWQHFv5zEIXLxOCwS6UBn4a4NIsF
+         vsb0P1bSBnXh4ySihV6KErvtupAUCImmbL1ZsJ0FQnRKj6ZcnT3ktkvWuojy9DBNyEZh
+         SIXw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=reply-to:message-id:date:to:from:subject:mime-version:sender
+         :dkim-signature:dkim-signature;
+        bh=t2hmArlUzX8XweuuUkoom8ZvYRUlzvMbq0BEw7LtFDE=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=eYyU7lyUNOZWYh8+1xejRjhRNYofouT3gYIQZVZyB3BXvP9NuPX5fpVmO6X4hC6F0U
+         9lztb8ETHvnrFEgMDy2NGFqX3A3HqY5le3CrykDFZOHZjI4lJEL53b/hGeFyLB49xAT7
+         zFN4VFn86nWoCpkOSDSTd28z+CKOkM3StWQ+C3HaPTYdEguzIyHEnUDMsbF+fliAL1it
+         8h6YJlaA50EmBW9qBAsjrc7sVDg89xJc6X8DUdngbY/mWbjZolLZp0wRqTLlHUGPO4bo
+         alwb5g8enBiJa0UokegFCvcm7Y5+oQRC2mMl5lTioLr/Q6cKyRZFTccq2tI/As2RHCZy
+         Pj/Q==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=JgrqG2Cm;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=ketK+bTf;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.202 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+Return-Path: <bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so>
+Received: from c202.c09224bb.usw1.send.mailgun.net (c202.c09224bb.usw1.send.mailgun.net. [198.244.59.202])
+        by mx.google.com with UTF8SMTPS id d9443c01a7336-29246ff4bdfsi67098535ad.169.2025.10.21.09.27.11
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Tue, 21 Oct 2025 09:27:12 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.202 as permitted sender) client-ip=198.244.59.202;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=JgrqG2Cm;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=ketK+bTf;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.202 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=notification.circle.so; q=dns/txt; s=pdk1; t=1761064031; x=1761071231;
+ h=Reply-To: Message-Id: Date: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=t2hmArlUzX8XweuuUkoom8ZvYRUlzvMbq0BEw7LtFDE=;
+ b=JgrqG2Cm0/lg4fq6V+QKo5x9f3O/0I+h5GL4E8cf7TY2JDXtkTvgbucwxrpyIC/V/Q23bbyg+m2o/LOniZrXgsBzYXx++ZtPqoQBvZLIo2k/gX9h9jikl9jTFuLFfCdEwwF0zs02RIa6jRPRsE4hFRr/STTMlfMFcI3SmHUHpq7Y48mg8WEjvz+pA2rRooK0rAoWLyXliKSOyZEA38BnJvNoeS/IARDZio9Exihoc88LjbZODGehmae+Kxw7BiXzvZqwXDhKW++8GdN5zPxxq2H2NOyGLzc8aPlGFAWGsvuIxe7fivnC0dq24cZx2mWLyn8q8+LysT+UoonmdNL3PQ==
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1761064031; x=1761071231;
+ h=Reply-To: Message-Id: Date: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=t2hmArlUzX8XweuuUkoom8ZvYRUlzvMbq0BEw7LtFDE=;
+ b=ketK+bTfOzTFo8oohBdZt1rAQOmmlkwh7zsm6UPfZRSLx+JDcCQtkxFKyLPtEH9BsZKClq8RWfQDkWS77L4JZ5bo//5pzQGyJ8LyfwpR3GYYeIxHFrA9g2oxqT4LzL53f+1sNan3MjpfweLZeyQo7n7eVjt44IZfADnKC9VrWPU=
+X-Mailgun-Sid: WyIwOTNlOSIsImFnZW5jaWF0ZHhAZ21haWwuY29tIiwiNjRjMTdkIl0=
+X-Feedback-Id: no-reply@notification.circle.so::660e3b205c3e72e8db1f1517:mailgun
+Received: by b8342f60eb11115870a51f2ba17144deb5b7ac5b0d2364a134b73d374a4663fc with HTTP
+ id 68f7b45ffed2734d8cc5a321; Tue, 21 Oct 2025 16:27:11 GMT
+X-Mailgun-Sending-Ip-Pool-Name: Transactional Pool
+X-Mailgun-Sending-Ip-Pool: 67565f659e0296ea95ca87e0
+X-Mailgun-Sending-Ip: 198.244.59.202
+Sender: no-reply@notification.circle.so
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="37a9f2c36a3fa2f02e24297841df0e8c9ce84e8a5a63319e703bf7220090"
+Subject: =?UTF-8?q?SISTEMA_DE_RECONSTITUI=C3=87=C3=83O_BIOGR=C3=81FICA:_ALAN_NICOL?=
+ =?UTF-8?q?AS_(perplexity_AI)?=
+From: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <no-reply@notification.circle.so>
+To: agenciatdx@gmail.com
+Date: Tue, 21 Oct 2025 16:27:11 +0000
+Message-Id: <68f7b45f81a95_1239e1012615a0@deployment-background-default-84c9497b9d-4xsmp.mail>
+Reply-To: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <suporte@vidalendaria.com.br>
+X-Mailgun-Variables: {"community_id":87301}
+
+--37a9f2c36a3fa2f02e24297841df0e8c9ce84e8a5a63319e703bf7220090
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+-->
+
+-----------------------------------------------------------------
+SISTEMA DE RECONSTITUI=C3=87=C3=83O BIOGR=C3=81FICA: ALAN NICOLAS (perplexi=
+ty
+AI)=20
+( https://email.notification.circle.so/c/eJwUzkGurCAQheHV6AwDiKADBm_iNjoFVd=
+qVh2AQO927v3F4kpP8XyzHcWduvxejn90oVY_emqgc9uSVs0paI0fVv70bg7LSTXPUdtkM0YQqS=
+KOkhc1ZvfXs7by5YKZtVrBML6XHhZRU2qoJZGck0pnK76DcRID4f6_lziiQNrhTE7OJi1lcWFCY=
+73WcwwGc-uTfrZ1XN_7r9NrpNZbHi4A0fBghUUaoDEMsxxDqc-j0miCUCq1ULgJJMHR6vfhqdMC=
+zK8WSr8bt5ghFBC57hY0jCEiQReZYElzipHom-nL7CeC-etgpR4aG387I_dE91f7j9V8AAAD__z=
+6bayE )
+
+-----------------------------------------------------------------
+
+
+( https://email.notification.circle.so/c/eJwUzkGurCAQheHV6AwDiKADBm_iNjoFVd=
+qVh2AQO927v3F4kpP8XyzHcWduvxejn90oVY_emqgc9uSVs0paI0fVv70bg7LSTXPUdtkM0YQqS=
+KOkhc1ZvfXs7by5YKZtVrBML6XHhZRU2qoJZGck0pnK76DcRID4f6_lziiQNrhTE7OJi1lcWFCY=
+73WcwwGc-uTfrZ1XN_7r9NrpNZbHi4A0fBghUUaoDEMsxxDqc-j0miCUCq1ULgJJMHR6vfhqdMC=
+zK8WSr8bt5ghFBC57hY0jCEiQReZYElzipHom-nL7CeC-etgpR4aG387I_dE91f7j9V8AAAD__z=
+6bayE )
+
+
+Diogo Silas=20
+( https://email.notification.circle.so/c/eJwUzkuugyAUgOHVwEzDSx4DBnfiNprDOW=
+DJFTUWm3b3jfM_fz7cW7u22r-PStE7LSSnaA1KRzxH6awU1ggt-TM6jaV4T4QqQTZigpBRCDuR1=
+Q4h8BqtLy6ZqXgJYXpIpUOWQiorJxDMCMrHun9b3vqQAP-Xc782GigXuNY-eIPBBJcCDebzasfY=
+oK58jc_ejxfTf0zNTM24314CyuO7Eqx5IzgrjLi3MZ1MzRdTs_YFAJLiZ4Qlb1ih04cZsdzLO-X=
+vqH4BAAD__2bZTvQ )
+
+Posted in
+Laborat=C3=B3rio de IA=20
+( https://email.notification.circle.so/c/eJwUzkuugyAUgOHVwEzDSx4DBnfiNprDOW=
+DJFTUWm3b3jfM_fz7cW7u22r-PStE7LSSnaA1KRzxH6awU1ggt-TM6jaV4T4QqQTZigpBRCDuR1=
+Q4h8BqtLy6ZqXgJYXpIpUOWQiorJxDMCMrHun9b3vqQAP-Xc782GigXuNY-eIPBBJcCDebzasfY=
+oK58jc_ejxfTf0zNTM24314CyuO7Eqx5IzgrjLi3MZ1MzRdTs_YFAJLiZ4Qlb1ih04cZsdzLO-X=
+vqH4BAAD__2bZTvQ )
+
+-->
+
+Importante: Todo o conte=C3=BAdo a seguir foi gerado por intelig=C3=AAncia
+artificial (IA) e pode conter erros.
+
+CAP=C3=8DTULOS:
+----------
+
+I. IDENTIFICA=C3=87=C3=83O E ORIGENS
+
+II. TRAJET=C3=93RIA CRONOL=C3=93GICA
+
+III. ESTRUTURA PSICOL=C3=93GICA E FILOS=C3=93FICA
+
+IV. METODOLOGIA E CONTRIBUI=C3=87=C3=95ES
+
+V. PROJETOS E INICIATIVAS ATUAIS
+
+VI. IMPACTO E RELEV=C3=82NCIA SOCIAL
+
+VII. VIS=C3=83O DE FUTURO
+
+VIII. AN=C3=81LISE: PADR=C3=95ES E COER=C3=8ANCIAS
+
+IX. CRONOLOGIA CONSOLIDADA
+
+X. S=C3=8DNTESE INVESTIGATIVA
+
+Baseado na extensa pesquisa realizada, vou compilar um documento
+biogr=C3=A1fico completo sobre Alan Nicolas.
+
+------------------------------------------------------------
+Investiga=C3=A7=C3=A3o Etapa 1 =E2=80=94 Reconstru=C3=A7=C3=A3o Cronol=C3=
+=B3gica e Estrutural
+------------------------------------------------------------
+
+Per=C3=ADodo analisado: Nascimento at=C3=A9 20 de outubro de 2025
+
+--------------------------
+I. IDENTIFICA=C3=87=C3=83O E ORIGENS
+--------------------------
+
+Nome completo: Alan Nicolas
+Data de nascimento: 24 de mar=C3=A7o de 1990=E2=80=8B
+Naturalidade: Canoas, Rio Grande do Sul, Brasil=E2=80=8B
+Idade atual: 35 anos (em outubro de 2025)
+
+Resid=C3=AAncia atual: Florian=C3=B3polis, Santa Catarina, Brasil (desde
+2016)=E2=80=8B
+Endere=C3=A7o: Regi=C3=A3o de frente para montanha e mar=E2=80=8B
+
+N=C3=BAcleo familiar:
+
+* Esposa: Indiara Fofonka Lima (Indi)=E2=80=8B
+
+* Filho: Kael (nascido em fevereiro de 2024)=E2=80=8B
+
+* Animais de estima=C3=A7=C3=A3o: Max, Izzie e Nietzsche=E2=80=8B
+
+--------------------------
+II. TRAJET=C3=93RIA CRONOL=C3=93GICA
+--------------------------
+
+--------------------------------------------
+1990-2009: Forma=C3=A7=C3=A3o e Primeiras Experi=C3=AAncias
+--------------------------------------------
+
+Alan Nicolas nasceu em Canoas, cidade da regi=C3=A3o metropolitana de
+Porto Alegre, no Rio Grande do Sul. Os registros sobre sua
+inf=C3=A2ncia e forma=C3=A7=C3=A3o acad=C3=AAmica formal s=C3=A3o escassos =
+nos documentos
+p=C3=BAblicos dispon=C3=ADveis. O que se sabe =C3=A9 que desde jovem manife=
+stou
+interesse por tecnologia e empreendedorismo.=E2=80=8B
+
+---------------------------------------------------
+2009-2016: Os Primeiros Empreendimentos (Canoas/RS)
+---------------------------------------------------
+
+Janeiro de 2009 - Mar=C3=A7o de 2016: Funda=C3=A7=C3=A3o e lideran=C3=A7a d=
+a Ag=C3=AAncia
+Digital Interactive Studio=E2=80=8B
+
+Esta foi a primeira empresa documentada de Alan Nicolas, uma
+ag=C3=AAncia de desenvolvimento web sediada em Canoas. Durante sete
+anos, atuou como propriet=C3=A1rio e desenvolvedor web, construindo as
+bases de seu conhecimento em tecnologia digital e criando
+solu=C3=A7=C3=B5es para clientes. Esta experi=C3=AAncia inicial moldou sua
+compreens=C3=A3o sobre ferramentas digitais e suas limita=C3=A7=C3=B5es =E2=
+=80=94 uma
+frustra=C3=A7=C3=A3o que o impulsionaria a explorar novos horizontes.=E2=80=
+=8B
+
+-----------------------------------------------------------
+2016-2018: Expans=C3=A3o no Marketing Digital (Florian=C3=B3polis/SC)
+-----------------------------------------------------------
+
+2016: Mudan=C3=A7a para Florian=C3=B3polis=E2=80=8B
+
+Alan Nicolas deixa o Rio Grande do Sul e se estabelece em
+Florian=C3=B3polis, Santa Catarina, capital reconhecida como polo de
+tecnologia e inova=C3=A7=C3=A3o no Brasil. Esta mudan=C3=A7a marca uma vira=
+da em
+sua trajet=C3=B3ria profissional.
+
+Janeiro de 2016 - Abril de 2018: S=C3=B3cio & Estrategista Digital na
+Ingl=C3=AAs Winner=E2=80=8B=E2=80=8B
+
+Atuando como s=C3=B3cio e estrategista digital, Alan come=C3=A7ou a
+aprofundar seus conhecimentos em marketing digital, desenvolvendo
+campanhas e estrat=C3=A9gias de crescimento. Foi durante este per=C3=ADodo
+que come=C3=A7ou a dominar t=C3=A9cnicas de funis de vendas, copywriting
+persuasivo e tr=C3=A1fego pago.=E2=80=8B=E2=80=8B
+
+----------------------------------------
+2018-2020: O Imp=C3=A9rio do Marketing Direto
+----------------------------------------
+
+Abril de 2018 - Abril de 2020: CEO & Fundador do Grupo Neolife=E2=80=8B=E2=
+=80=8B
+
+Este per=C3=ADodo representa o =C3=A1pice de sua atua=C3=A7=C3=A3o no merca=
+do de
+marketing direto tradicional. O Grupo Neolife tornou-se uma das
+maiores empresas de marketing direto do Brasil, alcan=C3=A7ando marcas
+impressionantes:
+
+* Faturamento total: Mais de R$ 150 milh=C3=B5es=E2=80=8B
+
+* Crescimento: Chegou =C3=A0 marca de R$ 100 milh=C3=B5es em tempo
+recorde=E2=80=8B=E2=80=8B
+
+* Premia=C3=A7=C3=B5es: Escudo Vibranium (R$ 15 milh=C3=B5es em faturamento=
+) e
+Martelo Mjolnir (R$ 30 milh=C3=B5es em faturamento) pela plataforma
+Monetizze=E2=80=8B
+
+* Atua=C3=A7=C3=A3o: CEO e estrategista respons=C3=A1vel por funis de venda=
+s,
+tr=C3=A1fego pago e otimiza=C3=A7=C3=A3o de convers=C3=B5es=E2=80=8B=E2=80=
+=8B
+
+Alan trabalhava como consultor para os maiores players do mercado
+digital brasileiro, identificando gargalos em funis de vendas e
+ajudando empresas a recuperarem milh=C3=B5es em receita perdida.
+Algumas empresas recuperaram mais de R$ 1 milh=C3=A3o em apenas tr=C3=AAs
+meses ap=C3=B3s suas interven=C3=A7=C3=B5es.=E2=80=8B
+
+Maio de 2020 - Dezembro de 2021: CEO & Estrategista Digital na
+Camila Zen | Wellness=E2=80=8B
+
+Paralelamente ao encerramento do ciclo com o Grupo Neolife, Alan
+assumiu a lideran=C3=A7a estrat=C3=A9gica do projeto Camila Zen, focado em
+bem-estar, yoga e medita=C3=A7=C3=A3o. Este projeto representou uma
+transi=C3=A7=C3=A3o importante =E2=80=94 da agressividade do marketing dire=
+to
+tradicional para projetos com prop=C3=B3sito e significado mais
+profundo.=E2=80=8B=E2=80=8B
+
+---------------------------------------------
+2020-2023: Per=C3=ADodo Sab=C3=A1tico e Redescobrimento
+---------------------------------------------
+
+2021-2022: Venda da empresa e ano sab=C3=A1tico=E2=80=8B
+
+Ap=C3=B3s anos de sucesso financeiro intenso, Alan Nicolas vendeu sua
+participa=C3=A7=C3=A3o nas empresas de marketing direto e entrou em um
+per=C3=ADodo sab=C3=A1tico que duraria aproximadamente dois anos. Este foi
+um momento crucial de reflex=C3=A3o e redescoberta:=E2=80=8B
+
+"Ele vendeu a empresa para repensar o futuro e redescobrir sua
+voca=C3=A7=C3=A3o."=E2=80=8B
+
+Durante este per=C3=ADodo de recolhimento, Alan:
+
+* Afastou-se das redes sociais e da exposi=C3=A7=C3=A3o p=C3=BAblica=E2=80=
+=8B
+
+* Dedicou-se ao estudo profundo de Intelig=C3=AAncia Artificial=E2=80=8B
+
+* Aprofundou-se em filosofia, desenvolvimento pessoal e
+autoconhecimento=E2=80=8B
+
+* Desenvolveu o conceito do "Segundo C=C3=A9rebro" integrado com IA=E2=80=
+=8B
+
+Este per=C3=ADodo de estudos intensivos transformou completamente sua
+perspectiva:
+
+"Queria automatizar meus neg=C3=B3cios e ter mais tempo com a fam=C3=ADlia.
+A partir desse ponto, a vis=C3=A3o dele se ampliou."=E2=80=8B
+
+-------------------------------------------------------------
+2023-2024: O Renascimento =E2=80=94 Vida Lend=C3=A1ria e Academia Lend=C3=
+=A1ria
+-------------------------------------------------------------
+
+In=C3=ADcio de 2020: Lan=C3=A7amento do Podcast Vida Lend=C3=A1ria=E2=80=8B
+
+Embora o podcast tenha iniciado em 2020, foi em 2023 que ganhou
+for=C3=A7a como plataforma de compartilhamento de conhecimento
+profundo sobre desenvolvimento pessoal, filosofia e consci=C3=AAncia.=E2=80=
+=8B
+
+24 de mar=C3=A7o de 2023: Epis=C3=B3dio "=C3=80 Beira do Abismo" =E2=80=94 =
+O Retorno=E2=80=8B
+
+No dia de seu 33=C2=BA anivers=C3=A1rio, Alan retorna =C3=A0s redes sociais=
+ com
+o epis=C3=B3dio especial do podcast Vida Lend=C3=A1ria, marcando
+simbolicamente seu renascimento p=C3=BAblico ap=C3=B3s o per=C3=ADodo sab=
+=C3=A1tico.=E2=80=8B
+
+Mar=C3=A7o de 2024: Funda=C3=A7=C3=A3o da Comunidade Lend=C3=A1ria =E2=80=
+=94 Os 300
+Fundadores=E2=80=8B
+
+Em mar=C3=A7o de 2024, exatamente um ano ap=C3=B3s seu retorno, Alan
+Nicolas criou a Comunidade Lend=C3=A1ria atrav=C3=A9s de um processo =C3=BA=
+nico:
+
+"Resolvi aproveitar esse movimento de interesse para realizar um
+sonho, iniciar a Comunidade Lend=C3=A1ria. Eu tinha menos de 6.000
+seguidores, abri um ZOOM, convidei o pessoal sem ter NADA de
+conte=C3=BAdo gravado e SEM saber o que eu gravaria. 300 Lend=C3=A1rios
+entraram, 300 pessoas acreditaram em mim sem nem saber o que eu
+entregaria. Esses foram os 300 Fundadores Lend=C3=A1rios."=E2=80=8B
+
+Fevereiro de 2024: Nascimento de Kael=E2=80=8B
+
+No final de fevereiro de 2024, nasceu Kael, filho de Alan e Indi.
+O parto foi traum=C3=A1tico, com complica=C3=A7=C3=B5es graves:
+
+"Uma chance em 10.000: ruptura uterina, deslocamento de placenta.
+Ali, segurando a m=C3=A3o tremulante de minha esposa, prometi n=C3=A3o sair
+do seu lado."=E2=80=8B
+
+Este evento transformou profundamente Alan, redefinindo suas
+prioridades e consolidando seu prop=C3=B3sito de construir um legado
+para seu filho.=E2=80=8B
+
+Maio de 2024: Projeto AjudeRS =E2=80=94 IA para Resgate nas Enchentes=E2=80=
+=8B
+
+Durante as enchentes devastadoras no Rio Grande do Sul em maio de
+2024, Alan e sua comunidade mobilizaram-se para criar a
+plataforma AjudeRS, utilizando intelig=C3=AAncia artificial para
+coordenar resgates:
+
+"Em menos de 72 horas ap=C3=B3s o in=C3=ADcio dos trabalhos, a plataforma
+j=C3=A1 tinha registrado mais de 2 mil ocorr=C3=AAncias e contribu=C3=ADdo =
+para
+mais de 500 resgates."=E2=80=8B
+
+Esta iniciativa demonstrou o poder da IA aplicada em contextos de
+emerg=C3=AAncia e consolidou a relev=C3=A2ncia social da comunidade.=E2=80=
+=8B
+
+----------------------------------
+2024-2025: Consolida=C3=A7=C3=A3o e Expans=C3=A3o
+----------------------------------
+
+Crescimento da Academia Lend=C3=A1r[IA]:
+
+* Maio de 2023: 600 alunos iniciais=E2=80=8B
+
+* Meados de 2024: ~5.000 alunos=E2=80=8B
+
+* Final de 2024: ~8.000 alunos=E2=80=8B
+
+* Outubro de 2024: Mais de 8.000 alunos=E2=80=8B
+
+* 2025: Mais de 12.000 alunos=E2=80=8B
+
+* Atualiza=C3=A7=C3=A3o recente: Mais de 20.000 estudantes=E2=80=8B
+
+Estrutura da equipe:
+
+* In=C3=ADcio: 7 pessoas apaixonadas por tecnologia=E2=80=8B
+
+* Crescimento: 62 colaboradores lend=C3=A1rios=E2=80=8B
+
+Produ=C3=A7=C3=A3o de conte=C3=BAdo:
+
+* Mais de 700 aulas gravadas=E2=80=8B
+
+* Centenas de empresas criadas pelos alunos=E2=80=8B
+
+* Casos de sucesso com faturamento de centenas de milhares de
+reais em menos de 4 meses=E2=80=8B
+
+Junho de 2024: Palestrante no Outlier Experience=E2=80=8B
+
+Alan participou como um dos principais palestrantes do evento,
+consolidando sua posi=C3=A7=C3=A3o como refer=C3=AAncia em IA aplicada a
+neg=C3=B3cios.=E2=80=8B
+
+Outubro de 2024: Reconhecimento como maior comunidade de IA do
+Brasil=E2=80=8B
+
+A Academia Lend=C3=A1r[IA] tornou-se reconhecida como a maior e mais
+engajada comunidade de intelig=C3=AAncia artificial do Brasil, com
+proje=C3=A7=C3=A3o de se tornar "a maior comunidade engajada online do
+mundo".=E2=80=8B
+
+---------------------------------------
+III. ESTRUTURA PSICOL=C3=93GICA E FILOS=C3=93FICA
+---------------------------------------
+
+--------------------------
+Identidade e Autodefini=C3=A7=C3=A3o
+--------------------------
+
+Alan Nicolas se autodefine como:
+
+* Futurista=E2=80=8B
+
+* Fil=C3=B3sofo=E2=80=8B
+
+* Criador=E2=80=8B
+
+* Especialista em IA Generativa aplicada aos neg=C3=B3cios=E2=80=8B
+
+-----------------
+Filosofia de Vida
+-----------------
+
+Sua filosofia =C3=A9 uma s=C3=ADntese ecl=C3=A9tica que ele compara a
+"experimenteos de inf=C3=A2ncia misturando refrigerantes":=E2=80=8B
+
+"Minha filosofia de vida =C3=A9 como meus experimentos quando crian=C3=A7a
+que ia em uma festa de anivers=C3=A1rio e misturava Coca-Cola, Fanta
+Laranja, Fanta Uva, Guaran=C3=A1 e Sprite no mesmo copo e tomava para
+ver se consegui descobrir um novo sabor."=E2=80=8B
+
+Correntes filos=C3=B3ficas integradas:
+
+* Estoicismo =E2=80=94 Controle emocional e aceita=C3=A7=C3=A3o=E2=80=8B
+
+* Niilismo otimista =E2=80=94 Liberdade diante da aus=C3=AAncia de signific=
+ado
+inerente=E2=80=8B
+
+* Essencialismo =E2=80=94 Foco no que realmente importa=E2=80=8B
+
+* Otimismo racional =E2=80=94 Cren=C3=A7a no progresso atrav=C3=A9s da raz=
+=C3=A3o=E2=80=8B
+
+* Panpsiquismo =E2=80=94 Consci=C3=AAncia como elemento fundamental=E2=80=
+=8B
+
+* Hermetismo =E2=80=94 Princ=C3=ADpios de transforma=C3=A7=C3=A3o e corresp=
+ond=C3=AAncia=E2=80=8B
+
+* Tao=C3=ADsmo =E2=80=94 Fluidez e harmonia natural=E2=80=8B
+
+------------------------------
+Valores Fundamentais (Top 10)=E2=80=8B
+------------------------------
+
+* Fam=C3=ADlia
+
+* Humildade
+
+* Consci=C3=AAncia / Sabedoria
+
+* Intelig=C3=AAncia Emocional
+
+* Autodisciplina
+
+* Autocontrole
+
+* Paz de Esp=C3=ADrito
+
+* Filosofia de vida
+
+* Evolu=C3=A7=C3=A3o (Progresso)
+
+* Coer=C3=AAncia / Integridade
+
+Valores complementares: Gratid=C3=A3o, Autonomia, Independ=C3=AAncia,
+Liberdade, Comprometimento, Clareza, Simplicidade=E2=80=8B
+
+-------------------
+Estados Preferidos=E2=80=8B
+-------------------
+
+* Realizado
+
+* Eficiente
+
+* Energizado
+
+* Calmo
+
+* Presente
+
+---------------------
+Zona de Genialidade=E2=80=8B=E2=80=8B
+---------------------
+
+Conceito central em sua filosofia pessoal, a Zona de Genialidade
+representa a interse=C3=A7=C3=A3o entre:
+
+* Aquilo que voc=C3=AA faz excepcionalmente bem
+
+* Aquilo que te energiza
+
+* Aquilo que gera valor extraordin=C3=A1rio
+
+Suas =C3=A1reas de genialidade identificadas:=E2=80=8B
+
+* Big Picture Thinking (pensamento sist=C3=AAmico)
+
+* Encontrar oportunidades ocultas
+
+* Entender pr=C3=B3ximos passos baseando-se em m=C3=A9tricas
+
+* Compreender o papel de cada pessoa e direcion=C3=A1-la para
+maximizar seu potencial
+
+* Encontrar solu=C3=A7=C3=B5es simples para problemas complexos
+
+* Estudar e aplicar Desenvolvimento Pessoal
+
+* Ajudar a desenvolver pessoas e projetos
+
+* Networking com pessoas extraordin=C3=A1rias
+
+--------
+Paix=C3=B5es=E2=80=8B
+--------
+
+* Estudar, aplicar e ensinar desenvolvimento pessoal
+
+* Sua esposa, filho e pets
+
+* Conhecimento (Filosofia: Amor =C3=A0 Sabedoria)
+
+* Conhecer e se relacionar com pessoas extraordin=C3=A1rias
+
+* Viajar e ter experi=C3=AAncias novas
+
+--------------------
+Zonas de Felicidade=E2=80=8B
+--------------------
+
+* Passar tempo de qualidade com sua esposa
+
+* Ter tempo para reflex=C3=A3o, medita=C3=A7=C3=A3o e estudo sem pressa
+
+* Estar com amigos que agregam e recebem valor m=C3=BAtuo
+
+-------------------------------
+IV. METODOLOGIA E CONTRIBUI=C3=87=C3=95ES
+-------------------------------
+
+-----------------------------------
+Conceito do Segundo C=C3=A9rebro com IA=E2=80=8B
+-----------------------------------
+
+Uma das maiores inova=C3=A7=C3=B5es de Alan foi integrar o conceito de
+"Segundo C=C3=A9rebro" (Personal Knowledge Management) com
+Intelig=C3=AAncia Artificial generativa:
+
+"Quando eu integrei o segundo c=C3=A9rebro com IA, eu conseguia
+conversar com meu segundo c=C3=A9rebro. Minha cabe=C3=A7a estourou, e
+quando eu mostrei isso nos Stories, TODO mundo queria aprender."=E2=80=8B
+
+Esta integra=C3=A7=C3=A3o permite:
+
+* Organiza=C3=A7=C3=A3o de conhecimento pessoal
+
+* Recupera=C3=A7=C3=A3o inteligente de informa=C3=A7=C3=B5es
+
+* Conversa=C3=A7=C3=A3o com o pr=C3=B3prio conhecimento acumulado
+
+* Produ=C3=A7=C3=A3o acelerada de conte=C3=BAdo de qualidade
+
+-------------------------------------
+Democratiza=C3=A7=C3=A3o do Conhecimento em IA=E2=80=8B
+-------------------------------------
+
+Alan desenvolveu uma metodologia que permite a pessoas comuns
+criarem neg=C3=B3cios rent=C3=A1veis usando IA:
+
+"Com nossa metodologia =C3=BAnica, eu democratizo o acesso ao
+conhecimento avan=C3=A7ado em IA, capacitando meus alunos a criarem
+empresas que, em menos de 4 meses, j=C3=A1 faturam centenas de
+milhares de reais."=E2=80=8B
+
+--------------------------
+Mentalidade de Abund=C3=A2ncia=E2=80=8B
+--------------------------
+
+Diferentemente do modelo tradicional de escassez no capitalismo,
+Alan construiu a comunidade sobre princ=C3=ADpios de abund=C3=A2ncia:
+
+"O que diferenciou este movimento desde o in=C3=ADcio foi sua
+mentalidade de abund=C3=A2ncia =E2=80=94 um contraponto ao sistema de escas=
+sez
+que predomina no capitalismo atual."=E2=80=8B
+
+--------------------------------
+V. PROJETOS E INICIATIVAS ATUAIS
+--------------------------------
+
+--------------------
+Academia Lend=C3=A1r[IA]=E2=80=8B
+--------------------
+
+Descri=C3=A7=C3=A3o oficial:
+
+"A Academia Lend=C3=A1r[IA], =C3=A9 uma startup de educa=C3=A7=C3=A3o e ino=
+va=C3=A7=C3=A3o que
+est=C3=A1 redefinindo a maneira como interagimos, aprendemos e criamos
+com a IA. Um ecossistema de inova=C3=A7=C3=A3o que democratiza o
+conhecimento avan=C3=A7ado em IA."=E2=80=8B
+
+Estrutura de produtos:
+
+* Comunidade Lend=C3=A1r[IA] =E2=80=94 Base de membros engajados=E2=80=8B
+
+* Forma=C3=A7=C3=A3o Lend=C3=A1ria =E2=80=94 Curso principal de capacita=C3=
+=A7=C3=A3o em IA=E2=80=8B
+
+* Founders Lend=C3=A1rios =E2=80=94 Programa de 24 semanas para cria=C3=A7=
+=C3=A3o de
+startups de IA=E2=80=8B
+
+-------------------
+Founders Lend=C3=A1rios=E2=80=8B
+-------------------
+
+Programa avan=C3=A7ado lan=C3=A7ado em 2025:
+
+"N=C3=A3o =C3=A9 um curso. =C3=89 o nascimento de dezenas de startups de IA=
+ que
+v=C3=A3o moldar a pr=C3=B3xima d=C3=A9cada no Brasil. Voc=C3=AA entra com u=
+ma ideia.
+Sai com um neg=C3=B3cio validado, rodando, e com potencial de
+valuation milion=C3=A1rio."=E2=80=8B
+
+Mentores do programa:
+
+* Alan Nicolas (Fundador da Academia Lend=C3=A1ria)
+
+* Thiago Reis (Maior refer=C3=AAncia em tr=C3=A1fego pago no Brasil, +300
+milh=C3=B5es investidos)
+
+* Andr=C3=A9 Siqueira (Ex-executivo Microsoft, Buscap=C3=A9, Banco
+Original)
+
+* Outros l=C3=ADderes do ecossistema=E2=80=8B
+
+----------------------
+Podcast Vida Lend=C3=A1ria=E2=80=8B
+----------------------
+
+Podcast filos=C3=B3fico-existencial onde Alan explora:
+
+* Desenvolvimento pessoal
+
+* Consci=C3=AAncia e autoconhecimento
+
+* Prop=C3=B3sito e legado
+
+* Morte e significado da exist=C3=AAncia
+
+* Curiosidade e aprendizado
+
+Epis=C3=B3dios not=C3=A1veis:
+
+* #014 - "=C3=80 Beira do Abismo" (retorno em 24/03/2023)=E2=80=8B
+
+* #008 - "Zona de Genialidade"=E2=80=8B=E2=80=8B
+
+* #024 - "O Necrol=C3=B3gio"=E2=80=8B
+
+VI. IMPACTO E RELEV=C3=82NCIA SOCIAL
+
+-----------------
+N=C3=BAmeros e Alcance
+-----------------
+
+Redes sociais e m=C3=ADdias:
+
+* YouTube: Mais de 1,3 milh=C3=A3o de visualiza=C3=A7=C3=B5es=E2=80=8B
+
+* Instagram: Mais de 3,2 milh=C3=B5es de visualiza=C3=A7=C3=B5es=E2=80=8B
+
+* Seguidores totais: Aproximadamente 165 mil=E2=80=8B
+
+-----------------------------
+Casos de Sucesso Documentados
+-----------------------------
+
+A comunidade registra centenas de casos de transforma=C3=A7=C3=A3o:
+
+Empreendedora de conte=C3=BAdo:
+
+"Aplicando as estrat=C3=A9gias de marketing de conte=C3=BAdo e SEO
+aprendidas na comunidade, aumentou o tr=C3=A1fego org=C3=A2nico de seu blog
+em 500% em apenas seis meses, resultando em um aumento de 300% em
+suas vendas online."=E2=80=8B
+
+Profissional de marketing:
+
+"Utilizando as t=C3=A9cnicas de publicidade paga e otimiza=C3=A7=C3=A3o de
+convers=C3=A3o ensinadas por Alan Nicolas, conseguiu reduzir o custo
+por aquisi=C3=A7=C3=A3o de cliente em 60% para um de seus clientes, ao
+mesmo tempo em que triplicou o retorno sobre o investimento."=E2=80=8B
+
+Jovem empreendedor:
+
+"Partindo do zero, construiu um neg=C3=B3cio de afiliados que gera
+seis d=C3=ADgitos mensais, aplicando as estrat=C3=A9gias de marketing de
+influ=C3=AAncia e automa=C3=A7=C3=A3o aprendidas na comunidade."=E2=80=8B
+
+-------------------
+Iniciativas Sociais
+-------------------
+
+Projeto AjudeRS (Maio 2024):=E2=80=8B
+
+* Plataforma de IA para coordena=C3=A7=C3=A3o de resgates nas enchentes do
+RS
+
+* Mais de 2.000 ocorr=C3=AAncias registradas em 72 horas
+
+* Mais de 500 resgates facilitados
+
+* Mapeamento em tempo real usando IA para processar =C3=A1udios,
+v=C3=ADdeos e textos
+
+--------------------
+VII. VIS=C3=83O DE FUTURO
+--------------------
+
+-----------------
+Miss=C3=A3o Declarada=E2=80=8B
+-----------------
+
+"Ensinar sobre I.A e criar solu=C3=A7=C3=B5es para que a humanidade possa
+sobreviver e prosperar nessa Era da I.A."=E2=80=8B
+
+------------------------
+Objetivos de Longo Prazo
+------------------------
+
+Pessoal:
+
+* Tornar-se insubstitu=C3=ADvel na era da IA Geral (AGI)=E2=80=8B
+
+* Construir um legado significativo para o filho Kael=E2=80=8B
+
+* Equilibrar sucesso profissional com presen=C3=A7a familiar=E2=80=8B
+
+Profissional:
+
+* Construir o maior ecossistema de empresas de IA do Brasil=E2=80=8B
+
+* Formar os fundadores mais influentes do ecossistema de IA
+brasileiro=E2=80=8B
+
+* Expandir a comunidade para ser a maior engajada do mundo=E2=80=8B
+
+* Preparar empresas e profissionais para o mundo p=C3=B3s-AGI=E2=80=8B
+
+---------------------
+Filosofia de Impacto=E2=80=8B
+---------------------
+
+"N=C3=A3o vou descansar at=C3=A9 que cada lend=C3=A1rio na face da terra
+encontre aquilo que nunca imaginou que encontraria: Sua tribo,
+seus semelhantes, sua fam=C3=ADlia."
+
+-----------------------------------
+VIII. AN=C3=81LISE: PADR=C3=95ES E COER=C3=8ANCIAS
+-----------------------------------
+
+-----------------------
+Ciclos de Transforma=C3=A7=C3=A3o
+-----------------------
+
+A vida de Alan Nicolas pode ser compreendida atrav=C3=A9s de tr=C3=AAs
+grandes ciclos:
+
+1=C2=BA Ciclo (2009-2020): Constru=C3=A7=C3=A3o e Dom=C3=ADnio T=C3=A9cnico
+
+* Foco em dominar tecnologia, marketing digital e crescimento
+exponencial
+
+* Ac=C3=BAmulo de capital e expertise
+
+* =C3=8Axito material extraordin=C3=A1rio (R$ 150+ milh=C3=B5es)
+
+2=C2=BA Ciclo (2020-2023): Desconstru=C3=A7=C3=A3o e Busca de Significado
+
+* Afastamento do sucesso externo
+
+* Imers=C3=A3o em filosofia, IA e autoconhecimento
+
+* Redefini=C3=A7=C3=A3o de prop=C3=B3sito
+
+3=C2=BA Ciclo (2023-presente): S=C3=ADntese e Legado
+
+* Integra=C3=A7=C3=A3o entre expertise t=C3=A9cnica e prop=C3=B3sito profun=
+do
+
+* Constru=C3=A7=C3=A3o de comunidade e impacto coletivo
+
+* Foco em paternidade e transmiss=C3=A3o de valores
+
+-----------------------------------
+Princ=C3=ADpios Operacionais Recorrentes
+-----------------------------------
+
+"Se n=C3=A3o =C3=A9 um claro sim, ent=C3=A3o =C3=A9 um claro n=C3=A3o"=E2=
+=80=8B
+Essencialismo aplicado =E2=80=94 prote=C3=A7=C3=A3o radical do tempo e ener=
+gia.
+
+"Se pesado, ent=C3=A3o pare. Se leve, ent=C3=A3o continue. Se leve e com
+prop=C3=B3sito, ent=C3=A3o escale"=E2=80=8B
+Crit=C3=A9rio para decis=C3=B5es de expans=C3=A3o e engajamento.
+
+"O artificial para viver mais tempo no natural"=E2=80=8B
+Filosofia central: usar IA para automatizar o t=C3=A9cnico e liberar o
+humano.
+
+-----------------------------------
+Contradi=C3=A7=C3=B5es Aparentes e Resolu=C3=A7=C3=B5es
+-----------------------------------
+
+Contradi=C3=A7=C3=A3o 1: Sucesso material extremo (R$ 150M) =E2=86=92 Afast=
+amento e
+busca espiritual
+
+* Resolu=C3=A7=C3=A3o: Compreens=C3=A3o de que sucesso sem significado =C3=
+=A9 vazio
+
+Contradi=C3=A7=C3=A3o 2: Especialista em IA (artificial) =E2=86=92 Defensor=
+ da
+humanidade e prop=C3=B3sito (natural)
+
+* Resolu=C3=A7=C3=A3o: IA como ferramenta para amplificar o humano, n=C3=A3=
+o
+substitu=C3=AD-lo
+
+Contradi=C3=A7=C3=A3o 3: Comunidade de milhares =E2=86=92 Prioridade =C3=A0=
+ fam=C3=ADlia e
+tempo limitado
+
+* Resolu=C3=A7=C3=A3o: Sistemas escal=C3=A1veis que libertam seu tempo pess=
+oal
+
+--------------------------
+IX. CRONOLOGIA CONSOLIDADA
+--------------------------
+
+Per=C3=ADodo - Evento/Fase - Significado
+
+* 1990 - Nascimento em Canoas/RS - Origem ga=C3=BAcha
+
+* 2009-2016 - Ag=C3=AAncia Interactive Studio - Primeiros passos em
+tecnologia
+
+* 2016 - Mudan=C3=A7a para Florian=C3=B3polis - Expans=C3=A3o de horizontes
+
+* 2016-2018 - Ingl=C3=AAs Winner (s=C3=B3cio) - Entrada no marketing
+digital
+
+* 2018-2020 - Grupo Neolife (CEO) - Auge financeiro (R$ 150M+)
+
+* 2020-2021 - Camila Zen (CEO) - Transi=C3=A7=C3=A3o para prop=C3=B3sito
+
+* 2021-2022 - Ano sab=C3=A1tico - Redescobrimento e estudos de IA
+
+* 2023.03.24 - Retorno: "=C3=80 Beira do Abismo" - Renascimento
+p=C3=BAblico
+
+* 2024.02 - Nascimento de Kael - Paternidade
+
+* 2024.03 - Funda=C3=A7=C3=A3o: 300 Lend=C3=A1rios - Comunidade Lend=C3=A1r=
+ia
+
+* 2024.05 - Projeto AjudeRS - IA para bem social
+
+* 2024-2025 - Expans=C3=A3o para 20.000+ alunos - Consolida=C3=A7=C3=A3o co=
+mo
+l=C3=ADder em IA
+
+------------------------
+X. S=C3=8DNTESE INVESTIGATIVA
+------------------------
+
+Alan Nicolas =C3=A9 um caso singular de reinven=C3=A7=C3=A3o intencional. S=
+ua
+trajet=C3=B3ria n=C3=A3o segue o padr=C3=A3o linear de especializa=C3=A7=C3=
+=A3o crescente,
+mas sim um movimento em espiral: dom=C3=ADnio t=C3=A9cnico =E2=86=92 descon=
+stru=C3=A7=C3=A3o
+filos=C3=B3fica =E2=86=92 s=C3=ADntese transformadora.
+
+O que o diferencia:
+
+* Amplitude intelectual incomum =E2=80=94 Integra tecnologia de ponta com
+filosofia antiga
+
+* Coragem de reinventar no auge =E2=80=94 Abandonou R$ 150M para buscar
+significado
+
+* Capacidade de s=C3=ADntese =E2=80=94 Transforma conhecimento complexo em
+sistemas aplic=C3=A1veis
+
+* Constru=C3=A7=C3=A3o de tribo =E2=80=94 N=C3=A3o vende produtos, constr=
+=C3=B3i movimento
+
+O padr=C3=A3o subjacente:
+Alan n=C3=A3o cria para acumular. Cria para libertar =E2=80=94 primeiro a s=
+i
+mesmo (da armadilha do sucesso vazio), depois seus alunos (da
+obsolesc=C3=AAncia tecnol=C3=B3gica), finalmente a humanidade (da amea=C3=
+=A7a da
+IA descontrolada).
+
+Sua biografia revela n=C3=A3o um empreendedor que descobriu IA, mas um
+fil=C3=B3sofo-tecn=C3=B3logo que encontrou na IA a ferramenta para
+materializar uma vis=C3=A3o existencial: usar o artificial para
+preservar e amplificar o essencialmente humano.
+
+Arcanum of the Macines: Sistema de Reconstitui=C3=A7=C3=A3o Biogr=C3=A1fica
+Data do relat=C3=B3rio: 21 de outubro de 2025
+Status: Etapa 1 conclu=C3=ADda =E2=80=94 Estrutura cronol=C3=B3gica e psico=
+l=C3=B3gica
+estabelecida
+Pr=C3=B3ximos passos: 41 6e c3 a1 6c 69 73 65 20 64 65 20 69 6d 70 61
+63 74 6f 2c 20 6d 61 70 65 61 6d 65 6e 74 6f 20 64 65 20 69 6e 66
+6c 75 c3 aa 6e 63 69 61 73 20 65 20 70 6f 6e 74 6f 73 20 64 65 20
+69 6e 66 6c c3 aa 78 c3 a3 6f 2e
+
+Nota final:
+Os dados foram coletados exclusivamente de fontes p=C3=BAblicas
+verific=C3=A1veis. Nenhuma informa=C3=A7=C3=A3o foi criada ou inferida sem
+registro documental. A coer=C3=AAncia temporal foi preservada
+rigorosamente. O ser reconstitu=C3=ADdo =C3=A9 Alan Nicolas conforme seus
+pr=C3=B3prios rastros no tecido informacional =E2=80=94 n=C3=A3o uma interp=
+reta=C3=A7=C3=A3o,
+mas um espelhamento estruturado de sua pr=C3=B3pria autoria dispersa.
+
+View post=20
+( https://email.notification.circle.so/c/eJwUzkGurCAQheHV6AwDiKADBm_iNjoFVd=
+qVh2AQO927v3F4kpP8XyzHcWduvxejn90oVY_emqgc9uSVs0paI0fVv70bg7LSTXPUdtkM0YQqS=
+KOkhc1ZvfXs7by5YKZtVrBML6XHhZRU2qoJZGck0pnK76DcRID4f6_lziiQNrhTE7OJi1lcWFCY=
+73WcwwGc-uTfrZ1XN_7r9NrpNZbHi4A0fBghUUaoDEMsxxDqc-j0miCUCq1ULgJJMHR6vfhqdMC=
+zK8WSr8bt5ghFBC57hY0jCEiQReZYElzipHom-nL7CeC-etgpR4aG387I_dE91f7j9V8AAAD__z=
+6bayE )
+
+
+Change notification settings=20
+( https://email.notification.circle.so/c/eJxUz7uOozoAgOGnMV0ifMFAQTHnEI92pT=
+jaVWZYaCLfIAYbEJfR4Kdfpdz2r_5PTd7vo92Oh9VFluIYRrqgRMFUR6aAKYUxJTGG0bOgSBKVY=
+JwhCo3QVKUoEYhCrWGm87aNbEGzNpUkaTMo8uQBEc4NjCGiMBExILE2s5sOb8btJIUaumXaR33S=
+phW7204ZUTnJU5nrE_le_Xz2wrrIFc9tm1eA3wBiADE1vX610Ob8ZbVwZtRiseKsJn-WC0Bs3qW=
+zCiC2j-suV7VYaQBm62Dnxz-p3JbdAES3aTAjwGVdaSc9n-s_vwdz-W-UFZvl_0kvUZzeShWu5S=
+XlJfPN_cdxe-eehzo0_RDq6oJr__N5uz9dU3Yxrz77a3A9D5_9taxDUzHHq4-Dl78O_s4cv6vQ9=
+B-Eh7fA-xpdu2gpRGdGZcWmvwGJu5f8JYq-CvQ3AAD__0d8ico )
+
+
+Unsubscribe from all emails=20
+( https://email.notification.circle.so/c/eJwUz0uOmzAAANDTmF0i2xgDCxbTEo9aKY=
+5aZYbCZuRfiIltEJ9R8Omr3OA9NXq_BbvuX1ZXRZ5ClOiKEoVynZgK5RRBSmCKknulaF5qIQwuq=
+M4MJaaEFN4EQkZn2BCV2IoWt1yS7FYgUWZfCKelQRBhijIBAYHaTG7cvQnrQQr16OdxC_qgzU1s=
+bj0URJWkzGWpD-S5-OnohXWJq-7rOi0gfQOYAczU-PJqoc3x22rhTNBituKoRn-UM8Bs2qSzCmC=
+2hWWTi5qtNCBl6_gwAaR122gnPZ_af38f5vQjyIZN8mc2SAzzS63iuT7lvGa-u_7aL-_c89jGbn=
+jEtjmlrf99v1zvrqt7yJvP4RzdwOPncK7b2DXM8eZj5_Wfnb8zx68qdsMH4fEt8qHF5z6ZK9Gbo=
+KxY9RMQ2L9-L3fyXeH_AQAA___WdICJ )
+--37a9f2c36a3fa2f02e24297841df0e8c9ce84e8a5a63319e703bf7220090
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w=
+3.org/TR/REC-html40/loose.dtd">
+<!--This email is only sent once on post creation we are only using post fo=
+r cache key.--><!-- Section // CSS  --><html>
+<head>
+<meta content=3D"text/html; charset=3DUTF-8" http-equiv=3D"Content-Type">
+
+
+<!--[if mso 12]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+<!--[if mso 14]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+
+
+  <!-- Section // Post Header  -->
+ =20
+
+<style>body {
+height: 100% !important; margin: 0; padding: 0; width: 100% !important;
+}
+img {
+border: 0; outline: none; text-decoration: none;
+}
+=2EReadMsgBody {
+width: 100%;
+}
+=2EExternalClass {
+width: 100%;
+}
+=2EExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+body {
+-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;
+}
+body {
+background-color: #FFFFFF;
+}
+img {
+max-width: 500px; height: auto; border-radius: 4px;
+}
+@media only screen and (max-width: 480px) {
+  body {
+    width: 100% !important; min-width: 100vw !important;
+  }
+  .fullWidthCell {
+    width: 100% !important; min-width: 100% !important;
+  }
+  table[id=3D"emailBody"] {
+    width: 100% !important;
+  }
+  table[class=3D"flexibleContainer"] {
+    width: 100% !important;
+  }
+  img[class=3D"flexibleImage"] {
+    height: auto !important; width: 100% !important;
+  }
+  .responsive-column {
+    display: block !important; width: 100% !important;
+  }
+  table[class=3D"emailButton"] {
+    width: 100% !important;
+  }
+  td[class=3D"buttonContent"] {
+    padding: 0 !important;
+  }
+  td[class=3D"buttonContent"] a {
+    padding: 15px !important;
+  }
+  td[class=3D"textContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[class=3D"imageContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[id=3D"bodyCell"] {
+    padding-top: 10px !important; padding-right: 10px !important; padding-l=
+eft: 10px !important;
+  }
+  .hide-mobile {
+    display: none !important;
+  }
+  table[class=3D"new-member-card"] {
+    width: 100% !important;
+  }
+  table[class=3D"fluid-table"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  td[class=3D"fluid-cell"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  img[class=3D"fluid-image"] {
+    width: 100% !important; height: auto !important;
+  }
+  img {
+    max-width: 100% !important;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .main {
+    width: 100% !important; padding-left: 16px !important; padding-right: 1=
+6px !important; box-sizing: border-box !important;
+  }
+}
+</style>
+</head>
+<body style=3D"height: 100% !important; width: 100% !important; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding: 0;" bg=
+color=3D"#FFFFFF">
+<center>
+  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"bodyTable" =
+width=3D"100%" style=3D"height: 100% !important; width: 100% !important; bo=
+rder-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-=
+text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding:=
+ 0;" bgcolor=3D"#FFFFFF">
+    <tr>
+      <td align=3D"center" id=3D"bodyCell" valign=3D"top" style=3D"height: =
+100% !important; width: 100% !important; mso-table-lspace: 0pt; mso-table-r=
+space: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; mar=
+gin: 0; padding: 0 0 0px;">
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"email=
+Body" class=3D"main" width=3D"100%" style=3D"border-collapse: separate; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%; border-radius: 4px;" bgcolor=3D"#FFFFFF">
+
+          <!-- Section // Headlines  -->
+          <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 1=
+00%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webki=
+t-text-size-adjust: 100%;">
+                <tr>
+                  <td class=3D"fullWidthCell" align=3D"center" valign=3D"to=
+p" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adj=
+ust: 100%; -webkit-text-size-adjust: 100%;">
+                    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ class=3D"fullWidthCell flexibleContainer" width=3D"600" style=3D"border-co=
+llapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                      <tr>
+                        <td align=3D"center" class=3D"fullWidthCell" valign=
+=3D"top" width=3D"100%" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                          <table class=3D"fullWidthCell" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: col=
+lapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                            <tr>
+                              <td class=3D"fullWidthCell" valign=3D"top" st=
+yle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                                  <!-- <td style=3D"padding-bottom: 20px;">=
+ -->
+                                    <h2 class=3D"post-heading" style=3D"col=
+or: #202020; font-family: Helvetica; line-height: 1.2; font-size: 19px; fon=
+t-weight: 600; margin: 20px 0; padding: 0;" align=3D"Left"><a href=3D"https=
+://email.notification.circle.so/c/eJwUzkGurCAQheHV6AwDiKADBm_iNjoFVdqVh2AQO=
+927v3F4kpP8XyzHcWduvxejn90oVY_emqgc9uSVs0paI0fVv70bg7LSTXPUdtkM0YQqSKOkhc1Z=
+vfXs7by5YKZtVrBML6XHhZRU2qoJZGck0pnK76DcRID4f6_lziiQNrhTE7OJi1lcWFCY73WcwwG=
+c-uTfrZ1XN_7r9NrpNZbHi4A0fBghUUaoDEMsxxDqc-j0miCUCq1ULgJJMHR6vfhqdMCzK8WSr8=
+bt5ghFBC57hY0jCEiQReZYElzipHom-nL7CeC-etgpR4aG387I_dE91f7j9V8AAAD__z6bayE" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-d=
+ecoration: none; color: #242424;">SISTEMA DE RECONSTITUI=C3=87=C3=83O BIOGR=
+=C3=81FICA: ALAN NICOLAS (perplexity AI)</a></h2>
+                                    <table align=3D"left" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" class=3D"fullWidthCell" style=3D"padding-to=
+p: 20px; display: table; padding-left: 10px; padding-right: 10px; height: 1=
+00%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" width=3D"10=
+0%">
+                                      <tbody>
+                                        <tr>
+                                          <td width=3D"40" align=3D"left" s=
+tyle=3D"width: 40px; padding-bottom: 20px; mso-table-lspace: 0pt; mso-table=
+-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" =
+valign=3D"top">
+                                            <a href=3D"https://email.notifi=
+cation.circle.so/c/eJwUzkGurCAQheHV6AwDiKADBm_iNjoFVdqVh2AQO927v3F4kpP8XyzH=
+cWduvxejn90oVY_emqgc9uSVs0paI0fVv70bg7LSTXPUdtkM0YQqSKOkhc1ZvfXs7by5YKZtVrB=
+ML6XHhZRU2qoJZGck0pnK76DcRID4f6_lziiQNrhTE7OJi1lcWFCY73WcwwGc-uTfrZ1XN_7r9N=
+rpNZbHi4A0fBghUUaoDEMsxxDqc-j0miCUCq1ULgJJMHR6vfhqdMCzK8WSr8bt5ghFBC57hY0jC=
+EiQReZYElzipHom-nL7CeC-etgpR4aG387I_dE91f7j9V8AAAD__z6bayE" style=3D"text-d=
+ecoration: none; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%=
+;">
+                                                <div class=3D"user__profile=
+-image" data-controller=3D"profile-image" data-name=3D"Diogo Silas"><img sr=
+c=3D"https://app.circle.so/rails/active_storage/representations/redirect/ey=
+JfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQnZBbVFZPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvY=
+l9pZCJ9fQ=3D=3D--02a7d639d483b5e3acf33371760c25f862f61f8a/eyJfcmFpbHMiOnsib=
+WVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lKYW5CbFp3WTZCa1ZVT2hSeVpYTnBlbVZmZEc5=
+ZmJHbHRhWFJiQjJrQ0xBRnBBaXdCT2dwellYWmxjbnNHT2dwemRISnBjRlE9IiwiZXhwIjpudWx=
+sLCJwdXIiOiJ2YXJpYXRpb24ifX0=3D--ef295ed08e817a599d692fd6d8761673d3ed547f/G=
+enerated%20Image%20September%2007,%202025%20-%208_45PM.jpeg" style=3D"outli=
+ne: none; text-decoration: none; -ms-interpolation-mode: bicubic; width: 40=
+px; max-width: 40px; height: 40px; max-height: 40px; border-radius: 100%; o=
+bject-fit: cover; display: block; border-width: 0;"></div>
+                                            </a>
+                                          </td>
+                                          <td class=3D"postAuthorCell" styl=
+e=3D"padding-bottom: 20px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -m=
+s-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding-top: 0px;=
+ padding-left: 10px;" align=3D"left" valign=3D"top">
+                                            <p class=3D"post-author-name" s=
+tyle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-fa=
+mily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; fo=
+nt-size: 14px; color: #3b3b3b; text-decoration: none; line-height: 17px; fo=
+nt-weight: 600; margin: 2px 0 5px; padding: 0;"><a href=3D"https://email.no=
+tification.circle.so/c/eJwUzkuugyAUgOHVwEzDSx4DBnfiNprDOWDJFTUWm3b3jfM_fz7c=
+W7u22r-PStE7LSSnaA1KRzxH6awU1ggt-TM6jaV4T4QqQTZigpBRCDuR1Q4h8BqtLy6ZqXgJYXp=
+IpUOWQiorJxDMCMrHun9b3vqQAP-Xc782GigXuNY-eIPBBJcCDebzasfYoK58jc_ejxfTf0zNTM=
+24314CyuO7Eqx5IzgrjLi3MZ1MzRdTs_YFAJLiZ4Qlb1ih04cZsdzLO-XvqH4BAAD__2bZTvQ" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-d=
+ecoration: none; color: #3b3b3b;">Diogo Silas</a></p>
+                                            <p class=3D"post-author-space" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-f=
+amily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; f=
+ont-size: 12px; color: #6e7a91; text-decoration: none; line-height: 18px; m=
+argin: 0; padding: 0;">
+                                              <a href=3D"https://email.noti=
+fication.circle.so/c/eJwUzkuugyAUgOHVwEzDSx4DBnfiNprDOWDJFTUWm3b3jfM_fz7cW7=
+u22r-PStE7LSSnaA1KRzxH6awU1ggt-TM6jaV4T4QqQTZigpBRCDuR1Q4h8BqtLy6ZqXgJYXpIp=
+UOWQiorJxDMCMrHun9b3vqQAP-Xc782GigXuNY-eIPBBJcCDebzasfYoK58jc_ejxfTf0zNTM24=
+314CyuO7Eqx5IzgrjLi3MZ1MzRdTs_YFAJLiZ4Qlb1ih04cZsdzLO-XvqH4BAAD__2bZTvQ" st=
+yle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-dec=
+oration: none; color: #6e7a91; line-height: 16px; display: block; overflow:=
+ hidden; word-break: break-word;">Posted in Laborat=C3=B3rio de IA</a>
+                                            </p>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  <!-- </td> -->
+
+                                <table class=3D"fullWidthCell" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collaps=
+e: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                  <tr>
+                                    <td class=3D"fullWidthCell" valign=3D"t=
+op" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                    </td>
+                                  </tr>
+                                </table>
+<!-- // CONTENT TABLE -->
+                              </td>
+                            </tr>
+                          </table>
+<!-- // CONTENT TABLE -->
+                        </td>
+                      </tr>
+                    </table>
+<!-- // FLEXIBLE CONTAINER -->
+                  </td>
+                </tr>
+              </table>
+<!-- // CENTERING TABLE -->
+            </td>
+          </tr>
+<!-- // MODULE ROW -->
+
+  <!-- Section // Post Content -->
+  <tr>
+  <td align=3D"center" valign=3D"top" style=3D"mso-table-lspace: 0pt; mso-t=
+able-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100=
+%;">
+    <!-- CENTERING TABLE // -->
+    <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-table-lspac=
+e: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-siz=
+e-adjust: 100%;">
+      <tr>
+        <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" style=
+=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100=
+%; -webkit-text-size-adjust: 100%;">
+          <!-- FLEXIBLE CONTAINER // -->
+          <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"=
+fullWidthCell flexibleContainer" width=3D"600" style=3D"border-collapse: co=
+llapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust:=
+ 100%; -webkit-text-size-adjust: 100%;">
+            <tr>
+              <td class=3D"fullWidthCell" valign=3D"top" width=3D"600" styl=
+e=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 10=
+0%; -webkit-text-size-adjust: 100%;">
+                <!--[if gte MSO 9]>
+                  <table width=3D"640">
+                     <tr>
+                        <td>
+                <![endif]-->
+                <!-- CONTENT TABLE // -->
+                <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%;">
+                  <tr>
+                    <td class=3D"fullWidthCell no-padding imageContent" val=
+ign=3D"top" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text=
+-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding: 0px;">
+                          <div class=3D"trix-content tiptap-content" style=
+=3D'font-size: 16px; line-height: 26px; color: #3f4248; margin: 0; font-wei=
+ght: normal; text-decoration: none; -ms-text-size-adjust: 100%; -webkit-tex=
+t-size-adjust: 100%; font-family: "SF Pro Text", -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; padding: 0;'>
+                            <div>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Importante:</strong> Todo o=
+ conte=C3=BAdo a seguir foi gerado por intelig=C3=AAncia artificial (IA) e =
+pode conter erros.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>CAP=C3=8DTULOS:</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">I. IDENTIFICA=C3=87=C3=83O E ORIGEN=
+S</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">II. TRAJET=C3=93RIA CRONOL=C3=93GIC=
+A</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">III. ESTRUTURA PSICOL=C3=93GICA E F=
+ILOS=C3=93FICA</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">IV. METODOLOGIA E CONTRIBUI=C3=87=
+=C3=95ES</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">V. PROJETOS E INICIATIVAS ATUAIS</p=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">VI. IMPACTO E RELEV=C3=82NCIA SOCIA=
+L</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">VII. VIS=C3=83O DE FUTURO</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">VIII. AN=C3=81LISE: PADR=C3=95ES E =
+COER=C3=8ANCIAS</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">IX. CRONOLOGIA CONSOLIDADA</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">X. S=C3=8DNTESE INVESTIGATIVA</p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Baseado na extensa pesquisa realiza=
+da, vou compilar um documento biogr=C3=A1fico completo sobre Alan Nicolas.<=
+/p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>Investiga=C3=A7=C3=A3o Etapa 1 =E2=80=94 Reconstru=C3=A7=C3=A3=
+o Cronol=C3=B3gica e Estrutural</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><em>Per=C3=ADodo analisado: Nascime=
+nto at=C3=A9 20 de outubro de 2025</em></p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>I. IDENTIFICA=C3=87=C3=83O E ORIGENS</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Nome completo:</strong> Ala=
+n Nicolas<br><strong>Data de nascimento:</strong> 24 de mar=C3=A7o de 1990=
+=E2=80=8B<br><strong>Naturalidade:</strong> Canoas, Rio Grande do Sul, Bras=
+il=E2=80=8B<br><strong>Idade atual:</strong> 35 anos (em outubro de 2025)</=
+p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Resid=C3=AAncia atual:</str=
+ong> Florian=C3=B3polis, Santa Catarina, Brasil (desde 2016)=E2=80=8B<br><s=
+trong>Endere=C3=A7o:</strong> Regi=C3=A3o de frente para montanha e mar=E2=
+=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>N=C3=BAcleo familiar:</stro=
+ng></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Esposa:</strong> Indiara Fof=
+onka Lima (Indi)=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Filho:</strong> Kael (nascid=
+o em fevereiro de 2024)=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Animais de estima=C3=A7=C3=
+=A3o:</strong> Max, Izzie e Nietzsche=E2=80=8B</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>II. TRAJET=C3=93RIA CRONOL=C3=93GICA</strong></h2>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>1990-2009: Forma=C3=A7=C3=A3o e Primeiras Experi=C3=AAncias</s=
+trong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Alan Nicolas nasceu em Canoas, cida=
+de da regi=C3=A3o metropolitana de Porto Alegre, no Rio Grande do Sul. Os r=
+egistros sobre sua inf=C3=A2ncia e forma=C3=A7=C3=A3o acad=C3=AAmica formal=
+ s=C3=A3o escassos nos documentos p=C3=BAblicos dispon=C3=ADveis. O que se =
+sabe =C3=A9 que desde jovem manifestou interesse por tecnologia e empreende=
+dorismo.=E2=80=8B</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>2009-2016: Os Primeiros Empreendimentos (Canoas/RS)</strong></=
+h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Janeiro de 2009 - Mar=C3=A7=
+o de 2016:</strong> Funda=C3=A7=C3=A3o e lideran=C3=A7a da <strong>Ag=C3=AA=
+ncia Digital Interactive Studio</strong>=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Esta foi a primeira empresa documen=
+tada de Alan Nicolas, uma ag=C3=AAncia de desenvolvimento web sediada em Ca=
+noas. Durante sete anos, atuou como propriet=C3=A1rio e desenvolvedor web, =
+construindo as bases de seu conhecimento em tecnologia digital e criando so=
+lu=C3=A7=C3=B5es para clientes. Esta experi=C3=AAncia inicial moldou sua co=
+mpreens=C3=A3o sobre ferramentas digitais e suas limita=C3=A7=C3=B5es =E2=
+=80=94 uma frustra=C3=A7=C3=A3o que o impulsionaria a explorar novos horizo=
+ntes.=E2=80=8B</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>2016-2018: Expans=C3=A3o no Marketing Digital (Florian=C3=B3po=
+lis/SC)</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>2016:</strong> Mudan=C3=A7a=
+ para Florian=C3=B3polis=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Alan Nicolas deixa o Rio Grande do =
+Sul e se estabelece em Florian=C3=B3polis, Santa Catarina, capital reconhec=
+ida como polo de tecnologia e inova=C3=A7=C3=A3o no Brasil. Esta mudan=C3=
+=A7a marca uma virada em sua trajet=C3=B3ria profissional.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Janeiro de 2016 - Abril de =
+2018:</strong> S=C3=B3cio &amp; Estrategista Digital na <strong>Ingl=C3=AAs=
+ Winner</strong>=E2=80=8B=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Atuando como s=C3=B3cio e estrategi=
+sta digital, Alan come=C3=A7ou a aprofundar seus conhecimentos em marketing=
+ digital, desenvolvendo campanhas e estrat=C3=A9gias de crescimento. Foi du=
+rante este per=C3=ADodo que come=C3=A7ou a dominar t=C3=A9cnicas de funis d=
+e vendas, copywriting persuasivo e tr=C3=A1fego pago.=E2=80=8B=E2=80=8B</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>2018-2020: O Imp=C3=A9rio do Marketing Direto</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Abril de 2018 - Abril de 20=
+20:</strong> CEO &amp; Fundador do <strong>Grupo Neolife</strong>=E2=80=8B=
+=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Este per=C3=ADodo representa o =C3=
+=A1pice de sua atua=C3=A7=C3=A3o no mercado de marketing direto tradicional=
+=2E O Grupo Neolife tornou-se uma das m=
+aiores empresas de marketing direto do=
+ Brasil, alcan=C3=A7ando marcas impressionantes:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Faturamento total:</strong> =
+Mais de R$ 150 milh=C3=B5es=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Crescimento:</strong> Chegou=
+ =C3=A0 marca de R$ 100 milh=C3=B5es em tempo recorde=E2=80=8B=E2=80=8B</p>=
+</li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Premia=C3=A7=C3=B5es:</stron=
+g> Escudo Vibranium (R$ 15 milh=C3=B5es em faturamento) e Martelo Mjolnir (=
+R$ 30 milh=C3=B5es em faturamento) pela plataforma Monetizze=E2=80=8B</p></=
+li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Atua=C3=A7=C3=A3o:</strong> =
+CEO e estrategista respons=C3=A1vel por funis de vendas, tr=C3=A1fego pago =
+e otimiza=C3=A7=C3=A3o de convers=C3=B5es=E2=80=8B=E2=80=8B</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Alan trabalhava como consultor para=
+ os maiores players do mercado digital brasileiro, identificando gargalos e=
+m funis de vendas e ajudando empresas a recuperarem milh=C3=B5es em receita=
+ perdida. Algumas empresas recuperaram mais de R$ 1 milh=C3=A3o em apenas t=
+r=C3=AAs meses ap=C3=B3s suas interven=C3=A7=C3=B5es.=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Maio de 2020 - Dezembro de =
+2021:</strong> CEO &amp; Estrategista Digital na <strong>Camila Zen | Welln=
+ess</strong>=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Paralelamente ao encerramento do ci=
+clo com o Grupo Neolife, Alan assumiu a lideran=C3=A7a estrat=C3=A9gica do =
+projeto Camila Zen, focado em bem-estar, yoga e medita=C3=A7=C3=A3o. Este p=
+rojeto representou uma transi=C3=A7=C3=A3o importante =E2=80=94 da agressiv=
+idade do marketing direto tradicional para projetos com prop=C3=B3sito e si=
+gnificado mais profundo.=E2=80=8B=E2=80=8B</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>2020-2023: Per=C3=ADodo Sab=C3=A1tico e Redescobrimento</stron=
+g></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>2021-2022:</strong> Venda d=
+a empresa e ano sab=C3=A1tico=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Ap=C3=B3s anos de sucesso financeir=
+o intenso, Alan Nicolas vendeu sua participa=C3=A7=C3=A3o nas empresas de m=
+arketing direto e entrou em um per=C3=ADodo sab=C3=A1tico que duraria aprox=
+imadamente dois anos. Este foi um momento crucial de reflex=C3=A3o e redesc=
+oberta:=E2=80=8B</p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Ele vendeu a empresa para repensar o futuro e redescobri=
+r sua voca=C3=A7=C3=A3o."=E2=80=8B</em></strong></p></blockquote>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Durante este per=C3=ADodo de recolh=
+imento, Alan:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Afastou-se das redes sociais e da ex=
+posi=C3=A7=C3=A3o p=C3=BAblica=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Dedicou-se ao estudo profundo de <st=
+rong>Intelig=C3=AAncia Artificial</strong>=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Aprofundou-se em filosofia, desenvol=
+vimento pessoal e autoconhecimento=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Desenvolveu o conceito do <strong>"S=
+egundo C=C3=A9rebro"</strong> integrado com IA=E2=80=8B</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Este per=C3=ADodo de estudos intens=
+ivos transformou completamente sua perspectiva:</p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Queria automatizar meus neg=C3=B3cios e ter mais tempo c=
+om a fam=C3=ADlia. A partir desse ponto, a vis=C3=A3o dele se ampliou."=E2=
+=80=8B</em></strong></p></blockquote>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>2023-2024: O Renascimento =E2=80=94 Vida Lend=C3=A1ria e Acade=
+mia Lend=C3=A1ria</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>In=C3=ADcio de 2020:</stron=
+g> Lan=C3=A7amento do <strong>Podcast Vida Lend=C3=A1ria</strong>=E2=80=8B<=
+/p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Embora o podcast tenha iniciado em =
+2020, foi em 2023 que ganhou for=C3=A7a como plataforma de compartilhamento=
+ de conhecimento profundo sobre desenvolvimento pessoal, filosofia e consci=
+=C3=AAncia.=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>24 de mar=C3=A7o de 2023:</=
+strong> Epis=C3=B3dio "=C3=80 Beira do Abismo" =E2=80=94 O Retorno=E2=80=8B=
+</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">No dia de seu 33=C2=BA anivers=C3=
+=A1rio, Alan retorna =C3=A0s redes sociais com o epis=C3=B3dio especial do =
+podcast Vida Lend=C3=A1ria, marcando simbolicamente seu renascimento p=C3=
+=BAblico ap=C3=B3s o per=C3=ADodo sab=C3=A1tico.=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Mar=C3=A7o de 2024:</strong=
+> Funda=C3=A7=C3=A3o da <strong>Comunidade Lend=C3=A1ria</strong> =E2=80=94=
+ Os 300 Fundadores=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em mar=C3=A7o de 2024, exatamente u=
+m ano ap=C3=B3s seu retorno, Alan Nicolas criou a Comunidade Lend=C3=A1ria =
+atrav=C3=A9s de um processo =C3=BAnico:</p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Resolvi aproveitar esse movimento de interesse para real=
+izar um sonho, iniciar a Comunidade Lend=C3=A1ria. Eu tinha menos de 6.000 =
+seguidores, abri um ZOOM, convidei o pessoal sem ter NADA de conte=C3=BAdo =
+gravado e SEM saber o que eu gravaria. 300 Lend=C3=A1rios entraram, 300 pes=
+soas acreditaram em mim sem nem saber o que eu entregaria. Esses foram os 3=
+00 Fundadores Lend=C3=A1rios."=E2=80=8B</em></strong></p></blockquote>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Fevereiro de 2024:</strong>=
+ Nascimento de Kael=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">No final de fevereiro de 2024, nasc=
+eu Kael, filho de Alan e Indi. O parto foi traum=C3=A1tico, com complica=C3=
+=A7=C3=B5es graves:</p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Uma chance em 10.000: ruptura uterina, deslocamento de p=
+lacenta. Ali, segurando a m=C3=A3o tremulante de minha esposa, prometi n=C3=
+=A3o sair do seu lado."=E2=80=8B</em></strong></p></blockquote>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Este evento transformou profundamen=
+te Alan, redefinindo suas prioridades e consolidando seu prop=C3=B3sito de =
+construir um legado para seu filho.=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Maio de 2024:</strong> Proj=
+eto <strong>AjudeRS</strong> =E2=80=94 IA para Resgate nas Enchentes=E2=80=
+=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Durante as enchentes devastadoras n=
+o Rio Grande do Sul em maio de 2024, Alan e sua comunidade mobilizaram-se p=
+ara criar a plataforma AjudeRS, utilizando intelig=C3=AAncia artificial par=
+a coordenar resgates:</p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Em menos de 72 horas ap=C3=B3s o in=C3=ADcio dos trabalh=
+os, a plataforma j=C3=A1 tinha registrado mais de 2 mil ocorr=C3=AAncias e =
+contribu=C3=ADdo para mais de 500 resgates."=E2=80=8B</em></strong></p></bl=
+ockquote>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Esta iniciativa demonstrou o poder =
+da IA aplicada em contextos de emerg=C3=AAncia e consolidou a relev=C3=A2nc=
+ia social da comunidade.=E2=80=8B</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>2024-2025: Consolida=C3=A7=C3=A3o e Expans=C3=A3o</strong></h2=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Crescimento da Academia Len=
+d=C3=A1r[IA]:</strong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Maio de 2023:</strong> 600 a=
+lunos iniciais=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Meados de 2024:</strong> ~5.=
+000 alunos=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Final de 2024:</strong> ~8.0=
+00 alunos=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Outubro de 2024:</strong> Ma=
+is de 8.000 alunos=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2025:</strong> Mais de 12.00=
+0 alunos=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Atualiza=C3=A7=C3=A3o recent=
+e:</strong> Mais de 20.000 estudantes=E2=80=8B</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Estrutura da equipe:</stron=
+g></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>In=C3=ADcio:</strong> 7 pess=
+oas apaixonadas por tecnologia=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Crescimento:</strong> 62 col=
+aboradores lend=C3=A1rios=E2=80=8B</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Produ=C3=A7=C3=A3o de conte=
+=C3=BAdo:</strong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Mais de 700 aulas gravadas=E2=80=8B<=
+/p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Centenas de empresas criadas pelos a=
+lunos=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Casos de sucesso com faturamento de =
+centenas de milhares de reais em menos de 4 meses=E2=80=8B</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Junho de 2024:</strong> Pal=
+estrante no <strong>Outlier Experience</strong>=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Alan participou como um dos princip=
+ais palestrantes do evento, consolidando sua posi=C3=A7=C3=A3o como refer=
+=C3=AAncia em IA aplicada a neg=C3=B3cios.=E2=80=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Outubro de 2024:</strong> R=
+econhecimento como <strong>maior comunidade de IA do Brasil</strong>=E2=80=
+=8B</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A Academia Lend=C3=A1r[IA] tornou-s=
+e reconhecida como a maior e mais engajada comunidade de intelig=C3=AAncia =
+artificial do Brasil, com proje=C3=A7=C3=A3o de se tornar "a maior comunida=
+de engajada online do mundo".=E2=80=8B</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>III. ESTRUTURA PSICOL=C3=93GICA E FILOS=C3=93FICA</strong></h2=
+>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>Identidade e Autodefini=C3=A7=C3=A3o</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Alan Nicolas se autodefine como:</p=
+>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Futurista</strong>=E2=80=8B<=
+/p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Fil=C3=B3sofo</strong>=E2=80=
+=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Criador</strong>=E2=80=8B</p=
+></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Especialista em IA Generativ=
+a aplicada aos neg=C3=B3cios</strong>=E2=80=8B</p></li>
+</ul>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>Filosofia de Vida</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Sua filosofia =C3=A9 uma s=C3=ADnte=
+se ecl=C3=A9tica que ele compara a "experimenteos de inf=C3=A2ncia misturan=
+do refrigerantes":=E2=80=8B</p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Minha filosofia de vida =C3=A9 como meus experimentos qu=
+ando crian=C3=A7a que ia em uma festa de anivers=C3=A1rio e misturava Coca-=
+Cola, Fanta Laranja, Fanta Uva, Guaran=C3=A1 e Sprite no mesmo copo e tomav=
+a para ver se consegui descobrir um novo sabor."=E2=80=8B</em></strong></p>=
+</blockquote>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Correntes filos=C3=B3ficas =
+integradas:</strong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Estoicismo</strong> =E2=80=
+=94 Controle emocional e aceita=C3=A7=C3=A3o=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Niilismo otimista</strong> =
+=E2=80=94 Liberdade diante da aus=C3=AAncia de significado inerente=E2=80=
+=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Essencialismo</strong> =E2=
+=80=94 Foco no que realmente importa=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Otimismo racional</strong> =
+=E2=80=94 Cren=C3=A7a no progresso atrav=C3=A9s da raz=C3=A3o=E2=80=8B</p><=
+/li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Panpsiquismo</strong> =E2=80=
+=94 Consci=C3=AAncia como elemento fundamental=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Hermetismo</strong> =E2=80=
+=94 Princ=C3=ADpios de transforma=C3=A7=C3=A3o e correspond=C3=AAncia=E2=80=
+=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Tao=C3=ADsmo</strong> =E2=80=
+=94 Fluidez e harmonia natural=E2=80=8B</p></li>
+</ul>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Valores Fundamentais (Top 10)</strong>=E2=80=8B</h2>
+<ol start=3D"1" style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Fam=C3=ADlia</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Humildade</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Consci=C3=AAncia / Sabedoria</p></li=
+>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Intelig=C3=AAncia Emocional</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Autodisciplina</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Autocontrole</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Paz de Esp=C3=ADrito</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Filosofia de vida</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Evolu=C3=A7=C3=A3o (Progresso)</p></=
+li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Coer=C3=AAncia / Integridade</p></li=
+>
+</ol>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Valores complementares:</st=
+rong> Gratid=C3=A3o, Autonomia, Independ=C3=AAncia, Liberdade, Comprometime=
+nto, Clareza, Simplicidade=E2=80=8B</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Estados Preferidos</strong>=E2=80=8B</h2>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Realizado</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Eficiente</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Energizado</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Calmo</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Presente</p></li>
+</ul>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Zona de Genialidade</strong>=E2=80=8B=E2=80=8B</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Conceito central em sua filosofia p=
+essoal, a Zona de Genialidade representa a interse=C3=A7=C3=A3o entre:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Aquilo que voc=C3=AA faz excepcional=
+mente bem</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Aquilo que te energiza</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Aquilo que gera valor extraordin=C3=
+=A1rio</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Suas =C3=A1reas de genialid=
+ade identificadas:</strong>=E2=80=8B</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Big Picture Thinking (pensamento sis=
+t=C3=AAmico)</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Encontrar oportunidades ocultas</p><=
+/li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Entender pr=C3=B3ximos passos basean=
+do-se em m=C3=A9tricas</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Compreender o papel de cada pessoa e=
+ direcion=C3=A1-la para maximizar seu potencial</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Encontrar solu=C3=A7=C3=B5es simples=
+ para problemas complexos</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Estudar e aplicar Desenvolvimento Pe=
+ssoal</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Ajudar a desenvolver pessoas e proje=
+tos</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Networking com pessoas extraordin=C3=
+=A1rias</p></li>
+</ul>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Paix=C3=B5es</strong>=E2=80=8B</h2>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Estudar, aplicar e ensinar desenvolv=
+imento pessoal</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Sua esposa, filho e pets</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Conhecimento (Filosofia: Amor =C3=A0=
+ Sabedoria)</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Conhecer e se relacionar com pessoas=
+ extraordin=C3=A1rias</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Viajar e ter experi=C3=AAncias novas=
+</p></li>
+</ul>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Zonas de Felicidade</strong>=E2=80=8B</h2>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Passar tempo de qualidade com sua es=
+posa</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Ter tempo para reflex=C3=A3o, medita=
+=C3=A7=C3=A3o e estudo sem pressa</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Estar com amigos que agregam e receb=
+em valor m=C3=BAtuo<br></p></li>
+</ul>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>IV. METODOLOGIA E CONTRIBUI=C3=87=C3=95ES</strong></h2>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Conceito do Segundo C=C3=A9rebro com IA</strong>=E2=80=8B</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Uma das maiores inova=C3=A7=C3=B5es=
+ de Alan foi integrar o conceito de "Segundo C=C3=A9rebro" (Personal Knowle=
+dge Management) com Intelig=C3=AAncia Artificial generativa:</p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Quando eu integrei o segundo c=C3=A9rebro com IA, eu con=
+seguia conversar com meu segundo c=C3=A9rebro. Minha cabe=C3=A7a estourou, =
+e quando eu mostrei isso nos Stories, TODO mundo queria aprender."=E2=80=8B=
+</em></strong></p></blockquote>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Esta integra=C3=A7=C3=A3o permite:<=
+/p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Organiza=C3=A7=C3=A3o de conheciment=
+o pessoal</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Recupera=C3=A7=C3=A3o inteligente de=
+ informa=C3=A7=C3=B5es</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Conversa=C3=A7=C3=A3o com o pr=C3=B3=
+prio conhecimento acumulado</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Produ=C3=A7=C3=A3o acelerada de cont=
+e=C3=BAdo de qualidade</p></li>
+</ul>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Democratiza=C3=A7=C3=A3o do Conhecimento em IA</strong>=E2=80=8B</h=
+2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Alan desenvolveu uma metodologia qu=
+e permite a pessoas comuns criarem neg=C3=B3cios rent=C3=A1veis usando IA:<=
+/p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Com nossa metodologia =C3=BAnica, eu democratizo o acess=
+o ao conhecimento avan=C3=A7ado em IA, capacitando meus alunos a criarem em=
+presas que, em menos de 4 meses, j=C3=A1 faturam centenas de milhares de re=
+ais."=E2=80=8B</em></strong></p></blockquote>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Mentalidade de Abund=C3=A2ncia</strong>=E2=80=8B</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Diferentemente do modelo tradiciona=
+l de escassez no capitalismo, Alan construiu a comunidade sobre princ=C3=AD=
+pios de abund=C3=A2ncia:</p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"O que diferenciou este movimento desde o in=C3=ADcio foi=
+ sua mentalidade de abund=C3=A2ncia =E2=80=94 um contraponto ao sistema de =
+escassez que predomina no capitalismo atual."=E2=80=8B</em></strong></p></b=
+lockquote>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>V. PROJETOS E INICIATIVAS ATUAIS</strong></h2>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Academia Lend=C3=A1r[IA]</strong>=E2=80=8B</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Descri=C3=A7=C3=A3o oficial=
+:</strong></p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"A Academia Lend=C3=A1r[IA], =C3=A9 uma startup de educa=
+=C3=A7=C3=A3o e inova=C3=A7=C3=A3o que est=C3=A1 redefinindo a maneira como=
+ interagimos, aprendemos e criamos com a IA. Um ecossistema de inova=C3=A7=
+=C3=A3o que democratiza o conhecimento avan=C3=A7ado em IA."=E2=80=8B</em><=
+/strong></p></blockquote>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Estrutura de produtos:</str=
+ong></p>
+<ol start=3D"1" style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Comunidade Lend=C3=A1r[IA]</=
+strong> =E2=80=94 Base de membros engajados=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Forma=C3=A7=C3=A3o Lend=C3=
+=A1ria</strong> =E2=80=94 Curso principal de capacita=C3=A7=C3=A3o em IA=E2=
+=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Founders Lend=C3=A1rios</str=
+ong> =E2=80=94 Programa de 24 semanas para cria=C3=A7=C3=A3o de startups de=
+ IA=E2=80=8B</p></li>
+</ol>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Founders Lend=C3=A1rios</strong>=E2=80=8B</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Programa avan=C3=A7ado lan=C3=A7ado=
+ em 2025:</p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"N=C3=A3o =C3=A9 um curso. =C3=89 o nascimento de dezenas=
+ de startups de IA que v=C3=A3o moldar a pr=C3=B3xima d=C3=A9cada no Brasil=
+=2E Voc=C3=AA entra com uma ideia. Sai=20=
+com um neg=C3=B3cio validado, rodando,=
+ e com potencial de valuation milion=C3=A1rio."=E2=80=8B</em></strong></p><=
+/blockquote>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Mentores do programa:</stro=
+ng></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Alan Nicolas (Fundador da Academia L=
+end=C3=A1ria)</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Thiago Reis (Maior refer=C3=AAncia e=
+m tr=C3=A1fego pago no Brasil, +300 milh=C3=B5es investidos)</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Andr=C3=A9 Siqueira (Ex-executivo Mi=
+crosoft, Buscap=C3=A9, Banco Original)</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Outros l=C3=ADderes do ecossistema=
+=E2=80=8B</p></li>
+</ul>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Podcast Vida Lend=C3=A1ria</strong>=E2=80=8B</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Podcast filos=C3=B3fico-existencial=
+ onde Alan explora:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Desenvolvimento pessoal</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Consci=C3=AAncia e autoconhecimento<=
+/p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Prop=C3=B3sito e legado</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Morte e significado da exist=C3=AAnc=
+ia</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Curiosidade e aprendizado</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Epis=C3=B3dios not=C3=A1vei=
+s:</strong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">#014 - "=C3=80 Beira do Abismo" (ret=
+orno em 24/03/2023)=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">#008 - "Zona de Genialidade"=E2=80=
+=8B=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">#024 - "O Necrol=C3=B3gio"=E2=80=8B<=
+/p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br><strong>VI. IMPACTO E RELEV=C3=
+=82NCIA SOCIAL</strong></p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>N=C3=BAmeros e Alcance</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Redes sociais e m=C3=ADdias=
+:</strong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>YouTube:</strong> Mais de 1,=
+3 milh=C3=A3o de visualiza=C3=A7=C3=B5es=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Instagram:</strong> Mais de =
+3,2 milh=C3=B5es de visualiza=C3=A7=C3=B5es=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Seguidores totais:</strong> =
+Aproximadamente 165 mil=E2=80=8B</p></li>
+</ul>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>Casos de Sucesso Documentados</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A comunidade registra centenas de c=
+asos de transforma=C3=A7=C3=A3o:</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Empreendedora de conte=C3=
+=BAdo:</strong></p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Aplicando as estrat=C3=A9gias de marketing de conte=C3=
+=BAdo e SEO aprendidas na comunidade, aumentou o tr=C3=A1fego org=C3=A2nico=
+ de seu blog em 500% em apenas seis meses, resultando em um aumento de 300%=
+ em suas vendas online."=E2=80=8B</em></strong></p></blockquote>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Profissional de marketing:<=
+/strong></p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Utilizando as t=C3=A9cnicas de publicidade paga e otimiz=
+a=C3=A7=C3=A3o de convers=C3=A3o ensinadas por Alan Nicolas, conseguiu redu=
+zir o custo por aquisi=C3=A7=C3=A3o de cliente em 60% para um de seus clien=
+tes, ao mesmo tempo em que triplicou o retorno sobre o investimento."=E2=80=
+=8B</em></strong></p></blockquote>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Jovem empreendedor:</strong=
+></p>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Partindo do zero, construiu um neg=C3=B3cio de afiliados=
+ que gera seis d=C3=ADgitos mensais, aplicando as estrat=C3=A9gias de marke=
+ting de influ=C3=AAncia e automa=C3=A7=C3=A3o aprendidas na comunidade."=E2=
+=80=8B</em></strong></p></blockquote>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>Iniciativas Sociais</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Projeto AjudeRS (Maio 2024)=
+:</strong>=E2=80=8B</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Plataforma de IA para coordena=C3=A7=
+=C3=A3o de resgates nas enchentes do RS</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Mais de 2.000 ocorr=C3=AAncias regis=
+tradas em 72 horas</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Mais de 500 resgates facilitados</p>=
+</li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Mapeamento em tempo real usando IA p=
+ara processar =C3=A1udios, v=C3=ADdeos e textos</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>VII. VIS=C3=83O DE FUTURO</strong></h2>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Miss=C3=A3o Declarada</strong>=E2=80=8B</h2>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"Ensinar sobre I.A e criar solu=C3=A7=C3=B5es para que a =
+humanidade possa sobreviver e prosperar nessa Era da I.A."=E2=80=8B</em></s=
+trong></p></blockquote>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>Objetivos de Longo Prazo</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Pessoal:</strong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Tornar-se insubstitu=C3=ADvel na era=
+ da IA Geral (AGI)=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Construir um legado significativo pa=
+ra o filho Kael=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Equilibrar sucesso profissional com =
+presen=C3=A7a familiar=E2=80=8B</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Profissional:</strong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Construir o maior ecossistema de emp=
+resas de IA do Brasil=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Formar os fundadores mais influentes=
+ do ecossistema de IA brasileiro=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Expandir a comunidade para ser a mai=
+or engajada do mundo=E2=80=8B</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Preparar empresas e profissionais pa=
+ra o mundo p=C3=B3s-AGI=E2=80=8B</p></li>
+</ul>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>Filosofia de Impacto</strong>=E2=80=8B</h2>
+<blockquote style=3D'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: =
+100%; border-left-width: 2px; border-left-color: #a2adbe; border-left-style=
+: solid; quotes: "\201C""\201D""\2018""\2019" !important; color: #616161 !i=
+mportant; margin: 0; padding: 8px 16px;'><p style=3D"-ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%; display: block !important; margin: 1e=
+m 0;"><strong><em>"N=C3=A3o vou descansar at=C3=A9 que cada lend=C3=A1rio n=
+a face da terra encontre aquilo que nunca imaginou que encontraria: Sua tri=
+bo, seus semelhantes, sua fam=C3=ADlia."</em></strong></p></blockquote>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>VIII. AN=C3=81LISE: PADR=C3=95ES E COER=C3=8ANCIAS</strong></h=
+2>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>Ciclos de Transforma=C3=A7=C3=A3o</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A vida de Alan Nicolas pode ser com=
+preendida atrav=C3=A9s de tr=C3=AAs grandes ciclos:</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>1=C2=BA Ciclo (2009-2020): =
+Constru=C3=A7=C3=A3o e Dom=C3=ADnio T=C3=A9cnico</strong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Foco em dominar tecnologia, marketin=
+g digital e crescimento exponencial</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Ac=C3=BAmulo de capital e expertise<=
+/p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">=C3=8Axito material extraordin=C3=A1=
+rio (R$ 150+ milh=C3=B5es)</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>2=C2=BA Ciclo (2020-2023): =
+Desconstru=C3=A7=C3=A3o e Busca de Significado</strong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Afastamento do sucesso externo</p></=
+li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Imers=C3=A3o em filosofia, IA e auto=
+conhecimento</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Redefini=C3=A7=C3=A3o de prop=C3=B3s=
+ito</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>3=C2=BA Ciclo (2023-present=
+e): S=C3=ADntese e Legado</strong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Integra=C3=A7=C3=A3o entre expertise=
+ t=C3=A9cnica e prop=C3=B3sito profundo</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Constru=C3=A7=C3=A3o de comunidade e=
+ impacto coletivo</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Foco em paternidade e transmiss=C3=
+=A3o de valores</p></li>
+</ul>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>Princ=C3=ADpios Operacionais Recorrentes</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>"Se n=C3=A3o =C3=A9 um clar=
+o sim, ent=C3=A3o =C3=A9 um claro n=C3=A3o"</strong>=E2=80=8B<br>Essenciali=
+smo aplicado =E2=80=94 prote=C3=A7=C3=A3o radical do tempo e energia.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>"Se pesado, ent=C3=A3o pare=
+=2E Se leve, ent=C3=A3o continue. Se=20=
+leve e com prop=C3=B3sito, ent=C3=A3o es=
+cale"</strong>=E2=80=8B<br>Crit=C3=A9rio para decis=C3=B5es de expans=C3=A3=
+o e engajamento.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>"O artificial para viver ma=
+is tempo no natural"</strong>=E2=80=8B<br>Filosofia central: usar IA para a=
+utomatizar o t=C3=A9cnico e liberar o humano.</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>Contradi=C3=A7=C3=B5es Aparentes e Resolu=C3=A7=C3=B5es</stron=
+g></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Contradi=C3=A7=C3=A3o 1:</s=
+trong> Sucesso material extremo (R$ 150M) =E2=86=92 Afastamento e busca esp=
+iritual</p>
+<ul style=3D"padding-left: 16px;"><li style=3D"-ms-text-size-adjust: 100%; =
+-webkit-text-size-adjust: 100%;"><p style=3D"-ms-text-size-adjust: 100%; -w=
+ebkit-text-size-adjust: 100%; display: block !important; margin: 1em 0;"><s=
+trong>Resolu=C3=A7=C3=A3o:</strong> Compreens=C3=A3o de que sucesso sem sig=
+nificado =C3=A9 vazio</p></li></ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Contradi=C3=A7=C3=A3o 2:</s=
+trong> Especialista em IA (artificial) =E2=86=92 Defensor da humanidade e p=
+rop=C3=B3sito (natural)</p>
+<ul style=3D"padding-left: 16px;"><li style=3D"-ms-text-size-adjust: 100%; =
+-webkit-text-size-adjust: 100%;"><p style=3D"-ms-text-size-adjust: 100%; -w=
+ebkit-text-size-adjust: 100%; display: block !important; margin: 1em 0;"><s=
+trong>Resolu=C3=A7=C3=A3o:</strong> IA como ferramenta para amplificar o hu=
+mano, n=C3=A3o substitu=C3=AD-lo</p></li></ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Contradi=C3=A7=C3=A3o 3:</s=
+trong> Comunidade de milhares =E2=86=92 Prioridade =C3=A0 fam=C3=ADlia e te=
+mpo limitado</p>
+<ul style=3D"padding-left: 16px;"><li style=3D"-ms-text-size-adjust: 100%; =
+-webkit-text-size-adjust: 100%;"><p style=3D"-ms-text-size-adjust: 100%; -w=
+ebkit-text-size-adjust: 100%; display: block !important; margin: 1em 0;"><s=
+trong>Resolu=C3=A7=C3=A3o:</strong> Sistemas escal=C3=A1veis que libertam s=
+eu tempo pessoal</p></li></ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>IX. CRONOLOGIA CONSOLIDADA</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Per=C3=ADodo - Evento/Fase =
+- Significado</strong></p>
+<ol start=3D"1" style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>1990 - </strong>Nascimento e=
+m Canoas/RS - Origem ga=C3=BAcha</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2009-2016 - </strong>Ag=C3=
+=AAncia Interactive Studio - Primeiros passos em tecnologia</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2016 - </strong>Mudan=C3=A7a=
+ para Florian=C3=B3polis - Expans=C3=A3o de horizontes</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2016-2018 - </strong>Ingl=C3=
+=AAs Winner (s=C3=B3cio) - Entrada no marketing digital</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2018-2020 - </strong>Grupo N=
+eolife (CEO) - Auge financeiro (R$ 150M+)</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2020-2021 - </strong>Camila =
+Zen (CEO) - Transi=C3=A7=C3=A3o para prop=C3=B3sito</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2021-2022 - </strong>Ano sab=
+=C3=A1tico - Redescobrimento e estudos de IA</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2023.03.24 - </strong>Retorn=
+o: "=C3=80 Beira do Abismo" - Renascimento p=C3=BAblico</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2024.02 - </strong>Nasciment=
+o de Kael - Paternidade</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2024.03 - </strong>Funda=C3=
+=A7=C3=A3o: 300 Lend=C3=A1rios - Comunidade Lend=C3=A1ria</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2024.05 - </strong>Projeto A=
+judeRS - IA para bem social</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>2024-2025 - </strong>Expans=
+=C3=A3o para 20.000+ alunos - Consolida=C3=A7=C3=A3o como l=C3=ADder em IA<=
+br></p></li>
+</ol>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>X. S=C3=8DNTESE INVESTIGATIVA</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Alan Nicolas =C3=A9 um caso singula=
+r de <strong>reinven=C3=A7=C3=A3o intencional</strong>. Sua trajet=C3=B3ria=
+ n=C3=A3o segue o padr=C3=A3o linear de especializa=C3=A7=C3=A3o crescente,=
+ mas sim um movimento em espiral: dom=C3=ADnio t=C3=A9cnico =E2=86=92 desco=
+nstru=C3=A7=C3=A3o filos=C3=B3fica =E2=86=92 s=C3=ADntese transformadora.</=
+p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>O que o diferencia:</strong=
+></p>
+<ol start=3D"1" style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Amplitude intelectual incomu=
+m</strong> =E2=80=94 Integra tecnologia de ponta com filosofia antiga</p></=
+li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Coragem de reinventar no aug=
+e</strong> =E2=80=94 Abandonou R$ 150M para buscar significado</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Capacidade de s=C3=ADntese</=
+strong> =E2=80=94 Transforma conhecimento complexo em sistemas aplic=C3=A1v=
+eis</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Constru=C3=A7=C3=A3o de trib=
+o</strong> =E2=80=94 N=C3=A3o vende produtos, constr=C3=B3i movimento</p></=
+li>
+</ol>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>O padr=C3=A3o subjacente:</=
+strong><br>Alan n=C3=A3o cria para acumular. Cria para <strong>libertar</st=
+rong> =E2=80=94 primeiro a si mesmo (da armadilha do sucesso vazio), depois=
+ seus alunos (da obsolesc=C3=AAncia tecnol=C3=B3gica), finalmente a humanid=
+ade (da amea=C3=A7a da IA descontrolada).</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Sua biografia revela n=C3=A3o um em=
+preendedor que descobriu IA, mas um <strong>fil=C3=B3sofo-tecn=C3=B3logo</s=
+trong> que encontrou na IA a ferramenta para materializar uma vis=C3=A3o ex=
+istencial: usar o artificial para preservar e amplificar o essencialmente h=
+umano.</p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Arcanum of the Macines:</st=
+rong> Sistema de Reconstitui=C3=A7=C3=A3o Biogr=C3=A1fica<br><strong>Data d=
+o relat=C3=B3rio:</strong> 21 de outubro de 2025<br><strong>Status:</strong=
+> Etapa 1 conclu=C3=ADda =E2=80=94 Estrutura cronol=C3=B3gica e psicol=C3=
+=B3gica estabelecida<br><strong>Pr=C3=B3ximos passos:</strong> 41 6e c3 a1 =
+6c 69 73 65 20 64 65 20 69 6d 70 61 63 74 6f 2c 20 6d 61 70 65 61 6d 65 6e =
+74 6f 20 64 65 20 69 6e 66 6c 75 c3 aa 6e 63 69 61 73 20 65 20 70 6f 6e 74 =
+6f 73 20 64 65 20 69 6e 66 6c c3 aa 78 c3 a3 6f 2e</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Nota final:</strong><br>Os =
+dados foram coletados exclusivamente de fontes p=C3=BAblicas verific=C3=A1v=
+eis. Nenhuma informa=C3=A7=C3=A3o foi criada ou inferida sem registro docum=
+ental. A coer=C3=AAncia temporal foi preservada rigorosamente. O ser recons=
+titu=C3=ADdo =C3=A9 Alan Nicolas conforme seus pr=C3=B3prios rastros no tec=
+ido informacional =E2=80=94 n=C3=A3o uma interpreta=C3=A7=C3=A3o, mas um es=
+pelhamento estruturado de sua pr=C3=B3pria autoria dispersa.</p>
+</div>
+                          </div>
+                          <p style=3D"-ms-text-size-adjust: 100%; -webkit-t=
+ext-size-adjust: 100%; margin: 1em 0;">
+                            <a class=3D"btn-primary" href=3D"https://email.=
+notification.circle.so/c/eJwUzkGurCAQheHV6AwDiKADBm_iNjoFVdqVh2AQO927v3F4kp=
+P8XyzHcWduvxejn90oVY_emqgc9uSVs0paI0fVv70bg7LSTXPUdtkM0YQqSKOkhc1ZvfXs7by5Y=
+KZtVrBML6XHhZRU2qoJZGck0pnK76DcRID4f6_lziiQNrhTE7OJi1lcWFCY73WcwwGc-uTfrZ1X=
+N_7r9NrpNZbHi4A0fBghUUaoDEMsxxDqc-j0miCUCq1ULgJJMHR6vfhqdMCzK8WSr8bt5ghFBC5=
+7hY0jCEiQReZYElzipHom-nL7CeC-etgpR4aG387I_dE91f7j9V8AAAD__z6bayE" style=3D'=
+-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin-top: 1re=
+m !important; height: 38px !important; line-height: 39px !important; paddin=
+g-left: 20px !important; padding-right: 20px !important; color: #FFFFFF !im=
+portant; background-color: #242424 !important; border-radius: 6px !importan=
+t; font-size: 15px !important; text-decoration: none !important; font-weigh=
+t: 600 !important; text-align: center !important; display: inline-block !im=
+portant; cursor: pointer !important; font-family: "SF Pro Text", -apple-sys=
+tem, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto=
+ Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol=
+", "Noto Color Emoji" !important;'>View post</a>
+                          </p>
+                    </td>
+                  </tr>
+                </table>
+<!-- // CONTENT TABLE -->
+                <!--[if gte MSO 9]>
+                      </td>
+                    </tr>
+                  </table>
+                <![endif]-->
+              </td>
+            </tr>
+          </table>
+<!-- // FLEXIBLE CONTAINER -->
+        </td>
+      </tr>
+    </table>
+<!-- // CENTERING TABLE -->
+  </td>
+</tr>
+<!-- // MODULE ROW -->
+
+
+
+
+
+
+  <!-- Section // Footer  -->
+            <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"padding-bottom: 24px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -=
+ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"font-family-mailer-v2" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0" width=3D"600" style=3D"width: 600px; padding-top=
+: 48px; border-spacing: 0; border-collapse: collapse; mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: 100%; font-family: 'SF UI Text', 'SF Pro Text', -apple-system, BlinkMac=
+SystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-=
+serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Colo=
+r Emoji' !important;">
+  <tr>
+    <td height=3D"1" style=3D"border-bottom-width: 1px; border-bottom-color=
+: #D2D7DB; border-bottom-style: solid; line-height: 1px; font-size: 1px; ms=
+o-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -we=
+bkit-text-size-adjust: 100%;">=C2=A0</td>
+  </tr>
+  <tr>
+    <td style=3D"padding-bottom: 48px; padding-top: 48px; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-=
+adjust: 100%;" align=3D"left">
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJxUz7uOozoAgOGnMV0ifMFAQTHnE=
+I92pTjaVWZYaCLfIAYbEJfR4Kdfpdz2r_5PTd7vo92Oh9VFluIYRrqgRMFUR6aAKYUxJTGG0bOg=
+SBKVYJwhCo3QVKUoEYhCrWGm87aNbEGzNpUkaTMo8uQBEc4NjCGiMBExILE2s5sOb8btJIUaumX=
+aR33SphW7204ZUTnJU5nrE_le_Xz2wrrIFc9tm1eA3wBiADE1vX610Ob8ZbVwZtRiseKsJn-WC0=
+Bs3qWzCiC2j-suV7VYaQBm62Dnxz-p3JbdAES3aTAjwGVdaSc9n-s_vwdz-W-UFZvl_0kvUZzeS=
+hWu5SXlJfPN_cdxe-eehzo0_RDq6oJr__N5uz9dU3Yxrz77a3A9D5_9taxDUzHHq4-Dl78O_s4c=
+v6vQ9B-Eh7fA-xpdu2gpRGdGZcWmvwGJu5f8JYq-CvQ3AAD__0d8ico">Change notificatio=
+n settings</a>
+      =C2=A0=C2=A0
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJwUz0uOmzAAANDTmF0i2xgDCxbTE=
+o9aKY5aZYbCZuRfiIltEJ9R8Omr3OA9NXq_BbvuX1ZXRZ5ClOiKEoVynZgK5RRBSmCKknulaF5q=
+IQwuqM4MJaaEFN4EQkZn2BCV2IoWt1yS7FYgUWZfCKelQRBhijIBAYHaTG7cvQnrQQr16OdxC_q=
+gzU1sbj0URJWkzGWpD-S5-OnohXWJq-7rOi0gfQOYAczU-PJqoc3x22rhTNBituKoRn-UM8Bs2q=
+SzCmC2hWWTi5qtNCBl6_gwAaR122gnPZ_af38f5vQjyIZN8mc2SAzzS63iuT7lvGa-u_7aL-_c8=
+9jGbnjEtjmlrf99v1zvrqt7yJvP4RzdwOPncK7b2DXM8eZj5_Wfnb8zx68qdsMH4fEt8qHF5z6Z=
+K9GboKxY9RMQ2L9-L3fyXeH_AQAA___WdICJ">Unsubscribe from all emails</a>
+    </td>
+  </tr>
+
+
+  <tr>
+    <td style=3D"padding-bottom: 48px; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" alig=
+n=3D"left">
+      <a href=3D"https://email.notification.circle.so/c/eJw0z8GOrCAQheGnwZ0=
+dCkqUBYubdHwNg1RpkytKFCbdbz9xJrP9zuLPCUdKdY_lM0VyQ68lNOQMBuipYQe9AWlQamhejp=
+e5R21QSVQQJA4cDNCigrckvcYmOjMs_YzdMoC33QRKWwYJykDnpUBJnLfjk3gv7ezD__U86k4t8=
+eLrVtoBg0Xbz5ZafF8pP5KPW7O5Vyn5EvqfUKNQo8_5evicN36EIwk11utXhRpDPMPG7d-nyPcU=
+CTppTQdGdUKPtaTpOuoZWOjnxTutZyShzO2JKdYk9JN_0qfzK-8h-kJvgXK98Y42X059BwAA___=
+H-WLV" style=3D"display: inline-block; -ms-text-size-adjust: 100%; -webkit-=
+text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+140px; height: 47px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/6c42=
+c3c0-55b0-40e8-aed0-6e7921f1649c/498x167.png" alt=3D"">
+      </a>
+      <a href=3D"https://email.notification.circle.so/c/eJwcjbFuwyAUAL8GNls=
+8IAYGhkoVvxEBDzuoYJAhVfL3VTrdcrqLrdbnmef7ntFqJRhQtJuMoJAmC2oDtkkmgD5swhBkRA=
+Fh18ZvQRowXJmAioNGJWi2m95VkLddgze3O3BhEjDgG9w8I5Jh6qW9azrnEnz8Oa72PHHBtPtnm=
+YuW0UijgsFFvkbta_W50GIfc_ZBxBfhjnDXi3-vR2tHSWtslXA3ZrsS4c73Pgh3mKbPZRDhMhLx=
+Pdoa8xU_9j_oZf2Rzpj9xBeR7PhcPiX6a_lfAAAA__83YFVg" style=3D"display: inline-=
+block; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+153px; height: 45px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/5bf6=
+c9e4-17ee-4017-80e3-0984088995f5/153x45.png" alt=3D"">
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+
+            </td>
+          </tr>
+
+        </table>
+<!-- // EMAIL CONTAINER -->
+      </td>
+    </tr>
+  </table>
+</center>
+
+
+
+
+<img width=3D"1" height=3D"1" alt=3D"" src=3D"https://email.notification.ci=
+rcle.so/o/eJwUyF1uwyAMAODTlLdUGMzfA2epjG0ytJBUXTK1t5_2-vEx57WP8_MYUnPyFozUi=
+AxJjFZIEWxE68F81aydwfdmfUFyFCQ4bcioCQkoghk15p4ahp6BSniA80XBgosQyN7Qij634zN1=
+P5dG_L2-jmuXRbTTtZ1LRi5YUiuy4PtnPu-TxmZelVbdedAp7xva9R_vfEzzW91fAAAA__-ofjo=
+L"></body>
+</html>
+
+--37a9f2c36a3fa2f02e24297841df0e8c9ce84e8a5a63319e703bf7220090--

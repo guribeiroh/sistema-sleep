@@ -1,0 +1,923 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a10:fe07:b0:670:f42f:46e5 with SMTP id hd7csp4240228pxb;
+        Thu, 23 Oct 2025 11:53:24 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IF+4Bqb0hg6eGu6w20NX37l/l4yIFLq4JdV2fCIJqs2kFyt3Gau0jAvaoAO4IYj5/8ot5+H
+X-Received: by 2002:a05:690c:4a06:b0:785:cf36:6b72 with SMTP id 00721157ae682-785cf366ba7mr33151927b3.50.1761245604642;
+        Thu, 23 Oct 2025 11:53:24 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761245604; cv=none;
+        d=google.com; s=arc-20240605;
+        b=ieAuTCs78vNRgSW3Q6ZJn1yr9rj9IaKxfqS4qBvOGp4XwFHfZPoRBPKFI6ZwlcW94U
+         G9IEtP+ROz17B5mL5dk/UqjdriymEO8HEUm51i6jw/kIIICBGz1X0hhB3uB12UIniu1H
+         yveRKi6+IV9QpP7knSmtT7xADPowUA8SE89kpaxCdZ9L01ulqyzWyq0jA+5Kn1IzhSU1
+         NIpKI9FzkBAWLNeiJE+hXtggV8uUdBIKkPqKj48Cv93wgzzpZBPFLH4iZwgGdRTXvz4B
+         hbyy6MwNzL+GquRpiKEAdKX1pifaS8zFiES0NGtI3nXveLIO/uOKTgxilG8huKYhQYc/
+         Cwow==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=mime-version:list-unsubscribe-post:list-unsubscribe:list-id
+         :feedback-id:message-id:date:to:reply-to:from:subject:dkim-signature
+         :dkim-signature;
+        bh=akGUt6vNaqcyQv9ztyFneqtL5dwP22xJ898/aj6ng2Q=;
+        fh=Ej6WjacrDBgpHxKQJOu0pNGJ505vq899TnvXjWyJrQc=;
+        b=DSGCuTAyhjqRoahd8vDbyjUm8omS6r3aw6yfic4B3LnDtytIRpDIglmmT5kzSJt3yD
+         lK+UyxRz8nIeYbx4IC9PLSYVencw7xU9aYoLlTDr5NdiFuY+TB2yUJAbR6xwwVXXZpYR
+         vQjUnjYys/PVKDC820bozH7L4qyT1hMr5jMgDirT4qj//19qEiu0NU5bVI1RZagPWkQR
+         pkU84No1yYp7eAr8mDuKGel25v9ozMg5F5UjJJCcM+f1niDd+yXb6XHvfitP16tnw6TI
+         3baTqEfPaKsFIsU2YcAKox47FQb3Fi4CL9we5KpFjUiiwQN94/QeUeocVzS130B71r0j
+         KGXw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.mcsv.net header.s=k2 header.b="GjR/ZqCG";
+       dkim=pass header.i=@digitalmanager.guru header.s=k1 header.b=OX01QNzW;
+       spf=pass (google.com: domain of bounce-mc.us16_77700594.13396620-9a8ed9ab20@mail91.atl31.mcdlv.net designates 205.201.134.91 as permitted sender) smtp.mailfrom=bounce-mc.us16_77700594.13396620-9a8ed9ab20@mail91.atl31.mcdlv.net;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=digitalmanager.guru
+Return-Path: <bounce-mc.us16_77700594.13396620-9a8ed9ab20@mail91.atl31.mcdlv.net>
+Received: from mail91.atl31.mcdlv.net (mail91.atl31.mcdlv.net. [205.201.134.91])
+        by mx.google.com with ESMTPS id 00721157ae682-785cd7ac424si18833387b3.823.2025.10.23.11.53.24
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Thu, 23 Oct 2025 11:53:24 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce-mc.us16_77700594.13396620-9a8ed9ab20@mail91.atl31.mcdlv.net designates 205.201.134.91 as permitted sender) client-ip=205.201.134.91;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.mcsv.net header.s=k2 header.b="GjR/ZqCG";
+       dkim=pass header.i=@digitalmanager.guru header.s=k1 header.b=OX01QNzW;
+       spf=pass (google.com: domain of bounce-mc.us16_77700594.13396620-9a8ed9ab20@mail91.atl31.mcdlv.net designates 205.201.134.91 as permitted sender) smtp.mailfrom=bounce-mc.us16_77700594.13396620-9a8ed9ab20@mail91.atl31.mcdlv.net;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=digitalmanager.guru
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=gmail.mcsv.net;
+	s=k2; t=1761245556; x=1761331956;
+	bh=akGUt6vNaqcyQv9ztyFneqtL5dwP22xJ898/aj6ng2Q=;
+	h=Subject:From:Reply-To:To:Date:Message-ID:X-MC-User:Feedback-ID:
+	 List-ID:List-Unsubscribe:List-Unsubscribe-Post:Content-Type:
+	 MIME-Version:CC:Date:Subject:From;
+	b=GjR/ZqCGwxxAvG0apkMTnc6vMlzr9XHLN8/X0/eER0+LIdRHJ67tDMUVOLq4tzKXf
+	 CIrCKuSGEKtBE0t8+mCs+uwBwK+0H164TTJoqPkq+S8nJznoxqTsph8KIxYs+Engjx
+	 UlvKfT+gDwrJBes7kBm6xh4yVKW98iBJ/v9cAaqdidYvsXWIrdcXyhOC85CYbmXo4l
+	 DvEAdT94JhX3aPaxVdYES3ubASEAYqrCb2Fw09vWh2PdfZKNZhX5axghrS1bRvK0bX
+	 f/xujSTsXG0TUt3VQxRItNNtPGwqhqQ1SnN9ciaWLTQKmgfCnz/kb9pZKwuO0+ghvU
+	 99na9R9osRsBA==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=digitalmanager.guru;
+	s=k1; t=1761245556; x=1761515556; i=meajuda@digitalmanager.guru;
+	bh=akGUt6vNaqcyQv9ztyFneqtL5dwP22xJ898/aj6ng2Q=;
+	h=Subject:From:Reply-To:To:Date:Message-ID:X-MC-User:Feedback-ID:
+	 List-ID:List-Unsubscribe:List-Unsubscribe-Post:Content-Type:
+	 MIME-Version:CC:Date:Subject:From;
+	b=OX01QNzWR79sDmGVoEtRq8nDTxESe9jhvHzAWRdY4FAjYkLzkTi7NkvtWFo/cAI1X
+	 sbLAMtSKlqUBYrzHLD1Wlk4ywjeFoAjrGic+XVHjYgRfCCjSFye3FGS5uFtkM1JKGL
+	 3z7nuquXhXO40iBoveqeSx4LeVCkSHdcua7cNnAY=
+Received: from localhost (localhost [127.0.0.1])
+	by mail91.atl31.mcdlv.net (Mailchimp) with ESMTP id 4cswBr5YMWzLffs9W
+	for <agenciatdx@gmail.com>; Thu, 23 Oct 2025 18:52:36 +0000 (GMT)
+Subject: =?utf-8?Q?Gustavo=2C=20O=20QUE=20ROLOU=20NO=20GURU=20TALKS=20DE=20HOJE=3F?=
+From: Carlos da Guru <meajuda@digitalmanager.guru>
+Reply-To: =?utf-8?Q?Carlos=20da=20Guru?= <meajuda@digitalmanager.guru>
+To: =?utf-8?Q?Gustavo?= <agenciatdx@gmail.com>
+Date: Thu, 23 Oct 2025 18:52:19 +0000
+Message-ID: <28434f39fe9654aa687278943.9a8ed9ab20.20251023185209.892bf78811.8cd100db@mail91.atl31.mcdlv.net>
+X-Mailer: Mailchimp Mailer - **CID892bf788119a8ed9ab20**
+X-Campaign: mailchimp28434f39fe9654aa687278943.892bf78811
+X-campaignid: mailchimp28434f39fe9654aa687278943.892bf78811
+X-Report-Abuse: Please report abuse for this campaign here: https://mailchimp.com/contact/abuse/?u=28434f39fe9654aa687278943&id=892bf78811&e=9a8ed9ab20
+X-MC-User: 28434f39fe9654aa687278943
+Feedback-ID: 77700594:77700594.13396620:us16:mc
+List-ID: 28434f39fe9654aa687278943mc list <28434f39fe9654aa687278943.25189.list-id.mcsv.net>
+X-Accounttype: pr
+List-Unsubscribe: <https://guru.us16.list-manage.com/unsubscribe?u=28434f39fe9654aa687278943&id=ca2bb6d07d&t=h&e=9a8ed9ab20&c=892bf78811>, <mailto:unsubscribe-mc.us16_28434f39fe9654aa687278943.892bf78811-9a8ed9ab20@unsubscribe.mailchimpapp.net?subject=unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Content-Type: multipart/alternative; boundary="_----------=_MCPart_962724697"
+MIME-Version: 1.0
+
+This is a multi-part message in MIME format
+
+--_----------=_MCPart_962724697
+Content-Type: text/plain; charset="utf-8"; format="fixed"
+Content-Transfer-Encoding: quoted-printable
+
+Oi Gustavo=2C tudo bem?
+
+=F0=9F=8E=A7 J=C3=A1 est=C3=A1 no ar mais um epis=C3=B3dio do Guru Talks!
+
+Hoje foi ao ar a Guru Talks 105=2C e Andr=C3=A9 Cruz decidiu fazer o que p=
+ouca gente est=C3=A1 fazendo: falar o que precisa ser dito=2C mesmo quando=
+ ningu=C3=A9m mais quer falar.
+
+Com a Black Friday se aproximando=2C ele lan=C3=A7ou um alerta firme sobre=
+ o que est=C3=A1 acontecendo nos bastidores do marketing digital brasileir=
+o: veteranos do mercado trocando reputa=C3=A7=C3=A3o por faturamento=2C va=
+lores por hype=2C e clientes por vacas leiteiras.
+
+=E2=80=9CEles n=C3=A3o t=C3=AAm mais nada pra oferecer. S=C3=B3 promessas=
+ vazias. E o desespero de bater a carteira de quem ainda acredita.=E2=80=
+=9D
+
+Andr=C3=A9 criticou com nome e sobrenome a guerra de vaidades entre grande=
+s nomes do mercado=2C que ao inv=C3=A9s de orientar=2C est=C3=A3o promoven=
+do um espet=C3=A1culo de promessas mirabolantes=2C estrat=C3=A9gias rid=C3=
+=ADculas e campanhas de =E2=80=9C=C3=BAltima chance=E2=80=9D para vender o=
+ que j=C3=A1 n=C3=A3o vende mais.
+
+=E2=80=9CN=C3=A3o =C3=A9 sobre faturamento=2C =C3=A9 sobre o que voc=C3=AA=
+ faz para faturar.=E2=80=9D
+
+Andr=C3=A9 tamb=C3=A9m falou sobre as estrat=C3=A9gias rasas=2C promessas=
+ irreais=2C figur=C3=B5es patrocinados por plataformas sem transpar=C3=AAn=
+cia.
+
+E enquanto isso=2C o Brasil real enfrenta infla=C3=A7=C3=A3o=2C inadimpl=
+=C3=AAncia recorde e empreendedores tentando sobreviver=2C sem saber que e=
+st=C3=A3o sendo manipulados por campanhas baseadas em desespero=2C n=C3=A3=
+o em entrega.
+
+=E2=80=9CEles n=C3=A3o est=C3=A3o preocupados com seu resultado. Est=C3=A3=
+o preocupados com o pr=C3=B3prio.=E2=80=9D
+
+A live tamb=C3=A9m revelou como funcionam as m=C3=BAltiplas linhas de rece=
+ita ocultas desses players:
+1. Vendem produtos com promessas irreais;
+2. S=C3=A3o afiliados uns dos outros=2C monetizando suas pr=C3=B3prias aud=
+i=C3=AAncias em loop;
+3. Recebem patroc=C3=ADnio direto das plataformas;
+4. Participam da receita e margem das plataformas onde atuam;
+5. E ainda culpam o cliente quando o m=C3=A9todo falha.
+
+No fim=2C o convite foi claro:
+
+=E2=80=98=E2=80=99N=C3=A3o contribua com um sistema onde s=C3=B3 o dinheir=
+o importa!=E2=80=99=E2=80=99
+https://www.youtube.com/watch?v=3DY_ZvxlB57KE
+Conhe=C3=A7a o nosso perfil (https://www.capterra.com/p/10014881/DigitalMa=
+nagerGuru/)
+
+Que tal acompanhar no pr=C3=B3ximo Guru Talks?
+
+Ser=C3=A1 no dia 30/10=2C =C3=A0s 14h (hor=C3=A1rio de Bras=C3=ADlia e 17h=
+ hor=C3=A1rio de Lisboa) no LinkedIn (https://www.linkedin.com/company/dig=
+italmanagerguru/) e Youtube (https://www.youtube.com/@DigitalManagerGuru)=
+ .
+
+https://www.instagram.com/digitalmanagerguru/
+https://www.facebook.com/digitalmanagerguru/
+https://www.linkedin.com/company/digitalmanagerguru/
+https://www.youtube.com/digitalmanagerguru
+
+Copyright =C2=A9 *2025* *Digital Manager Guru*=2C Todos os direitos reserv=
+ados.
+
+Quer mudar a maneira como recebe esses emails?
+
+Atualize o seu perfil (https://guru.us16.list-manage.com/profile?u=3D28434=
+f39fe9654aa687278943&id=3Dca2bb6d07d&e=3D9a8ed9ab20&c=3D892bf78811) ou Cance=
+le a Assinatura (https://guru.us16.list-manage.com/unsubscribe?u=3D28434f3=
+9fe9654aa687278943&id=3Dca2bb6d07d&t=3Db&e=3D9a8ed9ab20&c=3D892bf78811)
+--_----------=_MCPart_962724697
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn=
+:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:of=
+fice"><head>
+<!--[if gte mso 15]>
+<xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+<![endif]-->
+<meta charset=3D"UTF-8" />
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge" />
+<meta name=3D"viewport" content=3D"width=3Ddevice-width=2C initial-scale=
+=3D1" />
+<title>*|FNAME|*=2C O QUE ROLOU NO GURU TALKS DE HOJE?</title>
+<link rel=3D"preconnect" href=3D"https://fonts.googleapis.com" />
+<link rel=3D"preconnect" href=3D"https://fonts.gstatic.com" crossorigin=3D=
+"" />
+<style>img{-ms-interpolation-mode:bicubic;}
+table=2C td{mso-table-lspace:0pt;mso-table-rspace:0pt;}
+=2EmceStandardButton=2C .mceStandardButton td=2C .mceStandardButton td a{mso=
+-hide:all!important;}
+p=2C a=2C li=2C td=2C blockquote{mso-line-height-rule:exactly;}
+p=2C a=2C li=2C td=2C body=2C table=2C blockquote{-ms-text-size-adjust:100=
+%;-webkit-text-size-adjust:100%;}
+=2EmcnPreviewText{display:none!important;}
+=2EbodyCell{margin:0 auto;padding:0;width:100%;}
+=2EExternalClass=2C .ExternalClass p=2C .ExternalClass td=2C .ExternalClass=
+ div=2C .ExternalClass span=2C .ExternalClass font{line-height:100%;}
+=2EReadMsgBody=2C .ExternalClass{width:100%;}
+a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!im=
+portant;font-size:inherit!important;font-family:inherit!important;font-wei=
+ght:inherit!important;line-height:inherit!important;}
+body{height:100%;margin:0;padding:0;width:100%;background:#ffffff;}
+p{margin:0;padding:0;}
+table{border-collapse:collapse;}
+td=2C p=2C a{word-break:break-word;}
+h1=2C h2=2C h3=2C h4=2C h5=2C h6{display:block;margin:0;padding:0;}
+img=2C a img{border:0;height:auto;outline:none;text-decoration:none;}
+a[href^=3D"tel"]=2C a[href^=3D"sms"]{color:inherit;cursor:default;text-d=
+ecoration:none;}
+=2EmceColumn .mceButtonLink=2C
+                  .mceColumn-1 .mceButtonLink=2C
+                  .mceColumn-2 .mceButtonLink=2C
+                  .mceColumn-3 .mceButtonLink=2C
+                  .mceColumn-4 .mceButtonLink{min-width:30px;}
+div[contenteditable=3D"true"]{outline:0;}
+=2EmceImageBorder{display:inline-block;}
+=2EmceImageBorder img{border:0!important;}
+body=2C #bodyTable{background-color:rgb(255=2C 255=2C 255);}
+=2EmceText=2C .mcnTextContent=2C .mceLabel{font-family:"Helvetica Neue"=2C H=
+elvetica=2C Arial=2C Verdana=2C sans-serif;}
+=2EmceText=2C .mcnTextContent=2C .mceLabel{color:rgb(50=2C 52=2C 55);}
+=2EmceText p=2C .mceText ol=2C .mceText label=2C .mceText input{margin-botto=
+m:0;}
+=2EmceSpacing-24 .mceInput + .mceErrorMessage{margin-top:-12px;}
+=2EmceSpacing-12 .mceInput + .mceErrorMessage{margin-top:-6px;}
+=2EmceInput{background-color:transparent;border:2px solid rgb(208=2C 208=2C=
+ 208);width:60%;color:rgb(77=2C 77=2C 77);display:block;}
+=2EmceInput[type=3D"radio"]=2C .mceInput[type=3D"checkbox"]{float:left;mar=
+gin-right:12px;display:inline;width:auto!important;}
+=2EmceLabel > .mceInput{margin-bottom:0;margin-top:2px;}
+=2EmceLabel{display:block;}
+=2EmceText p=2C .mcnTextContent p{color:rgb(50=2C 52=2C 55);font-family:"Hel=
+vetica Neue"=2C Helvetica=2C Arial=2C Verdana=2C sans-serif;font-size:15px=
+;font-weight:normal;line-height:1.25;mso-line-height-alt:125%;text-align:l=
+eft;letter-spacing:0;direction:ltr;margin:10px 0;}
+=2EmceText a=2C .mcnTextContent a{color:rgb(100=2C 84=2C 202);font-style:nor=
+mal;font-weight:bold;text-decoration:underline;direction:ltr;}
+p.mcePastedContent=2C h1.mcePastedContent=2C h2.mcePastedContent=2C h3.mce=
+PastedContent=2C h4.mcePastedContent{text-align:left;}
+=2EmceSectionFooter .mceText p=2C .mceSectionFooter .mcnTextContent p{font-s=
+ize:12px;}
+#d40 p=2C #d40 h1=2C #d40 h2=2C #d40 h3=2C #d40 h4=2C #d40 ul{text-align:c=
+enter;}
+@media only screen and (max-width: 480px) {
+body=2C table=2C td=2C p=2C a=2C li=2C blockquote{-webkit-text-size-adjust=
+:none!important;}
+body{width:100%!important;min-width:100%!important;}
+body.mobile-native{-webkit-user-select:none;user-select:none;transition:tr=
+ansform 0.2s ease-in;transform-origin:top center;}
+colgroup{display:none;}
+=2EmceLogo img=2C .mceImage img=2C .mceSocialFollowIcon img{height:auto!impo=
+rtant;}
+=2EmceWidthContainer{max-width:660px!important;}
+=2EmceColumn=2C .mceColumn-2{display:block!important;width:100%!important;}
+=2EmceColumn-forceSpan{display:table-cell!important;width:auto!important;}
+=2EmceColumn-forceSpan .mceButton a{min-width:0!important;}
+=2EmceReverseStack{display:table;width:100%;}
+=2EmceColumn-1{display:table-footer-group;width:100%!important;}
+=2EmceColumn-3{display:table-header-group;width:100%!important;}
+=2EmceColumn-4{display:table-caption;width:100%!important;}
+=2EmceKeepColumns .mceButtonLink{min-width:0;}
+=2EmceBlockContainer=2C .mceSpacing-24{padding-right:16px!important;padding-=
+left:16px!important;}
+=2EmceBlockContainerE2E{padding-right:0;padding-left:0;}
+=2EmceImage=2C .mceLogo{width:100%!important;height:auto!important;}
+=2EmceText img{max-width:100%!important;}
+=2EmceFooterSection .mceText=2C .mceFooterSection .mceText p{font-size:16px!=
+important;line-height:140%!important;}
+=2EmceText p{margin:0;font-size:16px!important;line-height:1.25!important;ms=
+o-line-height-alt:125%;}
+=2EbodyCell{padding-left:16px!important;padding-right:16px!important;}
+=2EmceButtonContainer{width:100%!important;max-width:100%!important;}
+=2EmceButtonLink{padding:16px 28px!important;font-size:11px!important;}
+=2EmceDividerContainer{width:100%!important;}
+#b2{padding:0 0 12px!important;}
+#b2 table=2C #b74 table{margin-left:auto!important;margin-right:auto!impor=
+tant;float:none!important;}
+#b40 .mceTextBlockContainer{padding:12px 16px!important;}
+#gutterContainerId-40=2C #gutterContainerId-55=2C #gutterContainerId-73{pa=
+dding:0!important;}
+#b55 .mceTextBlockContainer=2C #b56=2C #b73 .mceTextBlockContainer=2C #b74=
+{padding:12px 24px!important;}
+#b56 table{float:none!important;margin:0 auto!important;}
+#b56 .mceButtonLink{padding-top:12px!important;padding-bottom:12px!importa=
+nt;font-size:16px!important;}
+#b72 .mceDividerBlock{border-top-width:2px!important;}
+#b72{padding:10px 24px!important;}
+}
+@media only screen and (max-width: 640px) {
+=2EmceClusterLayout td{padding:4px!important;}
+}</style></head>
+<body>
+<!--
+-->
+<!--[if !gte mso 9]><!----><span class=3D"mcnPreviewText" style=3D"displa=
+y:none; font-size:0px; line-height:0px; max-height:0px; max-width:0px; opa=
+city:0; overflow:hidden; visibility:hidden; mso-hide:all;">Proteja sua car=
+teira nesta Black Friday.</span><!--<![endif]-->
+<!--
+-->
+<div style=3D"display: none; max-height: 0px; overflow: hidden;">=CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C=
+ =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0=
+ =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=
+  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87=C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD=
+ =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD</div><div styl=
+e=3D"display:none;"><img src=3D"https://guru.us16.list-manage.com/track/op=
+en.php?u=3D28434f39fe9654aa687278943&id=3D892bf78811&e=3D9a8ed9ab20" heig=
+ht=3D"1" width=3D"1" style=3D"display:none;" alt=3D""></div>
+<center>
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" height=3D"100%" wi=
+dth=3D"100%" id=3D"bodyTable" style=3D"background-color: rgb(255=2C 255=2C=
+ 255);">
+<tbody><tr>
+<td class=3D"bodyCell" align=3D"center" valign=3D"top">
+<table id=3D"root" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%"><tbody data-block-id=3D"9" class=3D"mceWrapper"><tr><td style=3D=
+"background-color:transparent" valign=3D"top" align=3D"center" class=3D"mc=
+eSectionHeader"><!--[if (gte mso 9)|(IE)]><table align=3D"center" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"660" style=3D"width:66=
+0px;"><tr><td><![endif]--><table border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"max-width:660px" role=3D"presentation"><t=
+body><tr><td style=3D"background-color:#ffffff" valign=3D"top" class=3D"mc=
+eWrapperInner"><table align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"8"><tb=
+ody><tr class=3D"mceRow"><td style=3D"background-position:center;backgroun=
+d-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation=
+"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0" valign=3D"top" c=
+lass=3D"mceColumn" id=3D"mceColumnId--12" data-block-id=3D"-12" colspan=3D=
+"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"padding-top=
+:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top" class=
+=3D"mceGutterContainer" id=3D"gutterContainerId-7"><table border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse:s=
+eparate" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;paddi=
+ng-bottom:0;padding-right:0;padding-left:0;border:0;border-radius:0" valig=
+n=3D"top" id=3D"b7"><table align=3D"center" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"7=
+" id=3D"section_d14266ee4a52bd9c5e015f486846e56b" class=3D"mceLayout"><tbo=
+dy><tr class=3D"mceRow"><td style=3D"background-position:center;background=
+-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"=
+><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--11"=
+ data-block-id=3D"-11" colspan=3D"12" width=3D"100%"><table border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><t=
+body><tr><td style=3D"border:0;border-radius:0" valign=3D"top" align=3D"ce=
+nter" id=3D"b-5"><table align=3D"center" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"-5">=
+<tbody><tr class=3D"mceRow"><td style=3D"background-position:center;backgr=
+ound-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presenta=
+tion"><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId-=
+-16" data-block-id=3D"-16" colspan=3D"12" width=3D"100%"><table border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation=
+"><tbody><tr><td style=3D"border:0;border-radius:0" valign=3D"top" id=3D"b=
+6"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" role=3D"presentation" data-block-id=3D"6"><tbody><tr clas=
+s=3D"mceRow"><td style=3D"background-position:center;background-repeat:no-=
+repeat;background-size:cover" valign=3D"top"><table border=3D"0" cellpaddi=
+ng=3D"0" cellspacing=3D"24" width=3D"100%" role=3D"presentation"><tbody><t=
+r><td style=3D"padding-top:0;padding-bottom:0" valign=3D"center" class=3D"=
+mceColumn" id=3D"mceColumnId-3" data-block-id=3D"3" colspan=3D"12" width=
+=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" role=3D"presentation"><tbody><tr><td style=3D"background-color:tran=
+sparent;padding-top:20px;padding-bottom:0;padding-right:0;padding-left:45p=
+x;border:0;border-radius:0" valign=3D"top" class=3D"mceImageBlockContainer=
+" align=3D"left" id=3D"b2"><div><!--[if !mso]><!--></div><table align=3D"=
+left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"15%" style=
+=3D"border-collapse:separate;margin:0;vertical-align:top;max-width:15%;wid=
+th:15%;height:auto" role=3D"presentation" data-testid=3D"image-2"><tbody><=
+tr><td style=3D"border:0;border-radius:0;margin:0" valign=3D"top"><img alt=
+=3D"" src=3D"https://mcusercontent.com/28434f39fe9654aa687278943/images/64=
+62b0fc-3641-18c5-7626-0b9e771cbadf.png" width=3D"92.25" height=3D"auto" st=
+yle=3D"display:block;max-width:100%;height:auto;border-radius:0" class=3D"=
+imageDropZone mceLogo" data-block-id=3D"2" /></td></tr></tbody></table><di=
+v><!--<![endif]--></div><div>
+<!--[if mso]>
+<span class=3D"mceImageBorder" style=3D"border:0;border-width:2px;vertical=
+-align:top;margin:0"><img role=3D"presentation" class=3D"imageDropZone mce=
+Logo" src=3D"https://mcusercontent.com/28434f39fe9654aa687278943/images/64=
+62b0fc-3641-18c5-7626-0b9e771cbadf.png" alt=3D"" width=3D"92.25" height=3D=
+"auto" style=3D"display:block;max-width:92.25px;width:92.25px;height:auto"=
+/></span>
+<![endif]-->
+</div></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbod=
+y></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></=
+tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></t=
+r></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td=
+></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table>=
+<!--[if (gte mso 9)|(IE)]></td></tr></table><![endif]--></td></tr></tbod=
+y><tbody data-block-id=3D"38" class=3D"mceWrapper"><tr><td style=3D"backgr=
+ound-color:transparent" valign=3D"top" align=3D"center" class=3D"mceSectio=
+nBody"><!--[if (gte mso 9)|(IE)]><table align=3D"center" border=3D"0" cel=
+lspacing=3D"0" cellpadding=3D"0" width=3D"660" style=3D"width:660px;"><tr>=
+<td><![endif]--><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" style=3D"max-width:660px" role=3D"presentation"><tbody><tr><=
+td style=3D"background-color:#ffffff" valign=3D"top" class=3D"mceWrapperIn=
+ner"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"100%" role=3D"presentation" data-block-id=3D"37"><tbody><tr c=
+lass=3D"mceRow"><td style=3D"background-position:center;background-repeat:=
+no-repeat;background-size:cover" valign=3D"top"><table border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody>=
+<tr><td style=3D"padding-top:0;padding-bottom:0" valign=3D"top" class=3D"m=
+ceColumn" id=3D"mceColumnId--13" data-block-id=3D"-13" colspan=3D"12" widt=
+h=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:15px;p=
+adding-bottom:15px;padding-right:0;padding-left:0" valign=3D"top" class=3D=
+"mceGutterContainer" id=3D"gutterContainerId-68"><table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse:sep=
+arate" role=3D"presentation"><tbody><tr><td style=3D"background-color:#f9f=
+9f9;padding-top:12px;padding-bottom:12px;padding-right:0;padding-left:0;bo=
+rder:0;border-radius:10px" valign=3D"top" class=3D"mceLayoutContainer" id=
+=3D"b68"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"68" id=3D"se=
+ction_1e8c75c307a4216cfb45632b84ea4fc8" class=3D"mceLayout"><tbody><tr cla=
+ss=3D"mceRow"><td style=3D"background-position:center;background-repeat:no=
+-repeat;background-size:cover" valign=3D"top"><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><t=
+r><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--15" data-block=
+-id=3D"-15" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><=
+td style=3D"border:0;border-radius:0" valign=3D"top" align=3D"center" id=
+=3D"b-10"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"-10"><tbody=
+><tr class=3D"mceRow"><td style=3D"background-position:center;background-r=
+epeat:no-repeat;background-size:cover" valign=3D"top"><table border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation">=
+<tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--17" d=
+ata-block-id=3D"-17" colspan=3D"12" width=3D"100%"><table border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbo=
+dy><tr><td style=3D"border:0;border-radius:0" valign=3D"top" id=3D"b71"><t=
+able align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" wid=
+th=3D"100%" role=3D"presentation" data-block-id=3D"71"><tbody><tr class=3D=
+"mceRow"><td style=3D"background-position:center;background-repeat:no-repe=
+at;background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"24" width=3D"100%" role=3D"presentation"><tbody><tr>=
+<td style=3D"padding-top:0;padding-bottom:0" valign=3D"top" class=3D"mceCo=
+lumn" id=3D"mceColumnId-70" data-block-id=3D"70" colspan=3D"12" width=3D"1=
+00%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bott=
+om:0;padding-right:0;padding-left:0" valign=3D"top" class=3D"mceGutterCont=
+ainer" id=3D"gutterContainerId-55"><table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" style=3D"border-collapse:separate" role=3D=
+"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padd=
+ing-right:0;padding-left:0;border:0;border-radius:0" valign=3D"top" id=3D"=
+b55"><table width=3D"100%" style=3D"border:0;background-color:transparent;=
+border-radius:0;border-collapse:separate"><tbody><tr><td style=3D"padding-=
+left:24px;padding-right:24px;padding-top:12px;padding-bottom:12px" class=
+=3D"mceTextBlockContainer"><div data-block-id=3D"55" class=3D"mceText" id=
+=3D"d55" style=3D"width:100%"><p style=3D"text-align: left;">Oi Gustavo=2C tudo bem?<br /></p><p style=3D"text-align: left;"><strong>=F0=9F=
+=8E=A7 J=C3=A1 est=C3=A1 no ar mais um epis=C3=B3dio do Guru Talks</strong=
+>!</p><p class=3D"mcePastedContent" style=3D"line-height: 1.38; margin-top=
+: 12pt; margin-bottom: 12pt; mso-line-height-alt: 138%; direction: ltr;">H=
+oje foi ao ar a <strong>Guru Talks 105</strong>=2C e Andr=C3=A9 Cruz decid=
+iu fazer o que pouca gente est=C3=A1 fazendo: falar o que precisa ser dito=
+=2C mesmo quando ningu=C3=A9m mais quer falar.</p><p>Com a Black Friday se=
+ aproximando=2C ele lan=C3=A7ou um alerta firme sobre o que est=C3=A1 acon=
+tecendo nos bastidores do marketing digital brasileiro: <strong>veteranos=
+ do mercado trocando reputa=C3=A7=C3=A3o por faturamento=2C valores por hy=
+pe=2C e clientes por vacas leiteiras.</strong></p><p>=E2=80=9CEles n=C3=A3=
+o t=C3=AAm mais nada pra oferecer. S=C3=B3 promessas vazias. E o desespero=
+ de bater a carteira de quem ainda acredita.=E2=80=9D</p><p>Andr=C3=A9 cri=
+ticou com nome e sobrenome a guerra de vaidades entre grandes nomes do mer=
+cado=2C que ao inv=C3=A9s de orientar=2C est=C3=A3o promovendo um espet=C3=
+=A1culo de promessas mirabolantes=2C estrat=C3=A9gias rid=C3=ADculas e cam=
+panhas de =E2=80=9C=C3=BAltima chance=E2=80=9D para vender o que j=C3=A1 n=
+=C3=A3o vende mais.</p><p><em>=E2=80=9CN=C3=A3o =C3=A9 sobre faturamento=
+=2C =C3=A9 sobre o que voc=C3=AA faz para faturar.=E2=80=9D</em></p><p>And=
+r=C3=A9 tamb=C3=A9m falou sobre as estrat=C3=A9gias rasas=2C promessas irr=
+eais=2C figur=C3=B5es patrocinados por plataformas sem transpar=C3=AAncia.=
+</p><p>E enquanto isso=2C o Brasil real enfrenta infla=C3=A7=C3=A3o=2C ina=
+dimpl=C3=AAncia recorde e empreendedores tentando sobreviver=2C <strong>se=
+m saber que est=C3=A3o sendo manipulados por campanhas baseadas em desespe=
+ro=2C n=C3=A3o em entrega</strong>.</p><p>=E2=80=9CEles n=C3=A3o est=C3=A3=
+o preocupados com seu resultado. Est=C3=A3o preocupados com o pr=C3=B3prio=
+=2E=E2=80=9D</p><p>A live tamb=C3=A9m revelou como funcionam as <strong>m=C3=
+=BAltiplas linhas de receita ocultas </strong>desses players:</p><ol style=
+=3D"margin-top: 0px; margin-bottom: 0px; padding-inline-start: 48px;"><li>=
+<p class=3D"mcePastedContent" style=3D"line-height: 1.38; margin-top: 12pt=
+; margin-bottom: 0pt; mso-line-height-alt: 138%; direction: ltr;"><span st=
+yle=3D"color:rgb(0=2C 0=2C 0);"><span style=3D"font-size: 11pt"><span styl=
+e=3D"font-family: Arial=2C sans-serif"><span style=3D"background-color: tr=
+ansparent">Vendem produtos com promessas irreais;</span></span></span></sp=
+an></p></li><li><p class=3D"mcePastedContent" style=3D"line-height: 1.38;=
+ margin-top: 0pt; margin-bottom: 0pt; mso-line-height-alt: 138%; direction=
+: ltr;"><span style=3D"color:rgb(0=2C 0=2C 0);"><span style=3D"font-size:=
+ 11pt"><span style=3D"font-family: Arial=2C sans-serif"><span style=3D"bac=
+kground-color: transparent">S=C3=A3o afiliados uns dos outros=2C monetizan=
+do suas pr=C3=B3prias audi=C3=AAncias em loop;</span></span></span></span>=
+</p></li><li><p class=3D"mcePastedContent" style=3D"line-height: 1.38; mar=
+gin-top: 0pt; margin-bottom: 0pt; mso-line-height-alt: 138%; direction: lt=
+r;"><span style=3D"color:rgb(0=2C 0=2C 0);"><span style=3D"font-size: 11pt=
+"><span style=3D"font-family: Arial=2C sans-serif"><span style=3D"backgrou=
+nd-color: transparent">Recebem patroc=C3=ADnio direto das plataformas;</sp=
+an></span></span></span></p></li><li><p class=3D"mcePastedContent" style=
+=3D"line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt; mso-line-heigh=
+t-alt: 138%; direction: ltr;"><span style=3D"color:rgb(0=2C 0=2C 0);"><spa=
+n style=3D"font-size: 11pt"><span style=3D"font-family: Arial=2C sans-seri=
+f"><span style=3D"background-color: transparent">Participam da receita e m=
+argem das plataformas onde atuam;</span></span></span></span></p></li><li>=
+<p class=3D"mcePastedContent" style=3D"line-height: 1.38; margin-top: 0pt;=
+ margin-bottom: 12pt; mso-line-height-alt: 138%; direction: ltr;"><span st=
+yle=3D"color:rgb(0=2C 0=2C 0);"><span style=3D"font-size: 11pt"><span styl=
+e=3D"font-family: Arial=2C sans-serif"><span style=3D"background-color: tr=
+ansparent">E ainda culpam o cliente quando o m=C3=A9todo falha.</span></sp=
+an></span></span></p></li></ol><p>No fim=2C o convite foi claro:</p><p cla=
+ss=3D"last-child"><strong>=E2=80=98=E2=80=99N=C3=A3o contribua com um sist=
+ema onde s=C3=B3 o dinheiro importa!=E2=80=99=E2=80=99</strong></p></div><=
+/td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><td style=
+=3D"background-color:#f9f9f9;padding-top:12px;padding-bottom:12px;padding-=
+right:24px;padding-left:24px;border:0;border-radius:0" valign=3D"top" clas=
+s=3D"mceImageBlockContainer" align=3D"center" id=3D"b74"><div><!--[if !ms=
+o]><!--></div><a href=3D"https://guru.us16.list-manage.com/track/click?u=
+=3D28434f39fe9654aa687278943&id=3D3aa825bc68&e=3D9a8ed9ab20" style=3D"dis=
+play:block" target=3D"_blank" data-block-id=3D"74"><table align=3D"center"=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"=
+border-collapse:separate;margin:0;vertical-align:top;max-width:100%;width:=
+100%;height:auto" role=3D"presentation" data-testid=3D"image-74"><tbody><t=
+r><td style=3D"border:0;border-radius:0;margin:0" valign=3D"top"><img alt=
+=3D"" src=3D"https://mcusercontent.com/28434f39fe9654aa687278943/video_thu=
+mbnails_new/24e4a01b1e1276ed31fc938dc0617e65.png" width=3D"612" height=3D"=
+auto" style=3D"display:block;max-width:100%;height:auto;border-radius:0" c=
+lass=3D"imageDropZone mceImage" /></td></tr></tbody></table></a><div><!--<=
+![endif]--></div><div>
+<!--[if mso]>
+<a href=3D"https://www.youtube.com/watch?v=3DY_ZvxlB57KE"><span class=3D"m=
+ceImageBorder" style=3D"border:0;vertical-align:top;margin:0"><img role=3D=
+"presentation" class=3D"imageDropZone mceImage" src=3D"https://mcuserconte=
+nt.com/28434f39fe9654aa687278943/video_thumbnails_new/24e4a01b1e1276ed31fc=
+938dc0617e65.png" alt=3D"" width=3D"612" height=3D"auto" style=3D"display:=
+block;max-width:612px;width:612px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr><tr><td style=3D"background-color:transparent;padding-top:=
+12px;padding-bottom:12px;padding-right:24px;padding-left:24px;border:0;bor=
+der-radius:0" valign=3D"top" class=3D"mceButtonBlockContainer" align=3D"ce=
+nter" id=3D"b56"><div><!--[if !mso]><!--></div><table align=3D"center" bo=
+rder=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" data-=
+block-id=3D"56" class=3D"mceButtonContainer"><tbody><tr class=3D"mceStanda=
+rdButton"><td style=3D"background-color:#8470f2;border-radius:8px;text-ali=
+gn:center" valign=3D"top" class=3D"mceButton"><a href=3D"https://guru.us16=
+=2Elist-manage.com/track/click?u=3D28434f39fe9654aa687278943&id=3Dc703d2ac55=
+&e=3D9a8ed9ab20" target=3D"_blank" class=3D"mceButtonLink" style=3D"backg=
+round-color:#8470f2;border-radius:8px;border:2px none #555555;color:#f2f2f=
+2;display:block;font-family:'Helvetica Neue'=2C Helvetica=2C Arial=2C Verd=
+ana=2C sans-serif;font-size:16px;font-weight:normal;font-style:normal;padd=
+ing:12px 28px;text-decoration:none;text-align:center;direction:ltr;letter-=
+spacing:0px" rel=3D"noreferrer">Conhe=C3=A7a o nosso perfil</a></td></tr><=
+/tbody></table><div><!--<![endif]--></div><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" data-bloc=
+k-id=3D"56" class=3D"mceButtonContainer"><tbody><tr>
+<!--[if mso]>
+<td align=3D"center">
+<v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml"
+xmlns:w=3D"urn:schemas-microsoft-com:office:word"
+href=3D"https://www.capterra.com/p/10014881/DigitalManagerGuru/"
+style=3D"v-text-anchor:middle; width:219.66px; height:42px;"
+arcsize=3D"4%"
+strokecolor=3D"#8470f2"
+strokeweight=3D"1px"
+fillcolor=3D"#8470f2">
+<v:stroke dashstyle=3D"solid"/>
+<w:anchorlock />
+<center style=3D"
+color: #f2f2f2;
+display: block;
+font-family: 'Helvetica Neue'=2C Helvetica=2C Arial=2C Verdana=2C sans-ser=
+if;
+font-size: 16;
+font-style: normal;
+font-weight: normal;
+letter-spacing: 0px;
+text-decoration: none;
+text-align: center;
+direction: ltr;"
+>
+Conhe=C3=A7a o nosso perfil
+</center>
+</v:roundrect>
+</td>
+<![endif]-->
+</tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table><=
+/td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></tab=
+le></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody><=
+/table></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><=
+td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0"=
+ valign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContainerId-73"><=
+table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" styl=
+e=3D"border-collapse:separate" role=3D"presentation"><tbody><tr><td style=
+=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0;border:0=
+;border-radius:0" valign=3D"top" id=3D"b73"><table width=3D"100%" style=3D=
+"border:0;background-color:#f9f9f9;border-radius:0;border-collapse:separat=
+e"><tbody><tr><td style=3D"padding-left:24px;padding-right:24px;padding-to=
+p:12px;padding-bottom:12px" class=3D"mceTextBlockContainer"><div data-bloc=
+k-id=3D"73" class=3D"mceText" id=3D"d73" style=3D"width:100%"><p class=3D"=
+mcePastedContent">Que tal acompanhar no <strong>pr=C3=B3ximo Guru Talks</s=
+trong>?</p><p class=3D"mcePastedContent last-child">Ser=C3=A1 no dia <stro=
+ng>30/10</strong>=2C =C3=A0s 14h (hor=C3=A1rio de Bras=C3=ADlia e 17h hor=
+=C3=A1rio de Lisboa) no <a href=3D"https://guru.us16.list-manage.com/track=
+/click?u=3D28434f39fe9654aa687278943&id=3D94af5bbb8a&e=3D9a8ed9ab20" targ=
+et=3D"_blank">LinkedIn</a> e <a href=3D"https://guru.us16.list-manage.com/=
+track/click?u=3D28434f39fe9654aa687278943&id=3Dc13293e4c8&e=3D9a8ed9ab20"=
+ target=3D"_blank">Youtube</a>.</p></div></td></tr></tbody></table></td></=
+tr></tbody></table></td></tr><tr><td style=3D"background-color:transparent=
+;padding-top:10px;padding-bottom:10px;padding-right:24px;padding-left:24px=
+;border:0;border-radius:0" valign=3D"top" class=3D"mceDividerBlockContaine=
+r" id=3D"b72"><table align=3D"center" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" width=3D"100%" style=3D"background-color:transparent;width:10=
+0%" role=3D"presentation" class=3D"mceDividerContainer" data-block-id=3D"7=
+2"><tbody><tr><td style=3D"min-width:100%;border-top-width:2px;border-top-=
+style:dashed;border-top-color:#8470f2;line-height:0;font-size:0" valign=3D=
+"top" class=3D"mceDividerBlock">=C2=A0</td></tr></tbody></table></td></tr>=
+<tr><td style=3D"background-color:#f9f9f9;padding-top:20px;padding-bottom:=
+20px;padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D"to=
+p" class=3D"mceLayoutContainer" id=3D"b36"><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presenta=
+tion" data-block-id=3D"36"><tbody><tr class=3D"mceRow"><td style=3D"backgr=
+ound-color:#f9f9f9;background-position:center;background-repeat:no-repeat;=
+background-size:cover;padding-top:0px;padding-bottom:0px" valign=3D"top"><=
+table border=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=3D"100%" rol=
+e=3D"presentation"><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D=
+"mceColumnId--8" data-block-id=3D"-8" colspan=3D"12" width=3D"100%"><table=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"p=
+resentation"><tbody><tr><td style=3D"border:0;border-radius:0" valign=3D"t=
+op" class=3D"mceSocialFollowBlockContainer" id=3D"b-7"><table align=3D"cen=
+ter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation=
+" class=3D"mceSocialFollowBlock" data-block-id=3D"-7"><tbody><tr><td valig=
+n=3D"middle" align=3D"center"><!--[if mso]><table align=3D"left" border=
+=3D"0" cellspacing=3D "0" cellpadding=3D"0"><tr><![endif]--><!--[if mso]=
+><td align=3D"center" valign=3D"top"><![endif]--><table align=3D"left" bo=
+rder=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"display:inline;flo=
+at:left" role=3D"presentation"><tbody><tr><td style=3D"padding-top:3px;pad=
+ding-bottom:3px;padding-left:12px;padding-right:12px" valign=3D"top" class=
+=3D"mceSocialFollowIcon" align=3D"center" width=3D"24"><a href=3D"https://=
+guru.us16.list-manage.com/track/click?u=3D28434f39fe9654aa687278943&id=3D3=
+4fb420704&e=3D9a8ed9ab20" target=3D"_blank" rel=3D"noreferrer"><img class=
+=3D"mceSocialFollowImage" width=3D"24" height=3D"24" alt=3D"Instagram icon=
+" src=3D"https://cdn-images.mailchimp.com/icons/social-block-v3/block-icon=
+s-v3/instagram-outline-gray-40.png" /></a></td></tr></tbody></table><!--[=
+if mso]></td><![endif]--><!--[if mso]><td align=3D"center" valign=3D"top=
+"><![endif]--><table align=3D"left" border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" style=3D"display:inline;float:left" role=3D"presentation"><tbo=
+dy><tr><td style=3D"padding-top:3px;padding-bottom:3px;padding-left:12px;p=
+adding-right:12px" valign=3D"top" class=3D"mceSocialFollowIcon" align=3D"c=
+enter" width=3D"24"><a href=3D"https://guru.us16.list-manage.com/track/cli=
+ck?u=3D28434f39fe9654aa687278943&id=3Dbeb0d7666f&e=3D9a8ed9ab20" target=
+=3D"_blank" rel=3D"noreferrer"><img class=3D"mceSocialFollowImage" width=
+=3D"24" height=3D"24" alt=3D"Facebook icon" src=3D"https://cdn-images.mail=
+chimp.com/icons/social-block-v3/block-icons-v3/facebook-outline-gray-40.pn=
+g" /></a></td></tr></tbody></table><!--[if mso]></td><![endif]--><!--[i=
+f mso]><td align=3D"center" valign=3D"top"><![endif]--><table align=3D"le=
+ft" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"display:inli=
+ne;float:left" role=3D"presentation"><tbody><tr><td style=3D"padding-top:3=
+px;padding-bottom:3px;padding-left:12px;padding-right:12px" valign=3D"top"=
+ class=3D"mceSocialFollowIcon" align=3D"center" width=3D"24"><a href=3D"ht=
+tps://guru.us16.list-manage.com/track/click?u=3D28434f39fe9654aa687278943&=
+id=3D6632ce9c3b&e=3D9a8ed9ab20" target=3D"_blank" rel=3D"noreferrer"><img=
+ class=3D"mceSocialFollowImage" width=3D"24" height=3D"24" alt=3D"LinkedIn=
+ icon" src=3D"https://cdn-images.mailchimp.com/icons/social-block-v3/block=
+-icons-v3/linkedin-outline-gray-40.png" /></a></td></tr></tbody></table><!=
+--[if mso]></td><![endif]--><!--[if mso]><td align=3D"center" valign=3D=
+"top"><![endif]--><table align=3D"left" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" style=3D"display:inline;float:left" role=3D"presentation">=
+<tbody><tr><td style=3D"padding-top:3px;padding-bottom:3px;padding-left:12=
+px;padding-right:12px" valign=3D"top" class=3D"mceSocialFollowIcon" align=
+=3D"center" width=3D"24"><a href=3D"https://guru.us16.list-manage.com/trac=
+k/click?u=3D28434f39fe9654aa687278943&id=3D5d117118a6&e=3D9a8ed9ab20" tar=
+get=3D"_blank" rel=3D"noreferrer"><img class=3D"mceSocialFollowImage" widt=
+h=3D"24" height=3D"24" alt=3D"YouTube icon" src=3D"https://cdn-images.mail=
+chimp.com/icons/social-block-v3/block-icons-v3/youtube-outline-gray-40.png=
+" /></a></td></tr></tbody></table><!--[if mso]></td><![endif]--><!--[if=
+ mso]></tr></table><![endif]--></td></tr></tbody></table></td></tr></tbod=
+y></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></=
+tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></t=
+r></tbody></table><!--[if (gte mso 9)|(IE)]></td></tr></table><![endif]-=
+-></td></tr></tbody><tbody data-block-id=3D"44" class=3D"mceWrapper"><tr><=
+td style=3D"background-color:transparent" valign=3D"top" align=3D"center"=
+ class=3D"mceSectionFooter"><!--[if (gte mso 9)|(IE)]><table align=3D"cen=
+ter" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"660" style=
+=3D"width:660px;"><tr><td><![endif]--><table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"max-width:660px" role=3D"pres=
+entation"><tbody><tr><td style=3D"background-color:#ffffff" valign=3D"top"=
+ class=3D"mceWrapperInner"><table align=3D"center" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-=
+id=3D"43"><tbody><tr class=3D"mceRow"><td style=3D"background-position:cen=
+ter;background-repeat:no-repeat;background-size:cover" valign=3D"top"><tab=
+le border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D=
+"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0" val=
+ign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--14" data-block-id=3D"-1=
+4" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=
+=3D"background-color:#f9f9f9;padding-top:8px;padding-bottom:8px;padding-ri=
+ght:8px;padding-left:8px;border:0;border-radius:0" valign=3D"top" id=3D"b4=
+2"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" role=3D"presentation" data-block-id=3D"42" id=3D"section_=
+f789a54fb62b54cce14820458cf1d4a5" class=3D"mceFooterSection"><tbody><tr cl=
+ass=3D"mceRow"><td style=3D"background-color:#f9f9f9;background-position:c=
+enter;background-repeat:no-repeat;background-size:cover;padding-top:0px;pa=
+dding-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"12" width=3D"100%" role=3D"presentation"><tbody><tr><td style=
+=3D"padding-top:0;padding-bottom:0" valign=3D"top" class=3D"mceColumn" id=
+=3D"mceColumnId--3" data-block-id=3D"-3" colspan=3D"12" width=3D"100%"><ta=
+ble border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=
+=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;p=
+adding-right:0;padding-left:0" valign=3D"top" class=3D"mceGutterContainer"=
+ id=3D"gutterContainerId-40"><table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"border-collapse:separate" role=3D"prese=
+ntation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-ri=
+ght:0;padding-left:0;border:0;border-radius:0" valign=3D"top" align=3D"cen=
+ter" id=3D"b40"><table width=3D"100%" style=3D"border:0;background-color:t=
+ransparent;border-radius:0;border-collapse:separate"><tbody><tr><td style=
+=3D"padding-left:16px;padding-right:16px;padding-top:12px;padding-bottom:1=
+2px" class=3D"mceTextBlockContainer"><div data-block-id=3D"40" class=3D"mc=
+eText" id=3D"d40" style=3D"display:inline-block;width:100%"><p><span style=
+=3D"font-size: 11px">Copyright =C2=A9 *2025* *Digital Manager Guru*=2C Tod=
+os os direitos reservados.</span></p><p><span style=3D"font-size: 11px">Qu=
+er mudar a maneira como recebe esses emails?</span></p><p class=3D"last-ch=
+ild"><a href=3D"https://guru.us16.list-manage.com/profile?u=3D28434f39fe96=
+54aa687278943&id=3Dca2bb6d07d&e=3D9a8ed9ab20&c=3D892bf78811"><span style=3D"=
+font-size: 11px">Atualize o seu perfil</span></a><span style=3D"font-size:=
+ 11px"> ou </span><a href=3D"https://guru.us16.list-manage.com/unsubscribe=
+?u=3D28434f39fe9654aa687278943&id=3Dca2bb6d07d&t=3Db&e=3D9a8ed9ab20&c=3D892b=
+f78811"><span style=3D"font-size: 11px">Cancele a Assinatura</span></a></p=
+></div></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><=
+td style=3D"border:0;border-radius:0" valign=3D"top" class=3D"mceLayoutCon=
+tainer" align=3D"center" id=3D"b-2"><table align=3D"center" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" da=
+ta-block-id=3D"-2"><tbody><tr class=3D"mceRow"><td style=3D"background-pos=
+ition:center;background-repeat:no-repeat;background-size:cover;padding-top=
+:0px;padding-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"24" width=3D"100%" role=3D"presentation"><tbody></tbody=
+></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></t=
+body></table></td></tr></tbody></table></td></tr></tbody></table></td></tr=
+></tbody></table></td></tr></tbody></table></td></tr></tbody></table><!--[=
+if (gte mso 9)|(IE)]></td></tr></table><![endif]--></td></tr></tbody></t=
+able>
+</td>
+</tr>
+</tbody></table>
+</center>
+</body></html>
+--_----------=_MCPart_962724697--

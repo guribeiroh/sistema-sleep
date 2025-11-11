@@ -1,0 +1,653 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6674:138f:b0:670:f42f:46e5 with SMTP id qw15csp115284pxc;
+        Wed, 29 Oct 2025 05:45:50 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IEmeSVRG0/nIZSEuVIS1HIeVXFGYtJdHodW2utVPsDoJZEmmVy5Du7PDPxRjBxQP2hYZ6vO
+X-Received: by 2002:a05:6602:6423:b0:940:8158:a385 with SMTP id ca18e2360f4ac-945c98e97ecmr411919139f.18.1761741949942;
+        Wed, 29 Oct 2025 05:45:49 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761741949; cv=none;
+        d=google.com; s=arc-20240605;
+        b=jefAvA/X14T2h6yEsV/5aN629FoBLDx+eCEukW6+e+dVy32B/mFlmqhcovm9GQ6/bG
+         /nEYeWLvaarD/Acln0acBzfC1IsZv4Hqk4k9jijuPBefuSI9HF7u4RKijniOoQOKND36
+         5s6RZPR48XN6ZDCs2Qp+CxWuWu5VrK2XC3YYJcLwlrT7XxbGSOGdE+p4D7PsIzSigVT0
+         +9Pc2BgAWu+4+LDu+MhGWAHPdSfD6MJvyD9NRzadO6EpRb+kcqaAWLQobEpE826ufs96
+         G0YzEEGbrkJ4e11t1jZ+ACFECKy1iI0b8VLKBGmfQdAvhjfcS7wL++HJl1dKCbdlzHJd
+         2jkQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature
+         :dkim-signature;
+        bh=Mp7VoXzul2z0J2RyomIJZMtf0uvCTCYdTViVuRg0gP4=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=J6bxte4FB+DQZkzzopxIkKzEyvBscEaOTrA2+ytCP1xzlw5WcJdWCaBVp4ClJ6an5y
+         r7hvdtq9l5gp3lJqlaIEymb6HH1MALiYEhhWBf7NqBGW2a/ldzyatJ3QirogNnCWY513
+         rAUTmbo/gr5/cKSQp3D083OqSnUqkZCG907Oux+6czesYapvW5q+8wKyPG7ulgbKtHcd
+         W3jLtW1ff4um02tQoycU8zKHWjSc68PW0resw3aBIb1QbwE7dHE6BmZgZ/IO7nviO9jG
+         8Wgutt0cZgb0F7R/0gk1s8NXQl7duqdijyk8NOOhq3MXHo7yTiK3SlBlqfPEEa3FfMsw
+         AhuA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@diegosantana.me header.s=s1 header.b=bJFd8LIT;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=ppapVprs;
+       spf=pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 149.72.81.86 as permitted sender) smtp.mailfrom="bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=diegosantana.me
+Return-Path: <bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me>
+Received: from wrqvrkrs.outbound-mail.sendgrid.net (wrqvrkrs.outbound-mail.sendgrid.net. [149.72.81.86])
+        by mx.google.com with ESMTPS id ca18e2360f4ac-9435c79e865si973340639f.162.2025.10.29.05.45.49
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Wed, 29 Oct 2025 05:45:49 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 149.72.81.86 as permitted sender) client-ip=149.72.81.86;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@diegosantana.me header.s=s1 header.b=bJFd8LIT;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=ppapVprs;
+       spf=pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 149.72.81.86 as permitted sender) smtp.mailfrom="bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=diegosantana.me
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=diegosantana.me;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=s1; bh=Mp7VoXzul2z0J2RyomIJZMtf0uvCTCYdTViVuRg0gP4=;
+	b=bJFd8LIT39EMOs+d6ZiUkw5BloNQfSqAqk83vOGzhXQUPYAZ0ahV7zH0JefjZKGYHAT6
+	/3QzGYSz5LQQ2wdNXg8aIcoLXBaeWKPVKLgdnPByIj59rOy/I9o8OeX2RSRrbslZUn8uFH
+	r+ypsKn5YNpoXKR9027VL3HTEs7APlE+OC151WIuZ2tDfVHr88LTVIwiJPz1DaPRwykAs9
+	2Q0/yC6cMmNyzsOQmQe3BNfyHT4AYWlmXQT8ok0+kHFBGE5s9XEUcwqZkf7pEFaDLwKVzr
+	zziom+aQxFmSG2IdpQz7AoQD3+XVsEYW4gN9BCFhYFB+vyRPzOmcjPr+CpzgOCOg==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=smtpapi; bh=Mp7VoXzul2z0J2RyomIJZMtf0uvCTCYdTViVuRg0gP4=;
+	b=ppapVprsZz/yx7wiDS5qHe6hmhR9gQ1j+cHmKA9Ffxo4YG5ajZ2MoOyMohAfx77fL+VG
+	Cy+XCSBIsNdtkiOiUDh7zVYpuCPhOjHWXBdOuN6NF7UNuqNGopfxvVUzZPKEpAHt6ehaBa
+	0KdmpjuG6KVGnQ5zUOj4/IQCXKISOa/B8=
+Received: by recvd-85cd49b596-tvvkm with SMTP id recvd-85cd49b596-tvvkm-1-69020C6E-107
+	2025-10-29 12:45:34.724586913 +0000 UTC m=+12686460.998491678
+Received: from MTU0MDUxMDk (unknown)
+	by geopod-ismtpd-2 (SG) with HTTP
+	id F6vahGI1TDSPPzFuSK5KWQ
+	Wed, 29 Oct 2025 12:45:34.661 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=417d6cd194251dcd899eb2d423d912f172fc66280b7bdd8ff190a0a22884
+Date: Wed, 29 Oct 2025 12:45:49 +0000 (UTC)
+From: Diego Santana <contato@diegosantana.me>
+Mime-Version: 1.0
+Message-ID: <F6vahGI1TDSPPzFuSK5KWQ@geopod-ismtpd-2>
+Subject: =?UTF-8?B?4q2Q77iP?= 5 Hacks para fazer em CRM na Black Friday
+Reply-To: contato@diegosantana.me
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Chttps=3A=2F=2Fapp=2Erdstation=2Ecom=2Ebr=2Funsubscribe=2Fone=5Fclick=2F3a0aecd8-d?=
+ =?us-ascii?Q?76d-4c19-ad8b-e102cdd9b013=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EF12CZe+b0FcKZG14e4IahyD3MKV8VALd0IIH3zlV9Z6KSX+l62NNDWTby?=
+ =?us-ascii?Q?SyxV1mfsAoiUk3Bx=2FQDqO3mrmnIiHaPzs8+6Wam?=
+ =?us-ascii?Q?Yv4tpZDrvBzTHvtqZ5=2F1blOK1rPGeFyaXCszaBf?=
+ =?us-ascii?Q?gIRztKg+jiubL+IFEQKe4VgFSc1pzTdie7LAO8M?=
+ =?us-ascii?Q?kd3ZM5N2bI4CI6Jq4v06UPoET19H7UNlLxZ1se1?=
+ =?us-ascii?Q?rw7bgvfsLKDTWRrD2wlUi=2F541Cx2gnCQVfEbmu2?= =?us-ascii?Q?ncgO?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprCM2rNJ2WFf=2FtkKL?=
+ =?us-ascii?Q?iFgCDV=2F08Xs=2Fmuzk+c2dT3V=2FeD4gQoGnYI+7Nik?=
+ =?us-ascii?Q?Nq7DvJr0=2Fp3qkVqFNKGEj0jfV9ttpq5rW7IbNW4?=
+ =?us-ascii?Q?jlCTZ7Qv4DZ2cbJIkNHXDCxCT5qd6kvHmOEL=2F1C?=
+ =?us-ascii?Q?IOXZ2ab5LfVtEyIWOnSbXQtwql=2FZENCbmZOEAZx?=
+ =?us-ascii?Q?4OSFEmPiQx03ZxGbhcFTl7p4NFwq9v1PksqlvOE?=
+ =?us-ascii?Q?7IJQV6g2ywc6zGdTt32B7CcdBovR5zNG+QTIM81?=
+ =?us-ascii?Q?6vM7rOlsZj80gl+XPIDEK1UtihYXKC19rXKz4ZK?=
+ =?us-ascii?Q?oogYnHTEnPDcdKGQQLfa0E0zCQG5IO5WO=2FT2GDe?=
+ =?us-ascii?Q?Wr=2FDd0GcIgmgLcuzY3eij=2FYaQcelvVIo+363cDb?=
+ =?us-ascii?Q?k1uWRYZrm80ptM6+lNeJzY8LNK7MJ5gVvimLR5e?=
+ =?us-ascii?Q?FxIPv4xM7o2VuHgD09waX+g=3D=3D?=
+To: agenciatdx@gmail.com
+X-Entity-ID: u001.FumtixojUQ38ZAtKnfBYtw==
+
+--417d6cd194251dcd899eb2d423d912f172fc66280b7bdd8ff190a0a22884
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Visualizar este e-mail como=C2=A0p=C3=A1gina web [ https://t.rdsv2.net/ls/c=
+lick?upn=3Du001.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9K4get26-2B5BKYI=
+WVmemcdhCWNA2dLWpjmAPC7GyrzzEq-2FhW6MHhAygxEehBMGmLh4czpDQjEMZ5TGiflzGuo7-2=
+BmA8dFCZsq2IyfcHwjWmTIy3S4I9T4KVFQMaT2mpFpsC7vGSR-2B8-2Fh4SClAvQutlGsNNGf9_=
+99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoi=
+zkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9WgR5Y2DxHdN6Yb=
+63ntVw-2Bp96z0funS798-2BRGhqDM2IFuu2uT5mTMqCAAR-2FaPcipP6GsXLHzcIOOLU2YrdEu=
+5tbXPEWHPokgSbNVuzasHWifco4socLxLlGN0O-2BsJN684HTaWv2I9iHYLQ91S5K22T7G0lSHJ=
+EgyOMPqaEI8B-2FIaa-2BHJbPKRdDH09vI1Z9U9-2BDwzARlHLPo5gtE0Ox7kksNlQe-2FQaVP0=
+oz-2FbGOe7ybZlg7y9IzUky-2BI6-2BaywvH9IyfMnosIhUZ7uv3tXUYJvi9aCOEffeBMFgULZ-=
+2FSUtwlTa-2BTFw8WSeJFrlymCBk-2B-2BD1ugcUfZqT8uP1dYYvMjrj4wCdOXpxJ1WDGycTxZW=
+AFkk5wdCkllflg7PQoPcElZkr2u1orm6fh68uNwJEXdGdcQw5vyO54YYVP9Kw-2F0hnCvrQebMQ=
+T9ZJNQH-2FF85sx4i6xnoCJdYT0iAoutLMxQWAw2okpnCJ1zsxQN-2BUREIQz32yLveZ7sEVb3f=
+THQ7F3D6f ]
+
+
+=E2=80=8A
+Ol=C3=A1, Gustavo=E2=80=8A
+   PNEWS =E2=80=A2 5 Hacks de CRM para usar na Black Friday       Tema da S=
+emana 5 Hacks de CRM para usar na Black Friday Na Black Friday, quem vence =
+n=C3=A3o =C3=A9 quem dispara mais mensagens, mas quem conversa de forma int=
+eligente com cada grupo de clientes. Aqui v=C3=A3o 5 hacks pr=C3=A1ticos de=
+ CRM para criar picos de vendas com previsibilidade =E2=80=94 antes, durant=
+e e depois do pico.
+=20
+     CRM conversacional que d=C3=A1 lucro CRM n=C3=A3o =C3=A9 =E2=80=9Cenvi=
+ar e-mail=E2=80=9D =E2=80=94 =C3=A9 orquestrar jornadas. Na Black Friday, a=
+ base certa, com a oferta certa e no timing correto, vale mais do que qualq=
+uer aumento de verba em m=C3=ADdia. Abaixo, 5 hacks de CRM para transformar=
+ sua base em uma m=C3=A1quina de faturamento recorrente.
+ Hack #1 =E2=80=94 Lista VIP e Acesso Antecipado Crie uma lista VIP 10=E2=
+=80=9315 dias antes da BF. Quem entrar recebe acesso antecipado =C3=A0s ofe=
+rtas por poucas horas. Mensagem curta, tom de exclusividade e link direto d=
+e compra. Essa fila =E2=80=9Cpr=C3=A9-pico=E2=80=9D dilui carga no dia D e =
+aumenta convers=C3=A3o.
+ Hack #2 =E2=80=94 Clusteriza=C3=A7=C3=A3o por RFM com cad=C3=AAncia de 72h=
+ Separe sua base em Novos, Ativos, Inativos (90=E2=80=93120d) e VIPs. A cad=
+a 72h, acione um cluster com oferta e copy espec=C3=ADficas (n=C3=A3o reapr=
+oveite texto). Voc=C3=AA cria mini picos semanais sem saturar todo mundo ao=
+ mesmo tempo.
+ Hack #3 =E2=80=94 Ofertas por =E2=80=9Cvalor percebido=E2=80=9D, n=C3=A3o =
+por desconto Troque %OFF por valor: combo com brinde exclusivo, frete r=C3=
+=A1pido subsidiado, cashback vis=C3=ADvel, garantia estendida, acesso a uma=
+ live de produto. O cliente precisa sentir que est=C3=A1 levando mais =E2=
+=80=94 n=C3=A3o que est=C3=A1 comprando barato.
+ Hack #4 =E2=80=94 Sequ=C3=AAncias multicanal (E-mail + WhatsApp) Use o e-m=
+ail para conte=C3=BAdo (comparativos, porqu=C3=AAs, reviews) e o WhatsApp p=
+ara decis=C3=A3o (CTA curto, link de compra, prazo/escassez). A dupla reduz=
+ atrito e aumenta taxa de fechamento com rapidez.
+ Hack #5 =E2=80=94 P=C3=B3s-Black com r=C3=A9gua de 30/60/90 dias O lucro r=
+eal acontece depois. J=C3=A1 deixe pronta a r=C3=A9gua de recompra por cate=
+goria com lembran=C3=A7a no ciclo de consumo, cross-sell inteligente e reat=
+iva=C3=A7=C3=A3o 90d para quem n=C3=A3o voltou. =C3=89 assim que a BF vira =
+LTV.
+ Ideia central: CRM de Black Friday =C3=A9 precis=C3=A3o. Segmentar, person=
+alizar e cadenciar =C3=A9 o que transforma base em caixa =E2=80=94 sem depe=
+nder de tr=C3=A1fego novo.
+=20
+     KPI do Dia Taxa de Convers=C3=A3o por Cluster O que =C3=A9: percentual=
+ de vendas geradas por cada grupo (Novos, Ativos, Inativos, VIPs) nas a=C3=
+=A7=C3=B5es de CRM.
+ Como medir: pedidos do cluster =C3=B7 total de contatos acionados no clust=
+er =C3=97 100 (por campanha/semana).
+ Por que importa: mostra quem compra com menos esfor=C3=A7o. Direcione verb=
+a, ofertas e esfor=C3=A7os para os clusters com melhor convers=C3=A3o e aju=
+ste a cad=C3=AAncia dos que respondem menos.
+=20
+     Checklist r=C3=A1pido IA Implementa=C3=A7=C3=A3o em 7 passos (sem dram=
+a)  Importe e limpe a base (dedupe + opt-in).
+ Crie clusters RFM: Novos, Ativos, Inativos 90=E2=80=93120d, VIPs.
+ Roteirize mensagens por cluster (dor, benef=C3=ADcio, oferta, prazo).
+ Monte cad=C3=AAncia multicanal (E-mail para conte=C3=BAdo, WhatsApp para C=
+TA).
+ Ative lista VIP com acesso antecipado de 6=E2=80=9312h.
+ Monitore convers=C3=A3o por cluster e tempo m=C3=A9dio de resposta.
+ Programe r=C3=A9gua 30/60/90 dias para p=C3=B3s-Black.
+ =20
+     Ferramenta da semana REVI =E2=80=A2 CRM conversacional no WhatsApp que=
+ realmente converte  Automatize fluxos por cluster: novos, ativos, inativos=
+ e VIPs.
+ Personalize mensagens por jornada com bot + humano no mesmo funil.
+ Acompanhe taxa de resposta e convers=C3=A3o por campanha em tempo real.
+  Conhecer a REVI [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtu=
+V2HEbhL8Sf4K-2Bs4K30bJ6trCkpgzokcptmJeaHz3EsHnFP3lAZn2RdQssN8thZw6CfDsSbu0q=
+omROenSEtyu6kVERGnPZjd9ZAKoQB5MFtdH8uI1pVXXiGItMYPBNpp44bNVaHtWQ-3D-3DrH8l_=
+99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoi=
+zkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9WgR5Y2DxHdN6Yb=
+63ntVw-2Bp96z0funS798-2BRGhqDM2IFuu2uT5mTMqCAAR-2FaPcipP6GsXLHzcIOOLU2YrdEu=
+5tbXPEWHPokgSbNVuzasHWifco4socLxLlGN0O-2BsJN684HTaWv2I9iHYLQ91S5K22T7G0lSHJ=
+EgyOMPqaEI8B-2FIaa-2BHJbPKRdDH09vI1Z9U9-2BDwzARlHLPo5gtE0Ox7kksNlQe-2FQaVP0=
+oz-2FbGOe7ybZlg7y9IzUky-2BI6-2BaywvH9IyfMnosIhUZ7uv3tXUYJvi9aCOEffeBMFgULZ-=
+2FSUtwlTa-2BTFw8WSeJFrlymCBk-2B-2BD1ugcUfZqT8uP1dYYvMjrj4wCdOXpxJ1WDGycTxZW=
+AFknw37VqRJzvkHPuXN738ecf5oBc4IEdBNedWnxtqytDLjfuspqFRsfnZoD6O5-2B174fnm1pk=
+V-2FFiH2eNl00zFC4oPGNJ3EnnQoRswn8Mkj4kJo5INr9UqFYfk3BzBtteT-2BhnecWyi7iI5pt=
+IMpfBDiwp ]=20
+     Indica=C3=A7=C3=A3o do Dih EDP EAD =E2=80=A2 Especial de Black Friday =
+Aprenda o m=C3=A9todo completo para planejar, executar e escalar seu e-comm=
+erce com previsibilidade: funis de aquisi=C3=A7=C3=A3o e reten=C3=A7=C3=A3o=
+, CRM clusterizado, brandformance e m=C3=A9tricas que guiam decis=C3=A3o. C=
+ondi=C3=A7=C3=A3o especial de Black dispon=C3=ADvel por tempo limitado.
+ Acessar o EDP EAD com pre=C3=A7o especial [ https://t.rdsv2.net/ls/click?u=
+pn=3Du001.Lufvio-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffCi2xPFHJShTuwOzFv7T=
+9IfnVAi3ghey6euLPC8cVWBE75aoOyhMGOU3hMiPQ85ycGuIM9pVcEgYvoAOUKDhEvn79PxUAdY=
+G3yA9rtb1Xr2-2BD2OjX7tPZCpIGN3iAf5hmvBciHdkzcnaGPblLEfpwDIjPX7_99JVOUU3oFW5=
+t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5=
+xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9WgR5Y2DxHdN6Yb63ntVw-2Bp96=
+z0funS798-2BRGhqDM2IFuu2uT5mTMqCAAR-2FaPcipP6GsXLHzcIOOLU2YrdEu5tbXPEWHPokg=
+SbNVuzasHWifco4socLxLlGN0O-2BsJN684HTaWv2I9iHYLQ91S5K22T7G0lSHJEgyOMPqaEI8B=
+-2FIaa-2BHJbPKRdDH09vI1Z9U9-2BDwzARlHLPo5gtE0Ox7kksNlQe-2FQaVP0oz-2FbGOe7yb=
+Zlg7y9IzUky-2BI6-2BaywvH9IyfMnosIhUZ7uv3tXUYJvi9aCOEffeBMFgULZ-2FSUtwlTa-2B=
+TFw8WSeJFrlymCBk-2B-2BD1ugcUfZqT8uP1dYYvMjrj4wCdOXpxJ1WDGycTxZWAFkkhcicw4p3=
+sKTJ1CuLjKRvVuNgfThDhdpdUWpkTSuqlHHPmaXT9bBzADvdHr8X-2BgeQX2qg2gGPXT1Xah7qh=
+lL8f3Bd9vVAcdy9i20OznY5oRPpJFhROzJ00NTzQvRNqPwx-2FWq-2FuOic2IdEIF58ZDyMB ]=20
+     Comunidade Entre no canal do WhatsApp Receba conte=C3=BAdos di=C3=A1ri=
+os sobre performance, CRM e os bastidores das maiores opera=C3=A7=C3=B5es d=
+ireto no seu WhatsApp.
+ Participar agora [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtu=
+V2HEbhL8Zz-2FJP-2FklTr5NY4BMM2chu8qXqZwCDltCCtpzZfrYVQAcvHIbJMCXJn-2BTo-2B4=
+8g4ot3jjS-2BR5iBVqsHNXXCnGxePe6QgoHL0drdsjnkpljR1tyq9Ht-2F5Kz4OtgYgL3AU-2BW=
+rpaN20iC90DDGSOCW9QBuc-3DSQ32_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXH=
+cvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2Bw=
+K-2Fv3TNc4yy0cU9WgR5Y2DxHdN6Yb63ntVw-2Bp96z0funS798-2BRGhqDM2IFuu2uT5mTMqCA=
+AR-2FaPcipP6GsXLHzcIOOLU2YrdEu5tbXPEWHPokgSbNVuzasHWifco4socLxLlGN0O-2BsJN6=
+84HTaWv2I9iHYLQ91S5K22T7G0lSHJEgyOMPqaEI8B-2FIaa-2BHJbPKRdDH09vI1Z9U9-2BDwz=
+ARlHLPo5gtE0Ox7kksNlQe-2FQaVP0oz-2FbGOe7ybZlg7y9IzUky-2BI6-2BaywvH9IyfMnosI=
+hUZ7uv3tXUYJvi9aCOEffeBMFgULZ-2FSUtwlTa-2BTFw8WSeJFrlymCBk-2B-2BD1ugcUfZqT8=
+uP1dYYvMjrj4wCdOXpxJ1WDGycTxZWAFknSZpqFCoFs5cT-2Bjyk2ydxviY4-2F1houdV9OKGIy=
+vUofhrBt-2F6TxMMMFFPLY527nv17ZOGSul9hYoB3NjnTSroDJuMmHhAI5J780SCJ9AYBFXhMp1=
+9aBii93qsJKB5Ql5JaxaztdRXVodFoMIn-2B68Jw9 ] =C2=A9 2025 PNEWS =E2=80=93 E-c=
+ommerce de Performance. Voc=C3=AA est=C3=A1 recebendo este e-mail porque so=
+licitou nossos conte=C3=BAdos.
+=20
+ =20
+=20
+=20
+
+Enviado por Diego Santana
+Travessa Manoel Ramos de Souza, 100 =E2=80=93 Sala 09, Florian=C3=B3polis/S=
+C, CEP 88058-180
+ Caso n=C3=A3o queira mais receber estes e-mails,=C2=A0 cancele sua inscri=
+=C3=A7=C3=A3o [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtuV2HE=
+bhL8XNJPt3MxqzSyO1MfDk1S9KP-2FH-2Fv8QfuchwWgakiGYRldx-2BmibbyiO9acodUcTzLYW=
+aHK2xmfgenqXdR3sQ0chztGdwVBRH-2Bu6tOFgsA4fGd5JYuHh0NMvBWSPQPYseAPcVio7OEOaA=
+zezFaAU4cCgZpioh7J1O7FPeYqC5i6xeYwfF5_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIU=
+MD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN=
+0DCQ-2BwK-2Fv3TNc4yy0cU9WgR5Y2DxHdN6Yb63ntVw-2Bp96z0funS798-2BRGhqDM2IFuu2u=
+T5mTMqCAAR-2FaPcipP6GsXLHzcIOOLU2YrdEu5tbXPEWHPokgSbNVuzasHWifco4socLxLlGN0=
+O-2BsJN684HTaWv2I9iHYLQ91S5K22T7G0lSHJEgyOMPqaEI8B-2FIaa-2BHJbPKRdDH09vI1Z9=
+U9-2BDwzARlHLPo5gtE0Ox7kksNlQe-2FQaVP0oz-2FbGOe7ybZlg7y9IzUky-2BI6-2BaywvH9=
+IyfMnosIhUZ7uv3tXUYJvi9aCOEffeBMFgULZ-2FSUtwlTa-2BTFw8WSeJFrlymCBk-2B-2BD1u=
+gcUfZqT8uP1dYYvMjrj4wCdOXpxJ1WDGycTxZWAFkk5Y6dW3S3tSJKNe98LZL0byXRdXIh35pm0=
+JqEgZU3TJ3BDlfbOsDQEJOhQizoto5u8UgCbRqo9dZAlJvmwLXPMDLdN-2FvNMr-2F2pQp1ji82=
+78462YpZidNNf6tY2vrsD1n6DgOnkMXHwC7Ppwha-2FMyn5 ].
+--417d6cd194251dcd899eb2d423d912f172fc66280b7bdd8ff190a0a22884
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-micr=
+osoft-com:office:office" lang=3D"en">
+<head>
+<title></title>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1">
+<!--[if mso]>
+<xml><w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com:office:word"><w:D=
+ontUseAdvancedTypographyReadingMail/></w:WordDocument>
+<o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch><o:AllowPNG/=
+></o:OfficeDocumentSettings></xml>
+<![endif]--><!--[if !mso]><!--><link href=3D"https://fonts.googleapis.com/c=
+ss2?family=3DOpen+Sans:wght@400;700&amp;display=3Dswap" rel=3D"stylesheet" =
+type=3D"text/css">
+<!--<![endif]--><style>
+*{box-sizing:border-box}body{margin:0;padding:0}a[x-apple-data-detectors]{c=
+olor:inherit!important;text-decoration:inherit!important}#MessageViewBody a=
+{color:inherit;text-decoration:none}p{line-height:inherit}.desktop_hide,.de=
+sktop_hide table{mso-hide:all;display:none;max-height:0;overflow:hidden}.im=
+age_block img+div{display:none}sub,sup{font-size:75%;line-height:0} @media =
+(max-width:620px){.mobile_hide{display:none}.row-content{width:100%!importa=
+nt}.stack .column{width:100%;display:block}.mobile_hide{min-height:0;max-he=
+ight:0;max-width:0;overflow:hidden;font-size:0}.desktop_hide,.desktop_hide =
+table{display:table!important;max-height:none!important}}
+</style>
+<!--[if mso ]><style>sup, sub { font-size: 100% !important; } sup { mso-tex=
+t-raise:10% } sub { mso-text-raise:-10% }</style> <![endif]-->
+</head>
+<body class=3D"body" style=3D"background-color:#fff;margin:0;padding:0;-web=
+kit-text-size-adjust:none;text-size-adjust:none"> <img src=3D"https://t.rds=
+v2.net/wf/open?upn=3Du001.KDFe8QsWax5QgjE00t6WwsEJwV651BCOuks8FSw7sFm91VvYT=
+twRoKFTpVg6SnIg2YUzK0l1qx8PebfnDVismeTE7bpaAr4heBVzb718vZ9SCMKZ4yUSdvx2wFHA=
+jxbkaly97gQ0vvJq1PG4JEQ1gl-2B2EKAQocgrM-2BKlLwyP9NPiIaWwR-2BgmWkXCjRYpUBnKQ=
+IMV57HfAclQpFo3nzGTSU5-2BM66ENWSqMmmMfOBW-2FP6KltW9oHZIFLEJI-2BepWu1CGnaTPz=
+8aHD8lIgeeIsaQLCDc-2BIKJFn1xPt6DATxhaYsAphYcdQRUOn-2FZECVxJjiwIEccfmCnvHpoa=
+35AbNjWSNiyzGNPlKOrI3-2FbbO8xCbRWF56CsgD2i-2FiVrlUkTC0i1-2B7ow1gdCfMfEnZTdp=
+GeZVsxMS2-2FfzXqBhSlvZm-2BFX2B9EUUgS8oY1BMJ7LfftGoM0FsTxoqAf6E7WC1i8YmIKkwt=
+OkvohlT68UNPE5GGY-2B7NoXsEm5QjAFaCli8pf3mFUhzAXYIjWd8ufh8-2BlWNCH7uSGoh3GpZ=
+L4AqYBVUKDaG8WVU-2F9mHYRhi50nmLsnxHCVIIBE2-2FIgxxRkBLGRT-2Bi74CQwKp2SLT6Iil=
+wBk2mkT2tHqR429JQj5-2BUeMcKop" alt=3D"" width=3D"1" height=3D"1" border=3D"=
+0" style=3D"height:1px !important;width:1px !important;border-width:0 !impo=
+rtant;margin-top:0 !important;margin-bottom:0 !important;margin-right:0 !im=
+portant;margin-left:0 !important;padding-top:0 !important;padding-bottom:0 =
+!important;padding-right:0 !important;padding-left:0 !important;"/>=20
+<table class=3D"nl-container" width=3D"100%" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;mso-ta=
+ble-rspace:0;background-color:#fff"><tbody><tr><td>
+<table class=3D"row row-1" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;border-rad=
+ius:0;color:#000;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td cl=
+ass=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-tabl=
+e-rspace:0;font-weight:400;text-align:left;padding-bottom:8px;padding-left:=
+32px;padding-right:32px;padding-top:40px;vertical-align:top">
+<table class=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=
+=3D"10" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0=
+;mso-table-rspace:0;word-break:break-word"><tr><td class=3D"pad"><div style=
+=3D"font-family:sans-serif"><div class style=3D"font-size:12px;font-family:=
+Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif;mso-line-height-alt:14.=
+399999999999999px;color:#555;line-height:1.2"><p style=3D"margin:0;font-siz=
+e:12px;text-align:center;mso-line-height-alt:14.399999999999999px">Visualiz=
+ar este e-mail como=C2=A0<a href=3D"https://t.rdsv2.net/ls/click?upn=3Du001=
+.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9K4get26-2B5BKYIWVmemcdhCWNA2dL=
+WpjmAPC7GyrzzEq-2FhW6MHhAygxEehBMGmLh4czpDQjEMZ5TGiflzGuo7-2BmA8dFCZsq2Iyfc=
+HwjWmTIy3S4I9T4KVFQMaT2mpFpsC7vGSR-2B8-2Fh4SClAvQutlGsNDRg9_99JVOUU3oFW5t6c=
+gMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmm=
+o8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9WgR5Y2DxHdN6Yb63ntVw-2Bp96z0f=
+unS798-2BRGhqDM2IFuu2uT5mTMqCAAR-2FaPcipP6GsXLHzcIOOLU2YrdEu5tbXPEWHPokgSbN=
+VuzasHWifco4socLxLlGN0O-2BsJN684HTaWv2I9iHYLQ91S5K22T7G0lSHJEgyOMPqaEI8B-2F=
+Iaa-2BHJbPKRdDH09vI1Z9U9-2BDwzARlHLPo5gtE0Ox7kksNlQe-2FQaVP0oz-2FbGOe7ybZlg=
+7y9IzUky-2BI6-2BaywvH9IyfMnosIhUZ7uv3tXUYJvi9aCOEffeBMFgULZ-2FSUtwlTa-2BTFw=
+8WSeJFrlymCBk-2B-2BD1ugcUfZqT8uP1dYYvMjrj4wCdOXpxJ1WDGycTxZWAFkkJsYC39bBuPW=
+fl5PKuJHas-2Bw4y-2B8S-2FRaBkE51VkrGl-2Fs1nlU-2FbotHxmsmrfwhzd0IaiHLtNG8zEzg=
+SI1GsrLLU3Ibsdwes6I80PYMA9RzzVm8WisnYRhoeLLSQlIPiW6YV-2FKrYIync1Fm1WhFJnTaK=
+" target=3D"_blank" style=3D"text-decoration: underline; color: #555555;" r=
+el=3D"noopener">p=C3=A1gina web</a></p></div></div></td></tr></table>
+<div class=3D"spacer_block block-2" style=3D"height:24px;line-height:24px;f=
+ont-size:1px">=E2=80=8A</div>
+<table class=3D"heading_block block-3" width=3D"100%" border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace=
+:0;mso-table-rspace:0"><tr><td class=3D"pad" style=3D"text-align:center;wid=
+th:100%"><h3 style=3D"margin:0;color:#000;direction:ltr;font-family:Open Sa=
+ns,Helvetica Neue,Helvetica,Arial,sans-serif;font-size:16px;font-weight:700=
+;letter-spacing:normal;line-height:1.2;text-align:left;margin-top:0;margin-=
+bottom:0;mso-line-height-alt:19px"><strong>Ol=C3=A1, Gustavo</strong></h3><=
+/td></tr></table>
+<div class=3D"spacer_block block-4" style=3D"height:16px;line-height:16px;f=
+ont-size:1px">=E2=80=8A</div>
+<table class=3D"html_block block-5" width=3D"100%" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;=
+mso-table-rspace:0"><tr><td class=3D"pad"><div style=3D"font-family:Open Sa=
+ns,Helvetica Neue,Helvetica,Arial,sans-serif;text-align:center" align=3D"ce=
+nter">
+
+
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width">
+<title>PNEWS =E2=80=A2 5 Hacks de CRM para usar na Black Friday</title>
+<style>
+  :root{
+    --ink:#0f1220; --text:#2a2f45; --muted:#657091;
+    --brand:#5b8cff; --brand-ink:#15306b; --ok:#09b27a;
+    --bg:#0f1220; --card:#ffffff;
+    --blue-50:#eef3ff; --blue-100:#dfe8ff; --gray-50:#f6f7fb;
+    --shadow:0 12px 28px rgba(15,18,32,.12); --radius:16px;
+  }
+  html,body{margin:0;background:var(--bg);font-family:Inter,Segoe UI,Helvet=
+ica,Arial,sans-serif;color:var(--text)}
+  .wrap{max-width:880px;margin:0 auto;padding:28px 16px}
+  .stack{display:grid;gap:18px}
+  .box{border-radius:16px;box-shadow:var(--shadow);overflow:hidden;border:1=
+px solid #e9ecf3}
+  .box .in{padding:28px}
+  .box--blue{background:var(--blue-50);border-color:var(--blue-100)}
+  .box--gray{background:var(--gray-50)}
+  .box--white{background:#fff}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spaci=
+ng:.5px;text-transform:uppercase;border-radius:999px;padding:6px 12px;backg=
+round:#e9edff;color:var(--brand-ink)}
+  h1{margin:12px 0 8px;font-size:28px;line-height:1.25;color:var(--ink);fon=
+t-weight:900}
+  h2{margin:0 0 10px;font-size:18px;color:var(--ink);text-transform:upperca=
+se;letter-spacing:.4px}
+  h3{margin:16px 0 8px;font-size:16px;color:var(--ink)}
+  p{margin:0 0 12px;font-size:16px;line-height:1.75}
+  ul,ol{margin:0 0 12px 18px}
+  li{margin:6px 0}
+  .muted{color:var(--muted);font-size:14px}
+  .btn{display:inline-block;padding:12px 18px;border-radius:12px;background=
+:var(--brand);color:#fff!important;text-decoration:none;font-weight:800}
+  .btn-dark{background:var(--ink);color:#fff!important}
+  .check{list-style:none;padding-left:0}
+  .check li{margin:8px 0;padding-left:22px;position:relative}
+  .check li:before{content:"";position:absolute;left:0;top:8px;width:10px;h=
+eight:10px;border-radius:3px;background:var(--ok)}
+</style>
+
+
+  <div class=3D"wrap">
+    <div class=3D"stack">
+
+      <!-- HERO: Tema -->
+      <section class=3D"box box--blue">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Tema da Semana</span>
+          <h1>5 Hacks de CRM para usar na Black Friday</h1>
+          <p>Na Black Friday, quem vence n=C3=A3o =C3=A9 quem dispara mais =
+mensagens, mas quem conversa de forma inteligente com cada grupo de cliente=
+s. Aqui v=C3=A3o 5 hacks pr=C3=A1ticos de CRM para criar picos de vendas co=
+m previsibilidade =E2=80=94 antes, durante e depois do pico.</p>
+        </div>
+      </section>
+
+      <!-- EDITORIAL + CONTE=C3=9ADO PROFUNDO: Bloco =C3=9Anico -->
+      <section class=3D"box box--white">
+        <div class=3D"in">
+          <span class=3D"eyebrow">CRM conversacional que d=C3=A1 lucro</spa=
+n>
+          <p>CRM n=C3=A3o =C3=A9 =E2=80=9Cenviar e-mail=E2=80=9D =E2=80=94 =
+=C3=A9 <b>orquestrar jornadas</b>. Na Black Friday, a base certa, com a ofe=
+rta certa e no <b>timing correto</b>, vale mais do que qualquer aumento de =
+verba em m=C3=ADdia. Abaixo, 5 hacks de CRM para transformar sua base em um=
+a m=C3=A1quina de faturamento recorrente.</p>
+
+          <h3>Hack #1 =E2=80=94 Lista VIP e Acesso Antecipado</h3>
+          <p>Crie uma lista VIP 10=E2=80=9315 dias antes da BF. Quem entrar=
+ recebe <b>acesso antecipado</b> =C3=A0s ofertas por poucas horas. Mensagem=
+ curta, tom de exclusividade e link direto de compra. Essa fila =E2=80=9Cpr=
+=C3=A9-pico=E2=80=9D dilui carga no dia D e aumenta convers=C3=A3o.</p>
+
+          <h3>Hack #2 =E2=80=94 Clusteriza=C3=A7=C3=A3o por RFM com cad=C3=
+=AAncia de 72h</h3>
+          <p>Separe sua base em <b>Novos</b>, <b>Ativos</b>, <b>Inativos</b=
+> (90=E2=80=93120d) e <b>VIPs</b>. A cada 72h, acione um cluster com oferta=
+ e copy <b>espec=C3=ADficas</b> (n=C3=A3o reaproveite texto). Voc=C3=AA cri=
+a mini picos semanais sem saturar todo mundo ao mesmo tempo.</p>
+
+          <h3>Hack #3 =E2=80=94 Ofertas por =E2=80=9Cvalor percebido=E2=80=
+=9D, n=C3=A3o por desconto</h3>
+          <p>Troque %OFF por <b>valor</b>: combo com brinde exclusivo, fret=
+e r=C3=A1pido subsidiado, cashback vis=C3=ADvel, garantia estendida, acesso=
+ a uma live de produto. O cliente precisa sentir que est=C3=A1 levando mais=
+ =E2=80=94 n=C3=A3o que est=C3=A1 comprando barato.</p>
+
+          <h3>Hack #4 =E2=80=94 Sequ=C3=AAncias multicanal (E-mail + WhatsA=
+pp)</h3>
+          <p>Use o e-mail para <b>conte=C3=BAdo</b> (comparativos, porqu=C3=
+=AAs, reviews) e o WhatsApp para <b>decis=C3=A3o</b> (CTA curto, link de co=
+mpra, prazo/escassez). A dupla reduz atrito e aumenta taxa de fechamento co=
+m rapidez.</p>
+
+          <h3>Hack #5 =E2=80=94 P=C3=B3s-Black com r=C3=A9gua de 30/60/90 d=
+ias</h3>
+          <p>O lucro real acontece depois. J=C3=A1 deixe pronta a r=C3=A9gu=
+a de recompra por categoria com <b>lembran=C3=A7a no ciclo de consumo</b>, =
+cross-sell inteligente e reativa=C3=A7=C3=A3o 90d para quem n=C3=A3o voltou=
+. =C3=89 assim que a BF vira LTV.</p>
+
+          <p><b>Ideia central:</b> CRM de Black Friday =C3=A9 precis=C3=A3o=
+. <b>Segmentar, personalizar e cadenciar</b> =C3=A9 o que transforma base e=
+m caixa =E2=80=94 sem depender de tr=C3=A1fego novo.</p>
+        </div>
+      </section>
+
+      <!-- KPI DO DIA (relacionado ao tema) -->
+      <section class=3D"box box--gray">
+        <div class=3D"in">
+          <span class=3D"eyebrow">KPI do Dia</span>
+          <h2>Taxa de Convers=C3=A3o por Cluster</h2>
+          <p><b>O que =C3=A9:</b> percentual de vendas geradas por cada gru=
+po (Novos, Ativos, Inativos, VIPs) nas a=C3=A7=C3=B5es de CRM.</p>
+          <p><b>Como medir:</b> pedidos do cluster =C3=B7 total de contatos=
+ acionados no cluster =C3=97 100 (por campanha/semana).</p>
+          <p><b>Por que importa:</b> mostra <b>quem compra com menos esfor=
+=C3=A7o</b>. Direcione verba, ofertas e esfor=C3=A7os para os clusters com =
+melhor convers=C3=A3o e ajuste a cad=C3=AAncia dos que respondem menos.</p>
+        </div>
+      </section>
+
+      <!-- CHECKLIST R=C3=81PIDO IA (alinhado ao tema) -->
+      <section class=3D"box box--blue">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Checklist r=C3=A1pido IA</span>
+          <h2>Implementa=C3=A7=C3=A3o em 7 passos (sem drama)</h2>
+          <ul class=3D"check">
+            <li>Importe e limpe a base (dedupe + opt-in).</li>
+            <li>Crie clusters RFM: Novos, Ativos, Inativos 90=E2=80=93120d,=
+ VIPs.</li>
+            <li>Roteirize mensagens por cluster (dor, benef=C3=ADcio, ofert=
+a, prazo).</li>
+            <li>Monte cad=C3=AAncia multicanal (E-mail para conte=C3=BAdo, =
+WhatsApp para CTA).</li>
+            <li>Ative lista VIP com acesso antecipado de 6=E2=80=9312h.</li=
+>
+            <li>Monitore convers=C3=A3o por cluster e tempo m=C3=A9dio de r=
+esposta.</li>
+            <li>Programe r=C3=A9gua 30/60/90 dias para p=C3=B3s-Black.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- FERRAMENTA DA SEMANA: REVI -->
+      <section class=3D"box box--white">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Ferramenta da semana</span>
+          <h2>REVI =E2=80=A2 CRM conversacional no WhatsApp que realmente c=
+onverte</h2>
+          <ul>
+            <li>Automatize fluxos por cluster: novos, ativos, inativos e VI=
+Ps.</li>
+            <li>Personalize mensagens por jornada com bot + humano no mesmo=
+ funil.</li>
+            <li>Acompanhe taxa de resposta e convers=C3=A3o por campanha em=
+ tempo real.</li>
+          </ul>
+          <a class=3D"btn" href=3D"https://t.rdsv2.net/ls/click?upn=3Du001.=
+Lufvio-2FPjpNtuV2HEbhL8Sf4K-2Bs4K30bJ6trCkpgzokcptmJeaHz3EsHnFP3lAZn2RdQssN=
+8thZw6CfDsSbu0qomROenSEtyu6kVERGnPZjd9ZAKoQB5MFtdH8uI1pVXXiGItMYPBNpp44bNVa=
+HtWQ-3D-3DCA4e_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfV=
+IzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU=
+9WgR5Y2DxHdN6Yb63ntVw-2Bp96z0funS798-2BRGhqDM2IFuu2uT5mTMqCAAR-2FaPcipP6GsX=
+LHzcIOOLU2YrdEu5tbXPEWHPokgSbNVuzasHWifco4socLxLlGN0O-2BsJN684HTaWv2I9iHYLQ=
+91S5K22T7G0lSHJEgyOMPqaEI8B-2FIaa-2BHJbPKRdDH09vI1Z9U9-2BDwzARlHLPo5gtE0Ox7=
+kksNlQe-2FQaVP0oz-2FbGOe7ybZlg7y9IzUky-2BI6-2BaywvH9IyfMnosIhUZ7uv3tXUYJvi9=
+aCOEffeBMFgULZ-2FSUtwlTa-2BTFw8WSeJFrlymCBk-2B-2BD1ugcUfZqT8uP1dYYvMjrj4wCd=
+OXpxJ1WDGycTxZWAFkmXic892PUPUazNdR3gm-2F0wtMD2n-2FX2yRYSj0Got8-2BERRPCIkMdf=
+OLoAli2V5dJQRIogmH-2FwQ-2Fmtg5bB5eg4xOswcuIVqfMI7Iurvz6oAyUuyvcuOtL6tywiAC0=
+mx-2Fq99ndpf2uNKrCvtysNGFPD4-2BE" target=3D"_blank" rel=3D"noopener">Conhec=
+er a REVI</a>
+        </div>
+      </section>
+
+      <!-- INDICA=C3=87=C3=83O DO DIH: EDP EAD -->
+      <section class=3D"box box--gray">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Indica=C3=A7=C3=A3o do Dih</span>
+          <h2>EDP EAD =E2=80=A2 Especial de Black Friday</h2>
+          <p>Aprenda o m=C3=A9todo completo para <b>planejar, executar e es=
+calar</b> seu e-commerce com previsibilidade: funis de aquisi=C3=A7=C3=A3o =
+e reten=C3=A7=C3=A3o, CRM clusterizado, brandformance e m=C3=A9tricas que g=
+uiam decis=C3=A3o. Condi=C3=A7=C3=A3o especial de Black dispon=C3=ADvel por=
+ tempo limitado.</p>
+          <a class=3D"btn-dark btn" href=3D"https://t.rdsv2.net/ls/click?up=
+n=3Du001.Lufvio-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffCi2xPFHJShTuwOzFv7T9=
+IfnVAi3ghey6euLPC8cVWBE75aoOyhMGOU3hMiPQ85ycGuIM9pVcEgYvoAOUKDhEvn79PxUAdYG=
+3yA9rtb1Xr2-2BD2OjX7tPZCpIGN3iAf5hmvBciHdkzcnaGPblLEfpwDIr722_99JVOUU3oFW5t=
+6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5x=
+mmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9WgR5Y2DxHdN6Yb63ntVw-2Bp96z=
+0funS798-2BRGhqDM2IFuu2uT5mTMqCAAR-2FaPcipP6GsXLHzcIOOLU2YrdEu5tbXPEWHPokgS=
+bNVuzasHWifco4socLxLlGN0O-2BsJN684HTaWv2I9iHYLQ91S5K22T7G0lSHJEgyOMPqaEI8B-=
+2FIaa-2BHJbPKRdDH09vI1Z9U9-2BDwzARlHLPo5gtE0Ox7kksNlQe-2FQaVP0oz-2FbGOe7ybZ=
+lg7y9IzUky-2BI6-2BaywvH9IyfMnosIhUZ7uv3tXUYJvi9aCOEffeBMFgULZ-2FSUtwlTa-2BT=
+Fw8WSeJFrlymCBk-2B-2BD1ugcUfZqT8uP1dYYvMjrj4wCdOXpxJ1WDGycTxZWAFknCgsbzaC3u=
+SgL7SFkBBc6itXjDqNj0UdgEc6yiLOgiCLoddhFGtKyVypNeHiN9mBz1dogC6nqQbCoD4-2FW0e=
+nWXD-2Ft-2FsvPUwmBppcYPkKeDVL7AADZDScJw09H3705akOKIhZXjy9GnGobD-2B894aB-2Ft=
+" target=3D"_blank" rel=3D"noopener">Acessar o EDP EAD com pre=C3=A7o espec=
+ial</a>
+        </div>
+      </section>
+
+      <!-- COMUNIDADE -->
+      <section class=3D"box box--blue">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Comunidade</span>
+          <h2>Entre no canal do WhatsApp</h2>
+        <p>Receba conte=C3=BAdos di=C3=A1rios sobre performance, CRM e os b=
+astidores das maiores opera=C3=A7=C3=B5es direto no seu WhatsApp.</p>
+          <a class=3D"btn" href=3D"https://t.rdsv2.net/ls/click?upn=3Du001.=
+Lufvio-2FPjpNtuV2HEbhL8Zz-2FJP-2FklTr5NY4BMM2chu8qXqZwCDltCCtpzZfrYVQAcvHIb=
+JMCXJn-2BTo-2B48g4ot3jjS-2BR5iBVqsHNXXCnGxePe6QgoHL0drdsjnkpljR1tyq9Ht-2F5K=
+z4OtgYgL3AU-2BWrpaN20iC90DDGSOCW9QBuc-3DCrUs_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B=
+1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQd=
+ppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9WgR5Y2DxHdN6Yb63ntVw-2Bp96z0funS798-2BRGhqDM=
+2IFuu2uT5mTMqCAAR-2FaPcipP6GsXLHzcIOOLU2YrdEu5tbXPEWHPokgSbNVuzasHWifco4soc=
+LxLlGN0O-2BsJN684HTaWv2I9iHYLQ91S5K22T7G0lSHJEgyOMPqaEI8B-2FIaa-2BHJbPKRdDH=
+09vI1Z9U9-2BDwzARlHLPo5gtE0Ox7kksNlQe-2FQaVP0oz-2FbGOe7ybZlg7y9IzUky-2BI6-2=
+BaywvH9IyfMnosIhUZ7uv3tXUYJvi9aCOEffeBMFgULZ-2FSUtwlTa-2BTFw8WSeJFrlymCBk-2=
+B-2BD1ugcUfZqT8uP1dYYvMjrj4wCdOXpxJ1WDGycTxZWAFkkF9HZXlF7e3MUGp-2FPoLGVg0wi=
+tFFhxb13tiAiKLgXMI7fa8dvjirtBqtJqRGL5atXNdP5cQg-2BVy2lBGsE8WOOD3NdARymYj-2F=
+XQneQqQdcYvSFmHoDITmfNnpHyhtupKulOHMjx7O5IRtfVT2HamZAO" target=3D"_blank" r=
+el=3D"noopener">Participar agora</a>
+          <p class=3D"muted">=C2=A9 2025 PNEWS =E2=80=93 E-commerce de Perf=
+ormance. Voc=C3=AA est=C3=A1 recebendo este e-mail porque solicitou nossos =
+conte=C3=BAdos.</p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+</div></td></tr></table>
+</td></tr></tbody></table></td></tr></tbody></table>
+<table class=3D"row row-2" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;border-rad=
+ius:0;color:#000;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td cl=
+ass=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-tabl=
+e-rspace:0;font-weight:400;text-align:left;padding-bottom:5px;padding-top:5=
+px;vertical-align:top"><table class=3D"empty_block block-1" width=3D"100%" =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" styl=
+e=3D"mso-table-lspace:0;mso-table-rspace:0"><tr><td class=3D"pad"><div></di=
+v></td></tr></table></td></tr></tbody></table></td></tr></tbody></table>
+<table class=3D"row row-3" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;color:#000=
+;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td class=3D"column co=
+lumn-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-table-rspace:0;font-=
+weight:400;text-align:left;border-bottom:0 solid transparent;border-left:0 =
+solid transparent;border-right:0 solid transparent;border-top:0 solid trans=
+parent;padding-bottom:5px;padding-top:5px;vertical-align:top"><table class=
+=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=3D"10" cell=
+spacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;mso-table-r=
+space:0;word-break:break-word"><tr><td class=3D"pad"><div style=3D"font-fam=
+ily:sans-serif"><div class style=3D"font-size:12px;font-family:Open Sans,He=
+lvetica Neue,Helvetica,Arial,sans-serif;mso-line-height-alt:14.399999999999=
+999px;color:#555;line-height:1.2"><p style=3D"margin:0;text-align:center;ms=
+o-line-height-alt:14.399999999999999px">Enviado por Diego Santana<br>Traves=
+sa Manoel Ramos de Souza, 100 =E2=80=93 Sala 09, Florian=C3=B3polis/SC, CEP=
+ 88058-180<br>
+Caso n=C3=A3o queira mais receber estes e-mails,=C2=A0 <a href=3D"https://t=
+.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9=
+KP-2FH-2Fv8QfuchwWgakiGYRldx-2BmibbyiO9acodUcTzLYWaHK2xmfgenqXdR3sQ0chztGdw=
+VBRH-2Bu6tOFgsA4fGd5JYuHh0NMvBWSPQPYseAPcVio7OEOaAzezFaAU4cCgZpioh7J1O7FPeY=
+qC5i6xeYO5yA_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIz=
+SuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9W=
+gR5Y2DxHdN6Yb63ntVw-2Bp96z0funS798-2BRGhqDM2IFuu2uT5mTMqCAAR-2FaPcipP6GsXLH=
+zcIOOLU2YrdEu5tbXPEWHPokgSbNVuzasHWifco4socLxLlGN0O-2BsJN684HTaWv2I9iHYLQ91=
+S5K22T7G0lSHJEgyOMPqaEI8B-2FIaa-2BHJbPKRdDH09vI1Z9U9-2BDwzARlHLPo5gtE0Ox7kk=
+sNlQe-2FQaVP0oz-2FbGOe7ybZlg7y9IzUky-2BI6-2BaywvH9IyfMnosIhUZ7uv3tXUYJvi9aC=
+OEffeBMFgULZ-2FSUtwlTa-2BTFw8WSeJFrlymCBk-2B-2BD1ugcUfZqT8uP1dYYvMjrj4wCdOX=
+pxJ1WDGycTxZWAFknZYj-2FtFVjVNUXKhjgBByxwF9YfDPK1gKIH5VVMeRjHrXPNQDdQ2VOwuQL=
+-2FdZgKHryuAOeEqiiV6kq76mmuafTfY9MFdFJI8VQ3QO-2BJWHMNOvlwSbN-2FJu5Rbsp-2BR-=
+2By1VqcssgHgAwKoWsHDXrsqEKAK" target=3D"_blank" rel=3D"noopener" style=3D"t=
+ext-decoration: underline; color: #555555;">cancele sua inscri=C3=A7=C3=A3o=
+</a>.</p></div></div></td></tr></table></td></tr></tbody></table></td></tr>=
+</tbody></table>
+</td></tr></tbody></table>
+<!-- End -->
+</body>
+</html>
+
+--417d6cd194251dcd899eb2d423d912f172fc66280b7bdd8ff190a0a22884--

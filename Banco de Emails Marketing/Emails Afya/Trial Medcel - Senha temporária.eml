@@ -1,0 +1,1937 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:f504:b0:670:f42f:46e5 with SMTP id ib4csp3110670pxc;
+        Sun, 9 Nov 2025 16:03:51 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IHXU82g+lVCp14HLVWaSCg5CiZEVKBZuAjCasfiM36hA23HjNucgu7fzVnf8syzWquxFOUm
+X-Received: by 2002:a05:620a:3903:b0:8a3:8a0:a4fe with SMTP id af79cd13be357-8b257ef5899mr867542185a.32.1762733031661;
+        Sun, 09 Nov 2025 16:03:51 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762733031; cv=none;
+        d=google.com; s=arc-20240605;
+        b=ksEyF2qIcPu3r/ZqAtbhkcYkDH4SBNZcM18Kqx5v1rgaI6+jmcBbdK2Sw4Aymow7cd
+         +aZ3lx33BkmJkbCDtb9hw34Q3mQ3ERLbpIgqU9fSHK2IMBL+ab1QQYypPZxXvcGnZCO1
+         eB/o34mhrTY+X5ryOeiBCEtuDY9Y6xMXkTtZB8XhCW13Td0rsIPYo/4c1chMpJQR8+lh
+         TL9O+3ikKGJrQ8AxCNp5/oTyUpkeCWg7myGNt7iROnYdTpbflPqK/ySn/Cm+bsT+bvYF
+         spNZqMyVhbgh/lYDnmNvkhfINIMk6j7ZfQxEHJ5Il4n5DG5iKg5LRnmPlZd+SOuIhvhV
+         PDAA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:date:message-id:mime-version:subject:to:from
+         :dkim-signature:dkim-signature;
+        bh=KyWoaHNY73tiETByHrKa7Go5N1yyR3IRiolyLA+4FGU=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=HkEyWewiQm5Rrti0NvUIRiAvejGm23/MpsJ6K5a7ZbVBnifSQrYS9ZuH2RjkL7EPpT
+         CnNbx9exIIV5vq51kxm4jbWf48ytd86Z64fbUN/bBng3EfBMOwq0TELCqg2xh9jotutR
+         2AugrJQ1a+/kJXQfeakw1Q4FoLV9mM1MxINNuZQ2b4U9UFVC64sPTmSj6G5XBah6IwrC
+         cvnPifgN8ZWFwnPeesj1uA48ta1M1oZch4ROBp60MROjkRsE4y00Ykn6nRHhuC+ONAqo
+         VmaRtBjHQyoiGw9gMXJ256EOIUv5yqhaMjt7eT9FHA2JE6fUfdno1rqolYNvFTdTun7Y
+         RH1Q==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@afya.com.br header.s=ca6v4gtg3wjx672syiltkenxiedc5kml header.b=KMe18zDh;
+       dkim=pass header.i=@amazonses.com header.s=6gbrjpgwjskckoa6a5zn6fwqkn67xbtw header.b="a3cGg+i/";
+       spf=pass (google.com: domain of 0100019a6b137dde-af5cfda5-e56f-43a4-a62b-32c41e0d4d71-000000@amazonses.com designates 54.240.8.86 as permitted sender) smtp.mailfrom=0100019a6b137dde-af5cfda5-e56f-43a4-a62b-32c41e0d4d71-000000@amazonses.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=afya.com.br
+Return-Path: <0100019a6b137dde-af5cfda5-e56f-43a4-a62b-32c41e0d4d71-000000@amazonses.com>
+Received: from a8-86.smtp-out.amazonses.com (a8-86.smtp-out.amazonses.com. [54.240.8.86])
+        by mx.google.com with ESMTPS id af79cd13be357-8b2452ad3b7si284680585a.554.2025.11.09.16.03.51
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sun, 09 Nov 2025 16:03:51 -0800 (PST)
+Received-SPF: pass (google.com: domain of 0100019a6b137dde-af5cfda5-e56f-43a4-a62b-32c41e0d4d71-000000@amazonses.com designates 54.240.8.86 as permitted sender) client-ip=54.240.8.86;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@afya.com.br header.s=ca6v4gtg3wjx672syiltkenxiedc5kml header.b=KMe18zDh;
+       dkim=pass header.i=@amazonses.com header.s=6gbrjpgwjskckoa6a5zn6fwqkn67xbtw header.b="a3cGg+i/";
+       spf=pass (google.com: domain of 0100019a6b137dde-af5cfda5-e56f-43a4-a62b-32c41e0d4d71-000000@amazonses.com designates 54.240.8.86 as permitted sender) smtp.mailfrom=0100019a6b137dde-af5cfda5-e56f-43a4-a62b-32c41e0d4d71-000000@amazonses.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=afya.com.br
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=ca6v4gtg3wjx672syiltkenxiedc5kml; d=afya.com.br; t=1762733031;
+	h=From:To:Subject:MIME-Version:Content-Type:Message-ID:Date;
+	bh=Yuvp7jMOIH0re9lwEXUlH8v6cAUBSuAgS1Huwm2djBs=;
+	b=KMe18zDhBmusBF5sSij7/DKRjlDekpjk4JLEa8woe7h9LCtcuTXTnforbJfCIWwj
+	S1s1H4oV0RAHyVbdv5hlvDOq66d1v/s/mPwPhcWhw2nc6tr8tSv/xYEF/LaFE/Ve8zi
+	4TZyArtoZar1ql4SHvlDixY2+AOyOAZHmCBqmRaI=
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=6gbrjpgwjskckoa6a5zn6fwqkn67xbtw; d=amazonses.com; t=1762733031;
+	h=From:To:Subject:MIME-Version:Content-Type:Message-ID:Date:Feedback-ID;
+	bh=Yuvp7jMOIH0re9lwEXUlH8v6cAUBSuAgS1Huwm2djBs=;
+	b=a3cGg+i/1M4+8KKvYKoxkpaVDvonpcjTv+5z6EbuDPf/khJghv2bvFt/oHfAqHkP
+	z59SM8/N8AVX7woQBfQmxHxwRAHtSAJJfZPtKaPV8O0ZoQq8RXfNd4jtpcougcrHxCF
+	VqziZKK2rpVYNYgRi6d+RN0YS5sHxV+WaWAElr8k=
+From: Equipe Afya <naoresponda@afya.com.br>
+To: agenciatdx@gmail.com
+Subject: =?UTF-8?Q?Trial_Medcel_-_Senha_tempor=C3=A1ria?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_474781_1665055273.1762733030878"
+Message-ID: <0100019a6b137dde-af5cfda5-e56f-43a4-a62b-32c41e0d4d71-000000@email.amazonses.com>
+Date: Mon, 10 Nov 2025 00:03:50 +0000
+Feedback-ID: ::1.us-east-1./SYK4NcPF/C6s63Y5NxjxlUua2tSBoj4JiNORl+LA0Q=:AmazonSES
+X-SES-Outgoing: 2025.11.10-54.240.8.86
+
+------=_Part_474781_1665055273.1762733030878
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html>
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schemas-microso=
+ft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+
+<head>
+  <title>
+  </title>
+  <!--[if !mso]><!-->
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <!--<![endif]-->
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1">
+  <style type=3D"text/css">
+    #outlook a {
+      padding: 0;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    table,
+    td {
+      border-collapse: collapse;
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    img {
+      border: 0;
+      height: auto;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      -ms-interpolation-mode: bicubic;
+    }
+
+    p {
+      display: block;
+      margin: 13px 0;
+    }
+
+  </style>
+  <!--[if mso]>
+    <noscript>
+    <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    </xml>
+    </noscript>
+    <![endif]-->
+  <!--[if lte mso 11]>
+    <style type=3D"text/css">
+      .mj-outlook-group-fix { width:100% !important; }
+    </style>
+    <![endif]-->
+  <!--[if !mso]><!-->
+  <link href=3D"https://fonts.googleapis.com/css?family=3DUbuntu:300,400,50=
+0,700" rel=3D"stylesheet" type=3D"text/css">
+  <link href=3D"https://fonts.googleapis.com/css2?family=3DMontserrat:wght@=
+400;500;600;700&display=3Dswap" rel=3D"stylesheet" type=3D"text/css">
+  <style type=3D"text/css">
+    @import url(https://fonts.googleapis.com/css?family=3DUbuntu:300,400,50=
+0,700);
+    @import url(https://fonts.googleapis.com/css2?family=3DMontserrat:wght@=
+400;500;600;700&display=3Dswap);
+
+  </style>
+  <!--<![endif]-->
+  <style type=3D"text/css">
+    @media only screen and (min-width:480px) {
+      .mj-column-per-100 {
+        width: 100% !important;
+        max-width: 100%;
+      }
+
+      .mj-column-px-500 {
+        width: 500px !important;
+        max-width: 500px;
+      }
+
+      .mj-column-px-114 {
+        width: 114px !important;
+        max-width: 114px;
+      }
+    }
+
+  </style>
+  <style media=3D"screen and (min-width:480px)">
+    .moz-text-html .mj-column-per-100 {
+      width: 100% !important;
+      max-width: 100%;
+    }
+
+    .moz-text-html .mj-column-px-500 {
+      width: 500px !important;
+      max-width: 500px;
+    }
+
+    .moz-text-html .mj-column-px-114 {
+      width: 114px !important;
+      max-width: 114px;
+    }
+
+  </style>
+  <style type=3D"text/css">
+    @media only screen and (max-width:480px) {
+      table.mj-full-width-mobile {
+        width: 100% !important;
+      }
+
+      td.mj-full-width-mobile {
+        width: auto !important;
+      }
+    }
+
+  </style>
+  <style type=3D"text/css">
+    .box-shadow {
+      box-shadow: 0px 12px 60px #D6D6D6;
+    }
+
+    .card-style {
+      padding: 5px 0;
+      margin: 0 12px;
+      background: linear-gradient(244.27deg, #303030 1.05%, #1F1F1F 100%);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0px -20px 60px rgba(151, 151, 151, 0.1), 0px 20px 60px rg=
+ba(0, 0, 0, 0.25);
+      backdrop-filter: blur(30px);
+      border-radius: 4px;
+    }
+
+  </style>
+</head>
+
+<body style=3D"word-spacing:normal;">
+  <div style=3D"">
+    <!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" class=3D"" role=3D"presentation" style=3D"width:600px;"=
+ width=3D"600" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-hei=
+ght-rule:exactly;"><v:rect style=3D"width:600px;" xmlns:v=3D"urn:schemas-mi=
+crosoft-com:vml" fill=3D"true" stroke=3D"false"><v:fill origin=3D"0, -0.5" =
+position=3D"0, -0.5" src=3D"https://s3.sa-east-1.amazonaws.com/medcel.stati=
+c/images/email/emails_trial/banner-background.png" type=3D"frame" size=3D"1=
+,1" aspect=3D"atleast" /><v:textbox style=3D"mso-fit-shape-to-text:true" in=
+set=3D"0,0,0,0"><![endif]-->
+    <div style=3D"background:url('https://s3.sa-east-1.amazonaws.com/medcel=
+.static/images/email/emails_trial/banner-background.png') center top / cove=
+r no-repeat;background-position:center top;background-repeat:no-repeat;back=
+ground-size:cover;margin:0px auto;max-width:600px;">
+      <div style=3D"line-height:0;font-size:0;">
+        <table align=3D"center" background=3D"https://s3.sa-east-1.amazonaw=
+s.com/medcel.static/images/email/emails_trial/banner-background.png" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"b=
+ackground:url('https://s3.sa-east-1.amazonaws.com/medcel.static/images/emai=
+l/emails_trial/banner-background.png') center top / cover no-repeat;backgro=
+und-position:center top;background-repeat:no-repeat;background-size:cover;w=
+idth:100%;">
+          <tbody>
+            <tr>
+              <td style=3D"direction:ltr;font-size:0px;padding:25px 0 40px =
+0;text-align:center;">
+                <!--[if mso | IE]><table role=3D"presentation" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-a=
+lign:top;width:600px;" ><![endif]-->
+                <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                    <tbody>
+                      <tr>
+                        <td align=3D"left" style=3D"font-size:0px;padding:1=
+0px 25px;padding-bottom:117px;word-break:break-word;">
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-spaci=
+ng:0px;">
+                            <tbody>
+                              <tr>
+                                <td style=3D"width:164px;">
+                                  <img height=3D"22" src=3D"https://s3.sa-e=
+ast-1.amazonaws.com/medcel.static/images/email/emails_trial/medcel-logo.svg=
+" style=3D"border:0;display:block;outline:none;text-decoration:none;height:=
+22px;width:100%;font-size:13px;" width=3D"164" />
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td align=3D"left" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                          <div style=3D"font-family:Montserrat, Arial, sans=
+-serif;font-size:40px;font-weight:500;line-height:39px;text-align:left;colo=
+r:#ffffff;"><span style=3D"white-space: nowrap">Ol=C3=A1, Gustavo Ribeiro!<=
+/span></div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <!--[if mso | IE]></v:textbox></v:rect></td></tr></table><table align=
+=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" rol=
+e=3D"presentation" style=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6"=
+ ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-height-rule:exact=
+ly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>A Medcel deseja boas-vindas ao curso <strong>Afya Play</str=
+ong>. No seu primeiro acesso, utilize o e-mail cadastrado <strong>agenciatd=
+x@gmail.com</strong> e a senha tempor=C3=A1ria abaixo.</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"" style=3D"vertical-align=
+:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>Depois de realizar o login com a senha tempor=C3=A1ria, voc=
+=C3=AA precisar=C3=A1 criar uma nova senha para seus pr=C3=B3ximos acessos.=
+</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;padding=
+-bottom:40px;text-align:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"box-shadow-outlook" sty=
+le=3D"vertical-align:top;width:500px;" ><![endif]-->
+              <div class=3D"mj-column-px-500 mj-outlook-group-fix box-shado=
+w" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"background-color:#ffffff;border-radius:4px;vert=
+ical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:2=
+8px 0;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:32px;font-weight:500;line-height:44px;text-align:center;colo=
+r:#231F20;"><span>7I#UJ3@nRe</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;padding=
+-bottom:50px;text-align:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" vertical-align=3D"middle" style=
+=3D"font-size:0px;padding:10px 25px;word-break:break-word;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:separate;line-height:=
+100%;">
+                          <tbody>
+                            <tr>
+                              <td align=3D"center" bgcolor=3D"#D10063" role=
+=3D"presentation" style=3D"border:none;border-radius:3px;cursor:auto;mso-pa=
+dding-alt:10px 25px;background:#D10063;" valign=3D"middle">
+                                <a href=3D"https://areaaluno.medcel.com.br/=
+login" style=3D"display:inline-block;background:#D10063;color:#ffffff;font-=
+family:Ubuntu, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;=
+line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:=
+10px 25px;mso-padding-alt:0px;border-radius:3px;" target=3D"_blank">
+                                  <span>COMECE A ESTUDAR</span>
+                                </a>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><![endif]-->
+    <p style=3D"border-top:solid 1px #D10063;font-size:1px;margin:0px auto;=
+width:600px;">
+    </p>
+    <!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-top:solid 1px #D10063;font-size:1px;mar=
+gin:0px auto;width:600px;" role=3D"presentation" width=3D"600px" ><tr><td s=
+tyle=3D"height:0;line-height:0;"> &nbsp;
+</td></tr></table><table align=3D"center" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" class=3D"" role=3D"presentation" style=3D"width:600px;" wid=
+th=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line-height:0px;font-size:=
+0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td style=3D"vertical-align:top;padding-bottom:10px;"=
+>
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"" width=3D"100%">
+                          <tbody>
+                            <tr>
+                              <td align=3D"left" style=3D"font-size:0px;pad=
+ding:10px 25px;word-break:break-word;">
+                                <div style=3D"font-family:Montserrat, Arial=
+, sans-serif;font-size:24px;font-weight:500;line-height:24px;text-align:lef=
+t;color:#D10063;"><span>Vamos come=C3=A7ar?</span></div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"" style=3D"vertical-align=
+:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>Estamos muito felizes em ter voc=C3=AA conosco nessa jornad=
+a para a sua <strong>aprova=C3=A7=C3=A3o</strong>.</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"" style=3D"vertical-align=
+:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>Esperamos que esteja contente para o in=C3=ADcio do curso! =
+Voc=C3=AA ter=C3=A1 <strong>7 dias</strong> para utilizar a nossa plataform=
+a de forma gratuita :)</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-spaci=
+ng:0px;">
+                          <tbody>
+                            <tr>
+                              <td style=3D"width:320px;">
+                                <img height=3D"212" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/happy.gif" style=
+=3D"border:0;border-radius:4px;display:block;outline:none;text-decoration:n=
+one;height:212px;width:100%;font-size:13px;" width=3D"320" />
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>Durante este per=C3=ADodo, nossa equipe ir=C3=A1 te acompan=
+har e voc=C3=AA receber=C3=A1 <strong>dicas</strong> e <strong>lembretes</s=
+trong> para aproveitar tudo o que o nosso curso oferece.</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#212121" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#212121;background-color:#212121;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#212121;background-color:#212=
+121;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td style=3D"vertical-align:top;padding-top:20px;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"" width=3D"100%">
+                          <tbody>
+                            <tr>
+                              <td align=3D"center" style=3D"font-size:0px;p=
+adding:10px 25px;word-break:break-word;">
+                                <div style=3D"font-family:Montserrat, Arial=
+, sans-serif;font-size:16px;font-weight:400;line-height:24px;text-align:cen=
+ter;color:#ffffff;">Dispon=C3=ADvel para:</div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#212121" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#212121;background-color:#212121;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#212121;background-color:#212=
+121;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;padding=
+-bottom:40px;text-align:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"card-style-outlook" sty=
+le=3D"vertical-align:top;width:114px;" ><![endif]-->
+              <div class=3D"mj-column-px-114 mj-outlook-group-fix card-styl=
+e" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-spaci=
+ng:0px;">
+                          <tbody>
+                            <tr>
+                              <td style=3D"width:40px;">
+                                <img height=3D"40" src=3D"https://s3.sa-eas=
+t-1.amazonaws.com/medcel.static/images/email/emails_trial/desktop.svg" styl=
+e=3D"border:0;display:block;outline:none;text-decoration:none;height:40px;w=
+idth:100%;font-size:13px;" width=3D"40" />
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <div style=3D"font-family:Ubuntu, Helvetica, Arial,=
+ sans-serif;font-size:16px;font-weight:400;line-height:1;text-align:center;=
+color:#ffffff;">Web</div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"card-style-outlook" style=
+=3D"vertical-align:top;width:114px;" ><![endif]-->
+              <div class=3D"mj-column-px-114 mj-outlook-group-fix card-styl=
+e" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-spaci=
+ng:0px;">
+                          <tbody>
+                            <tr>
+                              <td style=3D"width:40px;">
+                                <img height=3D"40" src=3D"https://s3.sa-eas=
+t-1.amazonaws.com/medcel.static/images/email/emails_trial/android.svg" styl=
+e=3D"border:0;display:block;outline:none;text-decoration:none;height:40px;w=
+idth:100%;font-size:13px;" width=3D"40" />
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <div style=3D"font-family:Ubuntu, Helvetica, Arial,=
+ sans-serif;font-size:16px;font-weight:400;line-height:1;text-align:center;=
+color:#ffffff;">Android</div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"card-style-outlook" style=
+=3D"vertical-align:top;width:114px;" ><![endif]-->
+              <div class=3D"mj-column-px-114 mj-outlook-group-fix card-styl=
+e" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-spaci=
+ng:0px;">
+                          <tbody>
+                            <tr>
+                              <td style=3D"width:40px;">
+                                <img height=3D"40" src=3D"https://s3.sa-eas=
+t-1.amazonaws.com/medcel.static/images/email/emails_trial/ios.svg" style=3D=
+"border:0;display:block;outline:none;text-decoration:none;height:40px;width=
+:100%;font-size:13px;" width=3D"40" />
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <div style=3D"font-family:Ubuntu, Helvetica, Arial,=
+ sans-serif;font-size:16px;font-weight:400;line-height:1;text-align:center;=
+color:#ffffff;">iOS</div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:24px;font-weight:500;line-height:36px;text-align:left;color:=
+#231F20;"><span>Abra=C3=A7os, </br>Equipe Medcel</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"" style=3D"vertical-align=
+:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>Tem alguma d=C3=BAvida? Entre em contato conosco pela nossa=
+ Central de Atendimento: <strong>0800 717 7770</strong></span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <table cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"270" border=3D"0" style=3D"color:#000000;font-family:Ubuntu, Helvetica, Ar=
+ial, sans-serif;font-size:13px;line-height:22px;table-layout:auto;width:270=
+px;border:none;">
+                          <tr style=3D"text-align:center;">
+                            <td>
+                              <a href=3D"https://www.facebook.com/MedcelOfi=
+cial" target=3D"_blank">
+                                <img width=3D"32px" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/facebook.svg" />
+                              </a>
+                            </td>
+                            <td>
+                              <a href=3D"https://twitter.com/medcel" target=
+=3D"_blank">
+                                <img width=3D"32px" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/twitter.svg" />
+                              </a>
+                            </td>
+                            <td>
+                              <a href=3D"https://www.instagram.com/medcel/"=
+ target=3D"_blank">
+                                <img width=3D"32px" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/instagram.svg" /=
+>
+                              </a>
+                            </td>
+                            <td>
+                              <a href=3D"https://pt.linkedin.com/company/me=
+dcel-resid%C3%AAncia-m%C3%A9dica" target=3D"_blank">
+                                <img width=3D"32px" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/linkedin.svg" />
+                              </a>
+                            </td>
+                            <td>
+                              <a href=3D"https://www.youtube.com/user/Medce=
+lResidMedica" target=3D"_blank">
+                                <img width=3D"32px" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/youtube.svg" />
+                              </a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:12px;font-weight:400;line-height:16px;text-align:left;color:=
+#424242;"><span>=C2=A9 Medcel Editora e Eventos S.A. - CNPJ: 07.164.688/000=
+1-94. Todos os direitos reservados. Av. Paulista, 1776, 2=C2=BA Andar - Cer=
+queira C=C3=A9sar, S=C3=A3o Paulo/SP</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><![endif]-->
+  </div>
+</body>
+
+</html>
+
+------=_Part_474781_1665055273.1762733030878
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html>
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schemas-microso=
+ft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+
+<head>
+  <title>
+  </title>
+  <!--[if !mso]><!-->
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <!--<![endif]-->
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1">
+  <style type=3D"text/css">
+    #outlook a {
+      padding: 0;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    table,
+    td {
+      border-collapse: collapse;
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    img {
+      border: 0;
+      height: auto;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      -ms-interpolation-mode: bicubic;
+    }
+
+    p {
+      display: block;
+      margin: 13px 0;
+    }
+
+  </style>
+  <!--[if mso]>
+    <noscript>
+    <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    </xml>
+    </noscript>
+    <![endif]-->
+  <!--[if lte mso 11]>
+    <style type=3D"text/css">
+      .mj-outlook-group-fix { width:100% !important; }
+    </style>
+    <![endif]-->
+  <!--[if !mso]><!-->
+  <link href=3D"https://fonts.googleapis.com/css?family=3DUbuntu:300,400,50=
+0,700" rel=3D"stylesheet" type=3D"text/css">
+  <link href=3D"https://fonts.googleapis.com/css2?family=3DMontserrat:wght@=
+400;500;600;700&display=3Dswap" rel=3D"stylesheet" type=3D"text/css">
+  <style type=3D"text/css">
+    @import url(https://fonts.googleapis.com/css?family=3DUbuntu:300,400,50=
+0,700);
+    @import url(https://fonts.googleapis.com/css2?family=3DMontserrat:wght@=
+400;500;600;700&display=3Dswap);
+
+  </style>
+  <!--<![endif]-->
+  <style type=3D"text/css">
+    @media only screen and (min-width:480px) {
+      .mj-column-per-100 {
+        width: 100% !important;
+        max-width: 100%;
+      }
+
+      .mj-column-px-500 {
+        width: 500px !important;
+        max-width: 500px;
+      }
+
+      .mj-column-px-114 {
+        width: 114px !important;
+        max-width: 114px;
+      }
+    }
+
+  </style>
+  <style media=3D"screen and (min-width:480px)">
+    .moz-text-html .mj-column-per-100 {
+      width: 100% !important;
+      max-width: 100%;
+    }
+
+    .moz-text-html .mj-column-px-500 {
+      width: 500px !important;
+      max-width: 500px;
+    }
+
+    .moz-text-html .mj-column-px-114 {
+      width: 114px !important;
+      max-width: 114px;
+    }
+
+  </style>
+  <style type=3D"text/css">
+    @media only screen and (max-width:480px) {
+      table.mj-full-width-mobile {
+        width: 100% !important;
+      }
+
+      td.mj-full-width-mobile {
+        width: auto !important;
+      }
+    }
+
+  </style>
+  <style type=3D"text/css">
+    .box-shadow {
+      box-shadow: 0px 12px 60px #D6D6D6;
+    }
+
+    .card-style {
+      padding: 5px 0;
+      margin: 0 12px;
+      background: linear-gradient(244.27deg, #303030 1.05%, #1F1F1F 100%);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0px -20px 60px rgba(151, 151, 151, 0.1), 0px 20px 60px rg=
+ba(0, 0, 0, 0.25);
+      backdrop-filter: blur(30px);
+      border-radius: 4px;
+    }
+
+  </style>
+</head>
+
+<body style=3D"word-spacing:normal;">
+  <div style=3D"">
+    <!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" class=3D"" role=3D"presentation" style=3D"width:600px;"=
+ width=3D"600" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-hei=
+ght-rule:exactly;"><v:rect style=3D"width:600px;" xmlns:v=3D"urn:schemas-mi=
+crosoft-com:vml" fill=3D"true" stroke=3D"false"><v:fill origin=3D"0, -0.5" =
+position=3D"0, -0.5" src=3D"https://s3.sa-east-1.amazonaws.com/medcel.stati=
+c/images/email/emails_trial/banner-background.png" type=3D"frame" size=3D"1=
+,1" aspect=3D"atleast" /><v:textbox style=3D"mso-fit-shape-to-text:true" in=
+set=3D"0,0,0,0"><![endif]-->
+    <div style=3D"background:url('https://s3.sa-east-1.amazonaws.com/medcel=
+.static/images/email/emails_trial/banner-background.png') center top / cove=
+r no-repeat;background-position:center top;background-repeat:no-repeat;back=
+ground-size:cover;margin:0px auto;max-width:600px;">
+      <div style=3D"line-height:0;font-size:0;">
+        <table align=3D"center" background=3D"https://s3.sa-east-1.amazonaw=
+s.com/medcel.static/images/email/emails_trial/banner-background.png" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"b=
+ackground:url('https://s3.sa-east-1.amazonaws.com/medcel.static/images/emai=
+l/emails_trial/banner-background.png') center top / cover no-repeat;backgro=
+und-position:center top;background-repeat:no-repeat;background-size:cover;w=
+idth:100%;">
+          <tbody>
+            <tr>
+              <td style=3D"direction:ltr;font-size:0px;padding:25px 0 40px =
+0;text-align:center;">
+                <!--[if mso | IE]><table role=3D"presentation" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-a=
+lign:top;width:600px;" ><![endif]-->
+                <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                    <tbody>
+                      <tr>
+                        <td align=3D"left" style=3D"font-size:0px;padding:1=
+0px 25px;padding-bottom:117px;word-break:break-word;">
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-spaci=
+ng:0px;">
+                            <tbody>
+                              <tr>
+                                <td style=3D"width:164px;">
+                                  <img height=3D"22" src=3D"https://s3.sa-e=
+ast-1.amazonaws.com/medcel.static/images/email/emails_trial/medcel-logo.svg=
+" style=3D"border:0;display:block;outline:none;text-decoration:none;height:=
+22px;width:100%;font-size:13px;" width=3D"164" />
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td align=3D"left" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                          <div style=3D"font-family:Montserrat, Arial, sans=
+-serif;font-size:40px;font-weight:500;line-height:39px;text-align:left;colo=
+r:#ffffff;"><span style=3D"white-space: nowrap">Ol=C3=A1, Gustavo Ribeiro!<=
+/span></div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <!--[if mso | IE]></v:textbox></v:rect></td></tr></table><table align=
+=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" rol=
+e=3D"presentation" style=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6"=
+ ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-height-rule:exact=
+ly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>A Medcel deseja boas-vindas ao curso <strong>Afya Play</str=
+ong>. No seu primeiro acesso, utilize o e-mail cadastrado <strong>agenciatd=
+x@gmail.com</strong> e a senha tempor=C3=A1ria abaixo.</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"" style=3D"vertical-align=
+:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>Depois de realizar o login com a senha tempor=C3=A1ria, voc=
+=C3=AA precisar=C3=A1 criar uma nova senha para seus pr=C3=B3ximos acessos.=
+</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;padding=
+-bottom:40px;text-align:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"box-shadow-outlook" sty=
+le=3D"vertical-align:top;width:500px;" ><![endif]-->
+              <div class=3D"mj-column-px-500 mj-outlook-group-fix box-shado=
+w" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"background-color:#ffffff;border-radius:4px;vert=
+ical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:2=
+8px 0;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:32px;font-weight:500;line-height:44px;text-align:center;colo=
+r:#231F20;"><span>7I#UJ3@nRe</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;padding=
+-bottom:50px;text-align:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" vertical-align=3D"middle" style=
+=3D"font-size:0px;padding:10px 25px;word-break:break-word;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:separate;line-height:=
+100%;">
+                          <tbody>
+                            <tr>
+                              <td align=3D"center" bgcolor=3D"#D10063" role=
+=3D"presentation" style=3D"border:none;border-radius:3px;cursor:auto;mso-pa=
+dding-alt:10px 25px;background:#D10063;" valign=3D"middle">
+                                <a href=3D"https://areaaluno.medcel.com.br/=
+login" style=3D"display:inline-block;background:#D10063;color:#ffffff;font-=
+family:Ubuntu, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;=
+line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:=
+10px 25px;mso-padding-alt:0px;border-radius:3px;" target=3D"_blank">
+                                  <span>COMECE A ESTUDAR</span>
+                                </a>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><![endif]-->
+    <p style=3D"border-top:solid 1px #D10063;font-size:1px;margin:0px auto;=
+width:600px;">
+    </p>
+    <!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-top:solid 1px #D10063;font-size:1px;mar=
+gin:0px auto;width:600px;" role=3D"presentation" width=3D"600px" ><tr><td s=
+tyle=3D"height:0;line-height:0;"> &nbsp;
+</td></tr></table><table align=3D"center" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" class=3D"" role=3D"presentation" style=3D"width:600px;" wid=
+th=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line-height:0px;font-size:=
+0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td style=3D"vertical-align:top;padding-bottom:10px;"=
+>
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"" width=3D"100%">
+                          <tbody>
+                            <tr>
+                              <td align=3D"left" style=3D"font-size:0px;pad=
+ding:10px 25px;word-break:break-word;">
+                                <div style=3D"font-family:Montserrat, Arial=
+, sans-serif;font-size:24px;font-weight:500;line-height:24px;text-align:lef=
+t;color:#D10063;"><span>Vamos come=C3=A7ar?</span></div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"" style=3D"vertical-align=
+:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>Estamos muito felizes em ter voc=C3=AA conosco nessa jornad=
+a para a sua <strong>aprova=C3=A7=C3=A3o</strong>.</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"" style=3D"vertical-align=
+:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>Esperamos que esteja contente para o in=C3=ADcio do curso! =
+Voc=C3=AA ter=C3=A1 <strong>7 dias</strong> para utilizar a nossa plataform=
+a de forma gratuita :)</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-spaci=
+ng:0px;">
+                          <tbody>
+                            <tr>
+                              <td style=3D"width:320px;">
+                                <img height=3D"212" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/happy.gif" style=
+=3D"border:0;border-radius:4px;display:block;outline:none;text-decoration:n=
+one;height:212px;width:100%;font-size:13px;" width=3D"320" />
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>Durante este per=C3=ADodo, nossa equipe ir=C3=A1 te acompan=
+har e voc=C3=AA receber=C3=A1 <strong>dicas</strong> e <strong>lembretes</s=
+trong> para aproveitar tudo o que o nosso curso oferece.</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#212121" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#212121;background-color:#212121;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#212121;background-color:#212=
+121;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td style=3D"vertical-align:top;padding-top:20px;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"" width=3D"100%">
+                          <tbody>
+                            <tr>
+                              <td align=3D"center" style=3D"font-size:0px;p=
+adding:10px 25px;word-break:break-word;">
+                                <div style=3D"font-family:Montserrat, Arial=
+, sans-serif;font-size:16px;font-weight:400;line-height:24px;text-align:cen=
+ter;color:#ffffff;">Dispon=C3=ADvel para:</div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#212121" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#212121;background-color:#212121;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#212121;background-color:#212=
+121;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;padding=
+-bottom:40px;text-align:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"card-style-outlook" sty=
+le=3D"vertical-align:top;width:114px;" ><![endif]-->
+              <div class=3D"mj-column-px-114 mj-outlook-group-fix card-styl=
+e" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-spaci=
+ng:0px;">
+                          <tbody>
+                            <tr>
+                              <td style=3D"width:40px;">
+                                <img height=3D"40" src=3D"https://s3.sa-eas=
+t-1.amazonaws.com/medcel.static/images/email/emails_trial/desktop.svg" styl=
+e=3D"border:0;display:block;outline:none;text-decoration:none;height:40px;w=
+idth:100%;font-size:13px;" width=3D"40" />
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <div style=3D"font-family:Ubuntu, Helvetica, Arial,=
+ sans-serif;font-size:16px;font-weight:400;line-height:1;text-align:center;=
+color:#ffffff;">Web</div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"card-style-outlook" style=
+=3D"vertical-align:top;width:114px;" ><![endif]-->
+              <div class=3D"mj-column-px-114 mj-outlook-group-fix card-styl=
+e" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-spaci=
+ng:0px;">
+                          <tbody>
+                            <tr>
+                              <td style=3D"width:40px;">
+                                <img height=3D"40" src=3D"https://s3.sa-eas=
+t-1.amazonaws.com/medcel.static/images/email/emails_trial/android.svg" styl=
+e=3D"border:0;display:block;outline:none;text-decoration:none;height:40px;w=
+idth:100%;font-size:13px;" width=3D"40" />
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <div style=3D"font-family:Ubuntu, Helvetica, Arial,=
+ sans-serif;font-size:16px;font-weight:400;line-height:1;text-align:center;=
+color:#ffffff;">Android</div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"card-style-outlook" style=
+=3D"vertical-align:top;width:114px;" ><![endif]-->
+              <div class=3D"mj-column-px-114 mj-outlook-group-fix card-styl=
+e" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-spaci=
+ng:0px;">
+                          <tbody>
+                            <tr>
+                              <td style=3D"width:40px;">
+                                <img height=3D"40" src=3D"https://s3.sa-eas=
+t-1.amazonaws.com/medcel.static/images/email/emails_trial/ios.svg" style=3D=
+"border:0;display:block;outline:none;text-decoration:none;height:40px;width=
+:100%;font-size:13px;" width=3D"40" />
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align=3D"center" style=3D"font-size:0px;padding:1=
+0px 25px;word-break:break-word;">
+                        <div style=3D"font-family:Ubuntu, Helvetica, Arial,=
+ sans-serif;font-size:16px;font-weight:400;line-height:1;text-align:center;=
+color:#ffffff;">iOS</div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:24px;font-weight:500;line-height:36px;text-align:left;color:=
+#231F20;"><span>Abra=C3=A7os, </br>Equipe Medcel</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td><td class=3D"" style=3D"vertical-align=
+:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:=
+#424242;"><span>Tem alguma d=C3=BAvida? Entre em contato conosco pela nossa=
+ Central de Atendimento: <strong>0800 717 7770</strong></span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <table cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"270" border=3D"0" style=3D"color:#000000;font-family:Ubuntu, Helvetica, Ar=
+ial, sans-serif;font-size:13px;line-height:22px;table-layout:auto;width:270=
+px;border:none;">
+                          <tr style=3D"text-align:center;">
+                            <td>
+                              <a href=3D"https://www.facebook.com/MedcelOfi=
+cial" target=3D"_blank">
+                                <img width=3D"32px" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/facebook.svg" />
+                              </a>
+                            </td>
+                            <td>
+                              <a href=3D"https://twitter.com/medcel" target=
+=3D"_blank">
+                                <img width=3D"32px" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/twitter.svg" />
+                              </a>
+                            </td>
+                            <td>
+                              <a href=3D"https://www.instagram.com/medcel/"=
+ target=3D"_blank">
+                                <img width=3D"32px" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/instagram.svg" /=
+>
+                              </a>
+                            </td>
+                            <td>
+                              <a href=3D"https://pt.linkedin.com/company/me=
+dcel-resid%C3%AAncia-m%C3%A9dica" target=3D"_blank">
+                                <img width=3D"32px" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/linkedin.svg" />
+                              </a>
+                            </td>
+                            <td>
+                              <a href=3D"https://www.youtube.com/user/Medce=
+lResidMedica" target=3D"_blank">
+                                <img width=3D"32px" src=3D"https://s3.sa-ea=
+st-1.amazonaws.com/medcel.static/images/email/emails_trial/youtube.svg" />
+                              </a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" styl=
+e=3D"width:600px;" width=3D"600" bgcolor=3D"#f6f6f6" ><tr><td style=3D"line=
+-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#f6f6f6;background-color:#f6f6f6;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#f6f6f6;background-color:#f6f=
+6f6;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-al=
+ign:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-ali=
+gn:top;width:600px;" ><![endif]-->
+              <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+                  <tbody>
+                    <tr>
+                      <td align=3D"left" style=3D"font-size:0px;padding:10p=
+x 25px;word-break:break-word;">
+                        <div style=3D"font-family:Montserrat, Arial, sans-s=
+erif;font-size:12px;font-weight:400;line-height:16px;text-align:left;color:=
+#424242;"><span>=C2=A9 Medcel Editora e Eventos S.A. - CNPJ: 07.164.688/000=
+1-94. Todos os direitos reservados. Av. Paulista, 1776, 2=C2=BA Andar - Cer=
+queira C=C3=A9sar, S=C3=A3o Paulo/SP</span></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><![endif]-->
+  </div>
+</body>
+
+</html>
+
+------=_Part_474781_1665055273.1762733030878--

@@ -1,0 +1,704 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:f504:b0:670:f42f:46e5 with SMTP id ib4csp696956pxc;
+        Wed, 5 Nov 2025 11:58:49 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IHJAx5G76Gu2J9YEM/FRvZlu8f7TV08lRCaACwZhvF7L9SZoFGGrMLa4TL05/RYCj4LYjH1
+X-Received: by 2002:a17:90b:1343:b0:33f:f22c:8602 with SMTP id 98e67ed59e1d1-341a6de7a13mr5129359a91.26.1762372729121;
+        Wed, 05 Nov 2025 11:58:49 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762372729; cv=none;
+        d=google.com; s=arc-20240605;
+        b=ZEcjRrwEJbbNI50KoCtu3PlqG0uwBjyAABi8LuL5ZfnoLUqggi+d/vhnEKN4CqL8tL
+         /qMaIVciuXYBiILvHcNTo+e6g8DXHCzp751kjWi2q0wu/M2nmDIDZ3APjWvjNi8CuMSe
+         TcIKu67V8aH4ECjYuK/46p1K+9+Pn9U4pDbMWW9jo1E9lXIhEHvDAStM0Xqz4kQ/mcK+
+         9Jxm9K59z/wBxMLSNidF8NPD2lYO9cZ0MsjZzO1hML1fSmesgR/LuGOeCMvfGkifIe9A
+         ccxTeeEHCRhMYtFIiFgDJ6PaQO/bH8zYuzCXbr/NUWqArjpQHOge3qC3h5OVInDUshmX
+         Nqag==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=message-id:date:reply-to:to:from:subject:mime-version:sender
+         :dkim-signature:dkim-signature;
+        bh=lmzq7QqL3Y+6jfikLBb4kbLeODX2/In75zP1fzJ3zTE=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=JZOxXvI/lqlFfAnjbNCHqZV0n3DN3sLBwtJGMyRyrJI2Mo1syP6uU2CUyY0meCqkCR
+         3IyfA1ilLYnxVj0L1rwvWx+MLPya65c7hBMANDplVh9tCrDvmMkD3nD0eda1ojXdtKu7
+         9w24YX4JJbaCIQIPQ+2lZguUP+DCnPrdxeGxUthVbgv/cLc0Cp/TJXDQl5GuqrS63RVR
+         /c7saBuODhYPKljMEG/sXyDbyt47SqRpZuq/dKnYyNf8mCorqrSDU8Dr/bx8tY3sFuNR
+         EiXaRj6Oey+R7mRzBFwD9kjx/D94MCEXzTTo2hf1rMba4EdJMaZ8FjGf6g+oW1Hatggs
+         xcag==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=M7wr4xVy;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=l4nZ6xcF;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.142 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+Return-Path: <bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so>
+Received: from c142.c09224bb.usw1.send.mailgun.net (c142.c09224bb.usw1.send.mailgun.net. [198.244.59.142])
+        by mx.google.com with UTF8SMTPS id 98e67ed59e1d1-341a69aaacesi2055856a91.79.2025.11.05.11.58.48
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Wed, 05 Nov 2025 11:58:49 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.142 as permitted sender) client-ip=198.244.59.142;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=M7wr4xVy;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=l4nZ6xcF;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.142 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=notification.circle.so; q=dns/txt; s=pdk1; t=1762372728; x=1762379928;
+ h=Message-Id: Date: Reply-To: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=lmzq7QqL3Y+6jfikLBb4kbLeODX2/In75zP1fzJ3zTE=;
+ b=M7wr4xVy/zmF0lGOTav4uEm96El5JisKQlDkb+dSjlGCcRCD4dOr1pMq2wclbfoZ+Y0SjF0fhBS0RuTbZOxoLpcujIbcB/gyaAdY//4NAHBjWYKYf/KC976sdV2zFfafqH+8h57tNJCJcTzdc12cNDzylMT0z7jVvwAW6GWGckqDMtU6B7hXEzUIYBGBPhuKte3hMB49QUXqxAZmqaxoTj74GVbJC5OgJ3MQaeta8CmmTJa8/thBhW4tLxCsnEy/y23rNiBtJYcRF5z6jGfwqTcHGe7RWA5y6c8Ib4VSuS0b2ZIJGN47zQRa7MXQshpzzPHzQnKdnUdCAeAq0APuxw==
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1762372728; x=1762379928;
+ h=Message-Id: Date: Reply-To: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=lmzq7QqL3Y+6jfikLBb4kbLeODX2/In75zP1fzJ3zTE=;
+ b=l4nZ6xcFUpGHevkks1wecZztCUB7GW8MoyLXteBv7SGSV8uS5EbhPrNpm9DVbEUELhZeglYWTRS0I3D3SiVcZT9xn1/6/SEBkZu7Pgey3Mf1Jl7lKflBzuFHHfgeWnV6qzsBLuBS38Lb4KmhxfzZXk+FbIBGlwLXQq3/YJcGnDw=
+X-Mailgun-Sid: WyIwOTNlOSIsImFnZW5jaWF0ZHhAZ21haWwuY29tIiwiNjRjMTdkIl0=
+X-Feedback-Id: no-reply@notification.circle.so::660e3b205c3e72e8db1f1517:mailgun
+Received: by 4d5957c8dcace04b7f892f5b6122a8f4deb48e87a62214b0df870da2976f6381 with HTTP
+ id 690bac78a19cde480fe3bcb8; Wed, 05 Nov 2025 19:58:48 GMT
+X-Mailgun-Sending-Ip-Pool-Name: Transactional Pool
+X-Mailgun-Sending-Ip-Pool: 67565f659e0296ea95ca87e0
+X-Mailgun-Sending-Ip: 198.244.59.142
+Sender: no-reply@notification.circle.so
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="77b20e3aee31fba5359d37d50d7f262618f140627338cc46940d7b94c850"
+Subject: CHEGA DE MENTE TAGARELA: CONQUISTE O HIPERFOCO E SEU ESTADO DE FLOW!
+From: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <no-reply@notification.circle.so>
+To: agenciatdx@gmail.com
+Reply-To: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <suporte@vidalendaria.com.br>
+Date: Wed, 05 Nov 2025 19:58:48 +0000
+Message-Id: <690bac7873792_123a7f8350996@deployment-background-default-66646b56b4-nmfrq.mail>
+X-Mailgun-Variables: {"community_id":87301}
+
+--77b20e3aee31fba5359d37d50d7f262618f140627338cc46940d7b94c850
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+-->
+
+-----------------------------------------------------------------
+CHEGA DE MENTE TAGARELA: CONQUISTE O HIPERFOCO E SEU ESTADO DE
+FLOW!=20
+( https://email.notification.circle.so/c/eJwsjsGSgyAQRL9Gb2MpGJADh73kN1IjMy=
+i1CAlidvP3W1TtoU_9uvq5fBxXCvXzCGQXLcepJ6tmN2nq2U5aCamFFku_W-eNnMhJr0aWqHnF2=
+4LeeEajJ7PMfbDKjCs6vWipjXhMQqL2i7yNxqhuHomfMX8OThVWdN9byVciIPZ4xQpKqVmtN7XO=
+kA5fXsOBIfbR7rU-z05-deLeibvLTZeQeHgHwsiJsAQcXD6GtTSgJV4rA2WI4V0y_EO5NTtvCMT=
+QLBgqblg4IricXlc4K0OGPTy5-OwyMJx8AZ8VKbeRj_mnLxY3Ti5gpd9uHrem2e77txV_AQAA__=
+-cXm5Z )
+
+-----------------------------------------------------------------
+
+
+( https://email.notification.circle.so/c/eJwsjsGSgyAQRL9Gb2MpGJADh73kN1IjMy=
+i1CAlidvP3W1TtoU_9uvq5fBxXCvXzCGQXLcepJ6tmN2nq2U5aCamFFku_W-eNnMhJr0aWqHnF2=
+4LeeEajJ7PMfbDKjCs6vWipjXhMQqL2i7yNxqhuHomfMX8OThVWdN9byVciIPZ4xQpKqVmtN7XO=
+kA5fXsOBIfbR7rU-z05-deLeibvLTZeQeHgHwsiJsAQcXD6GtTSgJV4rA2WI4V0y_EO5NTtvCMT=
+QLBgqblg4IricXlc4K0OGPTy5-OwyMJx8AZ8VKbeRj_mnLxY3Ti5gpd9uHrem2e77txV_AQAA__=
+-cXm5Z )
+
+
+LUCIANO ZANOLETE=20
+( https://email.notification.circle.so/c/eJwUzkFuwyAQQNHTwM4WHvAMXrDoxteIBg=
+YnqAanLo6a21fZf329dNR6tdLftyLBkzWTloAuTSQ6h4kQLAGB14-AJlM0M_gYvXPWuuxp3qzZk=
+qABP-sScDGRE3mytMBtAsu0eTubZUHljOTnfrxrbn2InL7v53E1GSRvfO19QESHccbohla382es=
+XHa9h0fvz19lvxSsCtZ0fLjCksdXEd5zEz4Lj-moYzwVrJeCdVqQjbDVZ-B7bqlwlz_lzP2z_KT=
+6FeA_AAD__zeRTSQ )
+
+Posted in Clube do
+Livro Lend=C3=A1rio =E2=99=BE=EF=B8=8F=20
+( https://email.notification.circle.so/c/eJwUzkFuwyAQQNHTwM4WHvAMXrDoxteIBg=
+YnqAanLo6a21fZf329dNR6tdLftyLBkzWTloAuTSQ6h4kQLAGB14-AJlM0M_gYvXPWuuxp3qzZk=
+qABP-sScDGRE3mytMBtAsu0eTubZUHljOTnfrxrbn2InL7v53E1GSRvfO19QESHccbohla382es=
+XHa9h0fvz19lvxSsCtZ0fLjCksdXEd5zEz4Lj-moYzwVrJeCdVqQjbDVZ-B7bqlwlz_lzP2z_KT=
+6FeA_AAD__zeRTSQ )
+
+-->
+
+Professor Lucianozazen aqui! H=C3=A1 2 anos, transformamos o in=C3=ADcio do
+dia em um campo de treinamento mental. Se voc=C3=AA busca disciplina,
+hiperfoco produtivo e quer parar de morder as "iscas" da sua
+mente, este convite =C3=A9 para voc=C3=AA.
+
+Nossa medita=C3=A7=C3=A3o matinal n=C3=A3o =C3=A9 sobre sil=C3=AAncio, =C3=
+=A9 sobre Supera=C3=A7=C3=A3o
+Pr=C3=A1tica:
+
+=F0=9F=A7=A0 Domine sua Mente Tagarela: Usamos t=C3=A9cnicas para que a
+consci=C3=AAncia, separada da mente, diga: "Aqui eu reino, aqui eu
+determino a minha vontade". Aprenda a lidar com as distra=C3=A7=C3=B5es do
+corpo, os pensamentos aleat=C3=B3rios e at=C3=A9 mesmo as falsas "solu=C3=
+=A7=C3=B5es"
+que a mente inventa para te tirar do foco.
+
+=E2=9C=A8 A T=C3=A9cnica do Foco: Treinamos a concentra=C3=A7=C3=A3o usando=
+ o "pontinho
+de luz" no centro da "cabe=C3=A7a oca". Descubra como esse exerc=C3=ADcio
+simples (e at=C3=A9 mesmo a sua postura) funciona como um gatilho de
+aten=C3=A7=C3=A3o plena.
+
+=F0=9F=9A=A7 Navegando a Turbul=C3=AAncia: A vida =C3=A9 barulhenta =E2=80=
+=94 seja obra na rua
+ou a voz interna. Ensinamos como exercer sua escolha e vontade
+para anular interfer=C3=AAncias e manter o fluxo, alcan=C3=A7ando o seu
+verdadeiro estado de flow.
+
+Convite Lend=C3=A1rio:
+
+Junte-se ao nosso grupo de segunda a sexta-feira, a partir das
+7:00 AM, para come=C3=A7ar o dia com essa disciplina mental.
+
+Primeiro, a Medita=C3=A7=C3=A3o focada em t=C3=A9cnicas de aten=C3=A7=C3=A3=
+o, e em
+seguida, o Clube do Livro, onde aprofundamos a aplica=C3=A7=C3=A3o desses
+ensinamentos na vida cotidiana.
+
+Venha tomar um Caf=C3=A9 Lend=C3=A1rio conosco e come=C3=A7ar a criar o seu
+templo de Aten=C3=A7=C3=A3o Plena.
+
+View post=20
+( https://email.notification.circle.so/c/eJwsjsGSgyAQRL9Gb2MpGJADh73kN1IjMy=
+i1CAlidvP3W1TtoU_9uvq5fBxXCvXzCGQXLcepJ6tmN2nq2U5aCamFFku_W-eNnMhJr0aWqHnF2=
+4LeeEajJ7PMfbDKjCs6vWipjXhMQqL2i7yNxqhuHomfMX8OThVWdN9byVciIPZ4xQpKqVmtN7XO=
+kA5fXsOBIfbR7rU-z05-deLeibvLTZeQeHgHwsiJsAQcXD6GtTSgJV4rA2WI4V0y_EO5NTtvCMT=
+QLBgqblg4IricXlc4K0OGPTy5-OwyMJx8AZ8VKbeRj_mnLxY3Ti5gpd9uHrem2e77txV_AQAA__=
+-cXm5Z )
+
+
+Change notification settings=20
+( https://email.notification.circle.so/c/eJxUz7-OmzAAgPGnMVsisMGGgeFa4lMrxV=
+Gr3FFYIv-DGGxDCUTFT19lvPWbvp-cnNu8WfebUWVOUJxEqsSpTIiKdJkQDBGBBObRvZQJTDuSp=
+TFWuoNJhgsSy0TlHceiUIpEpsRFLLgkOUGkgLcEIk66HGVxUWCQxkrPdtqd9utBcDn2y7R5dVC6=
+45tdDxjjFIsMi_TgXbf8PTpubGTL-7rOD4DeAKQAUjm9dhVX-vg0ilvtFV8MP8rJHcUCIJ03YY0=
+EkG7-sYmHXIzQANHHaObbl1Sty6YBxOs0ag9Q1dTKCsfm5s_vUZ--eVHTWXzPBgFjcqlkOFcnwi=
+rq2uuP_fLOHAtNaIcxNPUJNe7n_XK927bqY1Z_DudgBxY-h3PVhLamltUfO6t-7eydWnaVoR0-U=
+hbeAhsaeO6jpeS99tLwVf0Dady_5C9R9Czh_wAAAP__2L6JgQ )
+
+
+Unsubscribe from all emails=20
+( https://email.notification.circle.so/c/eJwUz0uOmzAAANDTmF0isI0NCxbTEo9aKY=
+5aZYbCZuQfxMQ2lEBUfPoqN3hPTd5vwa77l9VVQVGaJboiWGVUJ6bKKIGIQgqL5FYhSWiJ-0wgq=
+mCqJM2pkDnEed5jWQiV2IqUqRSKFhTREn5lEAnaFyhPy5IAnGozu2n3JqwHKdR9WKYt6IM2vdjc=
+eiCEYCJzIvEh-H75e_TCusRVt3WdHwC9AcgAZGp6cbXQ5vi0WjgTtFisOKrJH-UCIJs36awCkG3=
+hscmHWqw0ALF1upsAUN022knP5_bP77s5fQuyYbP8no8SpvRSq3iuT5TXzHfXH_vlnXse29iN99=
+g2J9T6n7fL9ea6ekh58zmeoxt5_BzPdRu7hjnefOy8_rXzd-b4VcVu_MA8vkU-tvA8JEslBhOUF=
+av-B3A6vH4vd_Ks4P8AAAD__9igf9E )
+--77b20e3aee31fba5359d37d50d7f262618f140627338cc46940d7b94c850
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w=
+3.org/TR/REC-html40/loose.dtd">
+<!--This email is only sent once on post creation we are only using post fo=
+r cache key.--><!-- Section // CSS  --><html>
+<head>
+<meta content=3D"text/html; charset=3DUTF-8" http-equiv=3D"Content-Type">
+
+
+<!--[if mso 12]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+<!--[if mso 14]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+
+
+  <!-- Section // Post Header  -->
+ =20
+
+<style>body {
+height: 100% !important; margin: 0; padding: 0; width: 100% !important;
+}
+img {
+border: 0; outline: none; text-decoration: none;
+}
+=2EReadMsgBody {
+width: 100%;
+}
+=2EExternalClass {
+width: 100%;
+}
+=2EExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+body {
+-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;
+}
+body {
+background-color: #FFFFFF;
+}
+img {
+max-width: 500px; height: auto; border-radius: 4px;
+}
+@media only screen and (max-width: 480px) {
+  body {
+    width: 100% !important; min-width: 100vw !important;
+  }
+  .fullWidthCell {
+    width: 100% !important; min-width: 100% !important;
+  }
+  table[id=3D"emailBody"] {
+    width: 100% !important;
+  }
+  table[class=3D"flexibleContainer"] {
+    width: 100% !important;
+  }
+  img[class=3D"flexibleImage"] {
+    height: auto !important; width: 100% !important;
+  }
+  .responsive-column {
+    display: block !important; width: 100% !important;
+  }
+  table[class=3D"emailButton"] {
+    width: 100% !important;
+  }
+  td[class=3D"buttonContent"] {
+    padding: 0 !important;
+  }
+  td[class=3D"buttonContent"] a {
+    padding: 15px !important;
+  }
+  td[class=3D"textContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[class=3D"imageContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[id=3D"bodyCell"] {
+    padding-top: 10px !important; padding-right: 10px !important; padding-l=
+eft: 10px !important;
+  }
+  .hide-mobile {
+    display: none !important;
+  }
+  table[class=3D"new-member-card"] {
+    width: 100% !important;
+  }
+  table[class=3D"fluid-table"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  td[class=3D"fluid-cell"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  img[class=3D"fluid-image"] {
+    width: 100% !important; height: auto !important;
+  }
+  img {
+    max-width: 100% !important;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .main {
+    width: 100% !important; padding-left: 16px !important; padding-right: 1=
+6px !important; box-sizing: border-box !important;
+  }
+}
+</style>
+</head>
+<body style=3D"height: 100% !important; width: 100% !important; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding: 0;" bg=
+color=3D"#FFFFFF">
+<center>
+  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"bodyTable" =
+width=3D"100%" style=3D"height: 100% !important; width: 100% !important; bo=
+rder-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-=
+text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding:=
+ 0;" bgcolor=3D"#FFFFFF">
+    <tr>
+      <td align=3D"center" id=3D"bodyCell" valign=3D"top" style=3D"height: =
+100% !important; width: 100% !important; mso-table-lspace: 0pt; mso-table-r=
+space: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; mar=
+gin: 0; padding: 0 0 0px;">
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"email=
+Body" class=3D"main" width=3D"100%" style=3D"border-collapse: separate; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%; border-radius: 4px;" bgcolor=3D"#FFFFFF">
+
+          <!-- Section // Headlines  -->
+          <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 1=
+00%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webki=
+t-text-size-adjust: 100%;">
+                <tr>
+                  <td class=3D"fullWidthCell" align=3D"center" valign=3D"to=
+p" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adj=
+ust: 100%; -webkit-text-size-adjust: 100%;">
+                    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ class=3D"fullWidthCell flexibleContainer" width=3D"600" style=3D"border-co=
+llapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                      <tr>
+                        <td align=3D"center" class=3D"fullWidthCell" valign=
+=3D"top" width=3D"100%" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                          <table class=3D"fullWidthCell" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: col=
+lapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                            <tr>
+                              <td class=3D"fullWidthCell" valign=3D"top" st=
+yle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                                  <!-- <td style=3D"padding-bottom: 20px;">=
+ -->
+                                    <h2 class=3D"post-heading" style=3D"col=
+or: #202020; font-family: Helvetica; line-height: 1.2; font-size: 19px; fon=
+t-weight: 600; margin: 20px 0; padding: 0;" align=3D"Left"><a href=3D"https=
+://email.notification.circle.so/c/eJwsjsGSgyAQRL9Gb2MpGJADh73kN1IjMyi1CAlid=
+vP3W1TtoU_9uvq5fBxXCvXzCGQXLcepJ6tmN2nq2U5aCamFFku_W-eNnMhJr0aWqHnF24LeeEaj=
+J7PMfbDKjCs6vWipjXhMQqL2i7yNxqhuHomfMX8OThVWdN9byVciIPZ4xQpKqVmtN7XOkA5fXsO=
+BIfbR7rU-z05-deLeibvLTZeQeHgHwsiJsAQcXD6GtTSgJV4rA2WI4V0y_EO5NTtvCMTQLBgqbl=
+g4IricXlc4K0OGPTy5-OwyMJx8AZ8VKbeRj_mnLxY3Ti5gpd9uHrem2e77txV_AQAA__-cXm5Z"=
+ style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-=
+decoration: none; color: #242424;">CHEGA DE MENTE TAGARELA: CONQUISTE O HIP=
+ERFOCO E SEU ESTADO DE FLOW!</a></h2>
+                                    <table align=3D"left" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" class=3D"fullWidthCell" style=3D"padding-to=
+p: 20px; display: table; padding-left: 10px; padding-right: 10px; height: 1=
+00%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" width=3D"10=
+0%">
+                                      <tbody>
+                                        <tr>
+                                          <td width=3D"40" align=3D"left" s=
+tyle=3D"width: 40px; padding-bottom: 20px; mso-table-lspace: 0pt; mso-table=
+-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" =
+valign=3D"top">
+                                            <a href=3D"https://email.notifi=
+cation.circle.so/c/eJwsjsGSgyAQRL9Gb2MpGJADh73kN1IjMyi1CAlidvP3W1TtoU_9uvq5=
+fBxXCvXzCGQXLcepJ6tmN2nq2U5aCamFFku_W-eNnMhJr0aWqHnF24LeeEajJ7PMfbDKjCs6vWi=
+pjXhMQqL2i7yNxqhuHomfMX8OThVWdN9byVciIPZ4xQpKqVmtN7XOkA5fXsOBIfbR7rU-z05-de=
+LeibvLTZeQeHgHwsiJsAQcXD6GtTSgJV4rA2WI4V0y_EO5NTtvCMTQLBgqblg4IricXlc4K0OGP=
+Ty5-OwyMJx8AZ8VKbeRj_mnLxY3Ti5gpd9uHrem2e77txV_AQAA__-cXm5Z" style=3D"text-=
+decoration: none; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100=
+%;">
+                                                <div class=3D"user__profile=
+-image" data-controller=3D"profile-image" data-name=3D"LUCIANO ZANOLETE"><i=
+mg src=3D"https://app.circle.so/rails/active_storage/representations/redire=
+ct/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCUFRhS3dZPSIsImV4cCI6bnVsbCwicHVyIjoi=
+YmxvYl9pZCJ9fQ=3D=3D--935113bf8635fe2997062c2c968087a24697213b/eyJfcmFpbHMi=
+OnsibWVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2RkhKbGMybDZaVjk=
+wYjE5c2FXMXBkRnNIYVFJc0FXa0NMQUU2Q25OaGRtVnlld1k2Q25OMGNtbHdWQT09IiwiZXhwIj=
+pudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=3D--86d5a93b1fb9d9a40ce4e61c041294c46ab79=
+0a5/LTSF.png" style=3D"outline: none; text-decoration: none; -ms-interpolat=
+ion-mode: bicubic; width: 40px; max-width: 40px; height: 40px; max-height: =
+40px; border-radius: 100%; object-fit: cover; display: block; border-width:=
+ 0;"></div>
+                                            </a>
+                                          </td>
+                                          <td class=3D"postAuthorCell" styl=
+e=3D"padding-bottom: 20px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -m=
+s-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding-top: 0px;=
+ padding-left: 10px;" align=3D"left" valign=3D"top">
+                                            <p class=3D"post-author-name" s=
+tyle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-fa=
+mily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; fo=
+nt-size: 14px; color: #3b3b3b; text-decoration: none; line-height: 17px; fo=
+nt-weight: 600; margin: 2px 0 5px; padding: 0;"><a href=3D"https://email.no=
+tification.circle.so/c/eJwUzkFuwyAQQNHTwM4WHvAMXrDoxteIBgYnqAanLo6a21fZf329=
+dNR6tdLftyLBkzWTloAuTSQ6h4kQLAGB14-AJlM0M_gYvXPWuuxp3qzZkqABP-sScDGRE3mytMB=
+tAsu0eTubZUHljOTnfrxrbn2InL7v53E1GSRvfO19QESHccbohla382esXHa9h0fvz19lvxSsCt=
+Z0fLjCksdXEd5zEz4Lj-moYzwVrJeCdVqQjbDVZ-B7bqlwlz_lzP2z_KT6FeA_AAD__zeRTSQ" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-d=
+ecoration: none; color: #3b3b3b;">LUCIANO ZANOLETE</a></p>
+                                            <p class=3D"post-author-space" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-f=
+amily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; f=
+ont-size: 12px; color: #6e7a91; text-decoration: none; line-height: 18px; m=
+argin: 0; padding: 0;">
+                                              <a href=3D"https://email.noti=
+fication.circle.so/c/eJwUzkFuwyAQQNHTwM4WHvAMXrDoxteIBgYnqAanLo6a21fZf329dN=
+R6tdLftyLBkzWTloAuTSQ6h4kQLAGB14-AJlM0M_gYvXPWuuxp3qzZkqABP-sScDGRE3mytMBtA=
+su0eTubZUHljOTnfrxrbn2InL7v53E1GSRvfO19QESHccbohla382esXHa9h0fvz19lvxSsCtZ0=
+fLjCksdXEd5zEz4Lj-moYzwVrJeCdVqQjbDVZ-B7bqlwlz_lzP2z_KT6FeA_AAD__zeRTSQ" st=
+yle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-dec=
+oration: none; color: #6e7a91; line-height: 16px; display: block; overflow:=
+ hidden; word-break: break-word;">Posted in Clube do Livro Lend=C3=A1rio =
+=E2=99=BE=EF=B8=8F</a>
+                                            </p>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  <!-- </td> -->
+
+                                <table class=3D"fullWidthCell" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collaps=
+e: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                  <tr>
+                                    <td class=3D"fullWidthCell" valign=3D"t=
+op" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                    </td>
+                                  </tr>
+                                </table>
+<!-- // CONTENT TABLE -->
+                              </td>
+                            </tr>
+                          </table>
+<!-- // CONTENT TABLE -->
+                        </td>
+                      </tr>
+                    </table>
+<!-- // FLEXIBLE CONTAINER -->
+                  </td>
+                </tr>
+              </table>
+<!-- // CENTERING TABLE -->
+            </td>
+          </tr>
+<!-- // MODULE ROW -->
+
+  <!-- Section // Post Content -->
+  <tr>
+  <td align=3D"center" valign=3D"top" style=3D"mso-table-lspace: 0pt; mso-t=
+able-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100=
+%;">
+    <!-- CENTERING TABLE // -->
+    <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-table-lspac=
+e: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-siz=
+e-adjust: 100%;">
+      <tr>
+        <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" style=
+=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100=
+%; -webkit-text-size-adjust: 100%;">
+          <!-- FLEXIBLE CONTAINER // -->
+          <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"=
+fullWidthCell flexibleContainer" width=3D"600" style=3D"border-collapse: co=
+llapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust:=
+ 100%; -webkit-text-size-adjust: 100%;">
+            <tr>
+              <td class=3D"fullWidthCell" valign=3D"top" width=3D"600" styl=
+e=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 10=
+0%; -webkit-text-size-adjust: 100%;">
+                <!--[if gte MSO 9]>
+                  <table width=3D"640">
+                     <tr>
+                        <td>
+                <![endif]-->
+                <!-- CONTENT TABLE // -->
+                <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%;">
+                  <tr>
+                    <td class=3D"fullWidthCell no-padding imageContent" val=
+ign=3D"top" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text=
+-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding: 0px;">
+                          <div class=3D"trix-content tiptap-content" style=
+=3D'font-size: 16px; line-height: 26px; color: #3f4248; margin: 0; font-wei=
+ght: normal; text-decoration: none; -ms-text-size-adjust: 100%; -webkit-tex=
+t-size-adjust: 100%; font-family: "SF Pro Text", -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; padding: 0;'>
+                            <div>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Professor Lucianozazen aqui! H=C3=
+=A1 2 anos, transformamos o in=C3=ADcio do dia em um campo de treinamento m=
+ental. Se voc=C3=AA busca disciplina, <strong>hiperfoco produtivo</strong> =
+e quer parar de morder as "iscas" da sua mente, este convite =C3=A9 para vo=
+c=C3=AA.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Nossa medita=C3=A7=C3=A3o m=
+atinal n=C3=A3o =C3=A9 sobre sil=C3=AAncio, =C3=A9 sobre Supera=C3=A7=C3=A3=
+o Pr=C3=A1tica:</strong></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">=F0=9F=A7=A0 <strong>Domine sua Men=
+te Tagarela:</strong> Usamos t=C3=A9cnicas para que a consci=C3=AAncia, sep=
+arada da mente, diga: <strong>"Aqui eu reino, aqui eu determino a minha von=
+tade"</strong>. Aprenda a lidar com as distra=C3=A7=C3=B5es do corpo, os pe=
+nsamentos aleat=C3=B3rios e at=C3=A9 mesmo as falsas "solu=C3=A7=C3=B5es" q=
+ue a mente inventa para te tirar do foco.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">=E2=9C=A8 <strong>A T=C3=A9cnica do=
+ Foco:</strong> Treinamos a concentra=C3=A7=C3=A3o usando o <strong>"pontin=
+ho de luz"</strong> no centro da <strong>"cabe=C3=A7a oca"</strong>. Descub=
+ra como esse exerc=C3=ADcio simples (e at=C3=A9 mesmo a sua <strong>postura=
+</strong>) funciona como um <strong>gatilho de aten=C3=A7=C3=A3o plena</str=
+ong>.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">=F0=9F=9A=A7 <strong>Navegando a Tu=
+rbul=C3=AAncia:</strong> A vida =C3=A9 barulhenta =E2=80=94 seja obra na ru=
+a ou a voz interna. Ensinamos como exercer sua <strong>escolha</strong> e <=
+strong>vontade</strong> para <strong>anular interfer=C3=AAncias</strong> e =
+manter o fluxo, alcan=C3=A7ando o seu verdadeiro estado de <em>flow</em>.</=
+p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Convite Lend=C3=A1rio:</str=
+ong></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Junte-se ao nosso grupo de segunda =
+a sexta-feira, a partir das <strong>7:00 AM</strong>, para come=C3=A7ar o d=
+ia com essa disciplina mental.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Primeiro, a <strong>Medita=C3=A7=C3=
+=A3o</strong> focada em t=C3=A9cnicas de aten=C3=A7=C3=A3o, e em seguida, o=
+ <strong>Clube do Livro</strong>, onde aprofundamos a aplica=C3=A7=C3=A3o d=
+esses ensinamentos na vida cotidiana.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Venha tomar um Caf=C3=A9 Lend=C3=A1=
+rio conosco e come=C3=A7ar a criar o seu templo de <strong>Aten=C3=A7=C3=A3=
+o Plena</strong>.</p>
+</div>
+                          </div>
+                          <p style=3D"-ms-text-size-adjust: 100%; -webkit-t=
+ext-size-adjust: 100%; margin: 1em 0;">
+                            <a class=3D"btn-primary" href=3D"https://email.=
+notification.circle.so/c/eJwsjsGSgyAQRL9Gb2MpGJADh73kN1IjMyi1CAlidvP3W1TtoU=
+_9uvq5fBxXCvXzCGQXLcepJ6tmN2nq2U5aCamFFku_W-eNnMhJr0aWqHnF24LeeEajJ7PMfbDKj=
+Cs6vWipjXhMQqL2i7yNxqhuHomfMX8OThVWdN9byVciIPZ4xQpKqVmtN7XOkA5fXsOBIfbR7rU-=
+z05-deLeibvLTZeQeHgHwsiJsAQcXD6GtTSgJV4rA2WI4V0y_EO5NTtvCMTQLBgqblg4IricXlc=
+4K0OGPTy5-OwyMJx8AZ8VKbeRj_mnLxY3Ti5gpd9uHrem2e77txV_AQAA__-cXm5Z" style=3D=
+'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin-top: 1r=
+em !important; height: 38px !important; line-height: 39px !important; paddi=
+ng-left: 20px !important; padding-right: 20px !important; color: #FFFFFF !i=
+mportant; background-color: #242424 !important; border-radius: 6px !importa=
+nt; font-size: 15px !important; text-decoration: none !important; font-weig=
+ht: 600 !important; text-align: center !important; display: inline-block !i=
+mportant; cursor: pointer !important; font-family: "SF Pro Text", -apple-sy=
+stem, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Not=
+o Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbo=
+l", "Noto Color Emoji" !important;'>View post</a>
+                          </p>
+                    </td>
+                  </tr>
+                </table>
+<!-- // CONTENT TABLE -->
+                <!--[if gte MSO 9]>
+                      </td>
+                    </tr>
+                  </table>
+                <![endif]-->
+              </td>
+            </tr>
+          </table>
+<!-- // FLEXIBLE CONTAINER -->
+        </td>
+      </tr>
+    </table>
+<!-- // CENTERING TABLE -->
+  </td>
+</tr>
+<!-- // MODULE ROW -->
+
+
+
+
+
+
+  <!-- Section // Footer  -->
+            <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"padding-bottom: 24px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -=
+ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"font-family-mailer-v2" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0" width=3D"600" style=3D"width: 600px; padding-top=
+: 48px; border-spacing: 0; border-collapse: collapse; mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: 100%; font-family: 'SF UI Text', 'SF Pro Text', -apple-system, BlinkMac=
+SystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-=
+serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Colo=
+r Emoji' !important;">
+  <tr>
+    <td height=3D"1" style=3D"border-bottom-width: 1px; border-bottom-color=
+: #D2D7DB; border-bottom-style: solid; line-height: 1px; font-size: 1px; ms=
+o-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -we=
+bkit-text-size-adjust: 100%;">=C2=A0</td>
+  </tr>
+  <tr>
+    <td style=3D"padding-bottom: 48px; padding-top: 48px; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-=
+adjust: 100%;" align=3D"left">
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJxUz7-OmzAAgPGnMVsisMGGgeFa4=
+lMrxVGr3FFYIv-DGGxDCUTFT19lvPWbvp-cnNu8WfebUWVOUJxEqsSpTIiKdJkQDBGBBObRvZQJ=
+TDuSpTFWuoNJhgsSy0TlHceiUIpEpsRFLLgkOUGkgLcEIk66HGVxUWCQxkrPdtqd9utBcDn2y7R=
+5dVC645tdDxjjFIsMi_TgXbf8PTpubGTL-7rOD4DeAKQAUjm9dhVX-vg0ilvtFV8MP8rJHcUCIJ=
+03YY0EkG7-sYmHXIzQANHHaObbl1Sty6YBxOs0ag9Q1dTKCsfm5s_vUZ--eVHTWXzPBgFjcqlkO=
+Fcnwirq2uuP_fLOHAtNaIcxNPUJNe7n_XK927bqY1Z_DudgBxY-h3PVhLamltUfO6t-7eydWnaV=
+oR0-UhbeAhsaeO6jpeS99tLwVf0Dady_5C9R9Czh_wAAAP__2L6JgQ">Change notification=
+ settings</a>
+      =C2=A0=C2=A0
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJwUz0uOmzAAANDTmF0isI0NCxbTE=
+o9aKY5aZYbCZuQfxMQ2lEBUfPoqN3hPTd5vwa77l9VVQVGaJboiWGVUJ6bKKIGIQgqL5FYhSWiJ=
+-0wgqmCqJM2pkDnEed5jWQiV2IqUqRSKFhTREn5lEAnaFyhPy5IAnGozu2n3JqwHKdR9WKYt6IM=
+2vdjceiCEYCJzIvEh-H75e_TCusRVt3WdHwC9AcgAZGp6cbXQ5vi0WjgTtFisOKrJH-UCIJs36a=
+wCkG3hscmHWqw0ALF1upsAUN022knP5_bP77s5fQuyYbP8no8SpvRSq3iuT5TXzHfXH_vlnXse2=
+9iN99g2J9T6n7fL9ea6ekh58zmeoxt5_BzPdRu7hjnefOy8_rXzd-b4VcVu_MA8vkU-tvA8JEsl=
+BhOUFav-B3A6vH4vd_Ks4P8AAAD__9igf9E">Unsubscribe from all emails</a>
+    </td>
+  </tr>
+
+
+  <tr>
+    <td style=3D"padding-bottom: 48px; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" alig=
+n=3D"left">
+      <a href=3D"https://email.notification.circle.so/c/eJw0z8GupCAQheGnwZ0=
+dKaRKFiwm6fgaHSxKm4yoozCZfvuJ9-Zuv7P4c3jPuW6pfF4p-oFMp5vosWdNsRGvCcEQEAzN2x=
+MOMAc2wjOTOG0toQOyrncDI1GTPLpuCkwDGXLw0mACzYOxnXOo-i7Kse6fLFtpp8C_l3OvW2yjz=
+KGupUXEHieLU99ueT7_PHJIa7P6dynHpcwvBaOCMRzH9QjHscqD96xgrNe3Khg5nbxK-3MpyT2l=
+qG3n0GoEq8xYS35dez1ZlHlessXlTFEB3p4lppqVecpX-vRhkY1TKPGf6rvlxjva_PXwPwAA__8=
+mvGIx" style=3D"display: inline-block; -ms-text-size-adjust: 100%; -webkit-=
+text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+140px; height: 47px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/6c42=
+c3c0-55b0-40e8-aed0-6e7921f1649c/498x167.png" alt=3D"">
+      </a>
+      <a href=3D"https://email.notification.circle.so/c/eJwcjTtuxCAUAE8DnS3=
+8-BcUkSKusQIe9qKAcWw2yt4-cqppRjOpt_bay3g_CjqjOVsoOiXSopFmt2gFXIMGQ58OQwJmwe=
+TVJCNBSGtlxJgtMmWzRFqcsiyGpI3m2sJjAR70arhk1ioiGOaj9nfL-5hiSF_b2V87TpjX8KpjU=
+koJFaWKYtrben7PLZRKq3uOcVyEfxDwBPxRw3veet9qnlNvBPw1-pkJ-HAcFwGPeYRSL8J9QcI_=
+rz6ncqbb_gc9XdjynkoY-EsE2-7LXaI_Dv4CAAD__-lgVRs" style=3D"display: inline-b=
+lock; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+153px; height: 45px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/5bf6=
+c9e4-17ee-4017-80e3-0984088995f5/153x45.png" alt=3D"">
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+
+            </td>
+          </tr>
+
+        </table>
+<!-- // EMAIL CONTAINER -->
+      </td>
+    </tr>
+  </table>
+</center>
+
+
+
+
+<img width=3D"1" height=3D"1" alt=3D"" src=3D"https://email.notification.ci=
+rcle.so/o/eJwUyEtuwyAQANDThJ0jzGfGLDhLNB9wUQ1uLVw1t6-6fXL2fo8236-meUNvV6MZg=
+qyopuQVwXl06DbzkaVyicmClZQogkQvHFUjF1cDWzYtQ7JMght6TO61Ok9YNx9tSvAIVsvXcb57=
+GXNhks_9Ou-hi5ZK9zEXAAjAETgso9fr-9mpHebKtJchjab-PoLd__EpZzc_2f0FAAD__6fsOiY=
+"></body>
+</html>
+
+--77b20e3aee31fba5359d37d50d7f262618f140627338cc46940d7b94c850--

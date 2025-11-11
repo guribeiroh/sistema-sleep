@@ -1,0 +1,630 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:a207:b0:670:f42f:46e5 with SMTP id fp7csp1860622pxc;
+        Tue, 28 Oct 2025 05:07:44 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IHAKLDp0J7ydePnSpr3IYw2XKIfbcDyWKrOIf1NP9C6syfJzivDJKmkIvrPUMVRY5td7OAC
+X-Received: by 2002:ad4:5f0e:0:b0:820:a83:ead4 with SMTP id 6a1803df08f44-87ffb01004fmr37441286d6.1.1761653263897;
+        Tue, 28 Oct 2025 05:07:43 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761653263; cv=none;
+        d=google.com; s=arc-20240605;
+        b=UNRjpV4T/rzAg11wet/9VM8nnoFzRwFZzLg9lRgkdryc4nx+csWS/HAzJN7OBgbx8t
+         JTR/WMpIBynwlR7WwNxTXqzpVWi5JOpRNcWF7E4q3zoKPR/jgToaByZoKqXQ5gQvyGmf
+         VTiE1YFg0syo0Y+DPBQC7jxSrRZOXj2u12XF4xQvCLFQ+Ac2Eul87V9G66tDsbpElJEv
+         nkMaJDd9f/ERQNwpUFsglAZoy1TKNC4xe2HSYvqw9zT0YoaIL5aYq8tF+GF7DR+ARU7V
+         bCbxgv9fl6WA3rL+idKxuG5PBTJCwASZA4zPugxMv0RI7A9KZo2KjFxkYejDfUOfA/9N
+         qDyQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:list-unsubscribe:list-unsubscribe-post:mime-version
+         :subject:message-id:to:from:date:cfbl-address:dkim-signature
+         :dkim-signature;
+        bh=dnQYeEU08a1N5pxWeIFC0Yyv1ExOEXiGSBx7C/sG0ag=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=eVSWUMqn27WYt0bz22ihcRh09QoLYFuj/EdYalkxaR/QQo2KTxOBa/kkFjiwC71jUi
+         NLWe/7osW/fWTojsgIj5xCahG6viR6CS81Mqg4AqhdG6lt9Xaul8lKJpJqBtCwO/yySh
+         ShQwp6Prz+PYCbsHcm7ADhO8sjkF600ccIKNfSCUQOpuqGmcmknt1gKceqYew2UOu23c
+         ofGJ3ggf+atY4/oa99dapow1Fn7by/5BboTB1PLC2O58pvJzfDR5dQhAU7YIQ4PmJqMJ
+         wqpUpgNetQ/Qj1UTRtpHHLlpPJ81ZRJlJrOyniV6PFI2d5A3JgTgrNzNOeywebTq2lQs
+         vKiA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@conversaoextrema.com header.s=acdkim1 header.b=VMm0NAgh;
+       dkim=pass header.i=@acems3.com header.s=acdkim1 header.b=WMQGSr75;
+       spf=pass (google.com: domain of bounce-2951116-2800-1812155-agenciatdx=gmail.com@em-2951116.conversaoextrema.com designates 192.92.97.49 as permitted sender) smtp.mailfrom="bounce-2951116-2800-1812155-agenciatdx=gmail.com@em-2951116.conversaoextrema.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=conversaoextrema.com
+Return-Path: <bounce-2951116-2800-1812155-agenciatdx=gmail.com@em-2951116.conversaoextrema.com>
+Received: from s3.csa1.acemsb2.com (s3.csa1.acemsb2.com. [192.92.97.49])
+        by mx.google.com with ESMTPS id 6a1803df08f44-87fc665aa36si32878486d6.247.2025.10.28.05.07.43
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Tue, 28 Oct 2025 05:07:43 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce-2951116-2800-1812155-agenciatdx=gmail.com@em-2951116.conversaoextrema.com designates 192.92.97.49 as permitted sender) client-ip=192.92.97.49;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@conversaoextrema.com header.s=acdkim1 header.b=VMm0NAgh;
+       dkim=pass header.i=@acems3.com header.s=acdkim1 header.b=WMQGSr75;
+       spf=pass (google.com: domain of bounce-2951116-2800-1812155-agenciatdx=gmail.com@em-2951116.conversaoextrema.com designates 192.92.97.49 as permitted sender) smtp.mailfrom="bounce-2951116-2800-1812155-agenciatdx=gmail.com@em-2951116.conversaoextrema.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=conversaoextrema.com
+X-KumoRef: eyJfQF8iOiJcXF8vIiwicmVjaXBpZW50IjoiYWdlbmNpYXRkeEBnbWFpbC5jb20ifQ==
+DKIM-Signature: v=1; a=rsa-sha256; d=conversaoextrema.com; s=acdkim1; c=relaxed/relaxed;
+	bh=dnQYeEU08a1N5pxWeIFC0Yyv1ExOEXiGSBx7C/sG0ag=;
+	h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id:
+		list-unsubscribe:list-unsubscribe-post; t=1761653124; x=1761739524;
+	b=VMm0NAghQs0WO+PZg0cas7pFrx7RbTnpeqwEI4doGgQKlmtwZJP/dsVTwgabTMUD2dZ0XqNAQ
+	xT7BMcQU6ozLElysf37W7QssahznTEmJaSUT+LTG5EPhjVcbZnoS7vASHMScry9DcFewohnT7er
+	Ww7d1PGVI4AvUq8bwnsQbsgWIDEV2dwvd2qdDpsRCwn2hBVmZR26FaD18J9g3P0dYYeFdAwPWeC
+	UXcFS7lG8jEkTY4qcCqtB4gKt//hcUMUBzVZD5FBB/Raofr4j+8arSmsmqcKuhGgO35cRBqjqO3
+	W4JCIo9Rjt6nvf/Hwyu8mV3+iUUZ+9PUbUnIsMOX0Hxw==;
+DKIM-Signature: v=1; a=rsa-sha256; d=acems3.com; s=acdkim1; c=relaxed/relaxed;
+	bh=dnQYeEU08a1N5pxWeIFC0Yyv1ExOEXiGSBx7C/sG0ag=;
+	h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id:
+		list-unsubscribe:list-unsubscribe-post; t=1761653124; x=1761739524;
+	b=WMQGSr75m719oMfLrK7qOg8YstTNOPzk4DA7UZInPHgtY4mFdcD8dto+hW0qoD1omC2S4Cbdl
+	Urnd7iY+AJA+suNZEmYt2pd0bwJl8RVMAUiDgSpQczdXGc056oQZRVLIOBlh4u1xB934/H6kCEj
+	6JmP8VY8d9fK0vNV4aoQw6mHk8sEfmKuwF83KrvZDzR+8O0H27dmAoQalh4s6qPEMkxBYiQsuD3
+	aNDG8ioL8PzL9wm+POYqZ8GcOZhbWIeDuOqj6Z3oJ2791k7rtQPce+oNoiDiy+acRO83wHwlWSc
+	6KoBdWvzl1BIm09Vv5GMCTEdEkQSfC5odbhWTfl0rduw==;
+CFBL-Address: fbl-report@acems1.com; report=arf
+X-Mailer: ActiveCampaign Mailer
+Received: from cell-3-7f9cfc9f4c-jkbfd (10.65.90.221)
+  by acems1.com (KumoMTA 10.13.186.220) 
+  with ESMTP id 62ab0ba3b3f611f0a57002943bbacc1f for <agenciatdx@gmail.com>;
+  Tue, 28 Oct 2025 12:05:24 +0000
+Date: Tue, 28 Oct 2025 12:05:24 +0000 (GMT)
+From: Tiago Tessmann <contato@conversaoextrema.com>
+To: agenciatdx@gmail.com
+Message-ID: <1620232136.1112650.1761653124701@cell-3-7f9cfc9f4c-jkbfd>
+Subject: =?UTF-8?Q?=F0=9F=97=9D=EF=B8=8F_A_chave_contra_a_paralisia_nas_vendas?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_1112649_190345887.1761653124701"
+X-DKIM-Options: s=acdkim1
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Virtual-Mta: s1.acemsrvg.com
+X-250ok-CID: 2951116-2800
+List-Unsubscribe: <https://conversaoextrema.activehosted.com/box.php?nl=33&c=2800&m=2791&s=a21ff905fb3cb86b4f43c1600888f804&funcml=unsub2&luha=1>,<mailto:unsubscribe-016410004540933ca4dac006cc66de77-2800-a21ff905fb3cb86b4f43c1600888f804@s3.csa2.acemsb2.com>
+Feedback-ID: 2951116:activecampaign
+X-Sending-Engine: Hedwig PCS
+X-Report-Abuse: Please report abuse to abuse@activecampaign.com
+X-mid: YWdlbmNpYXRkeEBnbWFpbC5jb20gLCBjMjgwMCAsIG0yNzkxICwgczQ2ODgyNQ==
+
+------=_Part_1112649_190345887.1761653124701
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Black Friday Extrema Vital=C3=ADcia**Fala, #comprometido!**
+
+Deixa eu te fazer uma pergunta sincera:
+
+**Por que voc=C3=AA estuda tanto e vende pouco?**
+
+&#128308; Eu tenho a resposta: paralisia de decis=C3=A3o.
+
+Voc=C3=AA olha ali: "ser=C3=A1 que esse =C3=A9 o melhor curso?" "Ser=C3=A1 =
+que eu deveria esperar aquela outra oferta?" "E se sair algo melhor m=C3=AA=
+s que vem?"=20
+
+**E enquanto voc=C3=AA fica nessa, o tempo passa**.
+
+Imagina comigo, voc=C3=AA est=C3=A1 num pr=C3=A9dio gigante... Cada andar =
+=C3=A9 uma habilidade que voc=C3=AA precisa dominar:=C2=A0
+
+**Google Ads, Facebook Ads, Landing Pages, Funis de vendas, Gest=C3=A3o, Me=
+ntalidade**...
+
+E cada porta est=C3=A1 trancada. A maioria das pessoas faz o qu=C3=AA? Comp=
+ra uma chave por vez. Paga todo m=C3=AAs para ter acesso a um andar e quand=
+o consegue acessar todos j=C3=A1 gastou uma fortuna.=C2=A0
+
+Mas existe um segundo cen=C3=A1rio:=C2=A0
+
+&#128477;=EF=B8=8F Voc=C3=AA tem=20
+
+**UMA** chave que abre=20
+
+**TODAS** as portas.
+
+E voc=C3=AA s=C3=B3 precisa pagar por ela uma vez.=20
+
+**Acabou a paralisia =E2=9C=85**
+
+Sabe o que acontece quando voc=C3=AA elimina a paralisia de decis=C3=A3o?
+Voc=C3=AA para de ser comprador de curso e vira implementador,=20
+
+**e implementa=C3=A7=C3=A3o traz mais vendas**!
+
+Ter tudo dispon=C3=ADvel muda completamente o jogo.
+
+**&#128205; =C3=89 exatamente isso que a Black Friday Extrema Vital=C3=ADci=
+a =C3=A9!**
+
+**Eu vou te entregar essa chave que abre todas as portas:**
+
+**&#128293; Dia 03 de novembro, =C3=A0s 20h**
+
+**Clique no link abaixo para fazer seu cadastro:**
+
+FAZER MEU CADASTRO https://www.conversaoextrema.com/black-vitalicia/?utm_so=
+urce=3DAC9B&utm_medium=3DAC9B&utm_campaign=3DAC9B
+
+**=E2=9A=A0=EF=B8=8F Mas aqui vai um recado importante:**
+
+O valor promocional e TODAS as condi=C3=A7=C3=B5es especiais da=20
+
+**Black Friday Extrema Vital=C3=ADcia** ser=C3=A3o revelados=20
+
+**EXCLUSIVAMENTE durante a LIVE**.
+
+**&#128197; Data: 03/11**
+
+**=E2=8F=B0 Hor=C3=A1rio: 20h (ao vivo)**
+
+**Quem n=C3=A3o estiver presente perde tudo...**
+
+Esse e-mail foi enviado para: agenciatdx@gmail.com
+
+Clique aqui para=20
+
+**parar de receber meus emails.** http://conversaoextrema.activehosted.com/=
+proc.php?c=3D2800&m=3D2791&s=3Da21ff905fb3cb86b4f43c1600888f804&d=3D468825&=
+v=3D2&nl=3D33&act=3Dunsub
+
+Convers=C3=A3o Extrema, Rua John Harrison, S=C3=A3o Paulo - SP, Brasil
+------=_Part_1112649_190345887.1761653124701
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, minimal-ui, initia=
+l-scale=3D1.0, maximum-scale=3D1.0, user-scalable=3D0;">
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+<meta name=3D"format-detection" content=3D"telephone=3Dno, date=3Dno, email=
+=3Dno, address=3Dno">
+<meta name=3D"x-apple-disable-message-reformatting">
+<title></title><!--[if (mso 16)]><style type=3D"text/css"> a { text-decorat=
+ion: none; }=20
+</style><![endif]--><!--[if gte mso 9]><style> sup { font-size: 100% !impor=
+tant; } </style><![endif]--><!--[if gte mso 9]><noscript>
+<xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG></o:AllowPNG>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+</noscript><![endif]--><!--[if gte mso 9]><style>sup { font-size: 100% !imp=
+ortant; }</style><![endif]--><!--[if mso]><xml>
+<w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com:office:word">
+<w:DontUseAdvancedTypographyReadingMail></w:DontUseAdvancedTypographyReadin=
+gMail>
+</w:WordDocument>
+</xml><![endif]--><!--[if !mso]><!-- -->
+<link href=3D"https://fonts.googleapis.com/css?family=3DOpen+Sans:400,400i,=
+700,700i" rel=3D"stylesheet">
+<link href=3D"https://fonts.googleapis.com/css?family=3DRoboto:400,400i,700=
+,700i" rel=3D"stylesheet">
+<link href=3D"https://fonts.googleapis.com/css2?family=3DPoppins:ital,wght@=
+0,400;0,700;1,400;1,700&amp;display=3Dswap" rel=3D"stylesheet"><!--<![endif=
+]-->
+<style type=3D"text/css">#outlook a {=09padding:0;}.es-button {=09mso-style=
+-priority:100!important;=09text-decoration:none!important;}a[x-apple-data-d=
+etectors],a[href^=3D"x-apple-data-detectors:"],#MessageViewBody a,u + .es-w=
+rapper-color a {=09color:inherit;=09text-decoration:none;=09font-size:inher=
+it;=09font-family:inherit;=09font-weight:inherit;=09line-height:inherit;}.e=
+s-desk-hidden {=09display:none;=09float:left;=09overflow:hidden;=09width:0;=
+=09max-height:0;=09line-height:0;=09mso-hide:all;}@media only screen and (m=
+ax-width:600px) {p, ul li, ol li, a { line-height:150%!important } h1, h2, =
+h3, h1 a, h2 a, h3 a { line-height:120%!important } h1 { font-size:30px!imp=
+ortant; text-align:inherit } h2 { font-size:26px!important; text-align:inhe=
+rit } h3 { font-size:20px!important; text-align:inherit } .es-header-body h=
+1 a, .es-content-body h1 a, .es-footer-body h1 a { font-size:30px!important=
+ } .es-header-body h2 a, .es-content-body h2 a, .es-footer-body h2 a { font=
+-size:26px!important } .es-header-body h3 a, .es-content-body h3 a, .es-foo=
+ter-body h3 a { font-size:20px!important } .es-menu td a { font-size:13px!i=
+mportant } .es-header-body p, .es-header-body ul li, .es-header-body ol li,=
+ .es-header-body a { font-size:16px!important } .es-content-body p, .es-con=
+tent-body ul li, .es-content-body ol li, .es-content-body a { font-size:16p=
+x!important } .es-footer-body p, .es-footer-body ul li, .es-footer-body ol =
+li, .es-footer-body a { font-size:13px!important } .es-infoblock p, .es-inf=
+oblock ul li, .es-infoblock ol li, .es-infoblock a { font-size:12px!importa=
+nt } *[class=3D"gmail-fix"] { display:none!important } .es-m-txt-c, .es-m-t=
+xt-c h1, .es-m-txt-c h2, .es-m-txt-c h3 { text-align:center!important } .es=
+-m-txt-r, .es-m-txt-r h1, .es-m-txt-r h2, .es-m-txt-r h3 { text-align:right=
+!important } .es-m-txt-l, .es-m-txt-l h1, .es-m-txt-l h2, .es-m-txt-l h3 { =
+text-align:left!important } .es-m-txt-r img, .es-m-txt-c img, .es-m-txt-l i=
+mg { display:inline!important } .es-button-border { display:inline-block!im=
+portant } a.es-button, button.es-button { display:inline-block!important; f=
+ont-size:16px!important } .es-adaptive table, .es-left, .es-right { width:1=
+00%!important } .ac-footer, .es-content table, .es-header table, .es-footer=
+ table, .es-content, .es-footer, .es-header { width:100%!important; max-wid=
+th:600px!important } .ac-footer td, .ac-footer p, .es-adapt-td { display:bl=
+ock!important; width:100%!important } .adapt-img { width:100%!important; he=
+ight:auto!important } .es-m-p0 { padding:0px!important } .es-m-p0r { paddin=
+g-right:0px!important } .es-m-p0l { padding-left:0px!important } .es-m-p0t =
+{ padding-top:0px!important } .es-m-p0b { padding-bottom:0!important } .es-=
+m-p20b { padding-bottom:20px!important } .es-mobile-hidden, .es-hidden { di=
+splay:none!important } tr.es-desk-hidden, td.es-desk-hidden, table.es-desk-=
+hidden { width:auto!important; overflow:visible!important; float:none!impor=
+tant; max-height:inherit!important; line-height:inherit!important } tr.es-d=
+esk-hidden { display:table-row!important } table.es-desk-hidden { display:t=
+able!important } td.es-desk-menu-hidden { display:table-cell!important } .e=
+s-menu td { width:1%!important } table.es-table-not-adapt, .esd-block-html =
+table { width:auto!important } table.es-social { display:inline-block!impor=
+tant } table.es-social td { display:inline-block!important } .es-desk-hidde=
+n { display:table-row!important; width:auto!important; overflow:visible!imp=
+ortant; max-height:inherit!important } }@media screen and (max-width:384px)=
+ {.mail-message-content { width:414px!important } }</style>
+</head>
+<body style=3D"font-family:Poppins, sans-serif;width:100%;-webkit-text-size=
+-adjust:100%;-ms-text-size-adjust:100%;padding:0;Margin:0">
+<div style=3D"display: none !important; padding: 0; height: 1px; font-size:=
+ 1px; background-color: inherit !important; opacity: 0; color: transparent;=
+ mso-line-height-rule: exactly; line-height:1px; mso-hide:all;">
+Black Friday Extrema Vital=C3=ADcia=20
+<div style=3D"display: none; max-height: 0px; overflow: hidden;">
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C=
+&nbsp;=E2=80=8C
+</div>
+</div>
+<table class=3D"es-wrapper" width=3D"100%" cellspacing=3D"0" cellpadding=3D=
+"0" role=3D"none" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border=
+-collapse:collapse;border-spacing:0px;padding:0;Margin:0;width:100%;backgro=
+und-repeat:repeat;background-position:center top;height:100%;background-col=
+or:#FFFFFF">
+<tr>
+<td valign=3D"top" style=3D"padding:0;Margin:0">
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"es-content" align=3D"ce=
+nter" role=3D"none" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;bord=
+er-collapse:collapse;border-spacing:0px;table-layout:fixed !important;width=
+:100%">
+<tr>
+<td align=3D"center" bgcolor=3D"#F7F7F7" style=3D"padding:0;Margin:0;backgr=
+ound-color:#f7f7f7">
+<table bgcolor=3D"#F7F7F7" class=3D"es-content-body" align=3D"center" cellp=
+adding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace:0pt;mso-table-rspa=
+ce:0pt;border-collapse:collapse;border-spacing:0px;background-color:#f7f7f7=
+;width:650px" role=3D"none">
+<tr>
+<td align=3D"left" bgcolor=3D"#ffffff" style=3D"padding:25px;Margin:0;backg=
+round-color:#ffffff">
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"none" sty=
+le=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;bo=
+rder-spacing:0px">
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"padding:0;Margin:0;width:600px=
+">
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentat=
+ion" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:col=
+lapse;border-spacing:0px">
+<tr>
+<td align=3D"center" style=3D"padding:0;Margin:0;font-size:0px"><img class=
+=3D"adapt-img" src=3D"https://content.app-us1.com/cdn-cgi/image/onerror=3Dr=
+edirect,width=3D650,dpr=3D2,fit=3Dscale-down,format=3Dauto/yOG2x/2025/10/07=
+/f2577d64-6bf8-4ce8-9a96-1d32ba8847c2.jpeg" alt=3D"" style=3D"display:block=
+;border:0;outline:none;text-decoration:none;-ms-interpolation-mode:bicubic"=
+ data-cf-ir-is-resized=3D"true" width=3D"600"></td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding:10px;Margin:0;font-size:0">
+<table border=3D"0" width=3D"100%" height=3D"100%" cellpadding=3D"0" cellsp=
+acing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0pt;mso-table-r=
+space:0pt;border-collapse:collapse;border-spacing:0px">
+<tr>
+<td style=3D"padding:0;Margin:0;border-bottom:0px solid #f9f7f7;background:=
+unset;height:0px;width:100%;margin:0px"></td>
+</tr>
+</table></td>
+</tr>
+<tr>
+<td align=3D"left" data-listener-added_e6d5dd43=3D"true" data-listener-adde=
+d_832c9c00=3D"true" data-listener-added_da93c570=3D"true" data-listener-add=
+ed_e92ae261=3D"true" data-listener-added_87779398=3D"true" data-listener-ad=
+ded_b80954b7=3D"true" data-listener-added_c79aaac8=3D"true" data-listener-a=
+dded_6694a64b=3D"true" data-listener-added_b0e2c8a3=3D"true" style=3D"paddi=
+ng:0;Margin:0">
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<strong>Fala, #comprometido!</strong></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br>
+Deixa eu te fazer uma pergunta sincera:<br><strong>Por que voc=C3=AA estuda=
+ tanto e vende pouco?</strong></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br>
+=F0=9F=94=B4 Eu tenho a resposta: paralisia de decis=C3=A3o.</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br>
+Voc=C3=AA olha ali: "ser=C3=A1 que esse =C3=A9 o melhor curso?" "Ser=C3=A1 =
+que eu deveria esperar aquela outra oferta?" "E se sair algo melhor m=C3=AA=
+s que vem?" <strong>E enquanto voc=C3=AA fica nessa, o tempo passa</strong>=
+.</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br>
+Imagina comigo, voc=C3=AA est=C3=A1 num pr=C3=A9dio gigante... Cada andar =
+=C3=A9 uma habilidade que voc=C3=AA precisa dominar:&nbsp;</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<strong>Google Ads, Facebook Ads, Landing Pages, Funis de vendas, Gest=C3=
+=A3o, Mentalidade</strong>...</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br>
+E cada porta est=C3=A1 trancada. A maioria das pessoas faz o qu=C3=AA? Comp=
+ra uma chave por vez. Paga todo m=C3=AAs para ter acesso a um andar e quand=
+o consegue acessar todos j=C3=A1 gastou uma fortuna.&nbsp;</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br>
+Mas existe um segundo cen=C3=A1rio:&nbsp;</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<strong>=F0=9F=97=9D=EF=B8=8F Voc=C3=AA tem <u>UMA</u> chave que abre <u>TO=
+DAS</u> as portas.</strong></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br>
+E voc=C3=AA s=C3=B3 precisa pagar por ela uma vez. <strong>Acabou a paralis=
+ia =E2=9C=85</strong></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+Sabe o que acontece quando voc=C3=AA elimina a paralisia de decis=C3=A3o?<b=
+r>
+Voc=C3=AA para de ser comprador de curso e vira implementador, <strong>e im=
+plementa=C3=A7=C3=A3o traz mais vendas</strong>!</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br>
+Ter tudo dispon=C3=ADvel muda completamente o jogo.</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br><strong>=F0=9F=93=8D =C3=89 exatamente isso que a Black Friday Extrema =
+Vital=C3=ADcia =C3=A9!</strong></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br><strong>Eu vou te entregar essa chave que abre todas as portas:</strong=
+><br></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<strong><br>
+=F0=9F=94=A5 Dia 03 de novembro, =C3=A0s 20h</strong><br><br><strong>Clique=
+ no link abaixo para fazer seu cadastro:</strong></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:Poppins, sans-serif;line-height:=
+24px;color:#000000;font-size:16px;display:none"><br></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:Poppins, sans-serif;line-height:=
+24px;color:#000000;font-size:16px;display:none"><br></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:Poppins, sans-serif;line-height:=
+24px;color:#000000;font-size:16px;display:none"><br></p></td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding:10px;Margin:0;font-size:0">
+<table border=3D"0" width=3D"100%" height=3D"100%" cellpadding=3D"0" cellsp=
+acing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0pt;mso-table-r=
+space:0pt;border-collapse:collapse;border-spacing:0px">
+<tr>
+<td style=3D"padding:0;Margin:0;border-bottom:0px solid #f9f7f7;background:=
+unset;height:0px;width:100%;margin:0px"></td>
+</tr>
+</table></td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding:0;Margin:0"><!--[if mso]><a href=3D"h=
+ttps://conversaoextrema.acemlnc.com/lt.php?x=3D4lZy~GE2I3HPEHV5zQE5UxOd3HJS=
+jATyjPgwYXDDKXihEHR5zEy7xeRx3HQijUA0_ueglPLFKXCZ957.0NyYUuO-1X2oiNL" target=
+=3D"_blank" hidden>
+<v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:w=3D"urn:schem=
+as-microsoft-com:office:word" esdevVmlButton href=3D"https://conversaoextre=
+ma.acemlnc.com/lt.php?x=3D4lZy~GE2I3HPEHV5zQE5UxOd3HJSjATyjPgwYXDDKXihEHR5z=
+Ey7xeRx3HQijUA0_ueglPLFKXCZ957.0NyYUuO-1X2oiNL"=20
+style=3D"height:51px; v-text-anchor:middle; width:279px" arcsize=3D"14%" st=
+roke=3D"f"  fillcolor=3D"#b811e3">
+<w:anchorlock></w:anchorlock>
+<center style=3D'color:#ffffff; font-family:Poppins, sans-serif; font-size:=
+18px; font-weight:700; line-height:18px;  mso-text-raise:1px'>FAZER MEU CAD=
+ASTRO</center>
+</v:roundrect></a>
+<![endif]--><!--[if !mso]><!-- --><span class=3D"msohide es-button-border" =
+style=3D"border-style:solid;border-color:#004cff #004cff transparent;backgr=
+ound:#b811e3;border-width:0px;display:inline-block;border-radius:7px;width:=
+auto;mso-hide:all"><a href=3D"https://conversaoextrema.acemlnc.com/lt.php?x=
+=3D4lZy~GE2I3HPEHV5zQE5UxOd3HJSjATyjPgwYXDDKXihEHR5zEy7xeRx3HQijUA0_ueglPLF=
+KXCZ957.0NyYUuO-1X2oiNL" class=3D"es-button es-button-1674489701224" target=
+=3D"_blank" style=3D"mso-style-priority:100 !important;text-decoration:none=
+;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-ru=
+le:exactly;color:#ffffff;font-size:18px;display:inline-block;background:#b8=
+11e3;border-radius:7px;font-family:Poppins, sans-serif;font-weight:bold;fon=
+t-style:normal;line-height:21.6px;width:auto;text-align:center;padding:15px=
+ 25px;mso-padding-alt:0;mso-border-alt:10px solid #b811e3"><img src=3D"http=
+s://content.app-us1.com/cdn-cgi/image/onerror=3Dredirect,width=3D650,dpr=3D=
+2,fit=3Dscale-down,format=3Dauto/yOG2x/2025/09/01/8c16a32e-58d7-45b0-85cd-6=
+646c055f090.png" alt=3D"icon" width=3D"16" style=3D"display:inline-block;bo=
+rder:0;outline:none;text-decoration:none;-ms-interpolation-mode:bicubic;ver=
+tical-align:middle;margin-right:10px" align=3D"absmiddle" data-cf-ir-is-res=
+ized=3D"true">FAZER MEU CADASTRO</a> </span><!--<![endif]--></td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding:10px;Margin:0;font-size:0">
+<table border=3D"0" width=3D"100%" height=3D"100%" cellpadding=3D"0" cellsp=
+acing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0pt;mso-table-r=
+space:0pt;border-collapse:collapse;border-spacing:0px">
+<tr>
+<td style=3D"padding:0;Margin:0;border-bottom:0px solid #f9f7f7;background:=
+unset;height:0px;width:100%;margin:0px"></td>
+</tr>
+</table></td>
+</tr>
+<tr>
+<td align=3D"left" style=3D"padding:0;Margin:0">
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<strong>=E2=9A=A0=EF=B8=8F Mas aqui vai um recado importante:</strong></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:Poppins, sans-serif;line-height:=
+24px;color:#000000;font-size:16px"><br></p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+O valor promocional e TODAS as condi=C3=A7=C3=B5es especiais da <strong>Bla=
+ck Friday Extrema Vital=C3=ADcia</strong> ser=C3=A3o revelados <strong>EXCL=
+USIVAMENTE durante a LIVE</strong>.</p>
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', h=
+elvetica, arial, sans-serif;line-height:24px;color:#000000;font-size:16px">=
+<br><strong>=F0=9F=93=85 Data: 03/11</strong><br><strong>=E2=8F=B0 Hor=C3=
+=A1rio: 20h (ao vivo)</strong><br><br><em>Quem n=C3=A3o estiver presente pe=
+rde tudo...</em></p></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table>
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"es-footer" align=3D"cen=
+ter" role=3D"none" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;borde=
+r-collapse:collapse;border-spacing:0px;table-layout:fixed !important;width:=
+100%;background-color:inherit;background-repeat:repeat;background-position:=
+center top">
+<tr>
+<td align=3D"center" bgcolor=3D"#F7F7F7" style=3D"padding:0;Margin:0;backgr=
+ound-color:#f7f7f7">
+<table bgcolor=3D"#f7f7f7" class=3D"es-footer-body" align=3D"center" cellpa=
+dding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;border-collapse:collapse;border-spacing:0px;background-color:#f7f7f7;=
+width:650px" role=3D"none">
+<tr>
+<td align=3D"left" bgcolor=3D"#040404" style=3D"padding:30px;Margin:0;backg=
+round-color:#040404">
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"none" sty=
+le=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;bo=
+rder-spacing:0px">
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"padding:0;Margin:0;width:590px=
+">
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentat=
+ion" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:col=
+lapse;border-spacing:0px">
+<tr>
+<td align=3D"center" style=3D"padding:0;Margin:0">
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:Poppins, sans-serif;line-height:=
+19.5px;color:#ffffff;font-size:13px">Esse e-mail foi enviado para: agenciat=
+dx@gmail.com</p></td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding:10px;Margin:0;font-size:0">
+<table border=3D"0" width=3D"100%" height=3D"100%" cellpadding=3D"0" cellsp=
+acing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0pt;mso-table-r=
+space:0pt;border-collapse:collapse;border-spacing:0px">
+<tr>
+<td style=3D"padding:0;Margin:0;border-bottom:0px solid #f9f7f7;background:=
+unset;height:0px;width:100%;margin:0px"></td>
+</tr>
+</table></td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding:0;Margin:0">
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:Poppins, sans-serif;line-height:=
+19.5px;color:#ffffff;font-size:13px"><a target=3D"_blank" style=3D"-webkit-=
+text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactl=
+y;text-decoration:underline;color:#ffffff;font-size:13px" href=3D"http://co=
+nversaoextrema.activehosted.com/proc.php?c=3D2800&m=3D2791&s=3Da21ff905fb3c=
+b86b4f43c1600888f804&d=3D468825&v=3D2&nl=3D33&act=3Dunsub">Clique aqui para=
+ <strong>parar de receber meus emails.</strong></a></p></td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding:10px;Margin:0;font-size:0">
+<table border=3D"0" width=3D"100%" height=3D"100%" cellpadding=3D"0" cellsp=
+acing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0pt;mso-table-r=
+space:0pt;border-collapse:collapse;border-spacing:0px">
+<tr>
+<td style=3D"padding:0;Margin:0;border-bottom:0px solid #cccccc;background:=
+unset;height:0px;width:100%;margin:0px"></td>
+</tr>
+</table></td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding:0;Margin:0">
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:Poppins, sans-serif;line-height:=
+19.5px;color:#ffffff;font-size:13px">Convers=C3=A3o Extrema, Rua John Harri=
+son, S=C3=A3o Paulo - SP, Brasil</p></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table></td>
+</tr>
+</table>
+<div id=3D"ag-1746575640815"></div>
+<div id=3D"ag-1747221804163"></div>
+<div id=3D"ag-1748384694091"></div>
+<div id=3D"ag-1748956643961"></div>
+<div id=3D"ag-1749644838450"></div>
+<div id=3D"ag-1750246244443"></div>
+<br>
+<img src=3D"https://conversaoextrema.acemlnc.com/lt.php?x=3D4TZi05LLIXEKHhV=
+p-N1GhhZ01HFWudIhv-01jXU7JXPM55J5y_LNWBZz1HCRvETyk-03XXZ2Z-GbT8jt~xu8jlGoQH=
+6nkNBgy~EhXnP" border=3D"0" width=3D"1" height=3D"1" style=3D"display:block=
+;width:1px!important;min-width:1px!important;max-width:1px!important;height=
+:1px!important;border:0;overflow:hidden;"/>
+</body>
+</html>
+------=_Part_1112649_190345887.1761653124701--

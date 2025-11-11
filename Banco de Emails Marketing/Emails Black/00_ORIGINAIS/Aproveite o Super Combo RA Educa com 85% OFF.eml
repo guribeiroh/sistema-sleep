@@ -1,0 +1,1199 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a10:fe07:b0:670:f42f:46e5 with SMTP id hd7csp3374883pxb;
+        Wed, 22 Oct 2025 05:48:35 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IE4ZEuWE8y7tdZfgBLoy0uwqv8Im9wZNIfLMCj1GFrJj+PehkcD1eFwT2UX8kz/Wl3+JSwb
+X-Received: by 2002:a05:620a:444b:b0:892:878a:304f with SMTP id af79cd13be357-892878a35d8mr1688936185a.17.1761137315675;
+        Wed, 22 Oct 2025 05:48:35 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761137315; cv=none;
+        d=google.com; s=arc-20240605;
+        b=Q7HeJi0bZM3sPYP5YMVAkQkaEAvWmgG8Njpd04rJkI7C4JzSqx35d5mMcdqaKWKeSY
+         UbflNrdBfxjvfwyh3ISRbFrRhFWtOSk9/TytPuo1n9vLjvqC+RocZMwQilF12sCw5EWN
+         sAcYpeEKE4UZdWKaKKnTylnH8VaRxiWlnXqIwmzyqWDjNLJRYO92XYYAJEMlY4aiEC8t
+         GAZZMhQB21A6F4vRhv4e6szKShgdo+66UQaMqdhF08abko+NuhjdZzvZWjUdWRxxXdjN
+         0B7uPR4GIvNkYV4jWhgBIwHr94dmavbysJDOMokbTbggGa11+SSXKguAvbK5kHUQUoY+
+         2JwA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=message-id:feedback-id:subject:reply-to:from:to:date
+         :content-transfer-encoding:mime-version:dkim-signature;
+        bh=YFwQEQNl9PlfPGoDGKkzKweT/2Ze5qzL2HaKUbIk9NQ=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=XjakcqF4FjoO9BXU03VJttFYELwFpLNDieiMXy30llbiiU10SEhnTNYg6vyXffi6yQ
+         gmEBcgcWIjMymKfA6ya3HsaN5OtWzw8P3SGYyGr+/do6wJ5FMJBeGEzzdIjSVCdBElIv
+         i28pDVRA+rzd5A28uF/ivxkWYRQefPhPOZ57kzrS1eHNnLY5rbpPdm0rDHPtrD1ow/ae
+         4pBkxU7kjUIwyEWJpRupujThScSAsDUToYiHDxisDG6tyKH/cHLl9vI0EoFR8HlQLczb
+         zNk1uw6AMNw4T8p3SdIk4usHtd6q9vNho2hpaXg9zlIMIrk57lsJtvuiTgDXa8PuehK+
+         7lEA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@mkt.reclameaqui.com.br header.s=obviobras-20240205 header.b=SzYHzm+i;
+       spf=pass (google.com: domain of reclameaqui@mkt.reclameaqui.com.br designates 129.157.116.129 as permitted sender) smtp.mailfrom=reclameaqui@mkt.reclameaqui.com.br;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=mkt.reclameaqui.com.br
+Return-Path: <reclameaqui@mkt.reclameaqui.com.br>
+Received: from omp.mkt.reclameaqui.com.br (omp.mkt.reclameaqui.com.br. [129.157.116.129])
+        by mx.google.com with ESMTPS id af79cd13be357-891cff454a9si382305885a.1641.2025.10.22.05.48.35
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Wed, 22 Oct 2025 05:48:35 -0700 (PDT)
+Received-SPF: pass (google.com: domain of reclameaqui@mkt.reclameaqui.com.br designates 129.157.116.129 as permitted sender) client-ip=129.157.116.129;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@mkt.reclameaqui.com.br header.s=obviobras-20240205 header.b=SzYHzm+i;
+       spf=pass (google.com: domain of reclameaqui@mkt.reclameaqui.com.br designates 129.157.116.129 as permitted sender) smtp.mailfrom=reclameaqui@mkt.reclameaqui.com.br;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=mkt.reclameaqui.com.br
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=obviobras-20240205;
+ d=mkt.reclameaqui.com.br;
+ h=MIME-Version:Content-Type:Content-Transfer-Encoding:Date:To:From:Reply-To:
+ Subject:Feedback-ID:Message-ID; i=reclameaqui@mkt.reclameaqui.com.br;
+ bh=YFwQEQNl9PlfPGoDGKkzKweT/2Ze5qzL2HaKUbIk9NQ=;
+ b=SzYHzm+iEFmd3tn+YVCZH988zZmIph49bVZiKFtjr3zwySe1V9eudb6eNuAPpUuIZq1a3UIgFgul
+   rvKGJQGbD8lDjlXANJi+oAa3+QCdL+9iy0EAd5abRPutgE+mN8cbm24UJm8YZFerAK5fzIU7EScN
+   dGJ2+Lgp9hb20kAI7V3j55TEqkGRSnohuCiwVjbK571WbNobhi/4Z9189DQJ0u8vYvlk0ATaBOVM
+   au8zRkchhkntDTxy4aQE8yhWmUD8I7vMcWnMFosL8G134sci0HthFltPAuOvRcnNXZIJbFCoMc9j
+   9pNjy+4eu1hDjybufRbey3rkJ16f4uyP5lPYVw==
+MIME-Version: 1.0
+Content-Type: text/html;
+	charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+Date: Wed, 22 Oct 2025 12:48:35 +0000
+To: agenciatdx@gmail.com
+From: =?UTF-8?B?UmVjbGFtZSBBcXVp?= <reclameaqui@mkt.reclameaqui.com.br>
+Reply-To: =?UTF-8?B?UmVjbGFtZSBBcXVp?= <falecomreclameaqui@reclameaqui.com.br>
+Subject: Aproveite o Super Combo RA Educa com 85% OFF
+Feedback-ID: 80891:1905449:oraclersys
+X-sgxh1: HnLgJpHlKzfxnuHptQJhu
+X-rext: 7.rsys113.ETcrTy3wtKakCaFDVxHXABqJUyDfidg4e5uh1qd_zBwN7rHoWCi1W1aM-io0U1vS
+X-cid: obviobras.2038489
+X-ei: ENCAH2puiHCq-m7hTdDm-dOV3JmSoP929k1HtQmJ1w
+X-cp: EBWGUKT9wat5WRcAUkn47JW5DCoK6zQxsK9qiuAety2cHhi7bVQO
+Message-ID: <0.2.9.51.1DC43522E1878B4.0@omp.mkt.reclameaqui.com.br>
+
+<=21DOCTYPE html
+  PUBLIC =22-//W3C//DTD XHTML 1=2E0 Transitional//EN=22 =22http://www=2Ew3=
+=2Eorg/TR/xhtml1/DTD/xhtml1-transitional=2Edtd=22>
+<html xmlns=3D=22http://www=2Ew3=2Eorg/1999/xhtml=22 lang=3D=22pt-BR=22>
+
+<head>
+  <title></title>
+  <meta http-equiv=3D=22Content-Type=22 content=3D=22text/html; charset=3Du=
+tf-8=22/>
+  <meta name=3D=22viewport=22 content=3D=22width=3Ddevice-width, initial-sc=
+ale=3D1=22/>
+  <meta http-equiv=3D=22X-UA-Compatible=22 content=3D=22IE=3Dedge=22/>
+  <style type=3D=22text/css=22>
+    /* latin */
+    =40font-face =7B
+      font-family: 'Open Sans';
+      font-style: normal;
+      font-weight: 400;
+      font-stretch: 100%;
+      font-display: swap;
+      src: url(https://fonts=2Egstatic=2Ecom/s/opensans/v27/memvYaGs126MiZp=
+BA-UvWbX2vVnXBbObj2OVTS-muw=2Ewoff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,=
+ U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+221=
+2, U+2215, U+FEFF, U+FFFD;
+    =7D
+
+    /* latin */
+    =40font-face =7B
+      font-family: 'Open Sans';
+      font-style: normal;
+      font-weight: 600;
+      font-stretch: 100%;
+      font-display: swap;
+      src: url(https://fonts=2Egstatic=2Ecom/s/opensans/v27/memvYaGs126MiZp=
+BA-UvWbX2vVnXBbObj2OVTS-muw=2Ewoff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,=
+ U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+221=
+2, U+2215, U+FEFF, U+FFFD;
+    =7D
+
+    /* latin */
+    =40font-face =7B
+      font-family: 'Open Sans';
+      font-style: normal;
+      font-weight: 700;
+      font-stretch: 100%;
+      font-display: swap;
+      src: url(https://fonts=2Egstatic=2Ecom/s/opensans/v27/memvYaGs126MiZp=
+BA-UvWbX2vVnXBbObj2OVTS-muw=2Ewoff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,=
+ U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+221=
+2, U+2215, U+FEFF, U+FFFD;
+    =7D
+
+    body,
+    table,
+    td,
+    a =7B
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    =7D
+
+    table,
+    td =7B
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    =7D
+
+    img =7B
+      -ms-interpolation-mode: bicubic;
+    =7D
+
+    /* RESET STYLES */
+    img =7B
+      border: 0;
+      height: auto;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+    =7D
+
+    table =7B
+      border-collapse: collapse =21important;
+    =7D
+
+    body =7B
+      height: 100% =21important;
+      margin: 0 =21important;
+      padding: 0 =21important;
+      width: 100% =21important;
+    =7D
+
+    /* iOS BLUE LINKS */
+    a=5Bx-apple-data-detectors=5D =7B
+      color: inherit =21important;
+      text-decoration: none =21important;
+      font-size: inherit =21important;
+      font-family: inherit =21important;
+      font-weight: inherit =21important;
+      line-height: inherit =21important;
+    =7D
+
+    /* GMAIL BLUE LINKS */
+    u+=23body a =7B
+      color: inherit;
+      text-decoration: none;
+      font-size: inherit;
+      font-family: inherit;
+      font-weight: inherit;
+      line-height: inherit;
+    =7D
+
+    /* SAMSUNG MAIL BLUE LINKS */
+    =23MessageViewBody a =7B
+      color: inherit;
+      text-decoration: none;
+      font-size: inherit;
+      font-family: inherit;
+      font-weight: inherit;
+      line-height: inherit;
+    =7D
+
+    =2EfontOpen =7B
+      font-family: 'Open Sans', Arial, Helvetica, sans-serif =21important;
+    =7D
+
+    =2Ecta:hover =7B
+      text-decoration: none =21important;
+    =7D
+
+    =40media screen and (min-width:600px) =7B
+      =2Eintro =7B
+        font-size: 24px =21important;
+        line-height: 36px =21important;
+      =7D
+    =7D
+
+    =40media screen and (max-width:599px) =7B
+      =2EmobTop =7B
+        height: auto =21important;
+        vertical-align: top =21important;
+        text-align: center =21important;
+        padding: 0px =21important;
+      =7D
+
+      =2EmobH =7B
+        height: 40px =21important;
+        vertical-align: top =21important;
+        text-align: center =21important;
+      =7D
+
+      =2EmobCenter =7B
+        text-align: center =21important;
+      =7D
+
+      =2EmobCTA =7B
+        font-size: 18px =21important;
+        line-height: 25px =21important;
+        padding: 11px 32px =21important;
+      =7D
+
+      =2EfullImg =7B
+        width: 100% =21important;
+      =7D
+    =7D
+  </style>
+</head>
+
+
+<body bgcolor=3D=22=23FFFFFF=22
+  style=3D=22width:100%; margin:0; padding:0; -webkit-text-size-adjust:100%=
+; -ms-text-size-adjust:100%;background-color:=23FFFFFF=22><table cellpaddin=
+g=3D=220=22 cellspacing=3D=220=22 style=3D=22border: 0px; padding: 0px; mar=
+gin: 0px; position: absolute; display: none; float: left=22>
+<tr>
+<td height=3D=221=22 style=3D=22font-size: 1px; line-height: 1px; padding: =
+0px;=22>
+<img src=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/pub/as?_ri_=3DX0Gzc2X%3D=
+BQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc3P9MpKnWLYmoSzbKXF7OvBjah48pS4SHfqph=
+R3SN1VXHkMX%3Dw&_ei_=3DEUlaGGF4SNMvxFF7KucKuWMJM00Kr5cVgwhLMvh-z0e-Z3w4lZ_l=
+M_0c4v4xdHXBOxpgGw6I98SZ8CIafS7jJduMJUQ2fABB2JHn12uQpc93qzleC_WOj-D_WTuyfqw=
+=2E&_di_=3Dkiv01s9kc4fo11fn30u2g76oevbfo7gh1n8l9kmp1lnl1e3qpfa0=22></img>
+</td>
+</tr>
+</table>
+
+  <table align=3D=22center=22 border=3D=220=22   cellspacing=3D=220=22 cell=
+padding=3D=220=22 width=3D=22100%=22 bgcolor=3D=22=23FFFFFF=22
+    style=3D=22border-collapse: collapse; mso-table-lspace:0pt; mso-table-r=
+space:0pt;=22>
+    <tbody>
+      <tr>
+        <td valign=3D=22middle=22 align=3D=22center=22
+          style=3D=22margin: 0px;border-collapse: collapse; mso-table-lspac=
+e:0pt; mso-table-rspace:0pt;=22><span
+            style=3D=22text-align: center; color: transparent; display: non=
+e=21important; height: 0; max-height: 0; max-width: 0; opacity: 0; overflow=
+: hidden; mso-hide: all; visibility: hidden; width: 0;line-height:0px;font-=
+size:0px=22>
+            Torne-se um Especialista em Atendimento ao Cliente=2E
+            &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nb=
+sp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;=
+&zwnj;&nbsp;&zwnj;&nbsp;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nb=
+sp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;=
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nb=
+sp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;=
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&nbsp;&zwnj;&nbsp;&zwnj;&nb=
+sp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;=
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&nbsp;&zwnj;&nb=
+sp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;=
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&nb=
+sp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;=
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zw=
+nj;&nbsp;
+          </span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <table border=3D=220=22   cellspacing=3D=220=22 cellpadding=3D=220=22 wid=
+th=3D=22100%=22 align=3D=22center=22 bgcolor=3D=22=23f2f2f2=22>
+    <tbody>
+      <tr>
+        <td align=3D=22center=22>
+          <table border=3D=220=22   cellspacing=3D=220=22 cellpadding=3D=22=
+0=22 bgcolor=3D=22=23FFFFFF=22>
+            <tr>
+              <td width=3D=22600=22 height=3D=2210=22 style=3D=22font-size:=
+ 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 style=3D=22font-size: 0px;align-content=
+: center=22 bgcolor=3D=22=23FFFFFF=22>
+                <table align=3D=22center=22 cellpadding=3D=220=22 cellspaci=
+ng=3D=220=22 border=3D=220=22 >
+                  <tr>
+                    <td width=3D=2210=22 style=3D=22min-width:10px;font-siz=
+e:0px=22>&nbsp;</td>
+                    <td class=3D=22fontOpen=22 width=3D=22580=22
+                      style=3D=22font-size:12px;text-align:right ;font-fami=
+ly:'Open Sans',Arial,Helvetica, sans-serif; line-height:144%;font-weight:40=
+0=22>
+                      <a target=3D=22_blank=22 href=3D=22https://mkt=2Erecl=
+ameaqui=2Ecom=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3DBQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfa=
+zc67zbc3P9MpKnWLYmoSzbKXF7OvBjah48pS4SHfqphR3SN1VXtpKX%3DDCAUTD&amp;_ei_=3D=
+EW2tf9zs59idfPO1Sc_9BbkE0CqBcni4fHdCsE5afnVUlgaa4Mjd4tT2NvAeQvQy9zk8qRjF1z1=
+SfzYVn6RHMcUSRgZ7sS5XoO_AATzHm-Gep27RfaPIcHLc42lXLSK6LyIpbQFoPg=2E&amp;_di_=
+=3De0noe086o3hn4l51hts7j1paivcvlg9cgtl9dncgba3caktd15j0=22 style=3D=22color=
+:=234B5963;=22>Abrir no navegador</a>
+                    </td>
+                    <td width=3D=2210=22 style=3D=22min-width:10px;font-siz=
+e:0px=22>&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2210=22 style=3D=22font-size:=
+ 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2220=22 bgcolor=3D=22=23FFFFF=
+F=22style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 align=3D=22center=22 style=3D=22font-si=
+ze:0;=22>
+                <table align=3D=22center=22 cellpadding=3D=220=22 cellspaci=
+ng=3D=220=22 border=3D=220=22   bgcolor=3D=22=23FFFFFF=22>
+                  <tr>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22>&nbsp;</td>
+                    <td align=3D=22center=22 class=3D=22fontOpen=22 width=
+=3D=22600=22 style=3D=22font-size:0px=22>
+                      <img src=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/as=
+sets/responsysimages/obviobras/contentlibrary/ra_educa/blackfriday/2025/rae=
+duca-b2c-20102025-bf-semana_1_combo_b2c/img/raeduca-b2c-20102025-bf-semana_=
+1_combo_b2c-img-01=2Epng=22 border=3D=220=22   width=3D=22180=22
+                        style=3D=22display:block;font-size:22px;font-weight=
+:700;font-family:'Open Sans',Arial,sans-serif;color:=23002E17;width:180px;t=
+ext-align: center;=22
+                        alt=3D=22RA Educa=22 title=3D=22RA Educa=22>
+                    </td>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22>&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2220=22 bgcolor=3D=22=23FFFFF=
+F=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td bgcolor=3D=22=23FFFFFF=22>
+                <table cellspacing=3D=220=22 cellpadding=3D=220=22 border=
+=3D=220=22   align=3D=22center=22>
+                  <tbody>=20
+                    <tr>
+                      <td align=3D=22center=22 >
+                        <table border=3D=220=22   cellspacing=3D=220=22 cel=
+lpadding=3D=220=22 bgcolor=3D=22=23FFFFFF=22>
+                          <tr>
+                            <td width=3D=22600=22 style=3D=22font-size: 0px=
+;vertical-align: bottom=22>
+                             <img
+                                  src=3D=22https://mkt=2Ereclameaqui=2Ecom=
+=2Ebr/assets/responsysimages/obviobras/contentlibrary/ra_educa/blackfriday/=
+2025/raeduca-b2c-20102025-bf-semana_1_combo_b2c/img/raeduca-b2c-20102025-bf=
+-semana_1_combo_b2c-img-02=2Epng=22 width=3D=22100%=22 border=3D=220=22  =20
+                                  alt=3D=22RA Educa Black Friday=22
+                                  title=3D=22RA Educa Black Friday=22
+                                  style=3D=22display:block;font-size:22px;t=
+ext-align: center ;font-family:'Open Sans',Arial,Helvetica, sans-serif;line=
+-height:25px;font-weight:900;color: =23002E17;=22>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td bgcolor=3D=22=23FFFFFF=22>
+                <table cellspacing=3D=220=22 cellpadding=3D=220=22 border=
+=3D=220=22   align=3D=22center=22>
+                  <tbody>=20
+                    <tr>
+                      <td align=3D=22center=22 >
+                        <table border=3D=220=22   cellspacing=3D=220=22 cel=
+lpadding=3D=220=22 bgcolor=3D=22=23FFFFFF=22>
+                          <tr>
+                            <td width=3D=22600=22 style=3D=22font-size: 0px=
+;vertical-align: bottom=22>
+                              <a target=3D=22_blank=22 rilt=3D=22banner=22
+                                href=3D=22https://mkt=2Ereclameaqui=2Ecom=
+=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3DBQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc3P9MpK=
+nWLYmoSzbKXF7OvBjah48pS4SHfqphR3SN1VXtpKX%3DDCAUWD&amp;_ei_=3DENjkF8yrMFg98=
+wv-GaAhbqiIkDD-fG5KI78nEDYFEmx8omDQcmD3LWmkaUJGH1AihoYWdP0oB3GZzEfvza5PbABL=
+K9iJipQDWFSSWgiDgmqDjXmg_xCMzPQxlmPxtKSEsxBlXIvb5YDCTIP78qHWESi0iu_1jwxI40=
+=2E&amp;_di_=3Dpk7vpviralmpmaoprkjuag1gb5hq0tslqqt0ug6efto13ofdfnf0=22><img
+                                  src=3D=22https://mkt=2Ereclameaqui=2Ecom=
+=2Ebr/assets/responsysimages/obviobras/contentlibrary/ra_educa/blackfriday/=
+2025/raeduca-b2c-20102025-bf-semana_1_combo_b2c/img/raeduca-b2c-20102025-bf=
+-semana_1_combo_b2c-img-03=2Epng=22 width=3D=22100%=22 border=3D=220=22  =20
+                                  alt=3D=22A BLACK FRIDAY come=C3=A7ou no R=
+A Educa=21=22
+                                  title=3D=22A BLACK FRIDAY come=C3=A7ou no=
+ RA Educa=21=22
+                                  style=3D=22display:block;font-size:22px;t=
+ext-align: center ;font-family:'Open Sans',Arial,Helvetica, sans-serif;line=
+-height:25px;font-weight:900;color: =23002E17;=22>
+                              </a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+              <tr>
+              <td width=3D=22600=22 height=3D=2230=22 bgcolor=3D=22=23FFFFF=
+F=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 style=3D=22font-size: 0px;align-content=
+: center;=22 bgcolor=3D=22=23FFFFFF=22>
+                <table align=3D=22center=22 cellpadding=3D=220=22 cellspaci=
+ng=3D=220=22 border=3D=220=22   >
+                  <tr>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22>&nbsp;</td>
+                    <td class=3D=22fontOpen=22 width=3D=22500=22
+                      style=3D=22font-size:22px;text-align:left;font-family=
+:'Open Sans',Arial,Helvetica, sans-serif;color:=23002E17;line-height:144%;f=
+ont-weight:700=22>
+                      Come=C3=A7ou=21
+                    </td>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22></td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2230=22 bgcolor=3D=22=23FFFFF=
+F=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 style=3D=22font-size: 0px;align-content=
+: center=22 bgcolor=3D=22=23FFFFFF=22>
+                <table align=3D=22center=22 cellpadding=3D=220=22 cellspaci=
+ng=3D=220=22 border=3D=220=22   >
+                  <tr>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22>&nbsp;</td>
+                    <td class=3D=22fontOpen=22 width=3D=22500=22
+                      style=3D=22font-size:18px;text-align: left;font-famil=
+y:'Open Sans',Arial,Helvetica, sans-serif;color: =23303633;line-height:144%=
+;font-weight: 400=22>
+                      Aproveite a <b>Black Friday</b> do <b>RA Educa </b>pa=
+ra se tornar um especialista em atendimento ao cliente=2E
+                      <br /><br />Garanta o <b>Super Combo RA Educa</b> com=
+ <b>85% de desconto </b>e tenha acesso a tudo o que voc&ecirc; precisa para=
+ dominar a Experi&ecirc;ncia do Consumidor=2E
+                      <br /><br /> <b>Com o Super Combo RA Educa, voc&ecirc=
+; garante:</b>
+                    </td>
+                    <td width=3D=2220=22  style=3D=22min-width:20px;font-si=
+ze:0px=22>&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2230=22 bgcolor=3D=22=23FFFFF=
+F=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2230=22 bgcolor=3D=22=2300000=
+0=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 style=3D=22font-size: 0px;align-content=
+: center=22 bgcolor=3D=22=2300000=22>
+                <table align=3D=22center=22 cellpadding=3D=220=22 cellspaci=
+ng=3D=220=22 border=3D=220=22   >
+                  <tr>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22>&nbsp;</td>
+                    <td class=3D=22fontOpen=22 width=3D=22474=22
+                      style=3D=22font-size:26px;text-align: center;font-fam=
+ily:'Open Sans',Arial,Helvetica, sans-serif;color: =2392c900;line-height:14=
+4%;font-weight: 700=22>
+                      5 cursos de atendimento ao cliente
+                    </td>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22>&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2220=22 bgcolor=3D=22=230000=
+=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 >
+                <table bgcolor=3D=22=23000000=22 align=3D=22center=22 cellp=
+adding=3D=220=22 cellspacing=3D=220=22 border=3D=220=22      >
+                  <tr>
+              <td width=3D=22700=22 >
+                <table align=3D=22center=22 cellpadding=3D=220=22 cellspaci=
+ng=3D=220=22 border=3D=220=22>
+                  <tr>
+                    <td width=3D=2210=22 style=3D=22font-size: 0px;=22>&nbs=
+p;</td>
+                    <td  width=3D=22600=22 style=3D=22font-size: 0px;direct=
+ion:ltr;font-size:0;max-width:570px;=22 align=3D=22center=22>
+                      <=21--=5Bif (gte mso 9)=7C(IE)=5D><table align=3D=22c=
+enter=22 cellpadding=3D=220=22 cellspacing=3D=220=22 border=3D=220=22><tr><=
+td width=3D=22190=22><=21=5Bendif=5D-->
+                      <div style=3D=22display:inline-block;width:100%;max-w=
+idth:190px;=22>
+                        <table align=3D=22center=22 border=3D=220=22 cellpa=
+dding=3D=220=22 cellspacing=3D=220=22 role=3D=22presentation=22
+                          style=3D=22direction:ltr;width:100%; justify-cont=
+ent: space-between;=22>
+                          <tbody>
+                            <tr>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                              <td class=3D=22mobCenter=22 align=3D=22center=
+=22 valign=3D=22top=22 style=3D=22text-align: center;=22>
+                                <a target=3D=22_blank=22 rilt=3D=22vitrine=
+=22 href=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3D=
+BQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc3P9MpKnWLYmoSzbKXF7OvBjah48pS4SHfqph=
+R3SN1VXtpKX%3DDCAUAD&amp;_ei_=3DENjkF8yrMFg98wv-GaAhbqiIkDD-fG5KI78nEDYFEmx=
+8omDQcmD3LWmkaUJGH1AihoYWdP0oB3GZzEfvza5PbABLK9iJipQDWFSSWgiDgmqDjXmg_xCMzP=
+QxlmPxtKSEsxBlXIvb5YDCTIP78qHWESi0iu_1jwxI40=2E&amp;_di_=3D66ctljq4738tqjcu=
+s267m1iifa9gh6cqg5h44f8r13gidrpuqq5g=22>
+                                  <img
+                                      style=3D=22max-width: 170px;display:i=
+nline-block;font-size:14px;text-align: left ;font-family:'Open Sans', Arial=
+,Helvetica, sans-serif;color:=23F1F9E6;line-height:144%;font-weight:600;=22
+                                      src=3D=22https://mkt=2Ereclameaqui=2E=
+com=2Ebr/assets/responsysimages/obviobras/contentlibrary/ra_educa/blackfrid=
+ay/2025/raeduca-b2c-20102025-bf-semana_1_combo_b2c/img/raeduca-b2c-20102025=
+-bf-semana_1_combo_b2c-img-curso-01=2Epng=22 border=3D=220=22
+                                      alt=3D=22Tudo sobre Reclame AQUI=22
+                                      title=3D=22Tudo sobre Reclame AQUI=22=
+ />
+                                </a>
+                              </td>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <=21--=5Bif (gte mso 9)=7C(IE)=5D><table align=3D=22c=
+enter=22 cellpadding=3D=220=22 cellspacing=3D=220=22 border=3D=220=22><tr><=
+td width=3D=22190=22><=21=5Bendif=5D-->
+                      <div style=3D=22display:inline-block;width:100%;max-w=
+idth:190px;=22>
+                        <table align=3D=22center=22 border=3D=220=22 cellpa=
+dding=3D=220=22 cellspacing=3D=220=22 role=3D=22presentation=22
+                          style=3D=22direction:ltr;width:100%; justify-cont=
+ent: space-between;=22>
+                          <tbody>
+                            <tr>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                              <td class=3D=22mobCenter=22 align=3D=22center=
+=22 valign=3D=22top=22 style=3D=22text-align: center;=22>
+                                <a target=3D=22_blank=22 rilt=3D=22vitrine=
+=22 href=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3D=
+BQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc3P9MpKnWLYmoSzbKXF7OvBjah48pS4SHfqph=
+R3SN1VXtpKX%3DDCAUAD&amp;_ei_=3DENjkF8yrMFg98wv-GaAhbqiIkDD-fG5KI78nEDYFEmx=
+8omDQcmD3LWmkaUJGH1AihoYWdP0oB3GZzEfvza5PbABLK9iJipQDWFSSWgiDgmqDjXmg_xCMzP=
+QxlmPxtKSEsxBlXIvb5YDCTIP78qHWESi0iu_1jwxI40=2E&amp;_di_=3D66ctljq4738tqjcu=
+s267m1iifa9gh6cqg5h44f8r13gidrpuqq5g=22>
+                                  <img
+                                      style=3D=22max-width: 170px;display:i=
+nline-block;font-size:14px;text-align: left ;font-family:'Open Sans', Arial=
+,Helvetica, sans-serif;color:=23F1F9E6;line-height:144%;font-weight:600;=22
+                                      src=3D=22https://mkt=2Ereclameaqui=2E=
+com=2Ebr/assets/responsysimages/obviobras/contentlibrary/ra_educa/blackfrid=
+ay/2025/raeduca-b2c-20102025-bf-semana_1_combo_b2c/img/raeduca-b2c-20102025=
+-bf-semana_1_combo_b2c-img-curso-02=2Epng=22 border=3D=220=22
+                                      alt=3D=22Guia Pr=C3=A1tico de IA no A=
+tendimento ao Cliente=22
+                                      title=3D=22Guia Pr=C3=A1tico de IA no=
+ Atendimento ao Cliente=22 />
+                                </a>
+                              </td>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <=21--=5Bif (gte mso 9)=7C(IE)=5D><table align=3D=22c=
+enter=22 cellpadding=3D=220=22 cellspacing=3D=220=22 border=3D=220=22><tr><=
+td width=3D=22190=22><=21=5Bendif=5D-->
+                      <div style=3D=22display:inline-block;width:100%;max-w=
+idth:190px;=22>
+                        <table align=3D=22center=22 border=3D=220=22 cellpa=
+dding=3D=220=22 cellspacing=3D=220=22 role=3D=22presentation=22
+                          style=3D=22direction:ltr;width:100%; justify-cont=
+ent: space-between;=22>
+                          <tbody>
+                            <tr>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                              <td class=3D=22mobCenter=22 align=3D=22center=
+=22 valign=3D=22top=22 style=3D=22text-align: center;=22>
+                                <a target=3D=22_blank=22 rilt=3D=22vitrine=
+=22 href=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3D=
+BQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc3P9MpKnWLYmoSzbKXF7OvBjah48pS4SHfqph=
+R3SN1VXtpKX%3DDCAUAD&amp;_ei_=3DENjkF8yrMFg98wv-GaAhbqiIkDD-fG5KI78nEDYFEmx=
+8omDQcmD3LWmkaUJGH1AihoYWdP0oB3GZzEfvza5PbABLK9iJipQDWFSSWgiDgmqDjXmg_xCMzP=
+QxlmPxtKSEsxBlXIvb5YDCTIP78qHWESi0iu_1jwxI40=2E&amp;_di_=3D66ctljq4738tqjcu=
+s267m1iifa9gh6cqg5h44f8r13gidrpuqq5g=22>
+                                  <img
+                                      style=3D=22max-width: 170px;display:i=
+nline-block;font-size:14px;text-align: left ;font-family:'Open Sans', Arial=
+,Helvetica, sans-serif;color:=23F1F9E6;line-height:144%;font-weight:600;=22
+                                      src=3D=22https://mkt=2Ereclameaqui=2E=
+com=2Ebr/assets/responsysimages/obviobras/contentlibrary/ra_educa/blackfrid=
+ay/2025/raeduca-b2c-20102025-bf-semana_1_combo_b2c/img/raeduca-b2c-20102025=
+-bf-semana_1_combo_b2c-img-curso-03=2Epng=22 border=3D=220=22
+                                      alt=3D=22Boas Pr=C3=A1ticas de Atendi=
+mento no Reclame AQUI=22
+                                      title=3D=22Boas Pr=C3=A1ticas de Aten=
+dimento no Reclame AQUI=22 />
+                                </a>
+                              </td>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <=21--=5Bif (gte mso 9)=7C(IE)=5D></td></tr></table><=
+=21=5Bendif=5D-->
+                    </td>
+                    <td width=3D=2210=22 style=3D=22font-size: 0px;=22>&nbs=
+p;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 >
+                <table bgcolor=3D=22=23000000=22 align=3D=22center=22 cellp=
+adding=3D=220=22 cellspacing=3D=220=22 border=3D=220=22      >
+                  <tr>
+              <td width=3D=22700=22 >
+                <table align=3D=22center=22 cellpadding=3D=220=22 cellspaci=
+ng=3D=220=22 border=3D=220=22>
+                  <tr>
+                    <td width=3D=2210=22 style=3D=22font-size: 0px;=22>&nbs=
+p;</td>
+                    <td  width=3D=22600=22 style=3D=22font-size: 0px;direct=
+ion:ltr;font-size:0;max-width:570px;=22 align=3D=22center=22>
+                      <=21--=5Bif (gte mso 9)=7C(IE)=5D><table align=3D=22c=
+enter=22 cellpadding=3D=220=22 cellspacing=3D=220=22 border=3D=220=22><tr><=
+td width=3D=22190=22><=21=5Bendif=5D-->
+                      <div style=3D=22display:inline-block;width:100%;max-w=
+idth:190px;=22>
+                        <table align=3D=22center=22 border=3D=220=22 cellpa=
+dding=3D=220=22 cellspacing=3D=220=22 role=3D=22presentation=22
+                          style=3D=22direction:ltr;width:100%; justify-cont=
+ent: space-between;=22>
+                          <tbody>
+                            <tr>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                              <td class=3D=22mobCenter=22 align=3D=22center=
+=22 valign=3D=22top=22 style=3D=22text-align: center;=22>
+                                <a target=3D=22_blank=22 rilt=3D=22vitrine=
+=22 href=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3D=
+BQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc3P9MpKnWLYmoSzbKXF7OvBjah48pS4SHfqph=
+R3SN1VXtpKX%3DDCAUAD&amp;_ei_=3DENjkF8yrMFg98wv-GaAhbqiIkDD-fG5KI78nEDYFEmx=
+8omDQcmD3LWmkaUJGH1AihoYWdP0oB3GZzEfvza5PbABLK9iJipQDWFSSWgiDgmqDjXmg_xCMzP=
+QxlmPxtKSEsxBlXIvb5YDCTIP78qHWESi0iu_1jwxI40=2E&amp;_di_=3D66ctljq4738tqjcu=
+s267m1iifa9gh6cqg5h44f8r13gidrpuqq5g=22>
+                                  <img
+                                      style=3D=22max-width: 170px;display:i=
+nline-block;font-size:14px;text-align: left ;font-family:'Open Sans', Arial=
+,Helvetica, sans-serif;color:=23F1F9E6;line-height:144%;font-weight:600;=22
+                                      src=3D=22https://mkt=2Ereclameaqui=2E=
+com=2Ebr/assets/responsysimages/obviobras/contentlibrary/ra_educa/blackfrid=
+ay/2025/raeduca-b2c-20102025-bf-semana_1_combo_b2c/img/raeduca-b2c-20102025=
+-bf-semana_1_combo_b2c-img-curso-04=2Epng=22 border=3D=220=22
+                                      alt=3D=22Gest=C3=A3o de Crise=22
+                                      title=3D=22Gest=C3=A3o de Crise=22 />
+                                </a>
+                              </td>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <=21--=5Bif (gte mso 9)=7C(IE)=5D><table align=3D=22c=
+enter=22 cellpadding=3D=220=22 cellspacing=3D=220=22 border=3D=220=22><tr><=
+td width=3D=22190=22><=21=5Bendif=5D-->
+                      <div style=3D=22display:inline-block;width:100%;max-w=
+idth:190px;=22>
+                        <table align=3D=22center=22 border=3D=220=22 cellpa=
+dding=3D=220=22 cellspacing=3D=220=22 role=3D=22presentation=22
+                          style=3D=22direction:ltr;width:100%; justify-cont=
+ent: space-between;=22>
+                          <tbody>
+                            <tr>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                              <td class=3D=22mobCenter=22 align=3D=22center=
+=22 valign=3D=22top=22 style=3D=22text-align: center;=22>
+                                <a target=3D=22_blank=22 rilt=3D=22vitrine=
+=22 href=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3D=
+BQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc3P9MpKnWLYmoSzbKXF7OvBjah48pS4SHfqph=
+R3SN1VXtpKX%3DDCAUAD&amp;_ei_=3DENjkF8yrMFg98wv-GaAhbqiIkDD-fG5KI78nEDYFEmx=
+8omDQcmD3LWmkaUJGH1AihoYWdP0oB3GZzEfvza5PbABLK9iJipQDWFSSWgiDgmqDjXmg_xCMzP=
+QxlmPxtKSEsxBlXIvb5YDCTIP78qHWESi0iu_1jwxI40=2E&amp;_di_=3D66ctljq4738tqjcu=
+s267m1iifa9gh6cqg5h44f8r13gidrpuqq5g=22>
+                                  <img
+                                      style=3D=22max-width: 170px;display:i=
+nline-block;font-size:14px;text-align: left ;font-family:'Open Sans', Arial=
+,Helvetica, sans-serif;color:=23F1F9E6;line-height:144%;font-weight:600;=22
+                                      src=3D=22https://mkt=2Ereclameaqui=2E=
+com=2Ebr/assets/responsysimages/obviobras/contentlibrary/ra_educa/blackfrid=
+ay/2025/raeduca-b2c-20102025-bf-semana_1_combo_b2c/img/raeduca-b2c-20102025=
+-bf-semana_1_combo_b2c-img-curso-05=2Epng=22 border=3D=220=22
+                                      alt=3D=22Como Conquistar o Selo RA100=
+0=22
+                                      title=3D=22Como Conquistar o Selo RA1=
+000=22 />
+                                </a>
+                              </td>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <=21--=5Bif (gte mso 9)=7C(IE)=5D><table align=3D=22c=
+enter=22 cellpadding=3D=220=22 cellspacing=3D=220=22 border=3D=220=22><tr><=
+td width=3D=22190=22><=21=5Bendif=5D-->
+                      <div style=3D=22display:inline-block;width:100%;max-w=
+idth:190px;=22>
+                        <table align=3D=22center=22 border=3D=220=22 cellpa=
+dding=3D=220=22 cellspacing=3D=220=22 role=3D=22presentation=22
+                          style=3D=22direction:ltr;width:100%; justify-cont=
+ent: space-between;=22>
+                          <tbody>
+                            <tr>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                              <td height=3D=2220=22 style=3D=22font-size: 0=
+px;=22>&nbsp;</td>
+                            </tr>
+                            <tr>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                              <td class=3D=22mobCenter=22 align=3D=22center=
+=22 valign=3D=22top=22 style=3D=22text-align: center;=22>
+                                <a target=3D=22_blank=22 rilt=3D=22vitrine=
+=22 href=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3D=
+BQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc3P9MpKnWLYmoSzbKXF7OvBjah48pS4SHfqph=
+R3SN1VXtpKX%3DDCAUAD&amp;_ei_=3DENjkF8yrMFg98wv-GaAhbqiIkDD-fG5KI78nEDYFEmx=
+8omDQcmD3LWmkaUJGH1AihoYWdP0oB3GZzEfvza5PbABLK9iJipQDWFSSWgiDgmqDjXmg_xCMzP=
+QxlmPxtKSEsxBlXIvb5YDCTIP78qHWESi0iu_1jwxI40=2E&amp;_di_=3D66ctljq4738tqjcu=
+s267m1iifa9gh6cqg5h44f8r13gidrpuqq5g=22>
+                                  <img
+                                      style=3D=22max-width: 170px;display:i=
+nline-block;font-size:14px;text-align: left ;font-family:'Open Sans', Arial=
+,Helvetica, sans-serif;color:=23F1F9E6;line-height:144%;font-weight:600;=22
+                                      src=3D=22https://mkt=2Ereclameaqui=2E=
+com=2Ebr/assets/responsysimages/obviobras/contentlibrary/ra_educa/blackfrid=
+ay/2025/raeduca-b2c-20102025-bf-semana_1_combo_b2c/img/raeduca-b2c-20102025=
+-bf-semana_1_combo_b2c-img-curso-06=2Epng=22 border=3D=220=22
+                                      alt=3D=2285% OFF=22
+                                      title=3D=2285% OFF=22 />
+                                </a>
+                              </td>
+                              <td width=3D=2210=22 style=3D=22min-width: 10=
+px;font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <=21--=5Bif (gte mso 9)=7C(IE)=5D></td></tr></table><=
+=21=5Bendif=5D-->
+                    </td>
+                    <td width=3D=2210=22 style=3D=22font-size: 0px;=22>&nbs=
+p;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2230=22 bgcolor=3D=22=2300000=
+0=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22=22 style=3D=22font-size: 0px;align-content: c=
+enter=22>
+                <table align=3D=22center=22 cellpadding=3D=220=22 cellspaci=
+ng=3D=220=22 border=3D=220=22   >
+                  <tr>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22>&nbsp;</td>
+                    <td class=3D=22fontOpen=22 width=3D=22540=22
+                      style=3D=22font-size:18px;text-align: center;font-fam=
+ily:'Open Sans',Arial,Helvetica, sans-serif;color:=23F1F9E6;line-height:144=
+%;font-weight: 700=22>
+                      <span style=3D=22color: =2392c900;=22>+ </span>Mentor=
+ia Coletiva Online com Especialista Reclame AQUI
+                      <br /><span style=3D=22color: =2392c900;=22>+ </span>=
+Prova de Certifica&ccedil;&atilde;o
+                    </td>
+                    <td width=3D=2220=22  style=3D=22min-width:20px;font-si=
+ze:0px=22>&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2250=22 bgcolor=3D=22=2300000=
+0=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2220=22 bgcolor=3D=22=23002E1=
+7=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td bgcolor=3D=22=23FFFFFF=22>
+                <table cellspacing=3D=220=22 cellpadding=3D=220=22 bgcolor=
+=3D=22=23002E17=22 border=3D=220=22   align=3D=22center=22>
+                  <tbody>=20
+                    <tr>
+                      <td align=3D=22center=22 >
+                        <table border=3D=220=22   cellspacing=3D=220=22 cel=
+lpadding=3D=220=22>
+                          <tr>
+                            <td width=3D=22600=22 style=3D=22font-size: 0px=
+;vertical-align: bottom=22>
+                              <a target=3D=22_blank=22 rilt=3D=22img=22
+                                href=3D=22https://mkt=2Ereclameaqui=2Ecom=
+=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3DBQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc3P9MpK=
+nWLYmoSzbKXF7OvBjah48pS4SHfqphR3SN1VXtpKX%3DDCAUCD&amp;_ei_=3DENjkF8yrMFg98=
+wv-GaAhbqiIkDD-fG5KI78nEDYFEmx8omDQcmD3LWmkaUJGH1AihoYWdP0oB3GZzEfvza5PbABL=
+K9iJipQDWFSSWgiDgmqDjXmg_xCMzPQxlmPxtKSEsxBlXIvb5YDCTIP78qHWESi0iu_1jwxI40=
+=2E&amp;_di_=3Dcdhmafkm8s5h9odgh63bd01mh7u2rivrc4snrkp5jed8si6a4a60=22><img
+                                  src=3D=22https://mkt=2Ereclameaqui=2Ecom=
+=2Ebr/assets/responsysimages/obviobras/contentlibrary/ra_educa/blackfriday/=
+2025/raeduca-b2c-20102025-bf-semana_1_combo_b2c/img/raeduca-b2c-20102025-bf=
+-semana_1_combo_b2c-img-04=2Epng=22 width=3D=22100%=22 border=3D=220=22  =20
+                                  alt=3D=22De R=24 3=2E223 por apenas R=24 =
+483, um desconto de 85%=21 Ou em at=C3=A9 4x de R=24120,75=22
+                                  title=3D=22De R=24 3=2E223 por apenas R=
+=24 483, um desconto de 85%=21 Ou em at=C3=A9 4x de R=24120,75=22
+                                  style=3D=22display:block;font-size:22px;t=
+ext-align: center ;font-family:'Open Sans',Arial,Helvetica, sans-serif;line=
+-height:25px;font-weight:900;=22>
+                              </a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2230=22 bgcolor=3D=22=23002E1=
+7=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 style=3D=22font-size: 0px;align-content=
+: center=22>
+                <table align=3D=22center=22 cellpadding=3D=220=22 cellspaci=
+ng=3D=220=22 border=3D=220=22 >
+                  <tr>
+                    <td width=3D=22600=22 bgcolor=3D=22=23002e17=22 style=
+=3D=22font-size: 0px;vertical-align: bottom=22>
+                      <table align=3D=22center=22 border=3D=220=22   cellpa=
+dding=3D=220=22 cellspacing=3D=220=22 role=3D=22presentation=22
+                        style=3D=22direction:ltr;width:100%=22>
+                        <tbody>
+                          <tr>
+                            <td class=3D=22mobCenter=22 valign=3D=22top=22 =
+style=3D=22text-align: center;=22>
+                              <table align=3D=22center=22 role=3D=22present=
+ation=22 border=3D=220=22   cellspacing=3D=220=22
+                                cellpadding=3D=220=22>
+                                <tr>
+                                  <td width=3D=2210=22 bgcolor=3D=22=23002E=
+17=22 style=3D=22min-width:20px;font-size:0px=22>
+                                    &nbsp;</td>
+                                  <td align=3D=22center=22 style=3D=22borde=
+r-radius:5px;=22 bgcolor=3D=22=23F1F9E6=22><a rilt=3D=22cta=22
+                                      href=3D=22https://mkt=2Ereclameaqui=
+=2Ecom=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3DBQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc=
+3P9MpKnWLYmoSzbKXF7OvBjah48pS4SHfqphR3SN1VXtpKX%3DDCAWRD&amp;_ei_=3DENjkF8y=
+rMFg98wv-GaAhbqiIkDD-fG5KI78nEDYFEmx8omDQcmD3LWmkaUJGH1AihoYWdP0oB3GZzEfvza=
+5PbABLK9iJipQDWFSSWgiDgmqDjXmg_xCMzPQxlmPxtKSEsxBlXIvb5YDCTIP78qHWESi0iu_1j=
+wxI40=2E&amp;_di_=3Dbgechjkb3tsqiie1mg3piad0db5tqjrng0171brfq5r5c5531crg=22
+                                      target=3D=22_blank=22 class=3D=22font=
+Open=22
+                                      style=3D=22font-size:22px;font-family=
+: 'Open Sans',Helvetica,Arial,sans-serif;text-decoration:none;color:=23002E=
+17;text-decoration:none;padding:16px 56px;border-radius:5px;display:inline-=
+block;line-height:144%;font-weight:700;=22>Quero aproveitar agora</a></td>
+                                  <td width=3D=2210=22 style=3D=22min-width=
+:20px;font-size:0px=22>&nbsp;</td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>=20
+            <tr>
+              <td width=3D=22600=22 height=3D=2230=22 bgcolor=3D=22=23002E1=
+7=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 style=3D=22font-size: 0px;align-content=
+: center=22 bgcolor=3D=22=23002E17=22>
+                <table align=3D=22center=22 cellpadding=3D=220=22 cellspaci=
+ng=3D=220=22 border=3D=220=22   >
+                  <tr>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22>&nbsp;</td>
+                    <td class=3D=22fontOpen=22 width=3D=22474=22
+                      style=3D=22font-size:22px;text-align: center;font-fam=
+ily:'Open Sans',Arial,Helvetica, sans-serif;color: =23F1F9E6;line-height:14=
+4%;font-weight: 700=22>
+                      Conquiste o reconhecimento que sua carreira merece=21
+                    </td>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22>&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2230=22 bgcolor=3D=22=23002E1=
+7=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td bgcolor=3D=22=23FFFFFF=22>
+                <table cellspacing=3D=220=22 cellpadding=3D=220=22 border=
+=3D=220=22   align=3D=22center=22>
+                  <tbody>=20
+                    <tr>
+                      <td align=3D=22center=22 >
+                        <table border=3D=220=22   cellspacing=3D=220=22 cel=
+lpadding=3D=220=22 bgcolor=3D=22=23FFFFFF=22>
+                          <tr>
+                            <td width=3D=22600=22 style=3D=22font-size: 0px=
+;vertical-align: bottom=22>
+                            <img
+                                  src=3D=22https://mkt=2Ereclameaqui=2Ecom=
+=2Ebr/assets/responsysimages/obviobras/contentlibrary/ra_educa/blackfriday/=
+2025/raeduca-b2c-20102025-bf-semana_1_combo_b2c/img/raeduca-b2c-20102025-bf=
+-semana_1_combo_b2c-img-02=2Epng=22 width=3D=22100%=22 border=3D=220=22  =20
+                                  alt=3D=22RA Educa Black Friday=22
+                                  title=3D=22RA Educa Black Friday=22
+                                  style=3D=22display:block;font-size:22px;t=
+ext-align: center ;font-family:'Open Sans',Arial,Helvetica, sans-serif;line=
+-height:25px;font-weight:900;=22>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2230=22 bgcolor=3D=22=23FFFFF=
+F=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 style=3D=22font-size: 0px;align-content=
+: center=22 bgcolor=3D=22FFFFFF=22>
+                <table align=3D=22center=22 cellpadding=3D=220=22 cellspaci=
+ng=3D=220=22 border=3D=220=22   >
+                  <tr>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22>&nbsp;</td>
+                    <td class=3D=22fontOpen=22 width=3D=22474=22
+                      style=3D=22font-size:22px;text-align: center;font-fam=
+ily:'Open Sans',Arial,Helvetica, sans-serif;color: =23231F20;line-height:14=
+4%;font-weight: 400=22>
+                      Atenciosamente,
+                      <br />
+                      <b>RA Educa</b>
+                    </td>
+                    <td width=3D=2220=22 style=3D=22min-width:20px;font-siz=
+e:0px=22>&nbsp;</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width=3D=22600=22 height=3D=2230=22 bgcolor=3D=22=23FFFFF=
+F=22 style=3D=22font-size: 0px;vertical-align: bottom=22>&nbsp;</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <=21--ENDREGION-->
+    </tbody>
+  </table><table cellspacing=3D=220=22 bgcolor=3D=22=23f2f2f2=22 cellpaddin=
+g=3D=220=22 border=3D=220=22 align=3D=22center=22 width=3D=22100%=22 style=
+=3D=22width:100%;=22>
+  <tr>
+    <td>
+      <table align=3D=22center=22 cellpadding=3D=220=22 cellspacing=3D=220=
+=22 border=3D=220=22 style=3D=22margin: 0 auto;=22 bgcolor=3D=22=23ffffff=
+=22>
+        <tr>
+          <td bgcolor=3D=22=23ffffff=22>
+            <table cellspacing=3D=220=22 cellpadding=3D=220=22 border=3D=22=
+0=22 align=3D=22center=22 bgcolor=3D=22=23FFFFFF=22 >
+              <tr>
+                <td height=3D=2230=22 style=3D=22font-size:0;line-height:0;=
+height:30px;=22></td>
+              </tr>
+              <tr>
+                <td style=3D=22font-size:0=22 width=3D=22600=22>
+                  <table border=3D=220=22 align=3D=22center=22>
+                    <tr>
+                      <td align=3D=22center=22 width=3D=22500=22 style=3D=
+=22font-family:Arial,Helvetica-sans-serif;color:=23000000;font-size:14px;=
+=22>
+                        <strong>Conte conosco em cada etapa:</strong>
+                        <a style=3D=22font-family:Arial,Helvetica-sans-seri=
+f;color:=23004724;font-size:14px;=22 href=3D=22mailto:raeduca=40reclameaqui=
+=2Ecom=2Ebr=22 target=3D=22_blank=22>raeduca=40reclameaqui=2Ecom=2Ebr</a>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr height=3D=2220=22>
+          <td style=3D=22font-size: 0px;=22>&nbsp;</td>
+        </tr>
+        <tr>
+          <td style=3D=22font-size:0;vertical-align:bottom;text-align:cente=
+r=22 height=3D=2220=22 valign=3D=22bottom=22>
+            <table align=3D=22center=22 cellspacing=3D=220=22 cellpadding=
+=3D=220=22 border=3D=220=22 style=3D=22max-width:465px=21important;text-ali=
+gn:center=22>
+              <tr>
+                <td style=3D=22min-width:10px;font-size:0=22 width=3D=2210=
+=22></td>
+                <td align=3D=22left=22 valign=3D=22top=22 width=3D=22445=22=
+ height=3D=221=22 style=3D=22background-color:=23303030;border-collapse:col=
+lapse;mso-table-lspace:0;mso-table-rspace:0;mso-line-height-rule:exactly;li=
+ne-height:1px=22>
+                  <=21--=5Bif gte mso 15=5D>&nbsp;
+										=09
+											<=21=5Bendif=5D-->
+                </td>
+                <td style=3D=22min-width:10px;font-size:0=22 width=3D=2210=
+=22></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr height=3D=2230=22>
+          <td style=3D=22font-size: 0px;=22>&nbsp;</td>
+        </tr>
+        <tr>
+          <td width=3D=22600=22 align=3D=22center=22 style=3D=22font-size:0=
+;width:600px;=22>
+            <img src=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/assets/respo=
+nsysimages/obviobras/contentlibrary/ra_educa/footer/img/logo-raeduca=2Epng=
+=22 border=3D=220=22 width=3D=22150=22 style=3D=22display:block;font-size:2=
+0px;font-weight:700;font-family:Arial,sans-serif;color:=23004724;max-width:=
+200px=22 alt=3D=22Reclame AQUI=22 title=3D=22Reclame AQUI=22>
+          </td>
+        </tr>
+        <tr>
+          <td height=3D=2230=22 style=3D=22font-size:0;line-height:0;height=
+:20px;=22></td>
+        </tr>
+        <tr>
+          <td style=3D=22font-size:0=22 width=3D=22600=22>
+            <table border=3D=220=22 align=3D=22center=22>
+                <tr>
+                  <td align=3D=22center=22 width=3D=22285=22><a
+                      style=3D=22display:block;font-family:Arial,Helvetica-=
+sans-serif;color:=23a9b0b5;font-size:13px=22
+                      href=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/pub/sf=
+/FormLink?_ri_=3DX0Gzc2X%3DBQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc3P9MpKnWL=
+YmoSzbKXF7OvBjah48pS4SHfqphR3SN1VXMtX%3DBQjkPkSSUQG1oU3wbGzf3elzd12azeDHJad=
+PlzbeYLIbcPkNkzflnIkBzb3E8f5vjzgzfArF1s3zdyw7R&_ei_=3DEUlaGGF4SNMvxFF7KucKu=
+WMJM00Kr5cVgwhLMvh-z0e-7Px5ZQpzrDbJ-puC1h44Va-a_i-bmydzG1rxDZOsqcb2A0=2E&_d=
+i_=3Dq7gfk9bhhrotglvla5uqr0odgqqccjgqif42344cak6hog3de16g=22 target=3D=22_b=
+lank=22>Descadastre-se</a></td>
+                  <td style=3D=22font-size:0=22 width=3D=2210=22></td>
+                  <td align=3D=22center=22 width=3D=22285=22><a
+                      style=3D=22display:block;font-family:Arial,Helvetica-=
+sans-serif;color:=23a9b0b5;font-size:13px=22
+                      href=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/pub/cc=
+?_ri_=3DX0Gzc2X%3DBQjkPkSSUQG2Jj2PUOldHs8Hzg9zezfazc67zbc3P9MpKnWLYmoSzbKXF=
+7OvBjah48pS4SHfqphR3SN1VXtpKX%3DDCAUTD&_ei_=3DEW2tf9zs59idfPO1Sc_9BbkE0CqBc=
+ni4fHdCsE5afnVUlgaa4Mjd4tT2NvAeQvQy9zk8qRjF1z1SfzYVn6RHMcUSRgZ7sS5XoO_AATzH=
+m-Gep27RfaPIcHLc42lXLSK6LyIpbQFoPg=2E&_di_=3De0noe086o3hn4l51hts7j1paivcvlg=
+9cgtl9dncgba3caktd15j0=22 target=3D=22_blank=22>Abrir no navegador</a></td>
+                </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td height=3D=2220=22 style=3D=22font-size:0;line-height:0;height=
+:20px;=22></td>
+        </tr>
+      </table>
+    </td>    =20
+  </tr>
+</table>
+</body>
+
+</html>
+
+

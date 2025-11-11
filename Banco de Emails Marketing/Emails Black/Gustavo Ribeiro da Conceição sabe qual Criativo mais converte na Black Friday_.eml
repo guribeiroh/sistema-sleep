@@ -1,0 +1,701 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:a207:b0:670:f42f:46e5 with SMTP id fp7csp324774pxc;
+        Sat, 25 Oct 2025 05:32:01 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IFx5+7XHghUnO8LOtJfgHwS+DbwLpAVnGPuqBO/dlomDf2HeTailr1sS3xcpeSO5cQ2btM6
+X-Received: by 2002:a05:622a:242:b0:4e8:8ddf:1444 with SMTP id d75a77b69052e-4eb92c34515mr91363471cf.39.1761395520931;
+        Sat, 25 Oct 2025 05:32:00 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761395520; cv=none;
+        d=google.com; s=arc-20240605;
+        b=dW4+lAsaJWosVdPCiQRMIBdnwNWkLAmLytwPXkR4gMDgE31VHwMeFhubexKoJeTIOl
+         36pO2H1NYN3f/TZI96oR/COp+ZsCquY7thimGVvMdpmxGakZSIQ8tFGBGoHXIeypOgEG
+         TVxpr7TnGCUEZ57+GUWBywf9y7nvaHoTaOUpGs6jx8AhfSaV1sl7kkV84vtVrnfRZ6Z8
+         vB/WEYgJ5zQbMcNT6GugXv3Pu0ytdfce/7JWFjIdqSTz9oQ+CM/W0zJbll1bg7zqJZT9
+         Op71CKYdqMTDcfogsw+V1HTtpmhg6TdacX7UQMz1wvMNi50JSBUtExG+sBwvI0+i16fu
+         opAg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature
+         :dkim-signature;
+        bh=Gc22M/2U+NHMTUuE3RhsLktAE/mqShiD09psAjxPH1c=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=lbGMom8VcC2hPK6uhYeQfTehbzRDKgTa8EsKn0bRFiAHey+LZqtrKmLE0ja8LmysWs
+         v4ngJG3hpFqBusySu2PMi9oDFxG6JD05xRne35tCFtjv4gjNcs8wWbdqbAYJXaHUFeDz
+         oEkg/ZwPXih+nPyFgT5jBc3W8Ckwvh4VcKMV9bEBtFqQ/eUygBkhrbaXMpfcvyu+2Ghz
+         c66oK9hO4EKvpH3Cjya38x6x+rNZfiLhot1GDiWi46UcLIEqbAiXd1XAO6QQd2UwrZHn
+         O600TBRoyHJnhhhyI/4g6HyzWa7GVJA9esnRH975Dba58PJ+OdCO8l8PGvLptgC+gXzU
+         kSTg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@diegosantana.me header.s=s1 header.b=RvtPRGp2;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=U7CF8afy;
+       spf=pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 168.245.95.237 as permitted sender) smtp.mailfrom="bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=diegosantana.me
+Return-Path: <bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me>
+Received: from xvfrrfzd.outbound-mail.sendgrid.net (xvfrrfzd.outbound-mail.sendgrid.net. [168.245.95.237])
+        by mx.google.com with ESMTPS id d75a77b69052e-4eba52a59fdsi4373351cf.1115.2025.10.25.05.32.00
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sat, 25 Oct 2025 05:32:00 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 168.245.95.237 as permitted sender) client-ip=168.245.95.237;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@diegosantana.me header.s=s1 header.b=RvtPRGp2;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=U7CF8afy;
+       spf=pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 168.245.95.237 as permitted sender) smtp.mailfrom="bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=diegosantana.me
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=diegosantana.me;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=s1; bh=Gc22M/2U+NHMTUuE3RhsLktAE/mqShiD09psAjxPH1c=;
+	b=RvtPRGp2/jwlkGSD3Fdz8Q/rBxXcMmNY7gWLlzJcuwHeRV7xzO7WbCFlaQiaDUen5vKU
+	X/dGe0kcesfihb6oc/poFVa6Elvlmh2X71L6I6PyXxkC5mbWVDqKDFg881FmxuPqTw8aGP
+	Gtse/aYmyPisGA3KXZOs9bWqNWrHeali0RJPpjvPIucnnDMlvCpLe/QFuZ/sTkM0Iw7nL4
+	WjbmXU1XOE3Kg7aJbyN6KBH3F/VKaiPrMAB62AsMz0Au7hyE5ZSkMgUpSEwmsIpDBzyC1d
+	i4dDq1CqdZy1c48qYz5xBnncbhX0++WO/tF+ORTHJtIk2FofyRPLKOGbNCydLOHg==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=smtpapi; bh=Gc22M/2U+NHMTUuE3RhsLktAE/mqShiD09psAjxPH1c=;
+	b=U7CF8afyOiXkXWz8DINGrwtiY9/RLVGFEZkZ3s1hczqmVrvS81x/opB7k9dU/850VSr/
+	xquXnr9NkU8Hw0o1ZsgD12OlJKPZJC6orTTqs2u7jtr9CiTcOy/AG/AHVZ9UAKip+HTytf
+	Zm7rPHZ+F70I4g0oe7uz7StdhnxHQjZSg=
+Received: by recvd-7d9c846f97-sp85s with SMTP id recvd-7d9c846f97-sp85s-1-68FCC335-C
+	2025-10-25 12:31:49.114297037 +0000 UTC m=+4541198.227529532
+Received: from MTU0MDUxMDk (unknown)
+	by geopod-ismtpd-7 (SG) with HTTP
+	id NEE-wq4-T12760RG6oCq8Q
+	Sat, 25 Oct 2025 12:31:49.059 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=e64ac994d05c969656d357a8127e977858660c20572c1229a9def4e16bc9
+Date: Sat, 25 Oct 2025 12:32:00 +0000 (UTC)
+From: Diego Santana <contato@diegosantana.me>
+Mime-Version: 1.0
+Message-ID: <NEE-wq4-T12760RG6oCq8Q@geopod-ismtpd-7>
+Subject: Gustavo Ribeiro da =?UTF-8?B?Q29uY2Vpw6fDo28=?= sabe qual Criativo
+ mais converte na Black Friday?
+Reply-To: contato@diegosantana.me
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Chttps=3A=2F=2Fapp=2Erdstation=2Ecom=2Ebr=2Funsubscribe=2Fone=5Fclick=2Fe97ac2cd-b?=
+ =?us-ascii?Q?2ae-4abe-b561-a0fd14110d94=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EF12CZe+b0FcKZG14e4IahyD3MKV8VALd0IIH3zlV9Z6KSX+l62NNDWTby?=
+ =?us-ascii?Q?SyxV1mfsAoiUk3Bx=2FQDqO3mrmnIiJMDcGAolXc2?=
+ =?us-ascii?Q?lK7c3oPzPfrK6J76J0oV6u2Ln7x1mX4kFBzw8o9?=
+ =?us-ascii?Q?E6FRxEY3Wo8Ofxc6Nx5kMViVn1EERY4wf1L3snV?=
+ =?us-ascii?Q?hrHS1erNsrxIJRopCnPdfnczh2GUtQFyMYX5u=2FZ?=
+ =?us-ascii?Q?EwZgo6qnXyCCcXaA5HeQUF8xGycR=2FSrde8yBQiV?= =?us-ascii?Q?luao?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprCM2rNJ2WFf=2FtkKL?=
+ =?us-ascii?Q?iFgCDV=2F08Xs=2Fmuzk+c2dT3V=2FeD4gQoGnYI+7Nik?=
+ =?us-ascii?Q?Nq7DvJr0=2Fp3qkVqFNKGEj0jfV9ttpq5rmj36iug?=
+ =?us-ascii?Q?e9KZSjecbU6FnJDfeGz40=2Fwd5HVhg21TiFuqFqR?=
+ =?us-ascii?Q?InFbKZKLePlk6nfX2sqWbvlx75OT3R3UdIBdqDF?=
+ =?us-ascii?Q?KIbFBiJZMuiLlxe8wing6lGGa7BPlhFDsjTCx4x?=
+ =?us-ascii?Q?LR+YprEQIJH89vApLEcYXJLDAvm150sxngKf4LW?=
+ =?us-ascii?Q?=2Fly9JlpwAG2dYbR8NCOdjCCgrQ7E4sfYk33uXaa?=
+ =?us-ascii?Q?K41LPYI5CnhIx7jA6gVPZbVwFfVDD+p94CBc7hl?=
+ =?us-ascii?Q?KcAifQUlz65wWm=2FOkorJU=2Fldojrh+ZdkR4+b0p2?=
+ =?us-ascii?Q?K+Zooo1Uk9pNt+nBqot0hQQ9sTCCDN=2FN7jcLEnG?=
+ =?us-ascii?Q?TIl4nHHF0sXbT52ohosrPaA=3D=3D?=
+To: agenciatdx@gmail.com
+X-Entity-ID: u001.FumtixojUQ38ZAtKnfBYtw==
+
+--e64ac994d05c969656d357a8127e977858660c20572c1229a9def4e16bc9
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Visualizar este e-mail como=C2=A0p=C3=A1gina web [ https://t.rdsv2.net/ls/c=
+lick?upn=3Du001.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9J8C7vI1C8xEAaQu=
+9DAPdJqPwn7jv2Od1VE2bR1ZzCScF1W3zMBEcUChucA9ipP6zPUekRCiFkCwnZIqxmiVP15hvnG=
+smIoGrQgfSXIdG5b962N9oGzNZfr9hJ8Es-2BFkq0so2dybHpX0SUbOYbLrsZ7RcMi_99JVOUU3=
+oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQI=
+wOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9eDC36ELLXQWBSYLpVaBWg9=
+-2FihZthLft795wYtBoX-2Fw-2FhJHUpV7EZ2QhrfEEG36jN0pzPPMVCp43ykRJHp10veRiyZA5=
+ocNabtjQsgi6JcTuckdx6r-2Fshyx28g32FbBhfI-2FsyheLh8SeNSAuKL1SeKTEatxfDw2kXML=
+9SYdtORb2Ek6hLvfJJe-2FLQ5RKCoo8VMXulmfw9m-2BnC7nIjkZQOMHom3piNnGU9NkLJj-2FP=
+lndoeCfehO77LYEa7Gt3HjG-2Fh2WcWP0uHMLq11xvlyaBDsqsyPLBGxA-2BIr-2BhB6ABJaG9H=
+zj2fpVL-2Be1xu3zPTUtFIlUWgfO9ocjOWetz3kRMIZDD4hxREgEJIM4UKRL0jXi7-2FGvsxjad=
+cnjHSt4nQb9KEPk-2FqfbD-2F6uiNzEeiOPFbHkX0M4f6s1upD7stYwCN6zu-2FSPeDlixGKu0-=
+2BJJU3eP9sh29qu2c7YgebrTUTRtuUVIk8wz9nMYrq1sPGNMWRmccxi36baEy6hfsxuhCwoWVM =
+]
+
+
+=E2=80=8A
+Ol=C3=A1, Gustavo=E2=80=8A
+   PNEWS =E2=80=A2 O melhor criativo para a Black Friday (como construir e =
+medir)       Tema da semana O melhor criativo para a Black Friday: como con=
+struir, testar e escalar Na Black Friday, todo mundo compra m=C3=ADdia. Pou=
+cos compram aten=C3=A7=C3=A3o. O =E2=80=9Cmelhor criativo=E2=80=9D n=C3=A3o=
+ =C3=A9 o mais bonito: =C3=A9 o que para o scroll, gera clique barato e fec=
+ha venda. Este guia mostra como montar criativos vencedores, o que medir e =
+como escalar com seguran=C3=A7a.
+=20
+     Criativos que vendem de verdade O erro mais comum de novembro =C3=A9 a=
+creditar que criativo =C3=A9 =E2=80=9Carte=E2=80=9D. Em performance, criati=
+vo =C3=A9 engenharia de aten=C3=A7=C3=A3o. Ele precisa cumprir tr=C3=AAs fu=
+n=C3=A7=C3=B5es em segundos: capturar (gancho forte), clarificar (benef=C3=
+=ADcio e oferta) e conduzir (CTA direto para a a=C3=A7=C3=A3o). Se o v=C3=
+=ADdeo n=C3=A3o faz isso at=C3=A9 os 3=E2=80=935 segundos, voc=C3=AA est=C3=
+=A1 pagando por impress=C3=B5es =E2=80=94 n=C3=A3o por oportunidades.
+ 1) Estruture por =C3=82ngulo, Conceito e Funil  =C3=82ngulo: dor, benef=C3=
+=ADcio, prova social, compara=C3=A7=C3=A3o, transforma=C3=A7=C3=A3o. Ex.: =
+=E2=80=9CFrete demora?=E2=80=9D (dor) =E2=86=92 =E2=80=9CEntrega garantida =
+em 3=E2=80=935 dias=E2=80=9D (benef=C3=ADcio).
+ Conceito: selfie real, bastidor, unboxing, teste/antes-e-depois, =E2=80=9C=
+3 erros mais comuns=E2=80=9D.
+ Funil: topo (curiosidade), meio (demonstra=C3=A7=C3=A3o/provas), fundo (of=
+erta e urg=C3=AAncia).
+  Monte uma matriz simples: 3 =C3=A2ngulos =C3=97 3 conceitos para cada SKU=
+/cole=C3=A7=C3=A3o. Isso garante variedade sem perder o m=C3=A9todo.
+ 2) O roteiro de 15 segundos que funciona  Gancho (0=E2=80=932s): dor expl=
+=C3=ADcita ou promessa objetiva. Texto em tela + narra=C3=A7=C3=A3o curta.
+ Demonstra=C3=A7=C3=A3o (3=E2=80=9310s): produto em uso, close de detalhes,=
+ prova social ou mini comparativo.
+ Oferta (11=E2=80=9313s): vantagem concreta (cashback, frete fixo R$9,90, c=
+upom primeira compra).
+ CTA (14=E2=80=9315s): =E2=80=9CCompre agora =E2=80=A2 entrega em X dias=E2=
+=80=9D. Mostre o bot=C3=A3o/gesto de clique.
+  Use legendas grandes, ritmo de cortes a cada 1=E2=80=932 segundos e enqua=
+dramento vertical. Em Black Friday, silenciar n=C3=A3o pode matar o an=C3=
+=BAncio.
+ 3) Prova social e garantia visual Depoimento r=C3=A1pido com nome/idade/ci=
+dade, selo =E2=80=9C+5.000 avalia=C3=A7=C3=B5es =E2=98=85=E2=98=85=E2=98=85=
+=E2=98=85=E2=98=86=E2=80=9D, casado com garantia de satisfa=C3=A7=C3=A3o/tr=
+oca f=C3=A1cil. Isso mata obje=C3=A7=C3=B5es sem texto longo.
+ 4) Oferta que preserva margem Substitua =E2=80=9Cdesconto puro=E2=80=9D po=
+r pacote de valor: cashback abaixo do pre=C3=A7o, cupom primeira compra, fr=
+ete fixo, combo de alto giro, garantia estendida. Venda o ganho, n=C3=A3o a=
+ perda de pre=C3=A7o.
+ 5) Consist=C3=AAncia PDP =E2=86=94 Criativo O an=C3=BAncio promete, a PDP =
+confirma. Se o criativo fala =E2=80=9Cfrete fixo R$9,90 e entrega em 3=E2=
+=80=935 dias=E2=80=9D, isso precisa estar acima da dobra na p=C3=A1gina. Ga=
+ncho e promessa devem aparecer de novo na primeira tela.
+ 6) Escala com m=C3=A9todo Comece com 6=E2=80=939 varia=C3=A7=C3=B5es (matr=
+iz). Em 72h, promova somente os que baixarem CPS, mantiverem CTR alto e sub=
+irem taxa de adi=C3=A7=C3=A3o ao carrinho. Escale em degraus (20=E2=80=9330=
+%) e observe se a qualidade se mant=C3=A9m. Saturou? Novo =C3=A2ngulo/UGC/b=
+astidor.
+=20
+     KPI do dia Thumb Stop Rate (TSR) O que =C3=A9: % de pessoas que parara=
+m o scroll nos 1=E2=80=932s iniciais do seu v=C3=ADdeo.
+ Como medir: visualiza=C3=A7=C3=B5es de 2s =C3=B7 impress=C3=B5es =C3=97 10=
+0 (em Meta) ou 3s no TikTok/YouTube Shorts.
+ Por que importa: criativo bom come=C3=A7a convertendo aten=C3=A7=C3=A3o. T=
+SR alto derruba CPS e aumenta CTR. Como refer=C3=AAncia, TSR > 30% em BF j=
+=C3=A1 indica gancho vencedor.
+=20
+     Checklist r=C3=A1pido IA Oito ajustes para seu criativo de Black Frida=
+y  Gancho claro nos 2 primeiros segundos (dor/benef=C3=ADcio)
+ Legenda grande e ritmo de cortes a cada 1=E2=80=932s
+ Demonstra=C3=A7=C3=A3o real: m=C3=A3o no produto, comparativo ou UGC
+ Oferta de valor: cashback, frete fixo R$9,90, cupom 1=C2=AA compra
+ CTA expl=C3=ADcito: =E2=80=9CCompre agora =E2=80=A2 entrega em X dias=E2=
+=80=9D
+ Mensagem e promessa repetidas na PDP acima da dobra
+ Teste matriz: 3 =C3=A2ngulos =C3=97 3 conceitos por SKU
+ Escala em degraus usando TSR, CTR, CPS e ATC/sess=C3=A3o
+ =20
+     Ferramenta da semana WBuy =E2=80=A2 Plataforma est=C3=A1vel para trans=
+formar cliques em pedidos  Checkout r=C3=A1pido e confi=C3=A1vel para n=C3=
+=A3o perder o tr=C3=A1fego que o criativo trouxe.
+ Recursos nativos de cupons, combos, progressivos e frete para sustentar of=
+ertas de BF.
+ Infraestrutura em nuvem com suporte nacional durante picos de acesso.
+  Conhecer a WBuy [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtu=
+V2HEbhL8WoDXOMXI-2F5vqeYftQEUdEMqgWTCj0xshQqBuTwdWwswp4WBWWH8kRAx1GSMp0nq2G=
+v3AG0-2FLOq-2FfYofj-2BZylM4scc5rI5-2FGqCYYZKfkYLqGTtSgvqeKFk-2FTtTDYnw13-2B=
+g-3D-3Di3z-_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzS=
+uoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9eD=
+C36ELLXQWBSYLpVaBWg9-2FihZthLft795wYtBoX-2Fw-2FhJHUpV7EZ2QhrfEEG36jN0pzPPMV=
+Cp43ykRJHp10veRiyZA5ocNabtjQsgi6JcTuckdx6r-2Fshyx28g32FbBhfI-2FsyheLh8SeNSA=
+uKL1SeKTEatxfDw2kXML9SYdtORb2Ek6hLvfJJe-2FLQ5RKCoo8VMXulmfw9m-2BnC7nIjkZQOM=
+Hom3piNnGU9NkLJj-2FPlndoeCfehO77LYEa7Gt3HjG-2Fh2WcWP0uHMLq11xvlyaBDsqsyPLBG=
+xA-2BIr-2BhB6ABJaG9Hzj2fpVL-2Be1xu3zPTUtFIlUWgfO9ocjOWetz3kRMIZDD4hxREgEJIM=
+4UKRL0jXi5A9n-2B41DpeizBhz7EyDzNAB2o11xjh9eiuTlji7g9r1OROcJwOdz7DTuSadn8mnL=
+NNEJarmDwtjCq9xNCh-2F-2B1ByofOjo2NC6tzYPzhs6UUawEi5OZOCHSnW-2BrG5vRll8OGvat=
+PUKWpAirwj8gKCE1O ]=20
+     Indica=C3=A7=C3=A3o do Dih EDP EAD =E2=80=A2 Especial de Black Friday =
+O EDP EAD =C3=A9 o m=C3=A9todo completo para executar Black Friday com prev=
+isibilidade: planejamento, criativos por matriz, CRO/UX, m=C3=ADdia e CRM c=
+lusterizado. Durante a BF, o curso est=C3=A1 com condi=C3=A7=C3=A3o especia=
+l e b=C3=B4nus pr=C3=A1ticos.
+ Acessar o EDP EAD com pre=C3=A7o especial [ https://t.rdsv2.net/ls/click?u=
+pn=3Du001.Lufvio-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffCi2xPFHJShTuwOzFv7T=
+9IfnVAi3ghey6euLPC8cVWBE75aoOyhMGOU3hMiPQ85ycGuIM9pVcEgYvoAOUKDhEvn79PxUAdY=
+G3yA9rtb1Xr2-2BD2OjX7tPZCpIGN3iAf5hmvBciHdkzcnaGPblLEfpwDI681n_99JVOUU3oFW5=
+t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5=
+xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9eDC36ELLXQWBSYLpVaBWg9-2Fi=
+hZthLft795wYtBoX-2Fw-2FhJHUpV7EZ2QhrfEEG36jN0pzPPMVCp43ykRJHp10veRiyZA5ocNa=
+btjQsgi6JcTuckdx6r-2Fshyx28g32FbBhfI-2FsyheLh8SeNSAuKL1SeKTEatxfDw2kXML9SYd=
+tORb2Ek6hLvfJJe-2FLQ5RKCoo8VMXulmfw9m-2BnC7nIjkZQOMHom3piNnGU9NkLJj-2FPlndo=
+eCfehO77LYEa7Gt3HjG-2Fh2WcWP0uHMLq11xvlyaBDsqsyPLBGxA-2BIr-2BhB6ABJaG9Hzj2f=
+pVL-2Be1xu3zPTUtFIlUWgfO9ocjOWetz3kRMIZDD4hxREgEJIM4UKRL0jXi7h3f3LRtmc7oGSe=
+KFt3QicGjcxs2QZ-2FIPbC4N9lqYIhmMiuN-2BmYJs6yjQBHEMj8UxRoEthUE-2Bc0H54YH-2F0=
+t-2FzQ7GHGHd8rbHcjrQ7JsnDI3XesVCMPYVuXNDwniSMwVTLnZvOFEzz8Yc1UKWeJwLt1 ]=20
+     Comunidade Entre no canal do WhatsApp Receba conte=C3=BAdos di=C3=A1ri=
+os sobre criativos, m=C3=ADdia e execu=C3=A7=C3=A3o de alta performance dir=
+eto no seu WhatsApp.
+ Participar agora [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtu=
+V2HEbhL8Zz-2FJP-2FklTr5NY4BMM2chu8qXqZwCDltCCtpzZfrYVQAcvHIbJMCXJn-2BTo-2B4=
+8g4ot3jjS-2BR5iBVqsHNXXCnGxePe6QgoHL0drdsjnkpljR1tyq9Ht-2F5Kz4OtgYgL3AU-2BW=
+rpaN20iC90DDGSOCW9QBuc-3DpMej_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXH=
+cvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2Bw=
+K-2Fv3TNc4yy0cU9eDC36ELLXQWBSYLpVaBWg9-2FihZthLft795wYtBoX-2Fw-2FhJHUpV7EZ2=
+QhrfEEG36jN0pzPPMVCp43ykRJHp10veRiyZA5ocNabtjQsgi6JcTuckdx6r-2Fshyx28g32FbB=
+hfI-2FsyheLh8SeNSAuKL1SeKTEatxfDw2kXML9SYdtORb2Ek6hLvfJJe-2FLQ5RKCoo8VMXulm=
+fw9m-2BnC7nIjkZQOMHom3piNnGU9NkLJj-2FPlndoeCfehO77LYEa7Gt3HjG-2Fh2WcWP0uHML=
+q11xvlyaBDsqsyPLBGxA-2BIr-2BhB6ABJaG9Hzj2fpVL-2Be1xu3zPTUtFIlUWgfO9ocjOWetz=
+3kRMIZDD4hxREgEJIM4UKRL0jXi7asDXaP5hr98TBII8SwCqqxLMcG27DbTprDAt7cZ-2FvblYs=
+8oHcFAcDv8RGAr2N8rSVxSLAyVmHj9U8uvWYKxuwiJmYk4wT9vVhvCohdtkCEkBSm-2FUINqVHt=
+f5rSIeLJhk3DlaS4kPFbgwASRphKuHW ] =C2=A9 2025 PNEWS =E2=80=93 E-commerce de=
+ Performance. Voc=C3=AA est=C3=A1 recebendo este e-mail porque solicitou no=
+ssos conte=C3=BAdos.
+=20
+ =20
+=20
+=20
+
+Enviado por Diego Santana
+Travessa Manoel Ramos de Souza, 100 =E2=80=93 Sala 09, Florian=C3=B3polis/S=
+C, CEP 88058-180
+ Caso n=C3=A3o queira mais receber estes e-mails,=C2=A0 cancele sua inscri=
+=C3=A7=C3=A3o [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtuV2HE=
+bhL8XNJPt3MxqzSyO1MfDk1S9KP-2FH-2Fv8QfuchwWgakiGYRlA4sCUxGi0Rbyn1l9Ca2M8vLX=
+h6S6nGiZHsTOycUN9tmg3nAjD3UYj5n1S-2BfVLlqbWMWhi8Bsp-2BykCuQ1DeSyKFVcjerq6k2=
+nQWYJ35veSUYLU7kuenIsoiXq95lWCU7jJKqB_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIU=
+MD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN=
+0DCQ-2BwK-2Fv3TNc4yy0cU9eDC36ELLXQWBSYLpVaBWg9-2FihZthLft795wYtBoX-2Fw-2FhJ=
+HUpV7EZ2QhrfEEG36jN0pzPPMVCp43ykRJHp10veRiyZA5ocNabtjQsgi6JcTuckdx6r-2Fshyx=
+28g32FbBhfI-2FsyheLh8SeNSAuKL1SeKTEatxfDw2kXML9SYdtORb2Ek6hLvfJJe-2FLQ5RKCo=
+o8VMXulmfw9m-2BnC7nIjkZQOMHom3piNnGU9NkLJj-2FPlndoeCfehO77LYEa7Gt3HjG-2Fh2W=
+cWP0uHMLq11xvlyaBDsqsyPLBGxA-2BIr-2BhB6ABJaG9Hzj2fpVL-2Be1xu3zPTUtFIlUWgfO9=
+ocjOWetz3kRMIZDD4hxREgEJIM4UKRL0jXi572cthluToH-2BtXxOG-2BzX-2BqULFgaHQO4FTC=
+dFhC-2BdghcWC-2FPDICx0aHD2wmVXqT5rAS-2FVtGwpv9OC1u7VEDRpavef7mBNLVmh5Yv2Ydh=
+71lTFHsMnnPfawEW-2FQBah9Bg5JQ2yU1WRwk0biQak83BxRi ].
+--e64ac994d05c969656d357a8127e977858660c20572c1229a9def4e16bc9
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-micr=
+osoft-com:office:office" lang=3D"en">
+<head>
+<title></title>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1">
+<!--[if mso]>
+<xml><w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com:office:word"><w:D=
+ontUseAdvancedTypographyReadingMail/></w:WordDocument>
+<o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch><o:AllowPNG/=
+></o:OfficeDocumentSettings></xml>
+<![endif]--><!--[if !mso]><!--><link href=3D"https://fonts.googleapis.com/c=
+ss2?family=3DOpen+Sans:wght@400;700&amp;display=3Dswap" rel=3D"stylesheet" =
+type=3D"text/css">
+<!--<![endif]--><style>
+*{box-sizing:border-box}body{margin:0;padding:0}a[x-apple-data-detectors]{c=
+olor:inherit!important;text-decoration:inherit!important}#MessageViewBody a=
+{color:inherit;text-decoration:none}p{line-height:inherit}.desktop_hide,.de=
+sktop_hide table{mso-hide:all;display:none;max-height:0;overflow:hidden}.im=
+age_block img+div{display:none}sub,sup{font-size:75%;line-height:0} @media =
+(max-width:620px){.mobile_hide{display:none}.row-content{width:100%!importa=
+nt}.stack .column{width:100%;display:block}.mobile_hide{min-height:0;max-he=
+ight:0;max-width:0;overflow:hidden;font-size:0}.desktop_hide,.desktop_hide =
+table{display:table!important;max-height:none!important}}
+</style>
+<!--[if mso ]><style>sup, sub { font-size: 100% !important; } sup { mso-tex=
+t-raise:10% } sub { mso-text-raise:-10% }</style> <![endif]-->
+</head>
+<body class=3D"body" style=3D"background-color:#fff;margin:0;padding:0;-web=
+kit-text-size-adjust:none;text-size-adjust:none"> <img src=3D"https://t.rds=
+v2.net/wf/open?upn=3Du001.KDFe8QsWax5QgjE00t6WwsEJwV651BCOuks8FSw7sFm91VvYT=
+twRoKFTpVg6SnIg2YUzK0l1qx8PebfnDVismeTE7bpaAr4heBVzb718vZ9SCMKZ4yUSdvx2wFHA=
+jxbkhmmC9Dd08YDc2uyPS9i0oDXlvAp7ViR0XuteHDWfw-2Bg4TjLWSwdbnuAARDl9LzQxQnw4E=
+wVwQQyLhO-2FhIstITqxCHvLVdYjiYUwdRrgaZssmPkDtPKbAXOBYJWgpMohxf6-2BD5MeI6Mq7=
+kobXlhBH-2B-2BSrXP6eRh-2Ftse6uK-2BhAZOL6qPMyqK1pmcNCt8ck-2Ffk8bAJMC7WnGy-2B=
+mKVp3IiCkZVNlxK15bD2IWULo-2FyPaFRc71nN37nT5gApdJ2cMVY2USgSEipC-2FBUjtcr3MPY=
+nbo7t4GNpMvphGTEF-2B2tSyZYvtH3QRe6VbuyfwtzwN20Zz-2B8PYYsON4K8lJb6QsBDiUMdjk=
+nzx2KfwY8ObAFoAiayi0QyeNP41fyLO-2BKvqZoEJ2K1mYCs2LqUCZgHVSRRj-2B8cjVKkgYtQQ=
+d4SEQgW-2B68-2Bjx4yXWVcXa4mpg4NjC5J82vaG7V9GOcXjIeDw4eW8ySizRv78Qtw8qMxRIU4=
+HIcetrmNMtYuF3okPrTjwM4bm" alt=3D"" width=3D"1" height=3D"1" border=3D"0" s=
+tyle=3D"height:1px !important;width:1px !important;border-width:0 !importan=
+t;margin-top:0 !important;margin-bottom:0 !important;margin-right:0 !import=
+ant;margin-left:0 !important;padding-top:0 !important;padding-bottom:0 !imp=
+ortant;padding-right:0 !important;padding-left:0 !important;"/>=20
+<table class=3D"nl-container" width=3D"100%" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;mso-ta=
+ble-rspace:0;background-color:#fff"><tbody><tr><td>
+<table class=3D"row row-1" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;border-rad=
+ius:0;color:#000;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td cl=
+ass=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-tabl=
+e-rspace:0;font-weight:400;text-align:left;padding-bottom:8px;padding-left:=
+32px;padding-right:32px;padding-top:40px;vertical-align:top">
+<table class=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=
+=3D"10" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0=
+;mso-table-rspace:0;word-break:break-word"><tr><td class=3D"pad"><div style=
+=3D"font-family:sans-serif"><div class style=3D"font-size:12px;font-family:=
+Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif;mso-line-height-alt:14.=
+399999999999999px;color:#555;line-height:1.2"><p style=3D"margin:0;font-siz=
+e:12px;text-align:center;mso-line-height-alt:14.399999999999999px">Visualiz=
+ar este e-mail como=C2=A0<a href=3D"https://t.rdsv2.net/ls/click?upn=3Du001=
+.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9J8C7vI1C8xEAaQu9DAPdJqPwn7jv2O=
+d1VE2bR1ZzCScF1W3zMBEcUChucA9ipP6zPUekRCiFkCwnZIqxmiVP15hvnGsmIoGrQgfSXIdG5=
+b962N9oGzNZfr9hJ8Es-2BFkq0so2dybHpX0SUbOYbLrsZ7uUU1_99JVOUU3oFW5t6cgMCxYL1C=
+ZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwN=
+bm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9eDC36ELLXQWBSYLpVaBWg9-2FihZthLft795w=
+YtBoX-2Fw-2FhJHUpV7EZ2QhrfEEG36jN0pzPPMVCp43ykRJHp10veRiyZA5ocNabtjQsgi6JcT=
+uckdx6r-2Fshyx28g32FbBhfI-2FsyheLh8SeNSAuKL1SeKTEatxfDw2kXML9SYdtORb2Ek6hLv=
+fJJe-2FLQ5RKCoo8VMXulmfw9m-2BnC7nIjkZQOMHom3piNnGU9NkLJj-2FPlndoeCfehO77LYE=
+a7Gt3HjG-2Fh2WcWP0uHMLq11xvlyaBDsqsyPLBGxA-2BIr-2BhB6ABJaG9Hzj2fpVL-2Be1xu3=
+zPTUtFIlUWgfO9ocjOWetz3kRMIZDD4hxREgEJIM4UKRL0jXi7xzoju-2FlwMxUfCc53DZfnh7-=
+2FeN5iVTURn-2FEVqP1okSkk3wpk-2FlibZNHYygK2YWOU82tAZTyN8JC51ndJimSFCQLPATkiJ=
+02u-2BTisj3pTcJOgFCg4gfBwBXeuPOpvKGaOWPNf02h1X0b6pPq9fV7V1M" target=3D"_bla=
+nk" style=3D"text-decoration: underline; color: #555555;" rel=3D"noopener">=
+p=C3=A1gina web</a></p></div></div></td></tr></table>
+<div class=3D"spacer_block block-2" style=3D"height:24px;line-height:24px;f=
+ont-size:1px">=E2=80=8A</div>
+<table class=3D"heading_block block-3" width=3D"100%" border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace=
+:0;mso-table-rspace:0"><tr><td class=3D"pad" style=3D"text-align:center;wid=
+th:100%"><h3 style=3D"margin:0;color:#000;direction:ltr;font-family:Open Sa=
+ns,Helvetica Neue,Helvetica,Arial,sans-serif;font-size:16px;font-weight:700=
+;letter-spacing:normal;line-height:1.2;text-align:left;margin-top:0;margin-=
+bottom:0;mso-line-height-alt:19px"><strong>Ol=C3=A1, Gustavo</strong></h3><=
+/td></tr></table>
+<div class=3D"spacer_block block-4" style=3D"height:16px;line-height:16px;f=
+ont-size:1px">=E2=80=8A</div>
+<table class=3D"html_block block-5" width=3D"100%" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;=
+mso-table-rspace:0"><tr><td class=3D"pad"><div style=3D"font-family:Open Sa=
+ns,Helvetica Neue,Helvetica,Arial,sans-serif;text-align:center" align=3D"ce=
+nter">
+
+
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width">
+<title>PNEWS =E2=80=A2 O melhor criativo para a Black Friday (como construi=
+r e medir)</title>
+<style>
+  :root{
+    --ink:#0f1220; --text:#2a2f45; --muted:#657091;
+    --brand:#5b8cff; --brand-ink:#15306b; --ok:#09b27a;
+    --bg:#0f1220; --card:#ffffff;
+    --blue-50:#eef3ff; --blue-100:#dfe8ff;
+    --gray-50:#f6f7fb; --shadow:0 12px 28px rgba(15,18,32,.12); --radius:16=
+px;
+  }
+  html,body{margin:0;background:var(--bg);font-family:Inter,Segoe UI,Helvet=
+ica,Arial,sans-serif;color:var(--text)}
+  .wrap{max-width:880px;margin:0 auto;padding:28px 16px}
+  .stack{display:grid;gap:18px}
+  .box{border-radius:16px;box-shadow:var(--shadow);overflow:hidden;border:1=
+px solid #e9ecf3}
+  .box .in{padding:28px}
+  .box--blue{background:var(--blue-50);border-color:var(--blue-100)}
+  .box--gray{background:var(--gray-50)}
+  .box--white{background:#fff}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spaci=
+ng:.5px;text-transform:uppercase;border-radius:999px;padding:6px 12px;backg=
+round:#e9edff;color:var(--brand-ink)}
+  h1{margin:12px 0 8px;font-size:28px;line-height:1.25;color:var(--ink);fon=
+t-weight:900}
+  h2{margin:0 0 10px;font-size:18px;color:var(--ink);text-transform:upperca=
+se;letter-spacing:.4px}
+  h3{margin:16px 0 8px;font-size:16px;color:var(--ink)}
+  p{margin:0 0 12px;font-size:16px;line-height:1.75}
+  ul,ol{margin:0 0 12px 18px} li{margin:6px 0}
+  .muted{color:var(--muted);font-size:14px}
+  .btn{display:inline-block;padding:12px 18px;border-radius:12px;background=
+:var(--brand);color:#fff!important;text-decoration:none;font-weight:800}
+  .btn-dark{background:var(--ink);color:#fff!important}
+  .check{list-style:none;padding-left:0}
+  .check li{margin:8px 0;padding-left:22px;position:relative}
+  .check li:before{content:"";position:absolute;left:0;top:8px;width:10px;h=
+eight:10px;border-radius:3px;background:var(--ok)}
+</style>
+
+
+  <div class=3D"wrap">
+    <div class=3D"stack">
+
+      <!-- HERO / TEMA -->
+      <section class=3D"box box--blue">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Tema da semana</span>
+          <h1>O melhor criativo para a Black Friday: como construir, testar=
+ e escalar</h1>
+          <p>Na Black Friday, todo mundo compra m=C3=ADdia. Poucos compram =
+aten=C3=A7=C3=A3o. O =E2=80=9Cmelhor criativo=E2=80=9D n=C3=A3o =C3=A9 o ma=
+is bonito: =C3=A9 o que <b>para o scroll, gera clique barato e fecha venda<=
+/b>. Este guia mostra como montar criativos vencedores, o que medir e como =
+escalar com seguran=C3=A7a.</p>
+        </div>
+      </section>
+
+      <!-- EDITORIAL + CONTE=C3=9ADO PROFUNDO (bloco =C3=BAnico) -->
+      <section class=3D"box box--white">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Criativos que vendem de verdade</span>
+          <p>O erro mais comum de novembro =C3=A9 acreditar que criativo =
+=C3=A9 =E2=80=9Carte=E2=80=9D. Em performance, criativo =C3=A9 <b>engenhari=
+a de aten=C3=A7=C3=A3o</b>. Ele precisa cumprir tr=C3=AAs fun=C3=A7=C3=B5es=
+ em segundos: <b>capturar</b> (gancho forte), <b>clarificar</b> (benef=C3=
+=ADcio e oferta) e <b>conduzir</b> (CTA direto para a a=C3=A7=C3=A3o). Se o=
+ v=C3=ADdeo n=C3=A3o faz isso at=C3=A9 os 3=E2=80=935 segundos, voc=C3=AA e=
+st=C3=A1 pagando por impress=C3=B5es =E2=80=94 n=C3=A3o por oportunidades.<=
+/p>
+
+          <h3>1) Estruture por =C3=82ngulo, Conceito e Funil</h3>
+          <ul>
+            <li>
+<b>=C3=82ngulo</b>: dor, benef=C3=ADcio, prova social, compara=C3=A7=C3=A3o=
+, transforma=C3=A7=C3=A3o. Ex.: =E2=80=9CFrete demora?=E2=80=9D (dor) =E2=
+=86=92 =E2=80=9CEntrega garantida em 3=E2=80=935 dias=E2=80=9D (benef=C3=AD=
+cio).</li>
+            <li>
+<b>Conceito</b>: selfie real, bastidor, unboxing, teste/antes-e-depois, =E2=
+=80=9C3 erros mais comuns=E2=80=9D.</li>
+            <li>
+<b>Funil</b>: topo (curiosidade), meio (demonstra=C3=A7=C3=A3o/provas), fun=
+do (oferta e urg=C3=AAncia).</li>
+          </ul>
+          <p>Monte uma matriz simples: <i>3 =C3=A2ngulos =C3=97 3 conceitos=
+</i> para cada SKU/cole=C3=A7=C3=A3o. Isso garante variedade sem perder o m=
+=C3=A9todo.</p>
+
+          <h3>2) O roteiro de 15 segundos que funciona</h3>
+          <ol>
+            <li>
+<b>Gancho (0=E2=80=932s)</b>: dor expl=C3=ADcita ou promessa objetiva. Text=
+o em tela + narra=C3=A7=C3=A3o curta.</li>
+            <li>
+<b>Demonstra=C3=A7=C3=A3o (3=E2=80=9310s)</b>: produto em uso, close de det=
+alhes, prova social ou mini comparativo.</li>
+            <li>
+<b>Oferta (11=E2=80=9313s)</b>: vantagem concreta (cashback, frete fixo R$9=
+,90, cupom primeira compra).</li>
+            <li>
+<b>CTA (14=E2=80=9315s)</b>: =E2=80=9CCompre agora =E2=80=A2 entrega em X d=
+ias=E2=80=9D. Mostre o bot=C3=A3o/gesto de clique.</li>
+          </ol>
+          <p>Use legendas grandes, ritmo de cortes a cada 1=E2=80=932 segun=
+dos e enquadramento vertical. Em Black Friday, <b>silenciar n=C3=A3o pode m=
+atar o an=C3=BAncio</b>.</p>
+
+          <h3>3) Prova social e garantia visual</h3>
+          <p>Depoimento r=C3=A1pido com nome/idade/cidade, selo =E2=80=9C+5=
+.000 avalia=C3=A7=C3=B5es =E2=98=85=E2=98=85=E2=98=85=E2=98=85=E2=98=86=E2=
+=80=9D, casado com garantia de satisfa=C3=A7=C3=A3o/troca f=C3=A1cil. Isso =
+mata obje=C3=A7=C3=B5es sem texto longo.</p>
+
+          <h3>4) Oferta que preserva margem</h3>
+          <p>Substitua =E2=80=9Cdesconto puro=E2=80=9D por pacote de valor:=
+ <b>cashback abaixo do pre=C3=A7o</b>, <b>cupom primeira compra</b>, <b>fre=
+te fixo</b>, <b>combo de alto giro</b>, <b>garantia estendida</b>. Venda o =
+ganho, n=C3=A3o a perda de pre=C3=A7o.</p>
+
+          <h3>5) Consist=C3=AAncia PDP =E2=86=94 Criativo</h3>
+          <p>O an=C3=BAncio promete, a PDP confirma. Se o criativo fala =E2=
+=80=9Cfrete fixo R$9,90 e entrega em 3=E2=80=935 dias=E2=80=9D, isso precis=
+a estar <b>acima da dobra</b> na p=C3=A1gina. Gancho e promessa devem apare=
+cer de novo na primeira tela.</p>
+
+          <h3>6) Escala com m=C3=A9todo</h3>
+          <p>Comece com 6=E2=80=939 varia=C3=A7=C3=B5es (matriz). Em 72h, p=
+romova somente os que baixarem <b>CPS</b>, mantiverem <b>CTR alto</b> e sub=
+irem <b>taxa de adi=C3=A7=C3=A3o ao carrinho</b>. Escale em degraus (20=E2=
+=80=9330%) e observe se a qualidade se mant=C3=A9m. Saturou? Novo =C3=A2ngu=
+lo/UGC/bastidor.</p>
+        </div>
+      </section>
+
+      <!-- KPI DO DIA (relacionado ao tema) -->
+      <section class=3D"box box--gray">
+        <div class=3D"in">
+          <span class=3D"eyebrow">KPI do dia</span>
+          <h2>Thumb Stop Rate (TSR)</h2>
+          <p><b>O que =C3=A9:</b> % de pessoas que pararam o scroll nos 1=
+=E2=80=932s iniciais do seu v=C3=ADdeo.</p>
+          <p><b>Como medir:</b> visualiza=C3=A7=C3=B5es de 2s =C3=B7 impres=
+s=C3=B5es =C3=97 100 (em Meta) ou 3s no TikTok/YouTube Shorts.</p>
+          <p><b>Por que importa:</b> criativo bom come=C3=A7a convertendo <=
+i>aten=C3=A7=C3=A3o</i>. TSR alto derruba CPS e aumenta CTR. Como refer=C3=
+=AAncia, <b>TSR &gt; 30%</b> em BF j=C3=A1 indica gancho vencedor.</p>
+        </div>
+      </section>
+
+      <!-- CHECKLIST R=C3=81PIDO IA (relacionado ao tema) -->
+      <section class=3D"box box--blue">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Checklist r=C3=A1pido IA</span>
+          <h2>Oito ajustes para seu criativo de Black Friday</h2>
+          <ul class=3D"check">
+            <li>Gancho claro nos 2 primeiros segundos (dor/benef=C3=ADcio)<=
+/li>
+            <li>Legenda grande e ritmo de cortes a cada 1=E2=80=932s</li>
+            <li>Demonstra=C3=A7=C3=A3o real: m=C3=A3o no produto, comparati=
+vo ou UGC</li>
+            <li>Oferta de valor: cashback, frete fixo R$9,90, cupom 1=C2=AA=
+ compra</li>
+            <li>CTA expl=C3=ADcito: =E2=80=9CCompre agora =E2=80=A2 entrega=
+ em X dias=E2=80=9D</li>
+            <li>Mensagem e promessa repetidas na PDP acima da dobra</li>
+            <li>Teste matriz: 3 =C3=A2ngulos =C3=97 3 conceitos por SKU</li=
+>
+            <li>Escala em degraus usando TSR, CTR, CPS e ATC/sess=C3=A3o</l=
+i>
+          </ul>
+        </div>
+      </section>
+
+      <!-- FERRAMENTA DA SEMANA (WBuy) -->
+      <section class=3D"box box--white">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Ferramenta da semana</span>
+          <h2>WBuy =E2=80=A2 Plataforma est=C3=A1vel para transformar cliqu=
+es em pedidos</h2>
+          <ul>
+            <li>
+<b>Checkout r=C3=A1pido e confi=C3=A1vel</b> para n=C3=A3o perder o tr=C3=
+=A1fego que o criativo trouxe.</li>
+            <li>
+<b>Recursos nativos</b> de cupons, combos, progressivos e frete para susten=
+tar ofertas de BF.</li>
+            <li>
+<b>Infraestrutura em nuvem</b> com suporte nacional durante picos de acesso=
+.</li>
+          </ul>
+          <a class=3D"btn" href=3D"https://t.rdsv2.net/ls/click?upn=3Du001.=
+Lufvio-2FPjpNtuV2HEbhL8WoDXOMXI-2F5vqeYftQEUdEMqgWTCj0xshQqBuTwdWwswp4WBWWH=
+8kRAx1GSMp0nq2Gv3AG0-2FLOq-2FfYofj-2BZylM4scc5rI5-2FGqCYYZKfkYLqGTtSgvqeKFk=
+-2FTtTDYnw13-2Bg-3D-3DhnwK_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvF=
+NCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2=
+Fv3TNc4yy0cU9eDC36ELLXQWBSYLpVaBWg9-2FihZthLft795wYtBoX-2Fw-2FhJHUpV7EZ2Qhr=
+fEEG36jN0pzPPMVCp43ykRJHp10veRiyZA5ocNabtjQsgi6JcTuckdx6r-2Fshyx28g32FbBhfI=
+-2FsyheLh8SeNSAuKL1SeKTEatxfDw2kXML9SYdtORb2Ek6hLvfJJe-2FLQ5RKCoo8VMXulmfw9=
+m-2BnC7nIjkZQOMHom3piNnGU9NkLJj-2FPlndoeCfehO77LYEa7Gt3HjG-2Fh2WcWP0uHMLq11=
+xvlyaBDsqsyPLBGxA-2BIr-2BhB6ABJaG9Hzj2fpVL-2Be1xu3zPTUtFIlUWgfO9ocjOWetz3kR=
+MIZDD4hxREgEJIM4UKRL0jXi7xa6GiappEWjfsQinY0pMlMROYrgLsl0sL7Lt5xt2ebeWH5q2rP=
+YfqhNb6-2FP6V5kJNHE4OhNY2Z2qtb6QdtCnKC5r-2BOD1p86OVtDvivAo9yvqeFE52-2FF9-2F=
+4XfToU4BBu0U-2FMujSxRNn18A4lMOEHKF" target=3D"_blank" rel=3D"noopener">Conh=
+ecer a WBuy</a>
+        </div>
+      </section>
+
+      <!-- INDICA=C3=87=C3=83O DO DIH (EDP EAD) -->
+      <section class=3D"box box--gray">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Indica=C3=A7=C3=A3o do Dih</span>
+          <h2>EDP EAD =E2=80=A2 Especial de Black Friday</h2>
+          <p>O <b>EDP EAD</b> =C3=A9 o m=C3=A9todo completo para executar B=
+lack Friday com previsibilidade: planejamento, criativos por matriz, CRO/UX=
+, m=C3=ADdia e CRM clusterizado. Durante a BF, o curso est=C3=A1 com <b>con=
+di=C3=A7=C3=A3o especial</b> e b=C3=B4nus pr=C3=A1ticos.</p>
+          <a class=3D"btn-dark btn" href=3D"https://t.rdsv2.net/ls/click?up=
+n=3Du001.Lufvio-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffCi2xPFHJShTuwOzFv7T9=
+IfnVAi3ghey6euLPC8cVWBE75aoOyhMGOU3hMiPQ85ycGuIM9pVcEgYvoAOUKDhEvn79PxUAdYG=
+3yA9rtb1Xr2-2BD2OjX7tPZCpIGN3iAf5hmvBciHdkzcnaGPblLEfpwDIaWSe_99JVOUU3oFW5t=
+6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5x=
+mmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9eDC36ELLXQWBSYLpVaBWg9-2Fih=
+ZthLft795wYtBoX-2Fw-2FhJHUpV7EZ2QhrfEEG36jN0pzPPMVCp43ykRJHp10veRiyZA5ocNab=
+tjQsgi6JcTuckdx6r-2Fshyx28g32FbBhfI-2FsyheLh8SeNSAuKL1SeKTEatxfDw2kXML9SYdt=
+ORb2Ek6hLvfJJe-2FLQ5RKCoo8VMXulmfw9m-2BnC7nIjkZQOMHom3piNnGU9NkLJj-2FPlndoe=
+CfehO77LYEa7Gt3HjG-2Fh2WcWP0uHMLq11xvlyaBDsqsyPLBGxA-2BIr-2BhB6ABJaG9Hzj2fp=
+VL-2Be1xu3zPTUtFIlUWgfO9ocjOWetz3kRMIZDD4hxREgEJIM4UKRL0jXi5gYtXVjqr9Fs0A5d=
+2iruqgz0KDJgUZS7VbHAfFHs6YuvcXa4JKgkNiLmxJh1EiRo0GV6VsqwRsKJPOdudAezKTJvxpA=
+F63UWM5p8FqRVWN5OSmKxyJbdKHHeRzfwRK-2B-2BnHvdAkhHbhWaA7g0FLWaxy" target=3D"=
+_blank" rel=3D"noopener">Acessar o EDP EAD com pre=C3=A7o especial</a>
+        </div>
+      </section>
+
+      <!-- COMUNIDADE -->
+      <section class=3D"box box--blue">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Comunidade</span>
+          <h2>Entre no canal do WhatsApp</h2>
+        <p>Receba conte=C3=BAdos di=C3=A1rios sobre criativos, m=C3=ADdia e=
+ execu=C3=A7=C3=A3o de alta performance direto no seu WhatsApp.</p>
+          <a class=3D"btn" href=3D"https://t.rdsv2.net/ls/click?upn=3Du001.=
+Lufvio-2FPjpNtuV2HEbhL8Zz-2FJP-2FklTr5NY4BMM2chu8qXqZwCDltCCtpzZfrYVQAcvHIb=
+JMCXJn-2BTo-2B48g4ot3jjS-2BR5iBVqsHNXXCnGxePe6QgoHL0drdsjnkpljR1tyq9Ht-2F5K=
+z4OtgYgL3AU-2BWrpaN20iC90DDGSOCW9QBuc-3DRS3O_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B=
+1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQd=
+ppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9eDC36ELLXQWBSYLpVaBWg9-2FihZthLft795wYtBoX-2=
+Fw-2FhJHUpV7EZ2QhrfEEG36jN0pzPPMVCp43ykRJHp10veRiyZA5ocNabtjQsgi6JcTuckdx6r=
+-2Fshyx28g32FbBhfI-2FsyheLh8SeNSAuKL1SeKTEatxfDw2kXML9SYdtORb2Ek6hLvfJJe-2F=
+LQ5RKCoo8VMXulmfw9m-2BnC7nIjkZQOMHom3piNnGU9NkLJj-2FPlndoeCfehO77LYEa7Gt3Hj=
+G-2Fh2WcWP0uHMLq11xvlyaBDsqsyPLBGxA-2BIr-2BhB6ABJaG9Hzj2fpVL-2Be1xu3zPTUtFI=
+lUWgfO9ocjOWetz3kRMIZDD4hxREgEJIM4UKRL0jXi5QwekXRkmpLKGvPiQI9rIFqHM3IGvBgpS=
+TJr1DcYxN-2F-2BcPcfkVSzEbuw5J5qVwvn9gW3708Rkc1Dr4qo1edIDvN-2F-2Bh-2F0ez2ZcF=
+NeDHUyIKUoPD0j022f-2F0rjYQASqW0WI5fh7HUop-2FOlE3RUAh3ewV" target=3D"_blank"=
+ rel=3D"noopener">Participar agora</a>
+          <p class=3D"muted">=C2=A9 2025 PNEWS =E2=80=93 E-commerce de Perf=
+ormance. Voc=C3=AA est=C3=A1 recebendo este e-mail porque solicitou nossos =
+conte=C3=BAdos.</p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+</div></td></tr></table>
+</td></tr></tbody></table></td></tr></tbody></table>
+<table class=3D"row row-2" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;border-rad=
+ius:0;color:#000;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td cl=
+ass=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-tabl=
+e-rspace:0;font-weight:400;text-align:left;padding-bottom:5px;padding-top:5=
+px;vertical-align:top"><table class=3D"empty_block block-1" width=3D"100%" =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" styl=
+e=3D"mso-table-lspace:0;mso-table-rspace:0"><tr><td class=3D"pad"><div></di=
+v></td></tr></table></td></tr></tbody></table></td></tr></tbody></table>
+<table class=3D"row row-3" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;color:#000=
+;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td class=3D"column co=
+lumn-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-table-rspace:0;font-=
+weight:400;text-align:left;border-bottom:0 solid transparent;border-left:0 =
+solid transparent;border-right:0 solid transparent;border-top:0 solid trans=
+parent;padding-bottom:5px;padding-top:5px;vertical-align:top"><table class=
+=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=3D"10" cell=
+spacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;mso-table-r=
+space:0;word-break:break-word"><tr><td class=3D"pad"><div style=3D"font-fam=
+ily:sans-serif"><div class style=3D"font-size:12px;font-family:Open Sans,He=
+lvetica Neue,Helvetica,Arial,sans-serif;mso-line-height-alt:14.399999999999=
+999px;color:#555;line-height:1.2"><p style=3D"margin:0;text-align:center;ms=
+o-line-height-alt:14.399999999999999px">Enviado por Diego Santana<br>Traves=
+sa Manoel Ramos de Souza, 100 =E2=80=93 Sala 09, Florian=C3=B3polis/SC, CEP=
+ 88058-180<br>
+Caso n=C3=A3o queira mais receber estes e-mails,=C2=A0 <a href=3D"https://t=
+.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9=
+KP-2FH-2Fv8QfuchwWgakiGYRlA4sCUxGi0Rbyn1l9Ca2M8vLXh6S6nGiZHsTOycUN9tmg3nAjD=
+3UYj5n1S-2BfVLlqbWMWhi8Bsp-2BykCuQ1DeSyKFVcjerq6k2nQWYJ35veSUYLU7kuenIsoiXq=
+95lWCU7jtJs__99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIz=
+SuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9e=
+DC36ELLXQWBSYLpVaBWg9-2FihZthLft795wYtBoX-2Fw-2FhJHUpV7EZ2QhrfEEG36jN0pzPPM=
+VCp43ykRJHp10veRiyZA5ocNabtjQsgi6JcTuckdx6r-2Fshyx28g32FbBhfI-2FsyheLh8SeNS=
+AuKL1SeKTEatxfDw2kXML9SYdtORb2Ek6hLvfJJe-2FLQ5RKCoo8VMXulmfw9m-2BnC7nIjkZQO=
+MHom3piNnGU9NkLJj-2FPlndoeCfehO77LYEa7Gt3HjG-2Fh2WcWP0uHMLq11xvlyaBDsqsyPLB=
+GxA-2BIr-2BhB6ABJaG9Hzj2fpVL-2Be1xu3zPTUtFIlUWgfO9ocjOWetz3kRMIZDD4hxREgEJI=
+M4UKRL0jXi5ECT3hrS8vpHs2SsE33AzfKYcz9XADf-2FpVS-2FQGcAiTi7KpM8cpW3L6hPR5-2B=
+1Ql2IlUqji0Z-2BBqNHlCkvuVX5WFxWxb6rEdoCpYSaswjRuoNNt6u-2BaTrO2DSvi1P5oye9TN=
+TyRyPocBYy4GRWcM4xjA" target=3D"_blank" rel=3D"noopener" style=3D"text-deco=
+ration: underline; color: #555555;">cancele sua inscri=C3=A7=C3=A3o</a>.</p=
+></div></div></td></tr></table></td></tr></tbody></table></td></tr></tbody>=
+</table>
+</td></tr></tbody></table>
+<!-- End -->
+</body>
+</html>
+
+--e64ac994d05c969656d357a8127e977858660c20572c1229a9def4e16bc9--

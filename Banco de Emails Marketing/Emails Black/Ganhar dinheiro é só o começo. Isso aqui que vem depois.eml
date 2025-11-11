@@ -1,0 +1,764 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a10:fe07:b0:670:f42f:46e5 with SMTP id hd7csp4775659pxb;
+        Fri, 24 Oct 2025 08:33:14 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IGBx3Z97sWy/NvtHIKIhSpm/kcnybWVlM8Oe7RiIm2aUSnDY41rgwPr3K5peiNZpK28gOem
+X-Received: by 2002:a05:620a:44d6:b0:891:ef9:8df0 with SMTP id af79cd13be357-89d9fcac5a4mr389652385a.6.1761319994506;
+        Fri, 24 Oct 2025 08:33:14 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761319994; cv=none;
+        d=google.com; s=arc-20240605;
+        b=NkD5rmM3HORpb43h609XOjSAssmlevXfRpNY9pdpIBLOnVJl0LAm5VbS0vljw+ASkh
+         buLLMEV+W4teYVeJwDfiIIjwiWgSHCBWsP/VNTUZbJd0BPQ7SuOIIw6eYa05jlNtsc+/
+         ROUjfTLqfNry7KQFj7n7w4NYInFRWP6gRiKyTUhOoXOm9Rot2OD0eLmaz37bB3BjmsYx
+         sU7r5rObm3BgfIEpe9occ+sYETeBm5bF8MnC8BwHGE27MMEzqFdWFsl5jmnBodK/qqvp
+         zRx0KbLamByxJS++8V0U6wUFm25HcOaVsIsjy4EDraGPzZkosYpuSxA4XYN/eVHvkS4B
+         ccfg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:message-id:reply-to:mime-version:list-unsubscribe-post
+         :list-unsubscribe:date:subject:to:from:dkim-signature:dkim-signature;
+        bh=uD5v2Jc+v4ASMDJ0IA78NH8/1Ek5Qd/MJ00CTwpEHB8=;
+        fh=XJhtpGg9ONOgxHwMe70ouWIU37qpumC0uH0wNIhSAJg=;
+        b=dzr0k/EPNG5Lr3zcpKj5EDtTR5Rw37lWM2K1qiDqCm3z5d6p2c48ZW0+baXo3BjrlM
+         o3YzPHlc3I3eU53/LkQZc0nl7bq1d2WINkoNopdZhri82lnrrT+Lr5CuJW8rcuIvqWNQ
+         cuFwIMN97hnz1hcqNHqX5n3EIUjRcj86iOofwWsJR68+//NGpp6IPD9gPxoq9Jx/N8ym
+         iTBQgNxFEbIVkUfkYddp9RGWXNSlETgx8mtSd/76psS/A8uHkOpjOPDU8P+fvCLU6h/e
+         mm1dHN62gdmNJdnWCnoVydrFO6HSKaFib2ZL+3dmHw7et7eDCe6lL1CYh05NBqVBDXcB
+         VRtQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@mail.oprimorico.com.br header.s=200608 header.b="bjjX0+/M";
+       dkim=pass header.i=@s7.y.mc.salesforce.com header.s=fbldkim7 header.b=yHDjhA3m;
+       spf=pass (google.com: domain of bounce-954_html-109644899-445371-518006236-3008@bounce.mail.oprimorico.com.br designates 13.111.189.243 as permitted sender) smtp.mailfrom=bounce-954_HTML-109644899-445371-518006236-3008@bounce.mail.oprimorico.com.br;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=mail.oprimorico.com.br
+Return-Path: <bounce-954_HTML-109644899-445371-518006236-3008@bounce.mail.oprimorico.com.br>
+Received: from mta.mail.oprimorico.com.br (mta.mail.oprimorico.com.br. [13.111.189.243])
+        by mx.google.com with ESMTPS id af79cd13be357-89c134d9de7si175000085a.1642.2025.10.24.08.33.14
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Fri, 24 Oct 2025 08:33:14 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce-954_html-109644899-445371-518006236-3008@bounce.mail.oprimorico.com.br designates 13.111.189.243 as permitted sender) client-ip=13.111.189.243;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@mail.oprimorico.com.br header.s=200608 header.b="bjjX0+/M";
+       dkim=pass header.i=@s7.y.mc.salesforce.com header.s=fbldkim7 header.b=yHDjhA3m;
+       spf=pass (google.com: domain of bounce-954_html-109644899-445371-518006236-3008@bounce.mail.oprimorico.com.br designates 13.111.189.243 as permitted sender) smtp.mailfrom=bounce-954_HTML-109644899-445371-518006236-3008@bounce.mail.oprimorico.com.br;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=mail.oprimorico.com.br
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=200608; d=mail.oprimorico.com.br;
+ h=From:To:Subject:Date:List-Unsubscribe:List-Unsubscribe-Post:MIME-Version:
+ Reply-To:Message-ID:Content-Type; i=reply@mail.oprimorico.com.br;
+ bh=uD5v2Jc+v4ASMDJ0IA78NH8/1Ek5Qd/MJ00CTwpEHB8=;
+ b=bjjX0+/MV6NTZV/MUv1tw04yhMbFBp7xQ1P3kApR4mrTvAS3vdd0nI/zAlLUDla6VLGJCjke0Z7L
+   C9ya9a/jAm7s5qw4KUNt6wwdD6KaBdquj8d/UFjnRTZAnEBSnQNxFn8oOs6+sKTDTNukjW83uCK0
+   VGDdTziuY3ZAP4mZe/s=
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=fbldkim7; d=s7.y.mc.salesforce.com;
+ h=From:To:Subject:Date:List-Unsubscribe:MIME-Version:Reply-To:Message-ID:
+ Content-Type;
+ bh=uD5v2Jc+v4ASMDJ0IA78NH8/1Ek5Qd/MJ00CTwpEHB8=;
+ b=yHDjhA3mYAo36IG4fQpOe+cLuuJ8m0JOWtm868rWioYfso9bN+EUzf1+Ii+auBdP9lBN4mn/nl0+
+   9Tu5VCsC23UTPWQj1ltfPiTuP73fLmzuafmrlUj0tLRk71zDZnGxC4Z2xW9XAaDsfdjNHjf44pdx
+   eOOZhfRnFZ/uj1uIkzb1Dm+f6AObIMv+ioVJ/8m8srwz9W2zBUt7CKGnN3pfjWfqvUWFm4zJ3S7g
+   5oaj9SPEEYIlmlmgVnkinYbCn48dtSLTGk1rycqh6GqKJ4y+7AvGjPgH6TFnRgVd/r+Kbol9b/8Q
+   xbmHYsK2sN7OaqNSz4ZQIuk9s1SXIMxwEgYNrA==
+Received: by mta.mail.oprimorico.com.br id hvee3k2fmd4b for <agenciatdx@gmail.com>; Fri, 24 Oct 2025 15:31:27 +0000 (envelope-from <bounce-954_HTML-109644899-445371-518006236-3008@bounce.mail.oprimorico.com.br>)
+From: "Thiago Nigro - O Primo Rico" <reply@mail.oprimorico.com.br>
+To: <agenciatdx@gmail.com>
+Subject: =?UTF-8?Q?Ganhar_dinheiro_=C3=A9_s=C3=B3_o_come=C3=A7o._Isso_aqui?=
+ =?UTF-8?Q?_que_vem_depois?=
+Date: Fri, 24 Oct 2025 09:31:27 -0600
+List-Unsubscribe: <https://click.mail.oprimorico.com.br/subscription_center.aspx?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtaWQiOiI1MTgwMDYyMzYiLCJzIjoiMTA5NjQ0ODk5IiwibGlkIjoiOTU0IiwiaiI6IjQ0NTM3MSIsImpiIjoiMzAwOCIsImQiOiI3MDI1MCJ9.UMDyV0LYN8hzv8P4Wc07tEdE_DLlM0f_UgKIqU331BA>, <mailto:leave-fd491d75710b5c392848-fe1d15707c6200797d1d79-fec710747067037c-fe3011717d64047b771776-ff341770756c@leave.mail.oprimorico.com.br>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+MIME-Version: 1.0
+Reply-To: "Thiago Nigro" <reply-fec710747067037c-954_HTML-109644899-518006236-3008@mail.oprimorico.com.br>
+X-SFMC-Stack: 7
+x-job: 518006236_445371
+Message-ID: <34ef5ee0-9292-4b0f-9dc3-b2ac9f8028de@atl1s07mta3140.xt.local>
+Feedback-ID: 518006236:445371:13.111.189.243:sfmktgcld
+Content-Type: multipart/alternative;
+	boundary="hl86hqucLfv7=_?:"
+
+This is a multi-part message in MIME format.
+
+--hl86hqucLfv7=_?:
+Content-Type: text/plain;
+	charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+
+Seu negócio digital merece um investidor à altura: você.
+
+
+https://view.mail.oprimorico.com.br/?qs=20a61bcc950ebee95da8fad47ae403c74a29a21003a0814695081342e13aa2df0e300200f15ca383f4a55dcb28d8521926491a0a853fe575ccd8291f0122ce20ae97bda0c6e478f5f173e317b26acd51 
+
+
+ Com a Ultra Black Friday Infinita, construir um negocio lucrativo e so o comeco.  
+
+ 
+
+Ate porque ganhar dinheiro no digital e otimo e vamos te ensinar isso. 
+
+ 
+
+Mas transformar esse faturamento em liberdade financeira de verdade exige algo que poucos fazem: investir com responsabilidade. 
+
+ 
+
+Muita gente entra no mercado digital e comeca a ver dinheiro entrar como nunca viu antes&hellip; 
+
+ 
+
+So que ai, tambem gasta mais do que deveria, se perde no crescimento e acaba sem saber onde foi parar tudo aquilo que faturou. 
+
+ 
+
+O que era para ser o comeco de uma nova fase, vira so mais um ciclo da roda dos ratos.
+
+Isso vai se repetindo ate que voce percebe que mesmo faturando alto, nao construiu patrimonio de verdade, aquele que durar&aacute; no longo prazo. 
+
+ 
+
+E e por isso que, dentro da Ultra Black Friday Infinita, voce vai aprender a vender todos os dias com os maiores nomes do Brasil e do mundo&hellip; 
+
+ 
+
+Mas tambem vai aprender a investir com metodo, proteger seu patrimonio e construir riqueza solida, mesmo que esteja comecando do zero. 
+
+ 
+
+Um dos treinamentos que voce vai entender como fazer e o: 
+
+ Viver de Renda, do Bruno Perini  
+
+L&aacute;, voce vai aprender como montar uma carteira solida e viver dos seus investimentos com seguranca, com seu dinheiro no Brasil e no Exterior. 
+
+ 
+
+Mas j&aacute; pensou em ter tudo isso para sempre?  
+
+  
+
+Quando voce diversifica seu patrimonio em diferentes classes de ativos, moedas e paises, alem de proteger da inflacao, voce aumenta a sua performance.  
+
+ 
+
+Isso aconteceu com esse aluno em dois anos investindo com o conhecimento do treinamento. &#128071;&#127995;
+
+ Agora imagine quanto seus investimentos podem crescer em rentabilidade se voce tiver esse conhecimento PARA SEMPRE? 
+
+
+https://click.mail.oprimorico.com.br/?qs=e0f8b6cbea8b4af3a793b5fd03f1562b9b8f0457fd717cab0c3a2c8f14ce30db6506aa17b9fbd4440cb33e021578d0e10eff2e943fec0ee882c764f50ac44233 
+GARANTIR MINHA VAGA PARA SEMPRE 
+
+Mas preciso confessar para voce que, em alguns casos, somente o conhecimento do treinamento nao e suficiente para obter resultados expressivos. 
+
+ 
+
+Cada pessoa tem sua curva de aprendizado e demanda tempo para analisar o mercado, os cen&aacute;rios, cada acao e as opcoes de investimentos.  
+
+Por isso que dentro do Viver de Renda, voce tambem tem uma comunidade com: 
+
+ 
+Suporte exclusivo 
+
+ 
+
+Voce ter&aacute; acesso a um time de especialistas altamente qualificados que responderao a todas as suas duvidas, descomplicando o mercado financeiro e ajudando voce a tomar as melhores decisoes para o seu futuro financeiro. 
+
+  
+Lives semanais sobre cen&aacute;rio economico 
+
+ 
+
+Nossos especialistas vao guiar voce atraves dos principais acontecimentos e cen&aacute;rios economicos, filtrando o que e essencial para as suas decisoes de investimento. 
+
+  
+
+Toda semana, voce vai entender o que est&aacute; por tr&aacute;s de cada noticia e manchete para maximizar seus resultados no mercado financeiro. 
+
+  
+Plantao de duvidas ao vivo toda semana 
+
+
+Voce ter&aacute; um atalho direto para o conhecimento dos nossos analistas, especialistas que vao pegar voce pela mao e guiar na direcao certa. Tudo isso para que voce possa investir com confianca e alcancar lucros reais com total seguranca. 
+
+  
+H&aacute; ouro para ser recolhido de p&aacute; na comunidade.
+
+  
+
+E quem diz isso sao os alunos. &#128071;&#127995;
+
+Com apenas o Viver de Renda, voce est&aacute; muito bem equipado para transformar a sua vida financeira, assim como aconteceu com esses alunos.  
+
+ 
+
+Mesmo assim, voce vai ter acesso a diversas outras ferramentas para multiplicar e proteger seu patrimonio.  
+
+ 
+
+Um dos maiores diferenciais e o acesso a Finclass &mdash; a maior plataforma de educacao financeira da America Latina.
+
+ Finclass
+
+Em nenhum outro lugar, voce encontra:  
+	- + de 80 cursos de financas e investimentos;  
+	- 700 aulas, teoricas e pr&aacute;ticas para todos os niveis de investidores;  
+	- Mais de 30 materiais complementares;  
+	- Um aplicativo que permite a voce assistir aos videos, mesmo sem internet;
+	- Carteiras recomendadas;
+	- Comunidade exclusiva
+	- Lives semanais com os analistas, pra tirar todas duvidas de investimentos olho no olho.Voce vai aprender com mestres do mercado financeiro, com mais de 40 anos de experiencia e bilhoes sob gestao.
+
+
+Entre eles estao:
+Ganhadores de Premio Nobel
+
+Ex-presidentes do Banco Central
+
+Grandes gestores internacionais
+
+Ex-ministros da Fazenda
+
+
+Mas nao e &ldquo;so isso&rdquo;, a Finclass tambem e uma casa de an&aacute;lise e, por isso, voce tem acesso a CARTEIRAS RECOMENDADAS:
+
+
+Os analistas da Finclass estudam horas e horas, e vivem o mercado diariamente, justamente para que voce nao precise fazer isso dessa forma. 
+
+
+A partir disso, eles montaram duas carteiras recomendadas exclusivas, que voce SO ENCONTRA NA FINCLASS. 
+	- Uma para valorizacao de patrimonio, caso voce j&aacute; invista e quer chegar ao 1o milhao o mais r&aacute;pido possivel;
+	- E uma para geracao de renda, para quem quer receber dividendos todo mes.Ao abri-las na plataforma, voce consegue ter uma visualizacao completa com apenas 2 cliques das recomendacoes de ativos em detalhes&hellip;
+
+E os resultados nao poderiam ser diferentes:
+
+E isso porque citamos 2 produtos para aprender a investir melhor&hellip;
+
+
+Alem desses, voce ter&aacute; acesso ao Do Mil ao milhao, Investidor em 33 dias e muito mais!
+
+
+Tudo isso de forma vitalicia para voce aprender, entender, colocar em pr&aacute;tica e transformar a sua vida financeira pro resto da vida. 
+
+
+https://click.mail.oprimorico.com.br/?qs=e0f8b6cbea8b4af3a793b5fd03f1562b9b8f0457fd717cab0c3a2c8f14ce30db6506aa17b9fbd4440cb33e021578d0e10eff2e943fec0ee882c764f50ac44233 
+QUERO TER O MELHOR DO INVESTIMENTO 
+
+Abracos,
+Equipe Ultra Black Friday Infinita
+
+
+ 
+ 
+
+Thiago Nigro
+ Avenida Copacabana, 325 - Dezoito do Forte Empresarial, Barueri,
+ São Paulo, 06.472-001
+ Brasil
+
+https://click.mail.oprimorico.com.br/?qs=e0f8b6cbea8b4af387b96e827c9fefcb0006141d34460e333345da7c51ccc2c1fecccd32e18b9be44c2575e4f58344b2a4e3ce3af7e3f9fd98a08fea99499d4d 
+Política de
+ Privacidade
+
+https://click.mail.oprimorico.com.br/profile_center.aspx?qs=9a1df2c4550df94f891098dd7e11b5b025557dcae47224730aaf98e3cc865fc9389c5857c4bad0907d477c5a2b585f61775572b6b69b248c8c18d4b809afecb2cd11e08833e24736 
+Atualizar
+ Usuário
+
+https://click.mail.oprimorico.com.br/?qs=e0f8b6cbea8b4af331f91322602111a7fb868bdd43b442e9ec9f91589d7a51f14173634daa2fef1587dc9395f0758d39146da6bec30cdaac0c8b52277ca317bc 
+Não quero mais
+ receber esse e-mail
+
+
+
+--hl86hqucLfv7=_?:
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style type="text/css">
+        ReadMsgBody {
+            width: 100%;
+        }
+
+        .ExternalClass {
+            width: 100%;
+        }
+
+        .ExternalClass,
+        .ExternalClass p,
+        .ExternalClass span,
+        .ExternalClass font,
+        .ExternalClass td,
+        .ExternalClass div {
+            line-height: 100%;
+        }
+
+        body {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+            margin: 0 !important;
+        }
+
+        p {
+            margin: 1em 0;
+        }
+
+        table td {
+            border-collapse: collapse;
+        }
+
+        img {
+            outline: 0;
+        }
+
+        a img {
+            border: none;
+        }
+
+        @-ms-viewport {
+            width: device-width;
+        }
+
+        body {
+            background-color: #e0e0e0;
+
+        }
+    </style>
+    <style type="text/css">
+        @media only screen and (max-width: 480px) {
+            .container {
+                width: 100% !important;
+            }
+
+            .footer {
+                width: auto !important;
+                margin-left: 0;
+            }
+
+            .mobile-hidden {
+                display: none !important;
+            }
+
+            .logo {
+                display: block !important;
+                padding: 0 !important;
+            }
+
+            img {
+                max-width: 100% !important;
+                height: auto !important;
+                max-height: auto !important;
+            }
+
+            .header img {
+                max-width: 100% !important;
+                height: auto !important;
+                max-height: auto !important;
+            }
+
+            .photo img {
+                width: 100% !important;
+                max-width: 100% !important;
+                height: auto !important;
+            }
+
+            .drop {
+                display: block !important;
+                width: 100% !important;
+                float: left;
+                clear: both;
+            }
+
+            .footerlogo {
+                display: block !important;
+                width: 100% !important;
+                padding-top: 15px;
+                float: left;
+                clear: both;
+            }
+
+            .nav4,
+            .nav5,
+            .nav6 {
+                display: none !important;
+            }
+
+            .tableBlock {
+                width: 100% !important;
+            }
+
+            .responsive-td {
+                width: 100% !important;
+                display: block !important;
+                padding: 0 !important;
+            }
+
+            .fluid,
+            .fluid-centered {
+                width: 100% !important;
+                max-width: 100% !important;
+                height: auto !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+
+            .fluid-centered {
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+
+            /* MOBILE GLOBAL STYLES - DO NOT CHANGE */
+            body {
+                padding: 0px !important;
+                font-size: 16px !important;
+                line-height: 150% !important;
+            }
+
+            h1 {
+                font-size: 22px !important;
+                line-height: normal !important;
+            }
+
+            h2 {
+                font-size: 20px !important;
+                line-height: normal !important;
+            }
+
+            h3 {
+                font-size: 18px !important;
+                line-height: normal !important;
+            }
+
+            .buttonstyles {
+                font-family: arial, helvetica, sans-serif !important;
+                font-size: 16px !important;
+                color: #FFFFFF !important;
+                padding: 10px !important;
+            }
+
+            /* END OF MOBILE GLOBAL STYLES - DO NOT CHANGE */
+        }
+
+        @media only screen and (max-width: 640px) {
+            .container {
+                width: 100% !important;
+            }
+
+            .mobile-hidden {
+                display: none !important;
+            }
+
+            .logo {
+                display: block !important;
+                padding: 0 !important;
+            }
+
+            .photo img {
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .nav5,
+            .nav6 {
+                display: none !important;
+            }
+
+            .fluid,
+            .fluid-centered {
+                width: 100% !important;
+                max-width: 100% !important;
+                height: auto !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+
+            .fluid-centered {
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+        }
+    </style>
+    <!--[if mso]>       <style type="text/css">           /* Begin Outlook Font Fix */           body, table, td {               font-family: Arial, Helvetica, sans-serif ;               font-size:16px;               color:#000000;               line-height:1;           }           /* End Outlook Font Fix */       </style>     <![endif]-->
+</head>
+
+
+
+<body><style type="text/css">
+div.preheader 
+{ display: none !important; } 
+</style>
+<div class="preheader" style="font-size: 1px; display: none !important;">Seu negócio digital merece um investidor à altura: você. </div>
+
+    <table cellspacing="0" cellpadding="0" width="600px" align="center">
+        <tbody>
+          <tr>
+<td align="center" class="invisible-preheader" style="font-size:0px; width:0px; height:0px; display:none; color:#e8e8e8; line-height:0px;">
+<span class="invisible-preheader" style="font-size:0px; width:0px; height:0px; display:none; color:#e8e8e8; line-height:0px;">
+Seu negócio digital merece um investidor à altura: você. 
+</span>
+</td>
+</tr>
+
+            <tr>
+                <td class="responsive-td" valign="top" style="width: 100%;">
+                    <a href="https://view.mail.oprimorico.com.br/?qs=20a61bcc950ebee95da8fad47ae403c74a29a21003a0814695081342e13aa2df0e300200f15ca383f4a55dcb28d8521926491a0a853fe575ccd8291f0122ce20ae97bda0c6e478f5f173e317b26acd51">
+                        <img src="https://image.email.invistaspiti.com.br/lib/fe3011717d64047b771776/m/1/d68c7f14-29a0-449d-9f43-573fdba278e3.png"                             alt="" width="100%">
+                    </a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table cellspacing="0" cellpadding="0" border="0" width="600px" class="container" align="center">
+        <tr>
+            <td>
+                <table class="tb_properties border_style" style="background-color:#FFFFFF;" cellspacing="0"                     cellpadding="0" bgcolor="#ffffff" width="100%">
+                    <tr>
+                        <td align="center" valign="top">
+                            <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <!-- added padding here -->
+                                    <td class="content_padding" style="">
+                                        <!-- end of comment -->
+                                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                            <tr>
+                                                <!-- top slot -->
+                                                <td align="center" class="header" valign="top">
+                                                    <table align="left" border="0" cellpadding="0" cellspacing="0"                                                         width="100%">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td align="left" valign="top">
+                                                                    <table cellspacing="0" cellpadding="0"                                                                         style="width:100%">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td class="responsive-td" valign="top"                                                                                     style="width: 100%;">
+                                                                                    <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="30551" src="https://image.mail.oprimorico.com.br/lib/fe3011717d64047b771776/m/1/ca6d8e5f-be68-4c38-92d6-5662d9805922.png" alt="" height="134" width="600" style="display: block; padding: 0px; text-align: center; height: 134px; width: 600px;"></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; ">
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Com a <b>Ultra Black Friday Infinita</b>, construir um neg&oacute;cio lucrativo &eacute; s&oacute; o come&ccedil;o. &nbsp;<br>
+	&nbsp;<br>
+	At&eacute; porque ganhar dinheiro no digital &eacute; &oacute;timo e vamos te ensinar isso.&nbsp;<br>
+	&nbsp;<br>
+	Mas transformar esse faturamento em <b>liberdade financeira de verdade</b> exige algo que poucos fazem: <b>investir com responsabilidade.</b>&nbsp;<br>
+	&nbsp;<br>
+	Muita gente entra no mercado digital e come&ccedil;a a ver dinheiro entrar como nunca viu antes&hellip;&nbsp;<br>
+	&nbsp;<br>
+	S&oacute; que a&iacute;, tamb&eacute;m gasta mais do que deveria, se perde no crescimento e acaba sem saber onde foi parar tudo aquilo que faturou.&nbsp;<br>
+	&nbsp;<br>
+	O que era para ser o come&ccedil;o de uma nova fase, vira s&oacute; mais um ciclo da roda dos ratos.</span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="31568" src="https://image.mail.oprimorico.com.br/lib/fe3011717d64047b771776/m/1/c09929b6-5c21-4bbf-9ec1-a4efe8ddca8a.png" alt="" width="400" style="display: block; padding: 0px; text-align: center; height: auto; width: 100%; border: 0px;"></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; ">
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Isso vai se repetindo at&eacute; que voc&ecirc; percebe que mesmo faturando alto, n&atilde;o construiu patrim&ocirc;nio de verdade, aquele que durar&aacute; no longo prazo.&nbsp;<br>
+	&nbsp;<br>
+	E &eacute; por isso que, dentro da Ultra Black Friday Infinita, voc&ecirc; vai aprender a vender todos os dias com os maiores nomes do Brasil e do mundo&hellip;&nbsp;<br>
+	&nbsp;<br>
+	Mas tamb&eacute;m vai aprender a investir com m&eacute;todo, proteger seu patrim&ocirc;nio e construir riqueza s&oacute;lida, mesmo que esteja come&ccedil;ando do zero.&nbsp;<br>
+	&nbsp;<br>
+	Um dos treinamentos que voc&ecirc; vai entender como fazer &eacute; o:&nbsp;<br>
+	&nbsp;</span></span></div><div style="line-height: 150%; text-align: center;">
+	<span style="font-size:23px;"><span style="font-family:Arial,Helvetica,sans-serif;"><b>Viver de Renda, do Bruno Perini&nbsp;</b></span></span></div><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp;<br>
+	L&aacute;, voc&ecirc; vai aprender como montar uma carteira s&oacute;lida e viver dos seus investimentos com seguran&ccedil;a, com seu dinheiro no Brasil e no Exterior.&nbsp;<br>
+	&nbsp;<br>
+	Mas j&aacute; pensou em ter tudo isso para sempre? &nbsp;<br>
+	&nbsp;&nbsp;<br>
+	Quando voc&ecirc; diversifica seu patrim&ocirc;nio em diferentes classes de ativos, moedas e pa&iacute;ses, al&eacute;m de proteger da infla&ccedil;&atilde;o, voc&ecirc; aumenta a sua performance. &nbsp;<br>
+	&nbsp;<br>
+	Isso aconteceu com esse aluno em dois anos investindo com o conhecimento do treinamento. &#128071;&#127995;</span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="31570" src="https://image.mail.oprimorico.com.br/lib/fe3011717d64047b771776/m/1/c541890f-ac97-483b-943e-434d7df89de2.png" alt="" width="400" style="display: block; padding: 0px; text-align: center; height: auto; width: 100%; border: 0px;"></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; ">
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp;Agora imagine quanto seus investimentos podem crescer em rentabilidade se voc&ecirc; tiver esse conhecimento PARA SEMPRE?&nbsp;</span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><table border="0" cellspacing="0" cellpadding="0" role="presentation"><tr><td class="innertd buttonblock" bgcolor="#10EE10" style=" border-radius: 10px; -moz-border-radius: 10px; -webkit-border-radius: 10px; background-color: #10EE10;">
+<a target="_blank" class="buttonstyles" style=" font-size: 17px; font-family: &quot;Arial Black&quot;, Gadget, sans-serif; color: #FFFFFF; text-align: center; text-decoration: none; display: block; background-color: #10EE10; border: 1px solid #10EE10; padding: 10px; border-radius: 10px; -moz-border-radius: 10px; -webkit-border-radius: 10px;" href="https://click.mail.oprimorico.com.br/?qs=e0f8b6cbea8b4af35db37eb12825fdb1d98d357735e3441d5cd26457fba74f365784a84de1ff52d177beba829b24d2388cc49b4b7c39a85ad2e80266a4ec3de9" title="GARANTIR MINHA VAGA PARA SEMPRE"   data-linkto="https://">GARANTIR MINHA VAGA PARA SEMPRE</a></td></tr></table></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; ">
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Mas preciso confessar para voc&ecirc; que, em alguns casos, somente o conhecimento do treinamento n&atilde;o &eacute; suficiente para obter resultados expressivos.&nbsp;<br>
+	&nbsp;<br>
+	Cada pessoa tem sua curva de aprendizado e demanda tempo para analisar o mercado, os cen&aacute;rios, cada a&ccedil;&atilde;o e as op&ccedil;&otilde;es de investimentos. &nbsp;<br>
+	Por isso que dentro do Viver de Renda, voc&ecirc; tamb&eacute;m tem uma comunidade com:&nbsp;<br>
+	&nbsp;<br>
+	<b>Suporte exclusivo</b>&nbsp;<br>
+	&nbsp;<br>
+	Voc&ecirc; ter&aacute; acesso a um time de especialistas altamente qualificados que responder&atilde;o a todas as suas d&uacute;vidas, descomplicando o mercado financeiro e ajudando voc&ecirc; a tomar as melhores decis&otilde;es para o seu futuro financeiro.&nbsp;<br>
+	&nbsp;&nbsp;<br>
+	<b>Lives semanais sobre cen&aacute;rio econ&ocirc;mico&nbsp;</b><br>
+	&nbsp;<br>
+	Nossos especialistas v&atilde;o guiar voc&ecirc; atrav&eacute;s dos principais acontecimentos e cen&aacute;rios econ&ocirc;micos, filtrando o que &eacute; essencial para as suas decis&otilde;es de investimento.&nbsp;<br>
+	&nbsp;&nbsp;<br>
+	Toda semana, voc&ecirc; vai entender o que est&aacute; por tr&aacute;s de cada not&iacute;cia e manchete para maximizar seus resultados no mercado financeiro.&nbsp;<br>
+	&nbsp;&nbsp;<br>
+	<b>Plant&atilde;o de d&uacute;vidas ao vivo toda semana&nbsp;</b><br>
+	<br>
+	Voc&ecirc; ter&aacute; um atalho direto para o conhecimento dos nossos analistas, especialistas que v&atilde;o pegar voc&ecirc; pela m&atilde;o e guiar na dire&ccedil;&atilde;o certa. Tudo isso para que voc&ecirc; possa investir com confian&ccedil;a e alcan&ccedil;ar lucros reais com total seguran&ccedil;a.&nbsp;<br>
+	&nbsp;&nbsp;<br>
+	<u>H&aacute; ouro para ser recolhido de p&aacute; na comunidade.</u><br>
+	&nbsp;&nbsp;<br>
+	E quem diz isso s&atilde;o os alunos. &#128071;&#127995;</span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="31569" src="https://image.mail.oprimorico.com.br/lib/fe3011717d64047b771776/m/1/76e2d723-bdbc-4016-b09d-63e80f60b320.png" alt="" width="596" style="display: block; padding: 0px; text-align: center; border: 0px solid transparent; height: auto; width: 100%;"></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; ">
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Com apenas o Viver de Renda, voc&ecirc; est&aacute; muito bem equipado para transformar a sua vida financeira, assim como aconteceu com esses alunos. &nbsp;<br>
+	&nbsp;<br>
+	Mesmo assim, voc&ecirc; vai ter acesso a diversas outras ferramentas para multiplicar e proteger seu patrim&ocirc;nio. &nbsp;<br>
+	&nbsp;<br>
+	Um dos maiores diferenciais &eacute; o acesso &agrave; Finclass &mdash; a maior plataforma de educa&ccedil;&atilde;o financeira da Am&eacute;rica Latina.</span></span><br>
+	&nbsp;</div><div style="line-height: 150%; text-align: center;">
+	<span style="font-size:23px;"><span style="font-family:Arial,Helvetica,sans-serif;"><b>Finclass</b></span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="31573" src="https://image.mail.oprimorico.com.br/lib/fe3011717d64047b771776/m/1/e0b98d2b-446c-4f14-8567-99813960a09a.png" alt="" width="400" style="display: block; padding: 0px; text-align: center; border: 0px solid transparent; height: auto; width: 100%;"></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; ">
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Em nenhum outro lugar, voc&ecirc; encontra: &nbsp;</span></span></div><ul>
+	<li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;"><b>+ de 80 cursos</b> de finan&ccedil;as e investimentos; &nbsp;</span></span></li><li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;"><b>700 aulas</b>, te&oacute;ricas e pr&aacute;ticas para todos os n&iacute;veis de investidores; &nbsp;</span></span></li><li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Mais de <b>30 materiais complementares;</b> &nbsp;</span></span></li><li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Um <b>aplicativo</b> que permite a voc&ecirc; assistir aos v&iacute;deos, mesmo sem internet;</span></span></li><li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;"><b>Carteiras</b> recomendadas;</span></span></li><li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;"><b>Comunidade</b> exclusiva</span></span></li><li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;"><b>Lives semanais com os analistas</b>, pra tirar todas d&uacute;vidas de investimentos olho no olho.</span></span></li></ul><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Voc&ecirc; vai aprender com <b>mestres do mercado financeiro</b>, com mais de <b>40 anos de experi&ecirc;ncia e bilh&otilde;es sob gest&atilde;o.</b><br>
+	<br>
+	Entre eles est&atilde;o:<br>
+	<b>Ganhadores de Pr&ecirc;mio Nobel<br>
+	Ex-presidentes do Banco Central<br>
+	Grandes gestores internacionais<br>
+	Ex-ministros da Fazenda</b><br>
+	<br>
+	Mas n&atilde;o &eacute; &ldquo;s&oacute; isso&rdquo;, a Finclass tamb&eacute;m &eacute; uma casa de an&aacute;lise e, por isso, voc&ecirc; tem acesso a <b>CARTEIRAS RECOMENDADAS:</b><br>
+	<br>
+	Os analistas da Finclass estudam horas e horas, e vivem o mercado diariamente, <i><b>justamente para que voc&ecirc; n&atilde;o precise fazer isso dessa forma.&nbsp;</b></i><br>
+	<br>
+	A partir disso, eles montaram duas carteiras recomendadas exclusivas, que voc&ecirc; <b>S&Oacute; ENCONTRA NA FINCLASS.&nbsp;</b></span></span></div><ul>
+	<li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Uma para valoriza&ccedil;&atilde;o de patrim&ocirc;nio, caso voc&ecirc; j&aacute; invista e quer chegar ao 1&ordm; milh&atilde;o o mais r&aacute;pido poss&iacute;vel;</span></span></li><li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">E uma para gera&ccedil;&atilde;o de renda, para quem quer receber dividendos todo m&ecirc;s.</span></span></li></ul><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Ao abri-las na plataforma, voc&ecirc; consegue ter uma <b>visualiza&ccedil;&atilde;o completa com apenas 2 cliques</b> das recomenda&ccedil;&otilde;es de ativos em detalhes&hellip;</span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="31571" src="https://image.mail.oprimorico.com.br/lib/fe3011717d64047b771776/m/1/cc7258e7-1416-4630-b61c-708c45c5a723.png" alt="" width="400" style="display: block; padding: 0px; text-align: center; border: 0px solid transparent; height: auto; width: 100%;"></td></tr></table></td></tr></table>
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; "><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">E os resultados n&atilde;o poderiam ser diferentes:</span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="31572" src="https://image.mail.oprimorico.com.br/lib/fe3011717d64047b771776/m/1/1af5f2d6-6829-4503-8be8-5b3cfb9f26e3.png" alt="" width="400" style="display: block; padding: 0px; text-align: center; border: 0px solid transparent; height: auto; width: 100%;"></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr>
+<td class="stylingblock-content-wrapper camarker-inner">&nbsp; &nbsp; &nbsp;&nbsp;</td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="31574" src="https://image.mail.oprimorico.com.br/lib/fe3011717d64047b771776/m/1/9a706a0c-c814-43b4-9985-bc1c0c770a73.png" alt="" width="400" style="display: block; padding: 0px; text-align: center; border: 0px solid transparent; height: auto; width: 100%;"></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">&nbsp; &nbsp; &nbsp;&nbsp;</td></tr></table>
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; "><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">E isso porque citamos 2 produtos para aprender a investir melhor&hellip;<br>
+	<br>
+	Al&eacute;m desses, voc&ecirc; ter&aacute; acesso ao<b> Do Mil ao milh&atilde;o, Investidor em 33 dias</b> e muito mais!<br>
+	<br>
+	Tudo isso de forma <b>vital&iacute;cia</b> para voc&ecirc; aprender, entender, colocar em pr&aacute;tica e transformar a sua vida financeira pro resto da vida.&nbsp;</span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><table border="0" cellspacing="0" cellpadding="0" role="presentation"><tr><td class="innertd buttonblock" bgcolor="#10EE10" style=" border-radius: 10px; -moz-border-radius: 10px; -webkit-border-radius: 10px; background-color: #10EE10;">
+<a target="_blank" class="buttonstyles" style=" font-size: 17px; font-family: &quot;Arial Black&quot;, Gadget, sans-serif; color: #FFFFFF; text-align: center; text-decoration: none; display: block; background-color: #10EE10; border: 1px solid #10EE10; padding: 10px; border-radius: 10px; -moz-border-radius: 10px; -webkit-border-radius: 10px;" href="https://click.mail.oprimorico.com.br/?qs=e0f8b6cbea8b4af3939519e3e16bfbecd6de4ab5adcaf7a13f56159521ba61adca3208a886b964155d93953baf9b77688630bd96b4de3f841b993616170ffc63" title="QUERO TER O MELHOR DO INVESTIMENTO"   data-linkto="https://">QUERO TER O MELHOR DO INVESTIMENTO</a></td></tr></table></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; ">
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Abra&ccedil;os,<br>
+	<b>Equipe Ultra Black Friday Infinita</b></span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner">&nbsp; &nbsp; &nbsp;&nbsp;</td></tr></table>
+                                                                                    
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+
+
+    <table class="nl-container" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation"         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: transparent;">
+        <tbody>
+            <tr>
+                <td width="100%" align="center">
+                    <table class="row row-1" align="center" width="100%" border="0" cellpadding="0" cellspacing="0"                         role="presentation" style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                        <tbody>
+                            <tr>
+                                <td  width="100%" align="center">
+                                    <table class="row-content stack" align="center" border="0" cellpadding="0"                                         cellspacing="0" role="presentation"                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #0f0f0f; color: #000000; width: 600px;"                                         width="600">
+                                        <tbody>
+                                            <tr>
+                                                <td class="column column-1" width="100%" align="center"                                                     style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align: top; border-top: 1px solid #6B6B6B; padding-top: 32px; padding-bottom: 14px; border-right: 0px; border-bottom: 0px; border-left: 0px;">
+                                                    <table class="paragraph_block" width="100%" border="0" width="100%" align="center"                                                         cellpadding="10" cellspacing="0" role="presentation"                                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; word-break: break-word;">
+                                                        <tr>
+                                                            <td width="100%" align="center">
+                                                                <img                                                                 src="https://image.email.invistaspiti.com.br/lib/fe3011717d64047b771776/m/1/17a2be6f-f624-4b8e-a3af-78501e24644a.png"                                                                 style="display: block; height: auto; border: 0; width: 120px; max-width: 100%;"                                                                 width="120">
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                    <table class="paragraph_block" width="100%" border="0" width="100%" align="center"                                                         cellpadding="10" cellspacing="0" role="presentation"                                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; word-break: break-word;">
+                                                        <tr>
+                                                            <td>
+                                                                <div                                                                     style="color:#dbdbdb;direction:ltr;font-family:DM Sans, sans-serif;font-size:11px;font-weight:700;letter-spacing:0px;line-height:150%;text-align:center;">
+                                                                    <p style="margin: 0;">Thiago Nigro
+                                                                        Avenida Copacabana, 325 - Dezoito do Forte Empresarial, Barueri,
+                                                                        São Paulo, 06.472-001
+                                                                        Brasil</p>
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table class="row row-2 mobile_hide" align="center" width="100%" border="0" cellpadding="0"                         cellspacing="0" role="presentation" style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table class="row-content stack" align="center" border="0" cellpadding="0"                                         cellspacing="0" role="presentation"                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #0f0f0f; color: #000000; width: 600px;"                                         width="600">
+                                        <tbody>
+                                            <tr>
+                                                <td class="column column-1" width="33.333333333333336%"                                                     style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align: top; border-top: 0px; border-right: 0px; border-bottom: 0px; border-left: 0px;">
+                                                    <table class="paragraph_block" width="100%" border="0"                                                         cellpadding="0" cellspacing="0" role="presentation"                                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; word-break: break-word;">
+                                                        <tr>
+                                                            <td                                                                 style="padding-bottom:42px;padding-left:10px;padding-right:10px;padding-top:10px;">
+                                                                <div                                                                     style="color:#ffffff;direction:ltr;font-family:DM Sans, sans-serif;font-size:12px;font-weight:400;letter-spacing:0px;line-height:120%;text-align:right;">
+                                                                    <p style="margin: 0;"><a                                                                             href="https://click.mail.oprimorico.com.br/?qs=e0f8b6cbea8b4af387b96e827c9fefcb0006141d34460e333345da7c51ccc2c1fecccd32e18b9be44c2575e4f58344b2a4e3ce3af7e3f9fd98a08fea99499d4d"                                                                             target="_blank"                                                                             style="text-decoration: none; color: #ffffff;"                                                                             rel="noopener"><strong>Política de
+                                                                                Privacidade</strong></a></p>
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td class="column column-2" width="25%"                                                     style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align: top; border-top: 0px; border-right: 0px; border-bottom: 0px; border-left: 0px;">
+                                                    <table class="paragraph_block" width="100%" border="0"                                                         cellpadding="0" cellspacing="0" role="presentation"                                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; word-break: break-word;">
+                                                        <tr>
+                                                            <td                                                                 style="padding-bottom:15px;padding-left:10px;padding-right:10px;padding-top:10px;">
+                                                                <div                                                                     style="color:#ffffff;direction:ltr;font-family:DM Sans, sans-serif;font-size:12px;font-weight:400;letter-spacing:0px;line-height:120%;text-align:center;">
+                                                                    <p style="margin: 0;"><a                                                                             href="https://click.mail.oprimorico.com.br/profile_center.aspx?qs=9a1df2c4550df94f891098dd7e11b5b025557dcae47224730aaf98e3cc865fc9389c5857c4bad0907d477c5a2b585f61775572b6b69b248c8c18d4b809afecb2cd11e08833e24736"                                                                             target="_blank"                                                                             style="text-decoration: none; color: #ffffff;"                                                                             rel="noopener"><strong>Atualizar
+                                                                                Usuário</strong></a></p>
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td class="column column-3" width="41.666666666666664%"                                                     style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align: top; border-top: 0px; border-right: 0px; border-bottom: 0px; border-left: 0px;">
+                                                    <table class="paragraph_block" width="100%" border="0"                                                         cellpadding="0" cellspacing="0" role="presentation"                                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; word-break: break-word;">
+                                                        <tr>
+                                                            <td                                                                 style="padding-bottom:15px;padding-left:10px;padding-right:10px;padding-top:10px;">
+                                                                <div                                                                     style="color:#ffffff;direction:ltr;font-family:DM Sans, sans-serif;font-size:12px;font-weight:400;letter-spacing:0px;line-height:120%;text-align:left;">
+                                                                    <p style="margin: 0;"><a                                                                             href="https://click.mail.oprimorico.com.br/?qs=e0f8b6cbea8b4af331f91322602111a7fb868bdd43b442e9ec9f91589d7a51f14173634daa2fef1587dc9395f0758d39146da6bec30cdaac0c8b52277ca317bc"                                                                             target="_blank"                                                                             style="text-decoration: none; color: #ffffff;"                                                                             rel="noopener"><strong>Não quero mais
+                                                                                receber esse e-mail</strong></a></p>
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </td>
+            </tr>
+    </table>
+    <img src="https://click.mail.oprimorico.com.br/open.aspx?ffcb10-fec710747067037c-fe2916767067067b701d70-fe3011717d64047b771776-ff5d1d7571-fe1d15707c6200797d1d79-ff341770756c&d=70250&bmt=0" width="1" height="1" alt="">
+</body>
+
+--hl86hqucLfv7=_?:--
+

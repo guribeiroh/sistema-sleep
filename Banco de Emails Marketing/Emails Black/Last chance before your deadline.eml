@@ -1,0 +1,220 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:a207:b0:670:f42f:46e5 with SMTP id fp7csp1688959pxc;
+        Mon, 27 Oct 2025 22:19:39 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IH47pfDoD5DQCnhUg117eBVaobUq035iP/szKDrpMjpvQjx2BD68TNTDRLtRov58s0a3VtE
+X-Received: by 2002:a05:6a00:3e09:b0:781:1550:1ac7 with SMTP id d2e1a72fcca58-7a441b86f4emr2977240b3a.6.1761628779288;
+        Mon, 27 Oct 2025 22:19:39 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761628779; cv=none;
+        d=google.com; s=arc-20240605;
+        b=I+LJX7lvDap6xE3xyY41ndkbRsGr63iMEC9y4f8V/qBFZyOIL/GPD9uhkscw6EfAf7
+         Ba0S+jVqwQVYOPUcVfeNEUKYQT67LCuUfTt6S5XdhKNb3XIPmFLJK2Xtg/4BLYKG+o6O
+         BxizMKD2YQ6e2g6otHJJMW7BfpfJoZSt6Px79FeEQMJ4OVu1GrUaLEIlH+gNUTypq4aT
+         DkCEt+zv6aaVZK9B49gvqB4VQkzX102sM8atCWeCg5fuKhInJHJFCvjPJmNTG6oWYjD7
+         +u7AXbTAjdRfKzMCYOnrjFtroUDHEwEkA9O+mNHLLXCGKv3xLu6zZEHzi8mH7ll4oaK8
+         F47g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=content-transfer-encoding:to:mime-version:message-id:subject:from
+         :date:dkim-signature:dkim-signature;
+        bh=rgVZeBduQ8PAB232sgR0taoLLnE7jyml20Mgnj5MN6c=;
+        fh=pS+htqKbr3e6BzdLPtVMWGrDW8/rebDVJcu3z0kjEMk=;
+        b=k435sDkRB6EhTRZhUnHycY24r8KjosPCDS8I0MuHjR8Tczlcsk9aJTKixhHeACzG6n
+         rqDkoErrZFD6Or4ABW+r9x8AHIcL9ponpxbkxzSNYraJAAf0VIo4ApfihyFSX4w4cd0h
+         uLCIICGhwn25fzYH24uBaXVYbMxVAkU/7mE9CvmDEksoftOYDUxrkO2kkRo5pdgsAEZ1
+         8PxhgnbReqEfscr9jAyzceuW//Kb3PG/RXU4RrX+IDbiVCAr4AY6kUIeJJl7aWL3fKeL
+         J2b9/10lOORez2IeAoDPT5a3k2LNkss3f/pvJ1WXuO0HWtjF4+q/4ZQttSSKw9t1PWJF
+         ssDQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@dreamstime.com header.s=s1 header.b=Dj4KeWj3;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=AntY1J8p;
+       spf=pass (google.com: domain of bounces+2575098-9fc7-agenciatdx=gmail.com@sg.dreamstime.com designates 167.89.92.116 as permitted sender) smtp.mailfrom="bounces+2575098-9fc7-agenciatdx=gmail.com@sg.dreamstime.com";
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=dreamstime.com
+Return-Path: <bounces+2575098-9fc7-agenciatdx=gmail.com@sg.dreamstime.com>
+Received: from o2.sg.dreamstime.com (o2.sg.dreamstime.com. [167.89.92.116])
+        by mx.google.com with ESMTPS id d2e1a72fcca58-7a4156924e1si5046403b3a.969.2025.10.27.22.19.38
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Mon, 27 Oct 2025 22:19:39 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+2575098-9fc7-agenciatdx=gmail.com@sg.dreamstime.com designates 167.89.92.116 as permitted sender) client-ip=167.89.92.116;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@dreamstime.com header.s=s1 header.b=Dj4KeWj3;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=AntY1J8p;
+       spf=pass (google.com: domain of bounces+2575098-9fc7-agenciatdx=gmail.com@sg.dreamstime.com designates 167.89.92.116 as permitted sender) smtp.mailfrom="bounces+2575098-9fc7-agenciatdx=gmail.com@sg.dreamstime.com";
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=dreamstime.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=dreamstime.com;
+	h=date:from:subject:mime-version:to:content-type:
+	content-transfer-encoding:cc:content-type:date:feedback-id:from:subject:to;
+	s=s1; bh=rgVZeBduQ8PAB232sgR0taoLLnE7jyml20Mgnj5MN6c=;
+	b=Dj4KeWj3yqQLJWf1F2RNB2r4QMgtJIYs5kTQXrhxqu3Jc8ZKiBorOiQMlPWTP/faCQLo
+	f6N5VVfSN4qZcB6q374r+VE19yRA7htLy5qGVBXL7cB9KjzMU4gd4z+cGSpD+85me2XsOG
+	azPeEBgVjRFRirDjtCp+gecVx86Vtb819YOsU6btK3djXqYHBTXNOjDR1U0+UHLuxv9rQc
+	J6rwJYcdSFdDJH3X0waQKeu3Kp6Rs18JzV7pdfpJGilUvvt+tK4u9bRLVef+Ekw16QaIY3
+	mXiV8M5zFWSzN/CPihZbhQesW27QqnJiMTCQIiPepEH+J6r5NSDuPLUjePeyUhYQ==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=date:from:subject:mime-version:to:content-type:
+	content-transfer-encoding:cc:content-type:date:feedback-id:from:subject:to;
+	s=smtpapi; bh=rgVZeBduQ8PAB232sgR0taoLLnE7jyml20Mgnj5MN6c=;
+	b=AntY1J8pJZK/2XusK3LYDDBRmXr3A9+VY2VppZG2WeAWfiTEq0gsCon3kJm+TfoPyDAE
+	6s4XNt76rGvT7rym2VAMFBPaMayIbagZURQm5i4FcUUf9erFosww0tI0KfxU2q7cjw8O2c
+	NJ8kzqNuxnO7O1spWS6iJ/54K+jKjbr2w=
+Received: by recvd-57f7747776-dspm2 with SMTP id recvd-57f7747776-dspm2-1-69005269-23
+	2025-10-28 05:19:37.814932318 +0000 UTC m=+12573961.421501755
+Received: from dal13-newsletter03.dreamstime.com (unknown)
+	by geopod-ismtpd-0 (SG) with ESMTP id n4a5tXs5Sr6e4OM8DhrxXQ
+	for <agenciatdx@gmail.com>; Tue, 28 Oct 2025 05:19:37.747 +0000 (UTC)
+Date: Tue, 28 Oct 2025 05:19:37 +0000 (UTC)
+From: Dreamstime <noreply@dreamstime.com>
+Subject: Last chance before your deadline
+Message-ID: <SinAl6zRLjD5PVLFrzoz7JphTnIAvD5Nsr94yJGw@dal13-newsletter03>
+MIME-Version: 1.0
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EwEsQVKujWLq1DxyW5RoZUVW8EVV76aL72hLElPPn9kvjZa2=2FhJbVMb0Wd?=
+ =?us-ascii?Q?MZflNXaeyKsZMgHf=2F5E78oBXvs6n0P7kEmymDaW?=
+ =?us-ascii?Q?hfZVgk57RW0kaT10ih54=2FoKamc5kUQ28Fmv1y9L?=
+ =?us-ascii?Q?+GJra0Y7XiMSqwF++6ghTiGp=2Fm=2Fh6OK6o+xTa7k?=
+ =?us-ascii?Q?0mDkAy2MnrG=2FmKvJk=2FFRpzbGfZWM3DUHNjct9w5?=
+ =?us-ascii?Q?HVWBKUHs=2FfEsew9=2FyNVbnF2Ju=2FQNV7IYkcDafEO?=
+ =?us-ascii?Q?UARI?=
+To: Agenciatdx <agenciatdx@gmail.com>
+X-Entity-ID: u001.8KL2tNzN8x55V4myV51wDQ==
+Content-Type: text/html; charset=us-ascii
+Content-Transfer-Encoding: 7bit
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<title>Halloween 2025</title>
+		<meta name="robots" content="noindex, nofollow">
+		<link rel="canonical" href="https://www.dreamstime.com/newsletter-halloween2025">
+		<meta property="og:title" content="Last chance for your deadline.">
+		<meta property="og:description" content="Halloween 2025 Last chance for your deadline to DIG ouT the discount">
+		<meta property="og:url" content="https://www.dreamstime.com/newsletter-halloween2025">
+		<meta property="og:image" content="https://thumbs.dreamstime.com/newsletter/img-halloween2023/nl-image.jpg">
+		<meta property="og:site_name" content="Stock Photos, Pictures and Royalty-Free Images by Dreamstime">
+		<meta property="fb:app_id" content="102814881127" />
+		<link rel="shortcut icon" href="https://www.dreamstime.com/favicon.ico">
+		<style type="text/css">
+			@import url('https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap');
+
+@media screen and ( max-device-width: 480px ) {
+	
+	.bodyText { font-size: 28px !important; line-height: 38px !important; }
+	.bodyTitle { font-size: 45px !important; }
+	.buttonWrap { height: 80px !important; }
+	.buttonText { font-size: 30px !important; }
+}
+		</style>
+
+	</head>
+	<body style="font-family: 'Roboto', 'Helvetica Neue', Helvetica, sans-serif; background-color: #000000; margin: 0; padding:0;" bgcolor="#1D0400">
+	<div style="display:none; color:#000000;"><span class="preheader">Treat yourself</span></div>
+		<table cellpadding="0" cellspacing="0" width="100%" border="0" style="padding-left: 20px; padding-right: 20px;" align="center">
+			
+			<tr>
+				<td>
+<!-- 				Bighouse table start -->
+						
+						<table cellpadding="0" cellspacing="0" width="600px" border="0" align="center"> 
+							
+							<tr> <!-- Header starts -->
+								<td> 
+								
+									<table cellpadding="0" cellspacing="0" width="600px" border="0" align="center" style="margin-top:50px; margin-bottom: 30px;">
+										<tr>
+											<td align="center"><img src="https://thumbs.dreamstime.com/newsletter/img-halloween2023/nl-logo.png" width="155px" height="31px" border="0"></td>
+											
+										
+										</tr>			
+									</table>
+									
+								</td> 
+							</tr> <!-- Header ends -->
+								
+							<tr> <!-- Content starts -->
+								<td> 
+									
+									
+									<table cellpadding="0" cellspacing="0" width="100%" border="0" align="center" bgcolor="#000000" style="color: #4A4A4A; margin-top: 0px; box-shadow: 0px 1px 30px rgba(0, 0, 0, 0.15);">
+										<tr>
+											<td> <!-- Content container starts -->
+												
+												
+												<table cellpadding="0" cellspacing="0" width="100%" border="0">
+													<tr><td><a href="https://sg-links.dreamstime.com/ls/click?upn=u001.OSWIox8piL0ugP-2BIobGW9VTTcvL274m2KTweEgHlZ0jD6I3ylzsjZXSJXmCY1R8FkGlFbQRTJP8nrPINrHkfIshyGf07rsY5zRboFW4v-2FtxaMjuBxRgSe-2F1mQjpRcHf0WYDZQtlqSrYDNIWm-2BbHH-2Bxaz2oEZIZsU-2FEqIgBGEDtNRTVbKSVbhN-2FyNKy3uVeETuPTCC6vAiuInR7FI0J-2F4ktyBv6nUx20zGOhRNHYKO5DDNwQ4AfdOX3YP6UCKYzcB124u_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvh0cED-2BXNJcYBvf9-2BqYbeygSo-2F5HNh49acaB9DHHnn4SH0GaZ166LMKuTi0JgLp65gqbcnRvMA1YcGv-2BXG03wN-2BWRAD-2BKdne8XDw6nyhskSDbwAEKsr-2FMMiC8IMuY-2FyJXVuSHq-2BY2qpTildzLk71pL510CzMUILtq3LteWBS2Gkg-3D-3D"><img src="https://thumbs.dreamstime.com/newsletter/img-halloween2023/nl-image.jpg"
+border="0" style="display: block" width="600" height="601"></a></td></tr>	
+												</table>
+		
+										
+												
+											</td> <!-- Content container ends -->
+										</tr>
+									</table>
+									
+									
+								</td> 
+							</tr> <!-- Content ends -->
+						<tr>
+							<td>
+                            <table cellpadding="0" cellspacing="0" width="100%" border="0" align="center" style="padding-top: 30px">
+										<tr>
+											<td align="center">
+												
+												<img src="https://thumbs.dreamstime.com/newsletter/img-halloween2023/nl-spiral.png" style="display:block" width="30px" width="31px" border="0"> <br>
+											</td>
+										</tr>
+									<tr>
+										<td align="center" style="padding-top: 5px;">
+											<span style="font-size: 11px; color: #9A7540;"><b>WORLD'S LARGEST STOCK PHOTOGRAPHY COMMUNITY</b></span>
+										</td>
+									</tr>
+										<tr>
+											<td align="center" valign="middle" width="auto" height="50px">
+												<a href="https://sg-links.dreamstime.com/ls/click?upn=u001.OSWIox8piL0ugP-2BIobGW9bDyux8i-2Fpv3SD45oJxadJg7WR-2BvlkKiy4YMNoSmOaebDrww_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvh0cED-2BXNJcYBvf9-2BqYbey6m6IiQMiTNco1TXdPpwmZxrUklnbHQHlohB5AEmH4JmJ-2B95tgkslShpTuiKrLp2671uew9SUXSm6JrOlza8FY6VY8SjGzkcAVCRu5tNsjX8tfLnF-2BVJN-2Fvut6MIkiAoP3Ih9mLAu3cxBEKzGu6Xacg-3D-3D" target="_blank" rel="nofollow"><img src="https://thumbs.dreamstime.com/newsletter/img-halloween2023/nl-icon-facebook.png"  border="0" width="9px" height="17px"></a> &nbsp;&nbsp;
+												<a href="https://sg-links.dreamstime.com/ls/click?upn=u001.OSWIox8piL0ugP-2BIobGW9Z09qL57KAFxeEfLC0lQaSEVH1rQAT-2Fh9HCTvRRRv0f8iu8D_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvh0cED-2BXNJcYBvf9-2BqYbeyMR83mFx0suOMPF-2B3P1i7Yytv8HJxfUJ7SVQ6VOlYmJEW9KPOrwsgE0Dr3wQ-2F4HpJ4mmf2Zro-2B1LC36-2BtlGw14mRY-2Fl-2Bs-2BVzLDYCZbPAqD0VYkk7W3yMl83vZ3Hp3-2Feh1gCqBmTheVSg-2BT5f8Lbv05g-3D-3D" target="_blank" rel="nofollow"><img src="https://thumbs.dreamstime.com/newsletter/img-halloween2023/nl-icon-twitter.png" border="0" width="19px" height="16px"></a> &nbsp;&nbsp;
+												<a href="https://sg-links.dreamstime.com/ls/click?upn=u001.OSWIox8piL0ugP-2BIobGW9YOwgkGTmkfbAmKyyvEst2zCIY4dNtcsrrGcy1ktcCtFth_t_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvh0cED-2BXNJcYBvf9-2BqYbeypyGSzxt-2Bcy9jMSmdpG-2FB51PrNJwhb80-2FSXYcJFHFi285X1aiub-2BVoIWACm6TpaO-2B4M7P-2BZULbv9gtEI4ufzfsMLXAPf3Rmdr3hGLWuM5CbcTKt3voX0aTii6bMrUYUjVGtG2r3HyZzi-2BSrsjZJULWw-3D-3D" target="_blank" rel="nofollow"><img src="https://thumbs.dreamstime.com/newsletter/img-halloween2023/nl-icon-youtube.png" border="0" width="26px" height="18px"></a> &nbsp;&nbsp;
+												<a href="https://sg-links.dreamstime.com/ls/click?upn=u001.OSWIox8piL0ugP-2BIobGW9eok24TigMOJD8zKzBI-2F0mR-2BFo3IlIul7n0LXTGxf-2B-2F-2BjjM1_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvh0cED-2BXNJcYBvf9-2BqYbeyGqLF18B-2B3s-2B7W5tSqYD0FpnDEMC0WyyjY0wV1TO7rrP3kTPgZt3segLFelyaHS1YNk7W-2F56E65aUeWDSDgweh7r8IYxs04p4jKv7Te-2FZn48WXP2x6zrgvDqhuE6CeDB8hQYAzigwirocVp96Juax8A-3D-3D" target="_blank" rel="nofollow"><img src="https://thumbs.dreamstime.com/newsletter/img-halloween2023/nl-icon-instagram.png" border="0" width="18px" width="18px"></a> &nbsp;&nbsp;
+												<a href="https://sg-links.dreamstime.com/ls/click?upn=u001.OSWIox8piL0ugP-2BIobGW9cm6bPmUaP3wQSFvumw9XaSLaRs0wErcjHeawRWOndXypdNQuI4XgjncS-2BXuu3Qc7g-3D-3D6v7l_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvh0cED-2BXNJcYBvf9-2BqYbeyuYpeD1AyeBIRIiP2tAGg4Soj64nIqoLxsLjFlFaULGzOkvwCz2RgAenB71pnabbYy-2Bm2IDztpukLiHUg48fhmDFm8BkS66Dtp6eaeqDpOnmW9U6C9enXKw9J-2BSvEDpztJZh0zgZnkwPZpYXkMot8oA-3D-3D" target="_blank" rel="nofollow"><img src="https://thumbs.dreamstime.com/newsletter/img-halloween2023/nl-icon-linkedin.png" border="0" width="18px" height="18px"></a>
+											</td>
+
+										</tr>
+                                        <tr>
+											<td align="center"  style="padding-top: 10px; font-size: 11px; color: #9B9B9B;">
+												<span style="font-size: 12px; color: #9B9B9B;">You've received this email because you signed up to receive emails from Dreamstime.com: <b>Special deals & offers - Do not miss the best deals in industry from Black Friday, Christmas, Easter, Back To School, Halloween to other offers
+discounts and free images.</b>. If you do not want to receive these emails in the future, you can manage email preference <u><a
+href="https://sg-links.dreamstime.com/ls/click?upn=u001.OSWIox8piL0ugP-2BIobGW9VTTcvL274m2KTweEgHlZ0iWf4-2F0T2Wqcc03n2VRM34wzfb3kSh0yx5wMHOjjcU0rwTb5gjHyQSytnLrdeq7gb4RDuwIiw-2BvsssQtwDzSOS5ztSASfkntLCZN4ndy5g-2FP9SlnGTq-2Fd1NGMG5GYJQfJB3cjivzDGEHvYAkQE0Uw0pDWivBZyKuNpKXKqLXh7Jiv9yy2JkxxV2csd7tnGps38xekLOfR4taHqt4qJH4xSRXaNU6T6ISKcfF2EbkeDBFSOsIK-2BLE7aP-2FEJvnX9E0lzBzwbCMs6gCzui-2FYeW1ITrHRQM_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvh0cED-2BXNJcYBvf9-2BqYbeyeT2BAg7bqe2m8jMt56xYyATLq7aOGzMZVZWeAW-2FQ-2BGof-2FTtnw69FYNt3n8ADjgbxlzaSL6-2BNhmjNmo2oHGjvFcApPQjRXs02gZdmvWnV2zw3DZWsgKx72gMALmy8CWJUzsOAP8QMfnFAk3fTHUi-2FiQ-3D-3D" style="font-size: 12px; color: #9B9B9B; text-decoration:
+underline;">here</a></u>.</span>
+											</td>
+								        </tr>
+                                        <tr>
+											<td align="center" style="padding-top: 10px;">
+												<u><a href="https://sg-links.dreamstime.com/ls/click?upn=u001.OSWIox8piL0ugP-2BIobGW9VTTcvL274m2KTweEgHlZ0hy74wUEbqEpITxweZygKj4UxZ7fv6q7piHciGBUBUndw3ObMuYGG2wtH4LnzeNHkhkdZoIIObtLrOBwQYAJKJiZWuPgiNhmGyuN1sXNcZVzZqNGGn8DOGa25lRABaqEerc1oh9p-2FpjiO38pH7Pf0B58qIZ7wuJcm6Y26-2Fm0VFSHigR7J88LNF4zykm5ogNxB00lrxa-2B1RLpfh-2FAvRKStJ1OTTk-2BQQf1BPRspD6kkW8Tw-3D-3DrYqG_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvh0cED-2BXNJcYBvf9-2BqYbeySbg19MzGKbGjBg2Tdo4jvK6YOtEZdLKiO9x6ozIlkB7Q2EdKcR4YyMbMjzD9g12m-2BEme1IoTfk7bDWtQAjUbBeuKDVuvx25Xdxi1dr0HctfVzMFK-2FROmnVWX9pD1Ejn7CzLbG3pw63hI5-2BReizoaMA-3D-3D" style="font-size: 11px; color: #9B9B9B;">View this in your browser</a></u>
+											</td>
+										</tr>
+                                        <tr><td align="center" style="padding-top: 10px; font-size: 11px; color: #9B9B9B; max-width:600px;"><span style="font-size: 12px; color: #9B9B9B;"><a target="_blank"
+href="https://sg-links.dreamstime.com/ls/click?upn=u001.OSWIox8piL0ugP-2BIobGW9VTTcvL274m2KTweEgHlZ0iWf4-2F0T2Wqcc03n2VRM34wiUh0-2Ft1W-2FytKE2J44mxwBX72TvNV7djsp80tcPFzG-2BsI11NjE-2BDA6xGG5FfhtrhJLvL3j9KZriDT15TuE20WVd6U-2F-2Bh2I5hG5SRV5P7Tx0bv3oQhZ8c0GvF7hepXWjPIFYqMX3yNmeMhoYiGhFCKnYEXe7-2Bxc137YLFeI8yiehc15HXLnfOUmi8xl2CIjxWSZONzwll88Sx3UYZ2CMvalg-3D-3D3izW_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvh0cED-2BXNJcYBvf9-2BqYbeygWaHqO6sxbd4VXGpObovbEBHIuVg5S5EHO1gCAzHX9RzS2G42USPTnO-2BR3LbRgFGBwIDHNJ6MaLCUfvJB3sisojE38sFVjPL8ywEEHR1x-2BrWY01-2BBcrWddLqRfsc2SWqvwkUTt9ZC3ajUTHPrgbKZw-3D-3D" style="font-size: 11px; color:#9B9B9B;">Manage your email preferences</a></span></td></tr>
+										<tr>
+											<td align="center" style="padding-top: 15px;">
+												<span style="font-size: 12px; color: #9B9B9B;"><a href="https://sg-links.dreamstime.com/ls/click?upn=u001.OSWIox8piL0ugP-2BIobGW9VTTcvL274m2KTweEgHlZ0j6LAqzqX-2Fqh8pmJ4xCuqaRziwnwIvURhLftKZTIsQaQktugV-2BXUxBWEtcaGwJr83z3-2BzzizGqo-2BVqk-2BAmjf0vYnvdIkMQGNNWqoTEmrEo6-2F5bzr-2FyaOWyY0xJIkGz4CVWh8cnvnUCvas6OeCXMETvuR25EbsVcxOaRzqXMxoiUEijFoynXIEPJqCdSFNOs3mDBRHK2jU19dbJs4gfR5VKO6E9Z_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvh0cED-2BXNJcYBvf9-2BqYbey4nQWzVsUA4Lnaqr49BlNtKdFm43hDj0IiGQHWMPKX6M-2B7-2FqbhRqesHqjQoIaH7oAig23WhTkg37nboKLpuwmKlz1qTXi2zD2XF41rLQNuA3lS7XlqabbWV1UlWw5BWjcKlhA69IN7BwDgmnYUnzlow-3D-3D" style="font-size: 12px; color: #9B9B9B;
+text-decoration: underline;">Privacy Policy</a><br>
+												Contact us at support@dreamstime.com or use this form <a href="https://sg-links.dreamstime.com/ls/click?upn=u001.OSWIox8piL0ugP-2BIobGW9VTTcvL274m2KTweEgHlZ0iwL0W5uPWtyM6TogVu5NKB68fOeg7XcT80wkZVxibxmNkoBbDtORV28gNeN0500fvm1NACvZrdWgefMqFG-2BmU-2FB1tM-2FGaMNNedTDW7mBCN8hi-2FYljDkHXEAvSMkDWo4BGUWvEn6wTNn00zNONm1ywLkEB0IpxOHwBCo2XSLk2cXnvRi8VPVCijfDSQ10hJbDVbY0cWotg8qTUpA6CLdwJvJiCb_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvh0cED-2BXNJcYBvf9-2BqYbeyC8dgOpLBRX-2FvV6kxhlxxZapWEoE-2F1Di6fwmRGhbvu-2BFFitLi3WmjnF0qSfELX5fHl80Zr2qQe-2Bju2tJWXEbHGSM3jD-2Fl9KCcE6VqmDnHsaf2HNFi5dhDoS0KCI9dKI2e6J0msyfZzD6sQLaTS7-2BkhQ-3D-3D" style="font-size: 12px; color: #9B9B9B;
+text-decoration: underline;">here</a><br>
+												1616 Westgate Circle, Brentwood, TN 37027, United States</span>
+											</td>
+										</tr>
+										<tr>
+											<td align="center" style="padding-top: 15px;">
+												<span style="font-size: 11px; color: #9B9B9B;">Copyright 2000-2025 Dreamstime.com</span>
+											</td>
+										</tr>
+									
+                                        </table>
+								
+							</td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+		</table>
+	<img src="https://sg-links.dreamstime.com/wf/open?upn=u001.KDFe8QsWax5QgjE00t6WwsEJwV651BCOuks8FSw7sFlGRLVREpxbmrN2a4KQVgVyaUUQdQLM-2FDwpCHIZmUbylU46MmgBOX-2FtUEBG9azHyTD2fD1rMzEHFtnVXncfvD7PSMFRzkHV6joKX0hG-2FgXsF9DWt2sdE-2BuC1XYqCjI4j076gZ3gp8f3I7i-2BGUOUKQkZhp8v7Tv2o0a0Mn31-2Fu-2FfgQ-3D-3D" alt="" width="1" height="1" border="0" style="height:1px !important;width:1px !important;border-width:0 !important;margin-top:0 !important;margin-bottom:0 !important;margin-right:0 !important;margin-left:0 !important;padding-top:0 !important;padding-bottom:0 !important;padding-right:0 !important;padding-left:0 !important;"/></body>
+</html>

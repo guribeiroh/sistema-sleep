@@ -1,0 +1,876 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a10:d5a0:b0:60e:f6d:cd07 with SMTP id gn32csp2543649pxb;
+        Wed, 28 May 2025 09:15:26 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IGylvH1PNd0uv1LoX/yQZkQp0RRQPhsyjl1GtAWmtD5AlmDaCFzSz7aA0sgZeEHUbCRorg6
+X-Received: by 2002:a54:4885:0:b0:406:6cbc:8098 with SMTP id 5614622812f47-4066cbc8a94mr278857b6e.33.1748448926541;
+        Wed, 28 May 2025 09:15:26 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1748448926; cv=none;
+        d=google.com; s=arc-20240605;
+        b=HNKMwG/HzPaHZmDGp8hq3CVfBsBJOVUc05A56VhOGR2Y6lQT5Tmj/NOFnDaTuw5d17
+         aKZlnYKsVoutv+TNN9RY+pt4V3NIs+vuREac07bwov5H3tbEHFAnE3kVvAbVj51mFjy6
+         jw/Jclny1Fekdnmf0nLJ8OAmCEIqGv0ud5Fty443aPEWubH2CKnjWmmwAC95ElXv1mEl
+         rMLtE+3HHTb/4EpNE11tsqQAOIS6hE4z+4dI/9RYiJN9HVg4ziq3qVeyn6YV5hC3z0wX
+         bRlOhNe8XffGHJl7hJjChj69GNFTRiNH/8z58/dvLzkQBiGtMNCYqUpx5hb4BtzEy/oO
+         aphg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:list-unsubscribe-post:precedence:mime-version:subject
+         :message-id:to:reply-to:from:date:list-unsubscribe:dkim-signature
+         :dkim-signature;
+        bh=Zx1O2iEdZQpUNasszAkq7k+22r8SJXUFdUbglyLupvA=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=FVWKkdIKnaX1KINe+Dauny0tFu5Pc7F4rJUwXIjmN7dt/R4ZwU3jvqPLofOhZ6bgbm
+         IaRdRTbQbGQelFxVH9H81xOUwV4RcS9MaydLB/QgCoz7TeeK2hfg6eBg1868APA4xpt5
+         P/OyBeVu47RaEuxhKem/NfEZGUtf1JB7cyg9v9ROdZNGt/wAOIx9NcqACRlEsrrZg9Tq
+         IJgzzz6JVWPiBL0ns/ccYbEhbA2yChKI5/5Wfp1CGnGc8+uUdQG4IfA6OUbiS0PTj2UW
+         42ZLt2Dx0sIGDyqRLDsv8XIOYxT0eoErIDEzLV1lPPWgSDLLh8ryhW/W8+P1c3S2tuYC
+         ii9w==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@bf01x.hubspotemail.net header.s=hs2 header.b="G/iKP2jA";
+       dkim=pass header.i=@iclinic.com.br header.s=hs1 header.b=JdXHdLKu;
+       spf=pass (google.com: domain of 1axbtjyw2psm5s6d43nqncpig1q1v2860maoui-agenciatdx=gmail.com@bf01x.hubspotemail.net designates 108.179.150.182 as permitted sender) smtp.mailfrom="1axbtjyw2psm5s6d43nqncpig1q1v2860maoui-agenciatdx=gmail.com@bf01x.hubspotemail.net";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=iclinic.com.br
+Return-Path: <1axbtjyw2psm5s6d43nqncpig1q1v2860maoui-agenciatdx=gmail.com@bf01x.hubspotemail.net>
+Received: from 4f2o1k.bf01x.hubspotemail.net (4f2o1k.bf01x.hubspotemail.net. [108.179.150.182])
+        by mx.google.com with ESMTPS id a1e0cc1a2514c-87e1efd3f0fsi447368241.14.2025.05.28.09.15.26
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Wed, 28 May 2025 09:15:26 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 1axbtjyw2psm5s6d43nqncpig1q1v2860maoui-agenciatdx=gmail.com@bf01x.hubspotemail.net designates 108.179.150.182 as permitted sender) client-ip=108.179.150.182;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@bf01x.hubspotemail.net header.s=hs2 header.b="G/iKP2jA";
+       dkim=pass header.i=@iclinic.com.br header.s=hs1 header.b=JdXHdLKu;
+       spf=pass (google.com: domain of 1axbtjyw2psm5s6d43nqncpig1q1v2860maoui-agenciatdx=gmail.com@bf01x.hubspotemail.net designates 108.179.150.182 as permitted sender) smtp.mailfrom="1axbtjyw2psm5s6d43nqncpig1q1v2860maoui-agenciatdx=gmail.com@bf01x.hubspotemail.net";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=iclinic.com.br
+Received: by 172.16.224.35 with SMTP id a0b2377bl4ybydtgujhqcl5058ttsq3avtbadgbcgqw;
+        Wed, 28 May 2025 16:15:21 GMT
+DKIM-Signature: v=1; s=hs2; d=bf01x.hubspotemail.net; 
+        i=@bf01x.hubspotemail.net; 
+        h=sender:from:from:reply-to:to:to:cc:cc:subject:subject:list-unsubscribe:form-sub:feedback-id:list-unsubscribe-post; 
+        a=rsa-sha256; c=relaxed/relaxed; 
+        bh=Zx1O2iEdZQpUNasszAkq7k+22r8SJXUFdUbglyLupvA=; 
+        b=G/iKP2jATA3xrcwRQNpz/5szLWox8snw5HqDhKkV7bh0HjXAV9j6NIwM+eAWf0
+         p+5E0BOOn5yeIf3MmrNkXl8D7dCkXnydZOrIyQgktJ7V/WiDwDlIiZzCHwZBTQG
+         hB64d9xZ9KABiZPI838gjxiw0eK+a5r/qG43GulPHsroQ5OKivGESTcLFmAB9pY
+         2uPe1QNuUJswbWD2JLfGGG5Ny56qGLnsCRiNWsuAy/TDKMjID+v2LpnPqwVBc0g
+         gyCP5Z3FwWZhTk2rf1qp8aHOiuODHJmi3kNkdz8rxmOgKXZ8N8ZWj5STlKC3C77
+         ysrBIkijwZc3IA+VvrJt9MXImCfg==; q=dns/txt; t=1748448921; 
+        x=1748711721;
+DKIM-Signature: v=1; s=hs1; d=iclinic.com.br; i=@iclinic.com.br; 
+        h=sender:from:from:reply-to:to:to:cc:cc:subject:subject:list-unsubscribe:form-sub:feedback-id:list-unsubscribe-post; 
+        a=rsa-sha256; c=relaxed/relaxed; 
+        bh=Zx1O2iEdZQpUNasszAkq7k+22r8SJXUFdUbglyLupvA=; 
+        b=JdXHdLKuvQJaAGsSJJZc9xkVg7pa+sFLPceEpxiMV1s3q4yjHoNVtPGLBFqhjM
+         CnkhtAu+Sv/gmcF5zHMFLHbOuBl00tf2OwI1PFtkF01VOP6E8GSrQ26C0oNLQAX
+         dIzeRmmC/owgLlACd2DjOir6qOF4WzFdOoYbWOnSwbymWjW/rcoJDLTuAZfGBQu
+         6lJqvOl5QItDMDeZjdM1P7WGBGYsdkHzgry8JwzzRepY56c7FzYsjCBNaDGUHpT
+         wZn1T97NKIZxOTDymco/umicBEm+pasloUSeKABzwtXpGRKB+6COdI6pJFsqLIx
+         rH00yXmX5h5Z1hfjIl5HNaieSWiw==; q=dns/txt; t=1748448921; 
+        x=1748711721;
+Return-Path: <1axbtjyw2psm5s6d43nqncpig1q1v2860maoui-agenciatdx=gmail.com@bf01x.hubspotemail.net>
+X-HS-Cid: 1axe1uh59geexe2373tq9p6y3ukzz2jkyf8t2y
+List-Unsubscribe: <mailto:1axc30zdfpvmfvglqcxiip2zl3e5onxjzuwvnu-agenciatdx=gmail.com@bf01x.hubspotemail.net?subject=unsubscribe>, <https://hs-5057975.s.hubspotemail.net/subscription-preferences/v2/unsubscribe-all?data=W2nXS-N30h-FTW4p7dD_2Pt9rCW1LllkG3H5dlKW2B3bGN3V_q7tW21gD6L1ND0zmW3zkYn245x2hkW22XDwy43SmQdW1XbZK42MP2byW2PSzgZ2YC8_zW2HK9bP2HDdGdW3ZWq8D4mczkXW2ThCks2CtlLxW2FKnPt3bwrgZW3yZ5Y-4rHFNYW1SwKwk2CZ9yhW2TNn4p30k9_bW2r1W1R2KK3pjW367t6l1Bv9ssW43yWDS258J0kW3XH6tv1BCn6bW4pxSLW3_K9Z-W47T7Mc1S33Z0W41S8jF3hXcsZW41qgnK2RKgT-W3T24Sr2PSBdrW2nWFc_3T6kxMW3LG-KD1BhhT8W4m9yRg3ZVFjpW23l-R13X_FftW2qNPJ64hhk94W2RJsJL4rkRHvW2-MnHF3XN5cLW34jt8z47BcynW47zM4P3B_STpW4phdtR2TM6HxW4kl6Z72HzKd4W1Z75R32CHZyxW4tGy3t4hL1YPW45VBmr3T4Gy7W2t6Kdg4tpTtXW4hN-BP2y2YbmW41C-RH3gy6X7W2pbrnB1Vk1QxW49jrHF3SwlTsW4fyMq03SBYr8f3XLsrQ04>
+Date: Wed, 28 May 2025 13:15:21 -0300
+From: Afya iClinic <marketing@iclinic.com.br>
+Reply-To: marketing@iclinic.com.br
+To: agenciatdx@gmail.com
+Message-ID: <1748448915833.11860927-1bf9-47c0-bbb4-52467f3f17aa@bf01x.hubspotemail.net>
+Subject: =?utf-8?Q?Sua_cl=C3=ADnica_merece_mais_tempo_para_cuidar_de_pacientes?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_415505_22799622.1748448921554"
+Precedence: bulk
+X-Report-Abuse-To: abuse@hubspot.com (see
+ https://policy.hubspot.com/abuse-complaints)
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: aedao1l:aigaswg0:aidf:HubSpot
+
+------=_Part_415505_22799622.1748448921554
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Teste por 7 dias uma rotina m=C3=A9dica mais leve
+
+C=C3=B3pia de (1) teste
+
+Ol=C3=A1 Gustavo Ribeiro, tudo bem?
+
+Sabemos que administrar uma cl=C3=ADnica vai muito al=C3=A9m de atender pac=
+ientes. Conciliar prontu=C3=A1rios, agenda, finan=C3=A7as, gerir a sua equi=
+pe e ainda manter tudo funcionando com qualidade=E2=80=A6 n=C3=A3o =C3=A9 s=
+imples.
+
+O Afya iClinic, um software feito para simplificar sua rotina e ajudar na g=
+est=C3=A3o, sem complica=C3=A7=C3=B5es.
+
+Teste gratuitamente (https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6zc0=
+4/VVvpXB1r8Zk_W72h1f82B5c31W6cqVBw5x6m7wN4qMxLn3gVDYW7Y8-PT6lZ3q6W4fZ2v31Z8=
+KpvW89zB7_4k6DTrW5syWzP4fzyJ2VcXMnr92pM4rW9ftGR88_4jhzW3dFMLm4Bsn6hW6Y7Hf-7=
+9JnFZMBr52qcfGwTW6DKh7j5433YBW7KSNPg5_TZnHW7-t8pF3yH7PXVpKZS57kSnBQW7sfyLs3=
+cMLlzW74kNNX2Ms0LmW6p6-7t5vv_XSW7vNVdg5J_XlkW83MkHc3_NKBPV4hfk95ZfsD7W7LSvL=
+B8b_kCwN3tx5svP-rk-W6ngbhB5sM2qmW3XpgJQ2y32hmW2w0tq11VrHpKW5QPsGd1dGX72MlQZ=
+Lr3g4ZWW3N9pg53CCzZJf4mS68j04 )
+
+Com ele, voc=C3=AA pode:
+
+=E2=9C=85 Organizar sua agenda e evitar faltas ou sobrecargas
+
+=E2=9C=85 Ter o hist=C3=B3rico dos pacientes sempre =C3=A0 m=C3=A3o, de for=
+ma segura
+
+=E2=9C=85 Acompanhar o financeiro da cl=C3=ADnica com mais clareza
+
+=E2=9C=85 Centralizar tudo em um s=C3=B3 lugar, 100% online
+
+E o melhor: voc=C3=AA pode testar por 7 dias, sem custo e sem compromisso.
+
+Se precisar, fale com o nosso time de vendas:
+
+Falar com especialista (https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6=
+zc04/VVvpXB1r8Zk_W72h1f82B5c31W6cqVBw5x6m7wN4qMxKP5fr76W6N1X8z6lZ3nvN6Z7mwH=
+fGqlpW791KyP4nWxTyW8yJyd66d-45-Vc7WQm5fkQGwVkR31h1N1Fs-W5qfFMK92wmpZW6Myj_k=
+7fcpbRN2_-Z453GylHV8Wn3h5RL4rzVsFcmK8LpHz7W4k2TJS6pP03gW6M133F7M3Xx-N1ybjkr=
+QvTdjN95lNXBMn-mbW9dp2-w4-QnVtW6hw5gh6ZbDyKW48qW1H5qbKYZW6QRKSL6RWJR6W159L9=
+K5tkDCFW5LvZpq4fDK4YW8vM0q34rQ-4GW4tbhHh5lgQ1XN8gRQ_7T8f8kVsgXXQ7h5W9PW2tBw=
+9h2X9djrW6w-Rhj5NS4ZtW3ztxsx4P4Q0kW1W3DYl1H3D-gW5RKdq17sl_y0W3p37QL2QyyngW1=
+bjbnS42VRrdW69_gDZ54rNn_W2-6VRH4f0jN0W3rXdv22pyfJqW6dQWdz2C8lf8W5y0gNg4l6lL=
+FW1zyT2x6G9PPyW8WfbVr6cQqJff7QcBd404 )
+
+Experimente uma gest=C3=A3o mais leve e pr=C3=A1tica =E2=80=94 com mais tem=
+po para o que realmente importa: seus pacientes.
+
+Conte com a gente!
+
+Equipe Afya iClinic
+
+Fb (https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6zc04/VVvpXB1r8Zk_W72=
+h1f82B5c31W6cqVBw5x6m7wN4qMxL43pyd0W7lCdLW6lZ3kHW8fWQHN4lnX03W2ZSTF68GHksVW=
+6xc4QL1j4M7gW7k5HcM6qgn_5W5_BQ4b6SJf5mW2CXXZv2bVV64W4CvJ-k8jNw8mW1y9cRc8LSF=
+KPW6P_93m3PPqTqW1mNVqv86_ZgCW3_1HXv7RBThHW8n-9dh2P7TD_N6qjL4zpnKqyVm5WB676k=
+K9nW5J9WdF46ZhjzW7Xjphf3x8L4wW7pbQ8J2bjbFgW2tGrWY7kkrKCW3qMPpZ2YjPp9W86fkLJ=
+3l0zk3W1L0p_h3hFyZyV1jg442dPh03W7YqwxB57nHz0W4SZpQ373PDW4f5P78w604 )
+X (https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6zc04/VVvpXB1r8Zk_W72h=
+1f82B5c31W6cqVBw5x6m7wN4qMxL43pyd0W7lCdLW6lZ3pMW2PWQzg4D00g-W4jJF8N6kSzBfW4=
+--l9K2VwfxzW4F5twq19kCdGW5h0Klc3sYCCzW6H9Mvm1JCRP9W4R101h8X2gm1N2kp7vZwKHzF=
+W9hmPZ1646WgvW6NJ1fY76dLvcW6Jmj7935c82NW7h6H4t6s2l4pW6KfsL85K1gvZW9kl9wy3g0=
+h2gW6ZwSlB3LdLkvW453bdN29ydLzW3Gj3df6sssWCW2y_sP-475x_9W1-p_FP8JtDbWW6x99GY=
+5lVr0gW8l84H_6R0QRHV9ShNg6mWvRyW6rXJsq8LjTYnVZJT2c8GPhsQf3tLDwl04 ) Ig (htt=
+ps://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6zc04/VVvpXB1r8Zk_W72h1f82B5=
+c31W6cqVBw5x6m7wN4qMxLn3pyd0W7Y8-PT6lZ3pGW9cyy543zZ8JsV-3Xv27KTl1zW5nH0Lt2F=
+rCMfW2qN1RS1JSLY4W7_9k5Q1dPldtW8gRHLY4Mj0xmW6vJf8j19_7lsW6Ty7Dp7RhRxvW77H__=
+_7yY_cPW8GLpZ94DDxJsW1p9TL26cX19yW6Vnq6Z4S5bhVW7jdmKg8vZnKSW2P7CfY7K7_r9W2L=
+1MxZ3XyGZGVNT1ll1BRB7-W7KBwz66D1yf8W83sRNY491TD5W7K6hGt7FSfY7W3_ww1C2TFShFW=
+59j64V1N1LrrW1dNqqy36rcp1VP-tW97FLv1XW10qDSD1g2nGJW9h_LF-2BVVJyMwNVSg7LlTJf=
+1rMM8C04 )
+Yt (https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6zc04/VVvpXB1r8Zk_W72=
+h1f82B5c31W6cqVBw5x6m7wN4qMxLH3pyd0W8wLKSR6lZ3lKW594M-d8v_ZrkN74_Fk0VMy0xW8=
+KTcQ72lsVsDW2VwSV76KsBH2W5fxHBr6JW8JWW1n_kzf3bwP7KW5RYgcb4WvqLtW3HSpnz10BtX=
+kW1vFPmH98qSk0W8dSV_B3Mp6PkW6mP0jb4jvSd7VP_J055ZQ506W4cS-L4282nzVW1BzBYp4k8=
+03gW3M9k3F9cSJxKW7G2btX54NhrwW7qPVcn7tr33mW43nvV97LF5D7W6mTt_f3fvkKKW2Rw7sq=
+3try_JW99cG5s5x6QcGW96VC0L6bpp5qW201TXm2VVbJfW8cqTz_184nQ9N58MFJYXC6fHVfjGl=
+V5Y8c8pW2bG9tS4Z-KsNW94Vm-k3NK8M_f5k5LFW04 )
+
+Equipe Afya -, Qualquer d=C3=BAvida, fale conosco no WhatsApp:, (11)9330583=
+65, .
+
+Unsubscribe (https://hs-5057975.s.hubspotemail.net/hs/preferences-center/en=
+/direct?data=3DW2nXS-N30h-LJW36kVgg4ffSscW3LNPvM2-cFJLW2vCdz630FKhvW2MSHr64=
+rF89MW1Sz7pN4cLV_jW2xB6H92FY7K2W4tjnx32vQpv-W2w4mbx3b2V_0W34kdcX32mxhhW2Rtk=
+Cd1ZmxKQW2Pn-kg1Z9CyYW49rthW45xvqzW38dj5y34gkgQW2WMP662z_ShjW4chk-H3zfJYQW2=
+Ft6TL4mk1vGW3BV88D2TQpz_W2xFSDC1V3M-6W2zLLTm1NdGjvW1SlZzq2RDfwsW3XLXXr251bh=
+BW2PxTzv3zhqpbW3VLLz62RNZ06W3VJCFk49Q2tNW2-Jn4k47m78PW3BLG3J4pkf8HW20XmXy45=
+xTwtW45BPQ41_r52nW2TQ4rC1V3JFnW4rC0nQ3z4F7jW3b9-cM2z-91LW1Sqfy54hfjS9W1Xsk0=
+k3NF2HjW43qWNN2MR6jtW3W4pMZ1LyYtgW2-HCcv212rtDW4cJnfQ1Vs911W2KNQvm2TkfrcW4h=
+rcjh1VbPHnW36j_dL2YtZhLW1Qs62D49lqKxW4fGYKh21mCQMW3ZY6DK32J2ftW2xxd2n47sXPY=
+W1VhLLZ3BTJzp0&_hsenc=3Dp2ANqtz-_7-DDtYCZVycEvLLm9GrelULnq1RBXztfCVo-hXbvDK=
+7YnVsK6XinH73dgxkymhpZ8vHLHjiPafkvKEjs6fvH_P9VHNw&_hsmi=3D363665618 )
+Manage preferences (https://hs-5057975.s.hubspotemail.net/hs/preferences-ce=
+nter/en/page?data=3DW2nXS-N30h-LJW36kVgg4ffSscW3LNPvM2-cFJLW2vCdz630FKhvW2M=
+SHr64rF89MW1Sz7pN4cLV_jW2xB6H92FY7K2W4tjnx32vQpv-W2w4mbx3b2V_0W34kdcX32mxhh=
+W2RtkCd1ZmxKQW2Pn-kg1Z9CyYW49rthW45xvqzW38dj5y34gkgQW2WMP662z_ShjW4chk-H3zf=
+JYQW2Ft6TL4mk1vGW3BV88D2TQpz_W2xFSDC1V3M-6W2zLLTm1NdGjvW1SlZzq2RDfwsW3XLXXr=
+251bhBW2PxTzv3zhqpbW3VLLz62RNZ06W3VJCFk49Q2tNW2-Jn4k47m78PW3BLG3J4pkf8HW20X=
+mXy45xTwtW45BPQ41_r52nW2TQ4rC1V3JFnW4rC0nQ3z4F7jW3b9-cM2z-91LW1Sqfy54hfjS9W=
+1Xsk0k3NF2HjW43qWNN2MR6jtW3W4pMZ1LyYtgW2-HCcv212rtDW4cJnfQ1Vs911W2KNQvm2Tkf=
+rcW4hrcjh1VbPHnW36j_dL2YtZhLW1Qs62D49lqKxW4fGYKh21mCQMW3ZY6DK32J2ftW2xxd2n4=
+7sXPYW1VhLLZ3BTJzp0&_hsenc=3Dp2ANqtz-_7-DDtYCZVycEvLLm9GrelULnq1RBXztfCVo-h=
+XbvDK7YnVsK6XinH73dgxkymhpZ8vHLHjiPafkvKEjs6fvH_P9VHNw&_hsmi=3D363665618 )
+------=_Part_415505_22799622.1748448921554
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www=
+.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns=3D"http://www.w3=
+.org/1999/xhtml" xmlns:o=3D"urn:schemas-microsoft-com:office:office" xmlns:=
+v=3D"urn:schemas-microsoft-com:vml" lang=3D"en"><head>
+    <title>Sua cl=C3=ADnica merece mais tempo para cuidar de pacientes</tit=
+le>
+    <meta property=3D"og:title" content=3D"Sua cl=C3=ADnica merece mais tem=
+po para cuidar de pacientes">
+    <meta name=3D"twitter:title" content=3D"Sua cl=C3=ADnica merece mais te=
+mpo para cuidar de pacientes">
+   =20
+   =20
+   =20
+<meta name=3D"x-apple-disable-message-reformatting">
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+    <!--[if gte mso 9]>
+  <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    <w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com:office:word">
+      <w:DontUseAdvancedTypographyReadingMail/>
+    </w:WordDocument>
+  </xml>
+ =20
+  <style>
+    ul > li {
+      text-indent: -1em;
+    }
+  </style>
+<![endif]-->
+<!--[if mso]>
+<style type=3D"text/css">
+ body, td {font-family: Arial, Helvetica, sans-serif;}
+ .hse-body-wrapper-table {background-color: #ffffff;}
+</style>
+<![endif]-->
+<!--[if mso | IE]>
+  <style type=3D"text/css">
+    .hse-column-container { border: none !important; padding: 0 !important;=
+ }
+  </style>
+<![endif]-->
+   =20
+     =20
+ =20
+ =20
+   =20
+  <meta name=3D"generator" content=3D"HubSpot"><meta property=3D"og:url" co=
+ntent=3D"http://iclinic-com-br-5057975.hs-sites.com/-temporary-slug-98e881c=
+0-8b17-4d6f-b4a2-8f36b925e1f6"><meta name=3D"robots" content=3D"noindex,fol=
+low"><!--[if !((mso)|(IE))]><!-- --><style type=3D"text/css">@media only sc=
+reen and (max-width:639px){img.stretch-on-mobile,.hs_rss_email_entries_tabl=
+e img,.hs-stretch-cta .hs-cta-img{height:auto !important;width:100% !import=
+ant}
+.display_block_on_small_screens{display:block}.hs_padded{padding-left:20px =
+!important;padding-right:20px !important}
+.hs-hm,table.hs-hm{display:none}.hs-hd{display:block !important}table.hs-hd=
+{display:table !important}
+}@media only screen and (max-width:639px){ul,blockquote{margin:0;padding:1e=
+m 40px}
+}@media only screen and (max-width:639px){.hse-border-m{border-left:1px sol=
+id #ccc !important;border-right:1px solid #ccc !important;box-sizing:border=
+-box}
+.hse-border-bottom-m{border-bottom:1px solid #ccc !important}.hse-border-to=
+p-m{border-top:1px solid #ccc !important}
+.hse-border-top-hm{border-top:none !important}.hse-border-bottom-hm{border-=
+bottom:none !important}
+}.moz-text-html .hse-column-container{max-width:600px !important;width:600p=
+x !important}
+.moz-text-html .hse-column{display:table-cell;vertical-align:top}.moz-text-=
+html .hse-section .hse-size-12{max-width:600px !important;width:600px !impo=
+rtant}
+@media only screen and (min-width:640px){.hse-column-container{max-width:60=
+0px !important;width:600px !important}
+.hse-column{display:table-cell;vertical-align:top}.hse-section .hse-size-12=
+{max-width:600px !important;width:600px !important}
+}@media only screen and (max-width:639px){.hse-body-wrapper-td{padding-top:=
+20px !important}
+#section-0 .hse-column-container{padding-top:0px !important;padding-bottom:=
+0px !important}
+#section-0 .hse-column-container{background-color:#fff !important} }@media =
+only screen and (max-width:639px){.hse-body-wrapper-td{padding-bottom:20px =
+!important}
+#section-1 .hse-column-container{padding-top:0px !important;padding-bottom:=
+0px !important;background-color:transparent !important}
+#section-1 .hse-column-container{background-color:transparent !important} }=
+</style><!--<![endif]--><style type=3D"text/css">#hs_body #hs_cos_wrapper_m=
+ain a[x-apple-data-detectors]{color:inherit !important;text-decoration:none=
+ !important;font-size:inherit !important;font-family:inherit !important;fon=
+t-weight:inherit !important;line-height:inherit !important}
+a{text-decoration:underline}p{margin:0}body{-ms-text-size-adjust:100%;-webk=
+it-text-size-adjust:100%;-webkit-font-smoothing:antialiased;moz-osx-font-sm=
+oothing:grayscale}
+table{border-spacing:0;mso-table-lspace:0;mso-table-rspace:0}table,td{borde=
+r-collapse:collapse}
+img{-ms-interpolation-mode:bicubic}p,a,li,td,blockquote{mso-line-height-rul=
+e:exactly}</style></head>
+  <body id=3D"hs_body" bgcolor=3D"#ffffff" data-new-gr-c-s-loaded=3D"14.108=
+2.0" class=3D"body" style=3D"margin:0 !important; font-family:Arial, sans-s=
+erif; font-size:15px; color:#23496d; word-break:break-word; width:100%; hei=
+ght:100%; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; padding=
+:0; Margin:0">
+    <div id=3D"preview_text" style=3D"display:none;font-size:1px;color:#fff=
+fff;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;=
+" lang=3D"en">Teste por 7 dias uma rotina m=C3=A9dica mais leve</div>
+   =20
+<!--[if gte mso 9]>
+<v:background xmlns:v=3D"urn:schemas-microsoft-com:vml" fill=3D"t">
+    <v:fill type=3D"tile" size=3D"100%,100%" color=3D"#ffffff"/>
+</v:background>
+<![endif]-->
+    <div class=3D"hse-body-background" lang=3D"en" style=3D"background-colo=
+r:#ffffff" bgcolor=3D"#ffffff">
+      <table role=3D"presentation" class=3D"hse-body-wrapper-table" cellpad=
+ding=3D"0" cellspacing=3D"0" style=3D"margin:0; padding:0; width:100% !impo=
+rtant; min-width:320px !important; height:100% !important" width=3D"100%" h=
+eight=3D"100%">
+        <tbody><tr>
+          <td class=3D"hse-body-wrapper-td" valign=3D"top" style=3D"font-fa=
+mily:Arial, sans-serif; font-size:15px; color:#23496d; word-break:break-wor=
+d; padding-top:20px; padding-bottom:20px">
+            <div id=3D"hs_cos_wrapper_main" class=3D"hs_cos_wrapper hs_cos_=
+wrapper_widget hs_cos_wrapper_type_dnd_area" style=3D"color: inherit; font-=
+size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget" d=
+ata-hs-cos-type=3D"dnd_area">  <div id=3D"section-0" class=3D"hse-section h=
+se-section-first" style=3D"padding-left:10px; padding-right:10px">
+   =20
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#ffffff" bg=
+color=3D"#ffffff">
+   =20
+    <!--[if (mso)|(IE)]>
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-0-0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:b=
+reak-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module_174836693898=
+91" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modul=
+e" style=3D"color: inherit; font-size: inherit; line-height: inherit;" data=
+-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><meta charset=
+=3D"UTF-8"><meta content=3D"width=3Ddevice-width, initial-scale=3D1" name=
+=3D"viewport"><meta name=3D"x-apple-disable-message-reformatting"><meta htt=
+p-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"><meta content=3D"telephon=
+e=3Dno" name=3D"format-detection"><title>C=C3=B3pia de (1) teste</title> <!=
+--[if (mso 16)]><style type=3D"text/css"> a {text-decoration: none;}  </sty=
+le><![endif]--><!--[if gte mso 9]><style>sup { font-size: 100% !important; =
+}</style><![endif]--><!--[if gte mso 9]><noscript> <xml> <o:OfficeDocumentS=
+ettings> <o:AllowPNG></o:AllowPNG> <o:PixelsPerInch>96</o:PixelsPerInch> </=
+o:OfficeDocumentSettings> </xml> </noscript>
+<![endif]--><!--[if !mso]><!-- --><link href=3D"https://fonts.googleapis.co=
+m/css?family=3DRoboto:400,400i,700,700i" rel=3D"stylesheet"><!--<![endif]--=
+><!--[if mso]><xml> <w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com:of=
+fice:word"> <w:DontUseAdvancedTypographyReadingMail/> </w:WordDocument> </x=
+ml>
+<![endif]--><style type=3D"text/css">.rollover:hover .rollover-first { max-=
+height:0px!important; display:none!important;}.rollover:hover .rollover-sec=
+ond { max-height:none!important; display:block!important;}.rollover span { =
+font-size:0px;}u + .body img ~ div div { display:none;}#outlook a { padding=
+:0;}span.MsoHyperlink,span.MsoHyperlinkFollowed { color:inherit;}a.p {  tex=
+t-decoration:none!important;}a[x-apple-data-detectors],#MessageViewBody a {=
+ color:inherit!important; text-decoration:none!important; font-size:inherit=
+!important; font-family:inherit!important; font-weight:inherit!important; l=
+ine-height:inherit!important;}.f { display:none; float:left; overflow:hidde=
+n; width:0; max-height:0; line-height:0; }@media only screen and (max-width=
+:600px) {.bf { padding-right:0px!important } .be { padding-bottom:20px!impo=
+rtant } *[class=3D"gmail-fix"] { display:none!important }
+ p, a { line-height:150%!important } h1, h1 a { line-height:120%!important =
+} h2, h2 a { line-height:120%!important } h3, h3 a { line-height:120%!impor=
+tant } h4, h4 a { line-height:120%!important } h5, h5 a { line-height:120%!=
+important } h6, h6 a { line-height:120%!important } .bb p { } .ba p { } h1 =
+{ font-size:30px!important; text-align:center } h2 { font-size:24px!importa=
+nt; text-align:left } h3 { font-size:20px!important; text-align:left } h4 {=
+ font-size:24px!important; text-align:left } h5 { font-size:20px!important;=
+ text-align:left } h6 { font-size:16px!important; text-align:left } .bc p, =
+.bc a { font-size:14px!important } .bb p, .bb a { font-size:14px!important =
+} .ba p, .ba a { font-size:14px!important } .v .rollover:hover .rollover-se=
+cond, .w .rollover:hover .rollover-second, .x .rollover:hover .rollover-sec=
+ond { display:inline!important } .u { display:inline-table }
+ a.p, button.p { font-size:18px!important; padding:10px 20px 10px 20px!impo=
+rtant; line-height:120%!important } a.p, button.p, .t { display:inline-bloc=
+k!important } .o, .o .p, .q, .q td, .d { display:inline-block!important } .=
+i table, .j table, .k table, .i, .k, .j { width:100%!important; max-width:6=
+00px!important } .adapt-img { width:100%!important; height:auto!important }=
+ table.c, .esd-block-html table { width:auto!important } .h-auto { height:a=
+uto!important } .a .b, .a .b * { font-size:16px!important; line-height:150%=
+!important } }@media screen and (max-width:384px) {.mail-message-content { =
+width:414px!important } }</style>
+  <div dir=3D"ltr" class=3D"es-wrapper-color" lang=3D"pt" style=3D"backgrou=
+nd-color:#ECEFF4"><!--[if gte mso 9]><v:background xmlns:v=3D"urn:schemas-m=
+icrosoft-com:vml" fill=3D"t"> <v:fill type=3D"tile" color=3D"#eceff4"></v:f=
+ill> </v:background><![endif]--><table width=3D"100%" cellspacing=3D"0" cel=
+lpadding=3D"0" class=3D"es-wrapper" style=3D"mso-table-lspace:0pt;mso-table=
+-rspace:0pt;border-collapse:collapse;border-spacing:0px;padding:0;Margin:0;=
+width:100%;height:100%;background-repeat:repeat;background-position:center =
+top;background-color:#ECEFF4"><tbody><tr>
+<td valign=3D"top" style=3D"font-family:Arial, sans-serif; font-size:15px; =
+color:#23496d; word-break:break-word; padding:0; Margin:0"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" align=3D"center" class=3D"j" style=3D"mso-table-=
+lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px=
+;width:100%;table-layout:fixed !important;background-color:transparent;back=
+ground-repeat:repeat;background-position:center top"><tbody><tr><td align=
+=3D"center" style=3D"font-family:Arial, sans-serif; font-size:15px; color:#=
+23496d; word-break:break-word; padding:0; Margin:0"><table bgcolor=3D"#ffff=
+ff" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" class=3D"bc" style=
+=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;bord=
+er-spacing:0px;background-color:#FFFFFF;width:600px"><tbody><tr><td align=
+=3D"left" style=3D"font-family:Arial, sans-serif; font-size:15px; color:#23=
+496d; word-break:break-word; padding:0; Margin:0; padding-right:20px"><tabl=
+e cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"mso-table-lsp=
+ace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"><=
+tbody><tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:Arial, sans-serif;=
+ font-size:15px; color:#23496d; word-break:break-word; padding:0; Margin:0;=
+ width:580px" width=3D"580"><table cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collap=
+se:collapse;border-spacing:0px"><tbody><tr><td align=3D"center" style=3D"fo=
+nt-family:Arial, sans-serif; color:#23496d; word-break:break-word; padding:=
+0; Margin:0; padding-top:30px; padding-bottom:25px; padding-left:25px; font=
+-size:0px"><img src=3D"https://dlbqtg.stripocdn.email/content/guids/CABINET=
+_4c886eb3121dfd4ad17bb22c3661a9d16ce5519946f27d93a6275513e10e99ef/images/af=
+yaexc_o75.gif" alt=3D"" width=3D"300" class=3D"adapt-img" style=3D"display:=
+block; font-size:14px; border:0; outline:none; text-decoration:none" height=
+=3D"38"></td> </tr></tbody></table></td></tr></tbody></table></td></tr> <tr=
+><td align=3D"left" style=3D"font-family:Arial, sans-serif; font-size:15px;=
+ color:#23496d; word-break:break-word; padding:0; Margin:0"><table cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"mso-table-lspace:0pt;ms=
+o-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"><tbody><tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:Arial, sans-serif;=
+ font-size:15px; color:#23496d; word-break:break-word; padding:0; Margin:0;=
+ width:600px" width=3D"600"><table cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collap=
+se:collapse;border-spacing:0px"><tbody><tr><td align=3D"center" style=3D"fo=
+nt-family:Arial, sans-serif; color:#23496d; word-break:break-word; padding:=
+0; Margin:0; font-size:0px"><a target=3D"_blank" href=3D"https://cC6zc04.na=
+1.hubspotlinks.com/Ctc/ZS+113/cC6zc04/VVvpXB1r8Zk_W72h1f82B5c31W6cqVBw5x6m7=
+wN4qMxLn3hKBbW7Y8-PT6lZ3lCN5m_KVKYF2Q5W6Mqqt_8YdQjxW29sGYT4bmRhPW2XMtnr3rwJ=
+xJW8ZxFG56k8Cw5TkW4B5bc1QKW23mYQy1HqVlmVxPlmK8xcvn1W719wF577jbRjW2Qv13y3DN-=
+_YW1F_Pq9426wsWV8SzsJ4_495TW80sNgv3cz62GVWfm428rFClNW2_cPR78rlRNpW9j5TXg3XZ=
+BqQN9f0XmkGfHBFW37gBjf4NZPhDVJW5R9309J2pW6lzqVq9cLnPKW4x3fLp5ct2DBW85NVNT1K=
+0yJHN2_K15kYWtNTW4ZYtS-4SyXD6W7vMYKd6Vv_89W3dsrYB78p74Qf71FCSF04" style=3D"=
+mso-line-height-rule:exactly; text-decoration:none; color:#2E3440; font-siz=
+e:12px" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"sj2wRX0j"><img src=3D"h=
+ttps://dlbqtg.stripocdn.email/content/guids/CABINET_623b418b9d2e91d60e120f6=
+08458ea0f0cc9287be3ee132085dd60be2a957af9/images/header2.png" alt=3D"" widt=
+h=3D"600" class=3D"adapt-img" style=3D"display:block; font-size:14px; borde=
+r:0; outline:none; text-decoration:none" height=3D"169"></a> </td></tr></tb=
+ody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr><=
+/tbody></table>
+ <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" class=3D"i" st=
+yle=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;b=
+order-spacing:0px;width:100%;table-layout:fixed !important"><tbody><tr><td =
+align=3D"center" style=3D"font-family:Arial, sans-serif; font-size:15px; co=
+lor:#23496d; word-break:break-word; padding:0; Margin:0"><table bgcolor=3D"=
+#ffffff" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" class=3D"bb" =
+style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse=
+;border-spacing:0px;background-color:#FFFFFF;width:600px"><tbody><tr>
+<td align=3D"left" bgcolor=3D"#f0f7ff" background=3D"https://dlbqtg.stripoc=
+dn.email/content/guids/CABINET_cb697d124ead8684c5a1b87d00a8228d1feb07b7be52=
+5013b679146b9d5c42b1/images/frame_32_MJm.png" style=3D"font-family:Arial, s=
+ans-serif; font-size:15px; color:#23496d; word-break:break-word; padding:20=
+px; Margin:0; background-color:#f0f7ff; background-image:url(https://dlbqtg=
+.stripocdn.email/content/guids/CABINET_cb697d124ead8684c5a1b87d00a8228d1feb=
+07b7be525013b679146b9d5c42b1/images/frame_32_MJm.png); background-repeat:no=
+-repeat; background-position:left top"><table width=3D"100%" cellspacing=3D=
+"0" cellpadding=3D"0" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;bo=
+rder-collapse:collapse;border-spacing:0px"><tbody><tr><td valign=3D"top" al=
+ign=3D"center" class=3D"bf be" style=3D"font-family:Arial, sans-serif; font=
+-size:15px; color:#23496d; word-break:break-word; padding:0; Margin:0; widt=
+h:560px" width=3D"560"><table width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:c=
+ollapse;border-spacing:0px"><tbody><tr>
+<td align=3D"center" style=3D"font-family:Arial, sans-serif; font-size:15px=
+; color:#23496d; word-break:break-word; padding:0; Margin:0; padding-top:20=
+px"><p style=3D"Margin:0;mso-line-height-rule:exactly;font-family:-apple-sy=
+stem, blinkmacsystemfont, 'segoe ui', roboto, helvetica, arial, sans-serif,=
+ 'apple color emoji', 'segoe ui emoji', 'segoe ui symbol';line-height:24px;=
+letter-spacing:0;color:#2E3440;font-size:16px">Ol=C3=A1 Gustavo Ribeiro, tu=
+do bem?</p> <p style=3D"Margin:0;mso-line-height-rule:exactly;font-family:-=
+apple-system, blinkmacsystemfont, 'segoe ui', roboto, helvetica, arial, san=
+s-serif, 'apple color emoji', 'segoe ui emoji', 'segoe ui symbol';line-heig=
+ht:24px;letter-spacing:0;color:#2E3440;font-size:16px;text-align:left"><br>=
+</p>
+<p style=3D"Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helve=
+tica neue', helvetica, sans-serif;line-height:21px;letter-spacing:0;color:#=
+2E3440;font-size:14px;text-align:left">Sabemos que administrar uma cl=C3=AD=
+nica vai muito al=C3=A9m de atender pacientes. Conciliar prontu=C3=A1rios, =
+agenda, finan=C3=A7as, gerir a sua equipe e ainda manter tudo funcionando c=
+om qualidade=E2=80=A6 n=C3=A3o =C3=A9 simples. &nbsp;<br> <br>O <strong>Afy=
+a iClinic</strong>, um software feito para simplificar sua rotina e ajudar =
+na gest=C3=A3o, sem complica=C3=A7=C3=B5es.</p></td></tr> <tr>
+<td align=3D"center" style=3D"font-family:Arial, sans-serif; font-size:15px=
+; color:#23496d; word-break:break-word; Margin:0; padding-bottom:25px; padd=
+ing-top:5px; padding-right:10px; padding-left:10px"><!--[if mso]><a href=3D=
+"https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6zc04/VVvpXB1r8Zk_W72h1f=
+82B5c31W6cqVBw5x6m7wN4qMxLn3gVDYW7Y8-PT6lZ3mbN8v7q-qv-X2ZW3gtYhR1yJx0yW2CJL=
+4y8RHxxBW9gDC867zF-3mW5BKvMZ9jY9hmVrvF2-3lLfhjVpKrmy3RbvDsW2vlr0y7WM9WmV8ND=
+tf4nW37pW3x9sC55vJQrTV259TM7vZZswW2VYmVg7-7t4pN5WLT4wmHcYyN6NNs986kKtvW3h4f=
+Db3Lqr5-W1BDL_g8T0yxJVwQWCp8pksrsV7z8p04Whs7lW65BQbh8XdMwkN914VLQwsHKFW3hvN=
+LG5NrnTPW8-t9724wYKC1W643T_Z96W3z5W3rJMsv5j0HlgN4c5yCmndDDGW1qXyMN81gt3-f5m=
+ZxsM04" target=3D"_blank" hidden> <v:roundrect xmlns:v=3D"urn:schemas-micro=
+soft-com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" esdevvmlbut=
+ton href=3D"https://app.iclinic.com.br/new/cadastro/email?utm_source=3Dhubs=
+pot&amp;utm_medium=3Demail&amp;utm_campaign=3Dpontual_leadstrial&amp;utm_te=
+rm=3D28-05-2025" style=3D"height:41px; v-text-anchor:middle; width:258px" a=
+rcsize=3D"50%" stroke=3D"f" fillcolor=3D"#ce0058"> <w:anchorlock></w:anchor=
+lock> <center style=3D"color:#ffffff; font-family:arial, &quot;helvetica ne=
+ue&quot;, helvetica, sans-serif; font-size:15px; font-weight:700; line-heig=
+ht:15px; mso-text-raise:1px">Teste gratuitamente</center> </v:roundrect></a=
+>
+<![endif]--><!--[if !mso]><!-- --><span class=3D"t msohide" style=3D"border=
+-style:solid;border-color:transparent;background:#ce0058;border-width:0px;d=
+isplay:inline-block;border-radius:30px;width:auto;mso-hide:all"><a href=3D"=
+https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6zc04/VVvpXB1r8Zk_W72h1f8=
+2B5c31W6cqVBw5x6m7wN4qMxLn3hKBbW7Y8-PT6lZ3lwW2dfPR44qdt4tN7H7xWKs_HVqW8Jmj3=
+03XzlzzW7W5SH57pwHb4W7b0g_J137TsRW8z57QY8bLf9NW8R7MBb7P6qCTW3LjgF92hmxZ6W4s=
+h3Kv6zknR5W1gJrgr1qVP-YW11GrtX8S--mgW9b3npJ2C5mbnMgwh8d7VTt_W5-cH_b4TYk20W7=
+4k6BG8xQqcgVPFMLb8ncMyDW4nPNly81XCrnVJsgZV39608yW2dBzsJ7p-g5sW8rfY9M8whPZ7W=
+7pJ0LN2n1Nx7W5FhHdY6j3CDgW3pb5cz5kxpbyW500Fxc22JYkNW3Zhg9K1bh91SW1mL9qp5rHs=
+83dCBdcq04" target=3D"_blank" class=3D"p p-1715283656698" style=3D"mso-styl=
+e-priority:100 !important; text-decoration:none !important; mso-line-height=
+-rule:exactly; color:#ffffff; font-size:18px; padding:10px 35px; display:in=
+line-block; background:#ce0058; border-radius:30px; font-family:arial, 'hel=
+vetica neue', helvetica, sans-serif; font-weight:bold; font-style:normal; l=
+ine-height:21.6px; width:auto; text-align:center; letter-spacing:0; mso-pad=
+ding-alt:0; mso-border-alt:10px solid #ce0058" width=3D"auto" align=3D"cent=
+er" data-hs-link-id=3D"1" data-hs-link-id-v2=3D"1CTvMuQ3">Teste gratuitamen=
+te</a> </span><!--<![endif]--></td></tr><tr>
+<td align=3D"left" style=3D"font-family:Arial, sans-serif; font-size:15px; =
+color:#23496d; word-break:break-word; padding:0; Margin:0; padding-top:20px=
+"><p style=3D"Margin:0;mso-line-height-rule:exactly;font-family:arial, 'hel=
+vetica neue', helvetica, sans-serif;line-height:21px;letter-spacing:0;color=
+:#2E3440;font-size:14px">Com ele, voc=C3=AA pode: &nbsp;<br> <br>=E2=9C=85 =
+Organizar sua agenda e evitar faltas ou sobrecargas &nbsp;<br>=E2=9C=85 Ter=
+ o hist=C3=B3rico dos pacientes sempre =C3=A0 m=C3=A3o, de forma segura &nb=
+sp;<br>=E2=9C=85 Acompanhar o financeiro da cl=C3=ADnica com mais clareza &=
+nbsp;<br>=E2=9C=85 Centralizar tudo em um s=C3=B3 lugar, 100% online &nbsp;=
+<br> <br><strong>E o melhor: voc=C3=AA pode testar por 7 dias, sem custo e =
+sem compromisso.&nbsp;</strong></p></td></tr></tbody></table></td></tr></tb=
+ody></table></td></tr> <tr><td align=3D"left" style=3D"font-family:Arial, s=
+ans-serif; font-size:15px; color:#23496d; word-break:break-word; padding:0;=
+ Margin:0"><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=
+=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;bord=
+er-spacing:0px"><tbody><tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:Arial, sans-serif;=
+ font-size:15px; color:#23496d; word-break:break-word; padding:0; Margin:0;=
+ width:600px" width=3D"600"><table cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%" role=3D"presentation" bgcolor=3D"#fff" style=3D"mso-table-lspace=
+:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"><tbo=
+dy><tr><td align=3D"center" style=3D"font-family:Arial, sans-serif; color:#=
+23496d; word-break:break-word; padding:10px; Margin:0; font-size:0"><table =
+border=3D"0" width=3D"100%" height=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" class=3D"u" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;borde=
+r-collapse:collapse;border-spacing:0px"><tbody><tr><td style=3D"font-family=
+:Arial, sans-serif; font-size:15px; color:#23496d; word-break:break-word; p=
+adding:0; Margin:0; border-bottom:1px solid #cccccc; background:none; heigh=
+t:0px; width:100%; margin:0px" height=3D"0" width=3D"100%"></td></tr></tbod=
+y></table></td></tr></tbody></table></td></tr></tbody></table></td></tr> <t=
+r>
+<td align=3D"left" bgcolor=3D"#f0f7ff" style=3D"font-family:Arial, sans-ser=
+if; font-size:15px; color:#23496d; word-break:break-word; Margin:0; padding=
+-right:20px; padding-top:30px; padding-bottom:20px; padding-left:20px; back=
+ground-color:#f0f7ff; border-radius:20px 20px 0px 0px"><table width=3D"100%=
+" cellspacing=3D"0" cellpadding=3D"0" style=3D"mso-table-lspace:0pt;mso-tab=
+le-rspace:0pt;border-collapse:collapse;border-spacing:0px"><tbody><tr><td v=
+align=3D"top" align=3D"center" class=3D"bf be" style=3D"font-family:Arial, =
+sans-serif; font-size:15px; color:#23496d; word-break:break-word; padding:0=
+; Margin:0; width:560px" width=3D"560"><table width=3D"100%" cellspacing=3D=
+"0" cellpadding=3D"0" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;bo=
+rder-collapse:collapse;border-spacing:0px"><tbody><tr>
+<td align=3D"center" class=3D"a" style=3D"font-family:Arial, sans-serif; fo=
+nt-size:15px; color:#23496d; word-break:break-word; padding:0; Margin:0"><p=
+ class=3D"b" style=3D"Margin:0;mso-line-height-rule:exactly;font-family:-ap=
+ple-system, blinkmacsystemfont, 'segoe ui', roboto, helvetica, arial, sans-=
+serif, 'apple color emoji', 'segoe ui emoji', 'segoe ui symbol';line-height=
+:24px;letter-spacing:0;color:#333333;font-size:16px"><b> </b><strong>Se pre=
+cisar, fale com o nosso time de vendas:&nbsp;</strong><b> </b></p> </td></t=
+r></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td>=
+</tr></tbody></table> <table cellpadding=3D"0" cellspacing=3D"0" align=3D"c=
+enter" class=3D"i" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;borde=
+r-collapse:collapse;border-spacing:0px;width:100%;table-layout:fixed !impor=
+tant"><tbody><tr>
+<td align=3D"center" style=3D"font-family:Arial, sans-serif; font-size:15px=
+; color:#23496d; word-break:break-word; padding:0; Margin:0"><table bgcolor=
+=3D"#ffffff" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" class=3D"=
+bb" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:coll=
+apse;border-spacing:0px;background-color:#FFFFFF;width:600px"><tbody><tr><t=
+d align=3D"left" style=3D"font-family:Arial, sans-serif; font-size:15px; co=
+lor:#23496d; word-break:break-word; padding:0; Margin:0"><table cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"mso-table-lspace:0pt;mso-t=
+able-rspace:0pt;border-collapse:collapse;border-spacing:0px"><tbody><tr><td=
+ align=3D"center" valign=3D"top" style=3D"font-family:Arial, sans-serif; fo=
+nt-size:15px; color:#23496d; word-break:break-word; padding:0; Margin:0; wi=
+dth:600px" width=3D"600"><table cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" bgcolor=3D"#f0f7ff" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;border-collapse:collapse;border-spacing:0px;background-color:#f0f7ff"=
+><tbody><tr>
+<td align=3D"center" style=3D"font-family:Arial, sans-serif; font-size:15px=
+; color:#23496d; word-break:break-word; Margin:0; padding-top:5px; padding-=
+right:15px; padding-bottom:15px; padding-left:15px"><!--[if mso]><a href=3D=
+"https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6zc04/VVvpXB1r8Zk_W72h1f=
+82B5c31W6cqVBw5x6m7wN4qMxKP5fr76W6N1X8z6lZ3nrVr1P5k8vXddPW59Bmt41q0NccVCXY4=
+f45-PPNVXyhs76wldtVW2m2bdp1xhPW8W2sLvz583ZJr5W71PDPV5c3YkNW3PTpSQ7zPChXN3D_=
+LDV6GnpPW1ZsJWY5TCKHcW5TXS_B7TF5qqW2hwpKQ4htwZMW1Jx9lR1WHTkWW7X1QqQ5p272GN8=
+vNc8_HdqfQN6-_N0w6VM_5W1BMlKQ8qhZf7W92dztF5WQSwJW8zL_BQ4FVHTSW3bfqMJ75gBHwW=
+2qMMx33NfrbnN2VXPfxfnwpzW4jXrPk5FP4rvW8N6mhC6M-WT4W1zcc2d6X-GXSW3X-HPd66y5L=
+lW4sGfG989dxhcW8f8Sll3qdtT6W2pCGBg7fgw-9W13Pz0G5Wx7NqW1vk4SQ3K8mXWW8jbkrh7_=
+BJvVW4QsRB18fd580W4J3dXK5SKc3KW6hZF7p6M8WG9VRfhYP9bwrDvW3_n_lY63n4yZW1YwDbK=
+46tf3ydN9Fns04" target=3D"_blank" hidden> <v:roundrect xmlns:v=3D"urn:schem=
+as-microsoft-com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" esd=
+evvmlbutton href=3D"https://api.whatsapp.com/send?phone=3D5516996308428&amp=
+;text=3DOi%2C+n%C3%A3o+estou+conseguindo+fazer+o+trial.+Pode+me+ajudar%3F&a=
+mp;utm_source=3Dhubspot&amp;utm_medium=3Demail&amp;utm_campaign=3Dpontual_l=
+eadstrial&amp;utm_term=3D28-05-2025" style=3D"height:41px; v-text-anchor:mi=
+ddle; width:281px" arcsize=3D"50%" stroke=3D"f" fillcolor=3D"#ce0058"> <w:a=
+nchorlock></w:anchorlock> <center style=3D"color:#ffffff; font-family:arial=
+, &quot;helvetica neue&quot;, helvetica, sans-serif; font-size:15px; font-w=
+eight:700; line-height:15px; mso-text-raise:1px">Falar com especialista</ce=
+nter>
+ </v:roundrect></a><![endif]--><!--[if !mso]><!-- --><span class=3D"t msohi=
+de" style=3D"border-style:solid;border-color:transparent;background:#ce0058=
+;border-width:0px;display:inline-block;border-radius:30px;width:auto;mso-hi=
+de:all"><a href=3D"https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6zc04/=
+VVvpXB1r8Zk_W72h1f82B5c31W6cqVBw5x6m7wN4qMxKP5gg4nW6N1X8z6lZ3ngV2ST7k3kV-0b=
+W8zh4Zf6jYh53V9xvxB8rkSCmW5Jbfgt33sr9sW6tkD-14KMpKfW6X550T3TcWtLW1Js6K197v1=
+GmN2RyDYXst2fDW1FSvth2fHQCyW2hSbjW72GX-WW8pVhPY3Pr5gwV3r8Bn1wJ5ZdVLKcNZ90J3=
+mhW2G-kKn40z3rRW1PyZ9h5cnfdPW8PXqX37QPd9MW2R9lXq7pW9TCN7KPjt5KphQVW3VckNx2X=
+JRccW4v-dzm5xFqCdW5-l80t3hYpM7W2hD5q14QhRKVW90FsrN7rKHdtW6-KYHT6dWFfPW7-w5T=
+J9lgJKgW4tzTsp81nn1HW4XqGbn4KC6MxW6Kc1j410p4sVW57tS2W5jRpW8W4GWhgb36RQwbW8_=
+1tKQ2cS5_tW2pVBdK3jTPkpW8ldLpD2SrP2JN56fz33Vw-QkW8BC7zF5r-VhLW6ZxH_j3fHzrwN=
+14QlXJZkXjGW2jwdTf7VbvzYf3mq8zR04" target=3D"_blank" class=3D"p p-171528349=
+5224" style=3D"mso-style-priority:100 !important; text-decoration:none !imp=
+ortant; mso-line-height-rule:exactly; color:#ffffff; font-size:18px; paddin=
+g:10px 35px; display:inline-block; background:#ce0058; border-radius:30px; =
+font-family:arial, 'helvetica neue', helvetica, sans-serif; font-weight:bol=
+d; font-style:normal; line-height:21.6px; width:auto; text-align:center; le=
+tter-spacing:0; mso-padding-alt:0; mso-border-alt:10px solid #ce0058" width=
+=3D"auto" align=3D"center" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"6ZuD=
+af7q">Falar com especialista</a> </span>
+<!--<![endif]--></td></tr></tbody></table></td></tr></tbody></table></td></=
+tr></tbody></table></td></tr></tbody></table> <table cellpadding=3D"0" cell=
+spacing=3D"0" align=3D"center" class=3D"k" style=3D"mso-table-lspace:0pt;ms=
+o-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;width:100%;t=
+able-layout:fixed !important;background-color:transparent;background-repeat=
+:repeat;background-position:center top"><tbody><tr><td align=3D"center" sty=
+le=3D"font-family:Arial, sans-serif; font-size:15px; color:#23496d; word-br=
+eak:break-word; padding:0; Margin:0"><table bgcolor=3D"#ffffff" align=3D"ce=
+nter" cellpadding=3D"0" cellspacing=3D"0" class=3D"ba" style=3D"mso-table-l=
+space:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;=
+background-color:#D8DEE9;width:600px"><tbody><tr>
+<td align=3D"left" bgcolor=3D"#f0f7ff" style=3D"font-family:Arial, sans-ser=
+if; font-size:15px; color:#23496d; word-break:break-word; Margin:0; padding=
+-right:20px; padding-bottom:20px; padding-left:20px; padding-top:10px; back=
+ground-color:#f0f7ff; border-radius:0px 0px 20px 20px"><table width=3D"100%=
+" cellspacing=3D"0" cellpadding=3D"0" style=3D"mso-table-lspace:0pt;mso-tab=
+le-rspace:0pt;border-collapse:collapse;border-spacing:0px"><tbody><tr><td v=
+align=3D"top" align=3D"center" class=3D"bf be" style=3D"font-family:Arial, =
+sans-serif; font-size:15px; color:#23496d; word-break:break-word; padding:0=
+; Margin:0; width:560px" width=3D"560"><table width=3D"100%" cellspacing=3D=
+"0" cellpadding=3D"0" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;bo=
+rder-collapse:collapse;border-spacing:0px"><tbody><tr>
+<td align=3D"center" style=3D"font-family:Arial, sans-serif; font-size:15px=
+; color:#23496d; word-break:break-word; padding:0; Margin:0"><p style=3D"Ma=
+rgin:0;mso-line-height-rule:exactly;font-family:-apple-system, blinkmacsyst=
+emfont, 'segoe ui', roboto, helvetica, arial, sans-serif, 'apple color emoj=
+i', 'segoe ui emoji', 'segoe ui symbol';line-height:24px;letter-spacing:0;c=
+olor:#333333;font-size:16px">Experimente uma gest=C3=A3o mais leve e pr=C3=
+=A1tica =E2=80=94 com mais tempo para o que realmente importa: seus pacient=
+es.&nbsp;</p> <p style=3D"Margin:0;mso-line-height-rule:exactly;font-family=
+:-apple-system, blinkmacsystemfont, 'segoe ui', roboto, helvetica, arial, s=
+ans-serif, 'apple color emoji', 'segoe ui emoji', 'segoe ui symbol';line-he=
+ight:24px;letter-spacing:0;color:#333333;font-size:16px"><br></p>
+<p style=3D"Margin:0;mso-line-height-rule:exactly;font-family:-apple-system=
+, blinkmacsystemfont, 'segoe ui', roboto, helvetica, arial, sans-serif, 'ap=
+ple color emoji', 'segoe ui emoji', 'segoe ui symbol';line-height:24px;lett=
+er-spacing:0;color:#333333;font-size:16px">Conte com a gente!&nbsp;<br><str=
+ong>Equipe Afya iClinic&nbsp; </strong></p></td></tr></tbody></table></td><=
+/tr></tbody></table></td></tr> <tr><td align=3D"left" bgcolor=3D"#ffffff" s=
+tyle=3D"font-family:Arial, sans-serif; font-size:15px; color:#23496d; word-=
+break:break-word; padding:0; Margin:0; background-color:#ffffff"><table cel=
+lpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"mso-table-lspace:0=
+pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px"><tbody=
+><tr><td align=3D"center" valign=3D"top" style=3D"font-family:Arial, sans-s=
+erif; font-size:15px; color:#23496d; word-break:break-word; padding:0; Marg=
+in:0; width:600px" width=3D"600"><table cellpadding=3D"0" cellspacing=3D"0"=
+ width=3D"100%" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-c=
+ollapse:collapse;border-spacing:0px"><tbody><tr>
+<td align=3D"center" bgcolor=3D"#ffffff" style=3D"font-family:Arial, sans-s=
+erif; color:#23496d; word-break:break-word; padding:15px; Margin:0; font-si=
+ze:0px; background-color:#ffffff"><table cellpadding=3D"0" cellspacing=3D"0=
+" class=3D"c q" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-c=
+ollapse:collapse;border-spacing:0px"><tbody><tr><td align=3D"center" valign=
+=3D"top" style=3D"font-family:Arial, sans-serif; font-size:15px; color:#234=
+96d; word-break:break-word; padding:0; Margin:0"><a target=3D"_blank" href=
+=3D"https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6zc04/VVvpXB1r8Zk_W72=
+h1f82B5c31W6cqVBw5x6m7wN4qMxLn3qn9gW7Y8-PT6lZ3mjVZHHj44bZ2v7W1Bk4qc6bTJnWW1=
+FH-zz6cFLBFW5l0F1x94lGGnW4KfFJ9466hx5W4-mpvC38Nh3fW5Jc6L-8z-4WYN68WGJJVgjZl=
+N3V8Z8hr7Rz4W2wgv0r7GtwkZN4Psc2zSgwtMVKF6VB2m0z6dVDwwxv6nZN0CV1XYFW5Wdf51W8=
+L02q72Zj18WW55mHSL6sQsBYW64N5ZC4H8tLmW28yndG5xcxrnW69kmLn2nG4rsW67YswC3R2_2=
+lW20l1P28fZW6nW7631158slcSqW2ty9rY8v2J1KW26RdZk4DSFjyW7Dpm726h0HjVMP5trBCXn=
+p8f82WJrl04" style=3D"mso-line-height-rule:exactly; text-decoration:none; c=
+olor:#2E3440; font-size:12px" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"k=
+6k5VfVq"><img src=3D"https://dlbqtg.stripocdn.email/content/assets/img/soci=
+al-icons/logo-black/facebook-logo-black.png" alt=3D"Fb" title=3D"Facebook" =
+width=3D"32" height=3D"32" style=3D"display:block; font-size:14px; border:0=
+; outline:none; text-decoration:none"></a> </td>
+<td align=3D"center" valign=3D"top" style=3D"font-family:Arial, sans-serif;=
+ font-size:15px; color:#23496d; word-break:break-word; padding:0; Margin:0"=
+><a target=3D"_blank" href=3D"https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+1=
+13/cC6zc04/VVvpXB1r8Zk_W72h1f82B5c31W6cqVBw5x6m7wN4qMxL43qn9gW7lCdLW6lZ3ntW=
+3FLMS25KtN09W51cDHD3zgFJFW4Nw4Q36qQ7BJW1-Z8v17VZgzvVjGX4r7JHBrWW51j79T6C7C8=
+6W58hzCt6Vsy81W6qQ8Df4XtM43W6MrhWT4P0PPTW7Zm9Zn7FFtvCW5gPv262rHhXKW8RpNxR2T=
+JvB-W8wbtn999ZktjW5sj-wg7LML62W1xNxjp3sBlkNW4fbq-T1gX4HbW5XhDDH4XsYvgW7QRPN=
+Q3kvq5hN8nXknBZDR4wW7lm6BZ631hTsW5rl3lB1RH6K5W8WjJK16mTrMSVSpN3H6n2x2-W3hFz=
+7T2WXsW7f3pnQwY04" style=3D"mso-line-height-rule:exactly; text-decoration:n=
+one; color:#2E3440; font-size:12px" data-hs-link-id=3D"0" data-hs-link-id-v=
+2=3D"keL8YarK"><img src=3D"https://dlbqtg.stripocdn.email/content/assets/im=
+g/social-icons/logo-black/x-logo-black.png" alt=3D"X" title=3D"X" width=3D"=
+32" height=3D"32" style=3D"display:block; font-size:14px; border:0; outline=
+:none; text-decoration:none"></a></td><td align=3D"center" valign=3D"top" s=
+tyle=3D"font-family:Arial, sans-serif; font-size:15px; color:#23496d; word-=
+break:break-word; padding:0; Margin:0"><a target=3D"_blank" href=3D"https:/=
+/cC6zc04.na1.hubspotlinks.com/Ctc/ZS+113/cC6zc04/VVvpXB1r8Zk_W72h1f82B5c31W=
+6cqVBw5x6m7wN4qMxLn3qn9gW7Y8-PT6lZ3ppW7mNF0f3ty38RW95jCmH7P1SRyW4Q4XnR8HxN_=
+9W631KX94xJz8kW8_6GjT66Sh42W80HnZs1vrz4QW4JYG-N5t5g6PVps7b47BTy6vW4ky_DZ1jt=
+1X1N4mzvgg1CKsvN4JjK50hm3JdW1Rv7Ck2djQ6RN1GD2HsHJ4ZZW3tH-636yRYRjW4KrPm21r4=
+_9XW5BRqZJ2p4kLwW6ftK0X6c-nCYW8FHV_Y8krbqGW4mkgC28QZkk1W34cLSf8C32MDW4V44M1=
+76yfmwW28N5kQ32j66zW6HPhW_47GLK8N28tJ0sXx2J_W6cpSPh58T8YpW3j0yWg5XNWDGf91sY=
+NF04" style=3D"mso-line-height-rule:exactly; text-decoration:none; color:#2=
+E3440; font-size:12px" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"IFEwyLOD=
+"><img src=3D"https://dlbqtg.stripocdn.email/content/assets/img/social-icon=
+s/logo-black/instagram-logo-black.png" alt=3D"Ig" title=3D"Instagram" width=
+=3D"32" height=3D"32" style=3D"display:block; font-size:14px; border:0; out=
+line:none; text-decoration:none"></a></td>
+ <td align=3D"center" valign=3D"top" style=3D"font-family:Arial, sans-serif=
+; font-size:15px; color:#23496d; word-break:break-word; padding:0; Margin:0=
+"><a target=3D"_blank" href=3D"https://cC6zc04.na1.hubspotlinks.com/Ctc/ZS+=
+113/cC6zc04/VVvpXB1r8Zk_W72h1f82B5c31W6cqVBw5x6m7wN4qMxLH3qn9gW8wLKSR6lZ3nb=
+W8mqcd52q_N8gW1Fvzy91c4s7NW90NZph3jb8_vW8_DsHv7_-fb2W70C9zf25NDLrW2Hh5YP6KG=
+nq0W83sBWX5mFWm6W8NrpCw2Z9PrJW3-VgVt1xSXc5W2q9sn576hv7VW4FHBBb6B1jZ3W5yDr0l=
+8K8z0rW34jz9K8pm7FBW9cBCNg2sS2-tW8Y0wJj6d-QgWW3BGTq_58GnR0W5vVBH34HFf0YW5FR=
+smX11kj2dV_r8Jw4tYL1VW7Yjvqr6MdhLYW6VSC3g6hhs3FW2M4WV57yZqqvW3Sc30p7sdFN2W1=
+5btzw7XY1bvW618GyW79rVksW78f4lG5W7lvVN733_Jtm4BCVW430gvx984HF0f25Qd1204" st=
+yle=3D"mso-line-height-rule:exactly; text-decoration:none; color:#2E3440; f=
+ont-size:12px" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"tfbU2+vG"><img s=
+rc=3D"https://dlbqtg.stripocdn.email/content/assets/img/social-icons/logo-b=
+lack/youtube-logo-black.png" alt=3D"Yt" title=3D"Youtube" width=3D"32" heig=
+ht=3D"32" style=3D"display:block; font-size:14px; border:0; outline:none; t=
+ext-decoration:none"></a></td></tr></tbody></table></td></tr></tbody></tabl=
+e></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></t=
+able></td></tr></tbody></table></div></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section-1" class=3D"hse-section hse-section-last" style=3D"pad=
+ding-left:10px; padding-right:10px">
+   =20
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto">
+   =20
+    <!--[if (mso)|(IE)]>
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation">
+      <tr>
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-1-0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:b=
+reak-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module-1-0-0" class=
+=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style=
+=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs-cos-=
+general-type=3D"widget" data-hs-cos-type=3D"module"><table role=3D"presenta=
+tion" class=3D"hse-footer hse-secondary" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" style=3D"font-family:Arial, sans-serif; font-size:12px; li=
+ne-height:135%; color:#23496d; margin-bottom:0; padding:0">
+  <tbody>
+    <tr>
+      <td align=3D"center" valign=3D"top" style=3D"font-family:Arial, sans-=
+serif; font-size:15px; color:#23496d; word-break:break-word; text-align:cen=
+ter; margin-bottom:0; line-height:135%; padding:10px 20px">
+        <p style=3D"font-family:Arial, sans-serif;font-size:12px;font-weigh=
+t:normal;text-decoration:none;font-style:normal;color:#23496d">
+          Equipe Afya -, Qualquer d=C3=BAvida, fale conosco no WhatsApp:, (=
+11)933058365, .
+        </p>
+        <p>
+          <a data-unsubscribe=3D"true" href=3D"https://hs-5057975.s.hubspot=
+email.net/hs/preferences-center/en/direct?data=3DW2nXS-N30h-LJW36kVgg4ffSsc=
+W3LNPvM2-cFJLW2vCdz630FKhvW2MSHr64rF89MW1Sz7pN4cLV_jW2xB6H92FY7K2W4tjnx32vQ=
+pv-W2w4mbx3b2V_0W34kdcX32mxhhW2RtkCd1ZmxKQW2Pn-kg1Z9CyYW49rthW45xvqzW38dj5y=
+34gkgQW2WMP662z_ShjW4chk-H3zfJYQW2Ft6TL4mk1vGW3BV88D2TQpz_W2xFSDC1V3M-6W2zL=
+LTm1NdGjvW1SlZzq2RDfwsW3XLXXr251bhBW2PxTzv3zhqpbW3VLLz62RNZ06W3VJCFk49Q2tNW=
+2-Jn4k47m78PW3BLG3J4pkf8HW20XmXy45xTwtW45BPQ41_r52nW2TQ4rC1V3JFnW4rC0nQ3z4F=
+7jW3b9-cM2z-91LW1Sqfy54hfjS9W1Xsk0k3NF2HjW43qWNN2MR6jtW3W4pMZ1LyYtgW2-HCcv2=
+12rtDW4cJnfQ1Vs911W2KNQvm2TkfrcW4hrcjh1VbPHnW36j_dL2YtZhLW1Qs62D49lqKxW4fGY=
+Kh21mCQMW3ZY6DK32J2ftW2xxd2n47sXPYW1VhLLZ3BTJzp0&amp;utm_campaign=3D%5BMKT%=
+5D%20Nutri%C3%A7%C3%A3o%20de%20leads&amp;utm_source=3Dhs_email&amp;utm_medi=
+um=3Demail&amp;utm_content=3D363665618&amp;_hsenc=3Dp2ANqtz-9fZxIWuNl30p39s=
+GTqhrBdmTE422Zpw_NW_l0BvNHlFF7RNUoeKSEpgghflIg6cI1YcNmgINr8CmvzCDlw-ptQCOBM=
+lA&amp;_hsmi=3D363665618" style=3D"font-family:Helvetica,Arial,sans-serif; =
+font-size:12px; color:#00a4bd; font-weight:normal; text-decoration:underlin=
+e; font-style:normal" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"SFRZzEXk"=
+ target=3D"_blank">Unsubscribe</a>
+          <a data-unsubscribe=3D"true" href=3D"https://hs-5057975.s.hubspot=
+email.net/hs/preferences-center/en/page?data=3DW2nXS-N30h-LJW36kVgg4ffSscW3=
+LNPvM2-cFJLW2vCdz630FKhvW2MSHr64rF89MW1Sz7pN4cLV_jW2xB6H92FY7K2W4tjnx32vQpv=
+-W2w4mbx3b2V_0W34kdcX32mxhhW2RtkCd1ZmxKQW2Pn-kg1Z9CyYW49rthW45xvqzW38dj5y34=
+gkgQW2WMP662z_ShjW4chk-H3zfJYQW2Ft6TL4mk1vGW3BV88D2TQpz_W2xFSDC1V3M-6W2zLLT=
+m1NdGjvW1SlZzq2RDfwsW3XLXXr251bhBW2PxTzv3zhqpbW3VLLz62RNZ06W3VJCFk49Q2tNW2-=
+Jn4k47m78PW3BLG3J4pkf8HW20XmXy45xTwtW45BPQ41_r52nW2TQ4rC1V3JFnW4rC0nQ3z4F7j=
+W3b9-cM2z-91LW1Sqfy54hfjS9W1Xsk0k3NF2HjW43qWNN2MR6jtW3W4pMZ1LyYtgW2-HCcv212=
+rtDW4cJnfQ1Vs911W2KNQvm2TkfrcW4hrcjh1VbPHnW36j_dL2YtZhLW1Qs62D49lqKxW4fGYKh=
+21mCQMW3ZY6DK32J2ftW2xxd2n47sXPYW1VhLLZ3BTJzp0&amp;utm_campaign=3D%5BMKT%5D=
+%20Nutri%C3%A7%C3%A3o%20de%20leads&amp;utm_source=3Dhs_email&amp;utm_medium=
+=3Demail&amp;utm_content=3D363665618&amp;_hsenc=3Dp2ANqtz-9fZxIWuNl30p39sGT=
+qhrBdmTE422Zpw_NW_l0BvNHlFF7RNUoeKSEpgghflIg6cI1YcNmgINr8CmvzCDlw-ptQCOBMlA=
+&amp;_hsmi=3D363665618" style=3D"font-family:Helvetica,Arial,sans-serif; fo=
+nt-size:12px; color:#00a4bd; font-weight:normal; text-decoration:underline;=
+ font-style:normal" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"qjPJqCop" t=
+arget=3D"_blank">Manage preferences</a>
+        </p>
+      </td>
+    </tr>
+  </tbody>
+</table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div></div>
+          </td>
+        </tr>
+      </tbody></table>
+    </div>
+ =20
+<img src=3D"https://cC6zc04.na1.hubspotlinks.com/Cto/ZS+113/cC6zc04/VVvpXB1=
+r8Zk_W72h1f82B5c31W6cqVBw5x6m7wW4qMxtW8fYCTL2dR1" alt=3D"" width=3D"1" heig=
+ht=3D"1" border=3D"0" style=3D"display:none!important;min-height:1px!import=
+ant;width:1px!important;border-width:0!important;margin-top:0!important;mar=
+gin-bottom:0!important;margin-right:0!important;margin-left:0!important;pad=
+ding-top:0!important;padding-bottom:0!important;padding-right:0!important;p=
+adding-left:0!important"></body></html>
+------=_Part_415505_22799622.1748448921554--
+

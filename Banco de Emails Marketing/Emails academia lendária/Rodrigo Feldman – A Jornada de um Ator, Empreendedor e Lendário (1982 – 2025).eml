@@ -1,0 +1,1825 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6674:118:b0:670:f42f:46e5 with SMTP id qk24csp768751pxc;
+        Sat, 1 Nov 2025 18:17:29 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IE4hwyJSgEyoVASAM6ylt37FxZ+e2w5pFt/9fxM/f9EgNzEaEv/77GhQVEN1ykDaP2s9TMV
+X-Received: by 2002:a17:903:228a:b0:295:557e:7467 with SMTP id d9443c01a7336-295557e7b0emr55588265ad.17.1762046249002;
+        Sat, 01 Nov 2025 18:17:29 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1762046248; cv=none;
+        d=google.com; s=arc-20240605;
+        b=ifGv32NNEzE0Q6YbNYRM5dQKDfpx5f1FEXJZ0frgY9aimy+UHfGuHLNdok89c7BF6P
+         pXM2qvkPwH8aUn7f5aIiaUf75xI08QnjozLtI/p6I0Zs9IbAlzdEXOWQHJqQdCQWcAZU
+         5AOb/4DPlbjE8VxldesroXuxhksxq0+SFMdAYDaWOo8fssgopLGj3GDigrCfblb68NUd
+         9It+LXWKhktRTZoKnXVmp7Drc4gTP1nERTfydKP29asRVjmWbZg0UPi07ecrX94RkpPn
+         cHuGingvQNSmCCbYOJupuMWc70u8RwG017libd+AlIA6q+5oo9AZtqmFfhtubBl0I0ae
+         wCVg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=message-id:reply-to:date:to:from:subject:mime-version:sender
+         :dkim-signature:dkim-signature;
+        bh=PXegNAJMhiDEYGpenjVMhGhHeOTe+DxaPlGAKLtz8/E=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=WWZn7wP4FN4z3Bh0gm5jbwGIIpdoXliaLns/farT+wa+ZkfvXdu7XyYJUHLUekTBgb
+         0g92W/Nc9ccll2Lj85cioNX5KIX1RnSeX6AE0StIFWN0I1MDv1vA1SKhrJ4KkVUEEC0c
+         hlr7iEe0sDyLXAltyezXlvk126TotYd6F7Cm+yLw9IPLmz3BD33cI9QAp4tcNM99RO4j
+         P1yqkb3L3jWlk3mx+p4CztXkI+dzebzH2ZU1NuykUVtCI57U5CdNK+YB55j/YxZpiqVG
+         xOu8qpnLHuaDw75o387Bl5lbt/bZ9VhDjcZCrtdZN+/XXC5HFERe+tOpVE1PgiLUfP5K
+         AdTw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=iJIOJnKB;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=Umhs9dZ0;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.136 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+Return-Path: <bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so>
+Received: from c136.c09224bb.usw1.send.mailgun.net (c136.c09224bb.usw1.send.mailgun.net. [198.244.59.136])
+        by mx.google.com with UTF8SMTPS id d9443c01a7336-29526a03d28si34986545ad.637.2025.11.01.18.17.28
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Sat, 01 Nov 2025 18:17:28 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.136 as permitted sender) client-ip=198.244.59.136;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=iJIOJnKB;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=Umhs9dZ0;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.136 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=notification.circle.so; q=dns/txt; s=pdk1; t=1762046248; x=1762053448;
+ h=Message-Id: Reply-To: Date: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=PXegNAJMhiDEYGpenjVMhGhHeOTe+DxaPlGAKLtz8/E=;
+ b=iJIOJnKBVt8tiqW9Je0Y/V7DMG7fQ5dsRX/lR0f20y/yrOF0q4lEeDOXz+N5fFNIcPGHnBP+1IbO4l2JGcNAJf0YNAI8RL6m6om3AXebIKKg8/BBDaTeraL80r9cs5iM5tgIDcwxZtVnGx4M+jsywKlecBuC/zGDX8QjA/SUj+wCiXqkTIyQ08It8lJhQbglpQzXn1Ua6cRsuH8qtyXHE1DAL3SCOfdRJjTZwxrwOHh88DR4WYCtSq0PWH0ZKFHRt2fwgBTqaas13aoGkjSV8OANAKXc6Rpj1IRr6B7BM03I/CaaIHa7T0bTltIUD+YBjcP7TETs8A7YJxjVYAtHDg==
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1762046248; x=1762053448;
+ h=Message-Id: Reply-To: Date: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=PXegNAJMhiDEYGpenjVMhGhHeOTe+DxaPlGAKLtz8/E=;
+ b=Umhs9dZ0GCkPeWpmMbvbMwHiEW6eyjpsOU6KQA0qMa/1zbMfzipGsZkgy0spzynxhWdepgoHW/itIqS3I39mbESJ4Medj0Hoil0MTsJ/4CW1MFUZl7y+Dj5yKF3EK+DSWP1mZiFyXSWEfdEcHuX7r6A5p6Kw8WTNhci2rf0YWJo=
+X-Mailgun-Sid: WyIwOTNlOSIsImFnZW5jaWF0ZHhAZ21haWwuY29tIiwiNjRjMTdkIl0=
+X-Feedback-Id: no-reply@notification.circle.so::660e3b205c3e72e8db1f1517:mailgun
+Received: by 6c1084e24ede457c9cfe3f33c82ef894debf9f84f7dba533110f39e166562b4f with HTTP
+ id 6906b1285e7fc4e55ba25877; Sun, 02 Nov 2025 01:17:28 GMT
+X-Mailgun-Sending-Ip-Pool-Name: Transactional Pool
+X-Mailgun-Sending-Ip-Pool: 67565f659e0296ea95ca87e0
+X-Mailgun-Sending-Ip: 198.244.59.136
+Sender: no-reply@notification.circle.so
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="6c9402053b70175efe9c9ac95a5ab8bb23a851655325623119918207362b"
+Subject: =?UTF-8?q?Rodrigo_Feldman_=E2=80=93_A_Jornada_de_um_Ator,_Empreendedor_e_?=
+ =?UTF-8?q?Lend=C3=A1rio_(1982_=E2=80=93_2025)?=
+From: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <no-reply@notification.circle.so>
+To: agenciatdx@gmail.com
+X-Mailgun-Variables: {"community_id":87301}
+Date: Sun, 02 Nov 2025 01:17:28 +0000
+Reply-To: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <suporte@vidalendaria.com.br>
+Message-Id: <6906b1283860b_127feed02420415@deployment-background-default-6879bd494d-9fr4f.mail>
+
+--6c9402053b70175efe9c9ac95a5ab8bb23a851655325623119918207362b
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+-->
+
+-----------------------------------------------------------------
+Rodrigo Feldman =E2=80=93 A Jornada de um Ator, Empreendedor e Lend=C3=A1ri=
+o
+(1982 =E2=80=93 2025)=20
+( https://email.notification.circle.so/c/eJwszkHO3CAMhuHTJDtH4DCELFh0k2uMDH=
+YytAFGNBl1bl8h_UtLj_y9seZ8l3R9n4m9W2alR_bWRL3wKF4vFpWxaNz48hFnDgsFu0sk2s1j0=
+Q7RRcuRtbM4Jm9XZYNGNzurwlPjsouwQoPK6MdgFMv7rN8s5YJA8c_R6l0YWHa6zwusW9bAZjUM=
+697MPmVK53j613W9_w7zrwG3AbdYezATy_RJTKcUppZoijVPoXUw4HZSqI2u2lIFFkg04NYqt3R=
+U2OXkTAUIftdWiKmLO0PnIPndRAoL9wN-vlfQq0NAhY-xeTqkxEQX_xuMOnpkHx8_Hv8HAAD__-=
+MsbAY )
+
+-----------------------------------------------------------------
+
+
+( https://email.notification.circle.so/c/eJwszkHO3CAMhuHTJDtH4DCELFh0k2uMDH=
+YytAFGNBl1bl8h_UtLj_y9seZ8l3R9n4m9W2alR_bWRL3wKF4vFpWxaNz48hFnDgsFu0sk2s1j0=
+Q7RRcuRtbM4Jm9XZYNGNzurwlPjsouwQoPK6MdgFMv7rN8s5YJA8c_R6l0YWHa6zwusW9bAZjUM=
+697MPmVK53j613W9_w7zrwG3AbdYezATy_RJTKcUppZoijVPoXUw4HZSqI2u2lIFFkg04NYqt3R=
+U2OXkTAUIftdWiKmLO0PnIPndRAoL9wN-vlfQq0NAhY-xeTqkxEQX_xuMOnpkHx8_Hv8HAAD__-=
+MsbAY )
+
+
+Diogo Silas=20
+( https://email.notification.circle.so/c/eJwUzk2uqzAMQOHVJDOQY9wkDDJ4E7ZROb=
+Gh0eOn4obqdvdXzI-OvnJs27XX9n1WSTEM4KwkT8UFsZpc8AjkkaJ9JWVw7CEX9_CugB9DFCoSS=
+wRwkcTW5Efw2WEcoof8dBhmVQEkBHIPQyD6Xo_vpnvrMpf_y3lcu3SiM19r63wMYxYaSbpxPmnu=
+N66rXdOrtfePGf4ZnAxO5bjBwqL9pwqvuguflftybH0-DU6XwWmIMzNntGfiRfdSucmvIVju5Z3=
+aT8K_AAAA___hp04H )
+
+Posted in
+Laborat=C3=B3rio de IA=20
+( https://email.notification.circle.so/c/eJwUzk2uqzAMQOHVJDOQY9wkDDJ4E7ZROb=
+Gh0eOn4obqdvdXzI-OvnJs27XX9n1WSTEM4KwkT8UFsZpc8AjkkaJ9JWVw7CEX9_CugB9DFCoSS=
+wRwkcTW5Efw2WEcoof8dBhmVQEkBHIPQyD6Xo_vpnvrMpf_y3lcu3SiM19r63wMYxYaSbpxPmnu=
+N66rXdOrtfePGf4ZnAxO5bjBwqL9pwqvuguflftybH0-DU6XwWmIMzNntGfiRfdSucmvIVju5Z3=
+aT8K_AAAA___hp04H )
+
+-->
+
+Importante: todo o conte=C3=BAdo a seguir foi gerado por intelig=C3=AAncia
+artificial (IA) e pode conter erros.
+
+CAP=C3=8DTULOS
+---------
+
+* INTRODU=C3=87=C3=83O
+
+* PR=C3=93LOGO
+
+* I - FORMA=C3=87=C3=83O E ALQUIMIA ART=C3=8DSTICA
+
+* II - TRANSI=C3=87=C3=83O PARA NEG=C3=93CIOS E EMPREENDEDORISMO
+
+* III - OBSESS=C3=83O COM INTELIG=C3=8ANCIA ARTIFICIAL E LIDERAN=C3=87A
+COMUNIT=C3=81RIA
+
+* IV - POSI=C3=87=C3=83O ATUAL COMO CHIEF AI OFFICER
+
+* V - COMPET=C3=8ANCIAS CONSOLIDADAS
+
+* VI - PADR=C3=95ES INVIS=C3=8DVEIS
+
+* VII - REDES P=C3=9ABLICAS E PRESEN=C3=87A DIGITAL
+
+* EP=C3=8DLOGO
+
+----------
+INTRODU=C3=87=C3=83O
+----------
+
+Antes que a intelig=C3=AAncia artificial (IA) se manifeste, gostaria
+de registrar uma observa=C3=A7=C3=A3o.
+
+O Rodrigo Feldman n=C3=A3o estava inicialmente entre as pessoas
+selecionadas para integrar o meu Segundo C=C3=A9rebro.
+
+No entanto, como gestor do Movimento Lend=C3=A1rio e n=C3=ADvel Lend=C3=A1r=
+io II
+=E2=80=93 Her=C3=B3i, despertou minha curiosidade. Por isso, em parceria co=
+m
+os Investigadores do Perplexity AI, realizei uma busca por
+informa=C3=A7=C3=B5es p=C3=BAblicas sobre ele.
+
+Apresento, assim, um breve documento sobre a trajet=C3=B3ria de
+Rodrigo Feldman =E2=80=94 pai, marido, ator, locutor e empreendedor
+apaixonado pelo varejo e pelas novas tecnologias.
+
+-------
+PR=C3=93LOGO
+-------
+
+Em uma era de colapso informacional, os fragmentos dispersos
+revelam padr=C3=B5es invis=C3=ADveis. A narrativa de Rodrigo Feldman n=C3=
+=A3o =C3=A9
+linear =E2=80=94 =C3=A9 uma teia de transforma=C3=A7=C3=B5es onde cada tran=
+si=C3=A7=C3=A3o marca
+uma morte simb=C3=B3lica e um renascimento em novo dom=C3=ADnio.
+
+Nascido nos destro=C3=A7os da informa=C3=A7=C3=A3o p=C3=BAblica, seu arquiv=
+o digital
+tra=C3=A7a camadas de uma exist=C3=AAncia que perpassa cinema,
+empreendedorismo, comunidade e lideran=C3=A7a em intelig=C3=AAncia
+artificial.
+
+------------------------------------------------------
+CAP=C3=8DTULO I - FORMA=C3=87=C3=83O E ALQUIMIA ART=C3=8DSTICA (1982-2012)
+------------------------------------------------------
+
+Nascimento e Ra=C3=ADzes Paulistanas (1982)
+--------------------------------------
+
+Rodrigo Feldman nasceu em 4 de janeiro de 1982, em S=C3=A3o Paulo,
+Brasil. Sua presen=C3=A7a inicial no registro p=C3=BAblico =C3=A9 m=C3=ADni=
+ma =E2=80=94
+apenas a data, o lugar, a nacionalidade. O sil=C3=AAncio biogr=C3=A1fico da
+inf=C3=A2ncia ser=C3=A1 preenchido apenas d=C3=A9cadas depois, quando as re=
+des
+digitais come=C3=A7arem a catalogar sua trajet=C3=B3ria.
+
+Forma=C3=A7=C3=A3o Escolar (1993-2004)
+----------------------------
+
+Frequentou o Col=C3=A9gio Rio Branco em S=C3=A3o Paulo de 1993 a 2000,
+institui=C3=A7=C3=A3o tradicional que marcaria sua educa=C3=A7=C3=A3o forma=
+l. Em
+2004, graduou-se em Comunica=C3=A7=C3=B5es Sociais com habilita=C3=A7=C3=A3=
+o em R=C3=A1dio
+e TV pela Funda=C3=A7=C3=A3o Armando =C3=81lvares Penteado (FAAP). Sua pass=
+agem
+pela FAAP n=C3=A3o foi meramente acad=C3=AAmica: ainda como aluno, dirigiu
+e produziu o curta-metragem Tal Pai Tal Filho, evid=C3=AAncia precoce
+de sua voca=C3=A7=C3=A3o para a produ=C3=A7=C3=A3o audiovisual.
+
+Carreira Cinematogr=C3=A1fica Inicial (1999-2008)
+--------------------------------------------
+
+O mais not=C3=A1vel =C3=A9 que sua carreira profissional em cinema iniciou
+em 1999, mesmo antes de completar sua gradua=C3=A7=C3=A3o universit=C3=A1ri=
+a.
+Durante 13 anos intensos (1999-2012), trabalhou como ator,
+diretor, roteirista, locutor e produtor. Seu percurso incluiu
+trabalhos em diversos n=C3=ADveis de produ=C3=A7=C3=A3o cinematogr=C3=A1fic=
+a e
+teatral.
+
+Em 2008, atuou no curta-metragem franc=C3=AAs Caf=C3=A9 Cacahu=C3=A8te como
+barman, evid=C3=AAncia de sua perman=C3=AAncia em Paris durante seus
+estudos teatrais. Nesse mesmo per=C3=ADodo, trabalhou na ONG Make a
+Wish Brasil, produzindo e dirigindo v=C3=ADdeos para eventos de
+arrecada=C3=A7=C3=A3o de recursos, combinando seu talento art=C3=ADstico co=
+m
+prop=C3=B3sito social.
+
+Seu trabalho mais reconhecido foi o curta-metragem Caf=C3=A9 Turco
+(2011), no qual atuou como Djulio. O filme foi vencedor de Melhor
+Curta-Metragem pelo J=C3=BAri Popular no Festival de Cinema de
+Paul=C3=ADnia, um dos festivais mais importantes do Brasil. Foi tamb=C3=A9m
+roteirista e ator ao lado do diretor Thiago Luciano, consolidando
+sua expertise em produ=C3=A7=C3=A3o cinematogr=C3=A1fica.
+
+Imers=C3=A3o Europeia e Estudos Teatrais (2006-2008)
+-----------------------------------------------
+
+Uma transforma=C3=A7=C3=A3o cr=C3=ADtica ocorreu em 2006, quando deixou o B=
+rasil
+para estudar na Universit=C3=A9 Sorbonne Nouvelle em Paris. Cursou
+Master em =C3=89tudes Th=C3=A9=C3=A2trales (Dramaturgia) de 2006 a 2008,
+aprofundando-se em teoria teatral enquanto continuava trabalhando
+como ator e diretor em produ=C3=A7=C3=B5es francesas.
+
+Durante sua perman=C3=AAncia europeia, vivenciou quatro anos na
+Fran=C3=A7a, com experi=C3=AAncias tamb=C3=A9m no Canad=C3=A1 e Reino Unido=
+=2E Essa
+imers=C3=A3o internacional expandiu sua linguagem art=C3=ADstica e
+cultural, expondo-o a metodologias teatrais continentais
+distintas do contexto brasileiro.
+
+Extens=C3=A3o em Yoga e Life Coaching (2002-2008)
+--------------------------------------------
+
+Paralelamente =C3=A0 carreira cinematogr=C3=A1fica, Feldman buscou
+complementaridade espiritual e corporal. Completou uma extens=C3=A3o
+em Instrutor de Yoga e Life Coaching na Universidade
+Internacional de Yoga (2002-2008). Esse treinamento sugere uma
+busca por integra=C3=A7=C3=A3o entre corpo, mente e filosofia, poss=C3=ADve=
+l
+influ=C3=AAncia de seus estudos europeus.
+
+Encerramento da Fase Art=C3=ADstica (2012)
+-------------------------------------
+
+O ano de 2012 marca um ponto de inflex=C3=A3o cr=C3=ADtico. Feldman encerra
+seu per=C3=ADodo intenso em cinema, teatro e televis=C3=A3o aos 30 anos,
+completando uma carreira de 13 anos de dedica=C3=A7=C3=A3o integral =C3=A0s
+artes. Esse encerramento n=C3=A3o foi rejei=C3=A7=C3=A3o da criatividade, m=
+as
+redirecionamento estrat=C3=A9gico: reconheceu que sua verdadeira
+voca=C3=A7=C3=A3o residia n=C3=A3o em ser int=C3=A9rprete, mas em ser arqui=
+teto de
+sistemas.
+
+-----------------------------------------------------------------
+CAP=C3=8DTULO II - TRANSI=C3=87=C3=83O PARA NEG=C3=93CIOS E EMPREENDEDORISM=
+O
+(2012-2024)
+-----------------------------------------------------------------
+
+Reorienta=C3=A7=C3=A3o Profissional (2012-2015)
+-------------------------------------
+
+Entre 2012 e 2015, Feldman executou uma transforma=C3=A7=C3=A3o deliberada
+de sua identidade profissional. Realizou cursos de extens=C3=A3o em
+Gerenciamento de Ecommerce e Marketing Digital pela
+ComSchool/Ecommerce School (2012), sinalizando interesse em
+mercado digital.
+
+Em 2014, matriculou-se na Especializa=C3=A7=C3=A3o em Empreendedorismo e
+Cria=C3=A7=C3=A3o de Novos Neg=C3=B3cios pela FGV-SP (Funda=C3=A7=C3=A3o Ge=
+tulio Vargas),
+institui=C3=A7=C3=A3o de excel=C3=AAncia em forma=C3=A7=C3=A3o empresarial.=
+ Tal decis=C3=A3o
+reflete c=C3=A1lculo estrat=C3=A9gico: ele identificara que o mercado
+brasileiro demandava empreendedores e que as metodologias da FGV
+forneceriam framework robusto para constru=C3=A7=C3=A3o de neg=C3=B3cios.
+
+Funda=C3=A7=C3=A3o da Caluli Store (2015-presente)
+----------------------------------------
+
+Em maio de 2015, fundou a Caluli Store, marca de moda masculina e
+feminina com tem=C3=A1tica de lifestyle paulista. A empresa reflete
+sua compreens=C3=A3o do mercado de varejo luxury casual urbano.
+Operacionalizou a marca em Rua Teodoro Sampaio, 867, Pinheiros,
+S=C3=A3o Paulo, endere=C3=A7o emblem=C3=A1tico do bairro tradicional paulis=
+ta.
+
+Como CEO, Feldman assumiu m=C3=BAltiplas responsabilidades: dire=C3=A7=C3=
+=A3o
+comercial, financeira e marketing. Implementou estrat=C3=A9gias de
+an=C3=A1lise de comportamento do p=C3=BAblico, campanhas de Facebook Ads e
+Google AdWords, al=C3=A9m de cria=C3=A7=C3=A3o de conte=C3=BAdo para redes =
+sociais. A
+Caluli tornou-se refer=C3=AAncia em moda paulista, operando tanto em
+loja f=C3=ADsica quanto online.
+
+Seu testemunho em v=C3=ADdeo de 2020 documenta seus resultados:
+implementou um "m=C3=A9todo de moda" que resultou em crescimento de
+48% na margem de lucro no primeiro m=C3=AAs de aplica=C3=A7=C3=A3o, estabil=
+idade
+nas vendas (que antes ca=C3=ADam 50% mensalmente) e capacidade de
+manter markup mesmo em per=C3=ADodos de promo=C3=A7=C3=A3o.
+
+Participa=C3=A7=C3=A3o em Semin=C3=A1rio Empretec (2015)
+-----------------------------------------
+
+Em junho de 2015, participou do semin=C3=A1rio Empretec pelo Senac S=C3=A3o
+Paulo, programa internacional que desenvolve caracter=C3=ADsticas
+empreendedoras mediante metodologia experiencial reconhecida
+globalmente.
+
+Educa=C3=A7=C3=A3o Complementar em Design e Programa=C3=A7=C3=A3o (2017-201=
+8)
+---------------------------------------------------------
+
+Em 2017, cursou Design Gr=C3=A1fico com foco em Photoshop, Illustrator
+e InDesign pela Udemy.
+
+Mais significativamente, em 2018 completou um Nanodegree em
+Programa=C3=A7=C3=A3o de Computadores pela Udacity, cobrindo HTML, CSS e
+Python. Essa incurs=C3=A3o em programa=C3=A7=C3=A3o n=C3=A3o foi meramente
+hobby=C3=ADstica =E2=80=94 representou reconhecimento de que o futuro
+empresarial residia em tecnologia.
+
+Especializa=C3=A7=C3=A3o em Gest=C3=A3o de Moda (2019)
+---------------------------------------
+
+Em fevereiro de 2019, completou cursos em Gest=C3=A3o Estrat=C3=A9gica para
+Produtos de Moda pelo Senac S=C3=A3o Paulo, consolidando sua expertise
+em varejo de moda.
+
+-----------------------------------------------------------------
+CAP=C3=8DTULO III - OBSESS=C3=83O COM INTELIG=C3=8ANCIA ARTIFICIAL E LIDERA=
+N=C3=87A
+COMUNIT=C3=81RIA (2022-2025)
+-----------------------------------------------------------------
+
+Virada para IA (2022)
+---------------------
+
+Aqui ocorre a segunda grande transforma=C3=A7=C3=A3o existencial de
+Feldman. Desde 2022, tornou-se "empreendedor apaixonado por IA",
+conforme afirma em sua bio p=C3=BAblica. Essa n=C3=A3o foi ado=C3=A7=C3=A3o=
+ casual =E2=80=94
+foi reorienta=C3=A7=C3=A3o total de seu foco intelectual.
+
+Emerg=C3=AAncia do Movimento Lend=C3=A1rio (2023)
+---------------------------------------
+
+Em 2023, Feldman envolveu-se na forma=C3=A7=C3=A3o do Movimento Lend=C3=A1r=
+io,
+espa=C3=A7o dedicado a discuss=C3=B5es sobre intelig=C3=AAncia artificial,
+prop=C3=B3sito e comunidade. Essa iniciativa revelava seu interesse
+n=C3=A3o apenas em tecnologia, mas em transforma=C3=A7=C3=A3o coletiva atra=
+v=C3=A9s
+do conhecimento.
+
+Academia Lend=C3=A1ria (2024)
+------------------------
+
+O passo seguinte foi categ=C3=B3rico. Em 2024, tornou-se moderador da
+Academia Lend=C3=A1ria, descrita como "um chamado para os
+inconformados" e espa=C3=A7o dedicado a educa=C3=A7=C3=A3o em IA e
+empreendedorismo. A Academia operacionaliza-se atrav=C3=A9s de:
+
+* Plataforma online 24/7 com acesso a comunidades em WhatsApp
+
+* Hubs regionais presenciais para networking e parcerias
+
+* Eventos e presen=C3=A7a em confer=C3=AAncias de IA, Marketing e
+Empreendedorismo
+
+* Chat Lend=C3=A1rio: plataforma de IA personalizada com mentalidades
+de grandes nomes mundiais
+
+A Academia atrai centenas de alunos em m=C3=BAltiplos pa=C3=ADses,
+evid=C3=AAncia de escala global.
+
+Clube do Livro Lend=C3=A1rio (fevereiro 2024-presente)
+-------------------------------------------------
+
+Em fevereiro de 2024, fundou e coordena o Clube do Livro
+Lend=C3=A1rio, grupo dedicado a leitura e discuss=C3=A3o de obras sobre
+intelig=C3=AAncia artificial, prop=C3=B3sito, vendas, desenvolvimento
+pessoal e produtividade. O clube opera em regime de leitura
+di=C3=A1ria com discuss=C3=B5es comunit=C3=A1rias.
+
+Documenta=C3=A7=C3=A3o de encontros mostra Feldman coordenando leituras de
+cl=C3=A1ssicos como O Homem Mais Rico da Babil=C3=B4nia, Os Segredos da
+Mente Milion=C3=A1ria e Psicologia Financeira, evid=C3=AAncia de que sua
+lideran=C3=A7a transcende meramente IA t=C3=A9cnica =E2=80=94 abarca
+desenvolvimento humano integral.
+
+Vit=C3=B3ria no Lab[IA] Challenge (outubro 2024)
+-------------------------------------------
+
+Em outubro de 2024, venceu 1=C2=BA lugar no Lab[IA] Challenge da
+Academia Lendar[IA], evento que avalia originalidade, qualidade,
+usabilidade e seguran=C3=A7a. Seu projeto foi o CAIO Assistant (Chief
+AI Officer), solu=C3=A7=C3=A3o focada em automa=C3=A7=C3=A3o inteligente pa=
+ra
+neg=C3=B3cios, destacando-se entre numerosos participantes pela
+expertise em prompt engineering e automa=C3=A7=C3=A3o inteligente.
+
+Certifica=C3=A7=C3=A3o em IA para Gest=C3=A3o (dezembro 2024)
+----------------------------------------------
+
+Em dezembro de 2024, recebeu certifica=C3=A7=C3=A3o em IA para Gest=C3=A3o =
+pela
+Adapta, consolidando credenciais formais em um dom=C3=ADnio ainda em
+forma=C3=A7=C3=A3o institucional.
+
+Autoria de "Pecados Digitais" (2024)
+------------------------------------
+
+Em 2024, lan=C3=A7ou seu primeiro livro como coordenador e autor:
+Pecados Digitais: Uma Nova Vis=C3=A3o dos 7 Pecados na Era da IA.
+
+O projeto consolidou-se com 4 coautores: Rodrigo Feldman
+(coordenador), Ana Marques (designer), Richard Chimango e Marcela
+Lanna. O livro alcan=C3=A7ou feito comercial not=C3=A1vel:
+
+* 1=C2=BA lugar em m=C3=BAltiplas categorias na Amazon Brasil em menos de
+24 horas
+
+* Entrada no TOP 50 mais vendidos de toda a Amazon Brasil
+
+* Supera=C3=A7=C3=A3o de gigantes editoriais: Simon Sinek, Augusto Cury,
+"H=C3=A1bitos At=C3=B4micos".
+
+O livro reimagina os sete pecados tradicionais (gula, pregui=C3=A7a,
+soberba, ira, lux=C3=BAria, inveja, gan=C3=A2ncia) atrav=C3=A9s da lente da=
+ era
+digital. Cada pecado foi analisado atrav=C3=A9s de lentes
+comportamentais, IA e transforma=C3=A7=C3=A3o pessoal.
+
+N=C3=A3o =C3=A9 meramente cr=C3=ADtica =E2=80=94 =C3=A9 diagn=C3=B3stico e =
+oferece solu=C3=A7=C3=A3o
+pr=C3=A1tica atrav=C3=A9s do M=C3=A9todo Digital Detox. Inclui testes
+interativos para autoavalia=C3=A7=C3=A3o do leitor e um assistente digital
+denominado "Lup=C3=A9liios" =E2=80=94 personagem inspirado em obra do autor
+H=C3=A9lio Dana, que oferece orienta=C3=A7=C3=A3o personalizada.
+
+-----------------------------------------------------------------
+CAP=C3=8DTULO IV - POSI=C3=87=C3=83O ATUAL COMO CHIEF AI OFFICER (JANEIRO
+2025-PRESENTE)
+-----------------------------------------------------------------
+
+Gestor de Intelig=C3=AAncia Artificial no Grupo Tenda (2025)
+-------------------------------------------------------
+
+Em janeiro de 2025, assumiu posi=C3=A7=C3=A3o de Chief AI Officer (CAIO)
+junto ao Grupo Tenda, operando em regime aut=C3=B4nomo para o segmento
+de e-commerce.
+
+Sua responsabilidade estrat=C3=A9gica =C3=A9 ampla:
+
+* Lideran=C3=A7a de estrat=C3=A9gia e implementa=C3=A7=C3=A3o de solu=C3=A7=
+=C3=B5es de IA para
+e-commerce
+
+* Aumento de efici=C3=AAncia operacional em 30%
+
+* Redu=C3=A7=C3=A3o de perdas em 25%
+
+* Eleva=C3=A7=C3=A3o de convers=C3=B5es de vendas online em 20%
+
+Sua metodologia integra: automa=C3=A7=C3=A3o de processos, an=C3=A1lise de
+dados, mentorado de equipes para ado=C3=A7=C3=A3o de IA, alinhamento de
+inova=C3=A7=C3=A3o =C3=A0s metas comerciais.
+
+--------------------------------------
+CAP=C3=8DTULO V - COMPET=C3=8ANCIAS CONSOLIDADAS
+--------------------------------------
+
+A trajet=C3=B3ria de Feldman revela ac=C3=BAmulo estrat=C3=A9gico de
+compet=C3=AAncias:
+
+DOM=C3=8DNIO - EVID=C3=82NCIA - PER=C3=8DODO
+
+* Artes Criativas =E2=80=94 13 anos em cinema, teatro, dire=C3=A7=C3=A3o; f=
+orma=C3=A7=C3=A3o
+em Sorbonne =E2=80=94 1999-2012.
+
+* Marketing Digital =E2=80=94 Campanhas Facebook/Google, an=C3=A1lise
+comportamental, estrat=C3=A9gia de conte=C3=BAdo =E2=80=94 2012-presente.
+
+* Empreendedorismo =E2=80=94 Funda=C3=A7=C3=A3o de Caluli Store, operaciona=
+liza=C3=A7=C3=A3o
+de neg=C3=B3cio =E2=80=94 2015-presente.
+
+* Tecnologia =E2=80=94 HTML, CSS, Python; IA, automa=C3=A7=C3=A3o; design g=
+r=C3=A1fico =E2=80=94
+2017-2025.
+
+* Lideran=C3=A7a Comunit=C3=A1ria =E2=80=94 Academia Lend=C3=A1ria, Clube d=
+o Livro,
+Movimento Lend=C3=A1rio =E2=80=94 2023-presente.
+
+* Educa=C3=A7=C3=A3o =E2=80=94 Coordena=C3=A7=C3=A3o de comunidades, mentor=
+ado, forma=C3=A7=C3=A3o de
+equipes =E2=80=94 2024-presente.
+
+* Intelig=C3=AAncia Artificial =E2=80=94 CAIO, Pecados Digitais, certifica=
+=C3=A7=C3=A3o
+em IA =E2=80=94 2022-2025.
+
+Cada fase n=C3=A3o elimina a anterior =E2=80=94 a integra. O cineasta
+permanece no empres=C3=A1rio, que ressurge no consultor de IA.
+
+Ator, diretor e roteirista facilitam sua capacidade de comunicar
+estrat=C3=A9gia; expertise em varejo informa aplica=C3=A7=C3=A3o pr=C3=A1ti=
+ca de IA;
+forma=C3=A7=C3=A3o human=C3=ADstica da Sorbonne sustenta reflex=C3=A3o =C3=
+=A9tica sobre
+tecnologia.
+
+-------------------------------------------------
+CAP=C3=8DTULO VI - PADR=C3=95ES INVIS=C3=8DVEIS: A L=C3=93GICA OCULTA
+-------------------------------------------------
+
+Analisando a arquitetura de sua trajet=C3=B3ria, emergem padr=C3=B5es
+estruturais:
+
+Transi=C3=A7=C3=A3o de Performer para Arquiteto: Feldman iniciou como
+executor (ator), transformou-se em gestor (empres=C3=A1rio), e
+finalmente em designer de sistemas (lideran=C3=A7a em IA e
+comunidade).
+
+Integra=C3=A7=C3=A3o de Polaridades: Combina artes com ci=C3=AAncia,
+criatividade com l=C3=B3gica algor=C3=ADtmica, individualismo com
+comunidade. N=C3=A3o escolhe entre polos=E2=80=94sintetiza-os.
+
+Educa=C3=A7=C3=A3o Cont=C3=ADnua Como Identidade: A cada 3-4 anos, absorve =
+nova
+disciplina (cinema =E2=86=92 yoga =E2=86=92 marketing =E2=86=92 design =E2=
+=86=92 programa=C3=A7=C3=A3o =E2=86=92
+IA). N=C3=A3o acumula estaticamente =E2=80=94 reintegra circularmente.
+
+Lideran=C3=A7a atrav=C3=A9s de Comunidade: Seus =C3=BAltimos projetos (Acad=
+emia
+Lend=C3=A1ria, Clube do Livro) n=C3=A3o s=C3=A3o sobre si mesmo =E2=80=94 s=
+=C3=A3o
+infraestruturas coletivas que aumentam capacidade comunit=C3=A1ria.
+
+Velocidade de Ado=C3=A7=C3=A3o de Tecnologia: Reconheceu em 2022 que IA
+seria transformadora; em 2024 j=C3=A1 liderava projetos; em 2025 =C3=A9
+estrategista de neg=C3=B3cio em IA. A lat=C3=AAncia entre descoberta e
+lideran=C3=A7a foi apenas 3 anos.
+
+------------------------------------------------
+CAP=C3=8DTULO VII - REDES P=C3=9ABLICAS E PRESEN=C3=87A DIGITAL
+------------------------------------------------
+
+Rodrigo Feldman, para o p=C3=BAblico que o segue, =C3=A9 mais que soma de
+cargos. =C3=89 uma figura p=C3=BAblica que articula m=C3=BAltiplos dom=C3=
+=ADnios.
+
+Descri=C3=A7=C3=A3o pessoal: "Pai, marido, ator, locutor e empreendedor
+apaixonado pelo varejo e novas tecnologias"
+
+Filosofia pessoal: "Se a palavra =C3=A9 de prata, o sil=C3=AAncio =C3=A9 de
+ouro" =E2=80=94 m=C3=A1xima que encapsula sua abordagem: intencionalidade,
+parcim=C3=B4nia comunicativa, profundidade sobre superficialidade
+
+Obsess=C3=A3o criativa: "Viciado em transformar crises em rascunhos de
+futuros melhores" =E2=80=94 s=C3=ADntese que exp=C3=B5e sua mentalidade:
+cat=C3=A1strofes como mat=C3=A9ria-prima, transforma=C3=A7=C3=A3o como proc=
+esso
+cont=C3=ADnuo.
+
+Compet=C3=AAncias Lingu=C3=ADsticas:
+
+* Portugu=C3=AAs: Nativo ou bil=C3=ADngue
+
+* Franc=C3=AAs: Nativo ou bil=C3=ADngue (adquirido durante anos em Paris)
+
+* Ingl=C3=AAs: Profici=C3=AAncia profissional plena
+
+Trilingualismo n=C3=A3o =C3=A9 ornamento em sua carreira =E2=80=94 =C3=A9 f=
+erramenta que
+o posiciona em contextos internacionais de IA e neg=C3=B3cios globais.
+
+Sua presen=C3=A7a institucional em redes p=C3=BAblicas:
+
+* Instagram: @rodrigo.feldman - 14mil+ seguidores, conte=C3=BAdo sobre
+IA, comunidade, desenvolvimento pessoal
+
+* LinkedIn: https://email.notification.circle.so/c/eJwUy02O6yAMAODThF0q4zgE=
+Fmx7jQqwyUPl5wklo-ntR91_Xxqt3b1cn1dhb48NtGJvKOmDlXh9GAQySFb98wLJQmSD4GJiJAN=
+bEK3DvsfdYmJVvHFgoka7WQPxpfHIIgxICKT3hYDlfx2fJv1aY0jvc46788qSw12v1djDRSZHvL=
+o8KT9aKFVVX0t_C5f-SKMt-Cx9weccPMs5slRuoavpwyk9lXDx70JwfueXqx-PfwEAAP__DDpHH=
+w - documenta=C3=A7=C3=A3o
+completa de carreira
+
+* Facebook: https://email.notification.circle.so/c/eJwUy8FugzAMANCvaW4g2xgn=
+HHLdb1QhdlhUQiYE0_r3U-_v5d7afdTr_awag58AnUbhjF6dRfRCwEIc3HekGdDPZeLJpkxFAmU=
+x9GCCCKjkapQFZEUKUxBYn0i-mCkQEzDODwa1n72_mx3XsKb82s5-HzqolXTv1yDBL6vywjos5e=
+QytlR3t8eSsq29v8bc24O-zq5n3fpYbNeWDnfGtNmRa7r078GwfdaHut9I_wEAAP__XnJE3A - =
+conte=C3=BAdo de alcance
+p=C3=BAblico
+
+* X (Twitter): @rodrigofeldman - discuss=C3=B5es sobre tecnologia e
+inova=C3=A7=C3=A3o
+
+* Newsletter: rodrigofeldman.substack.com - an=C3=A1lises e reflex=C3=B5es
+
+* LinkTree: https://email.notification.circle.so/c/eJwUy0uOrCAUBuDVyExzQAQc=
+ML3bqAD_0UuKR4dgp2v3nV7Al3qtT8vz88rwzu4kBbzRSVoI9tIaRdoo7cR_Hy1ZGHIGB5IhJUE=
+A4n7GQ4EiiezNSSZK5XZnKL6kshczSGlFWh6LJvBX6Z_Kba4xpPc9-tOwgq_wlLkaZ88IfWqs5z=
+X0tdWQiyi-5PaeY2Ne1L_RMfLdLy6ooYnhw80t5TDxs2i6_8SWehXfXv0GAAD__-XKRIA - cen=
+traliza todos os canais
+
+------------------------------
+EP=C3=8DLOGO - DO SIL=C3=8ANCIO AO SINAL
+------------------------------
+
+Aos 43 anos, Rodrigo Feldman ocupa posi=C3=A7=C3=A3o estrat=C3=A9gica em mo=
+mento
+de transi=C3=A7=C3=A3o tecnol=C3=B3gica brasileira. CEO aut=C3=B4nomo, best=
+seller
+author, educador em IA, mentor comunit=C3=A1rio =E2=80=94 seu portf=C3=B3li=
+o
+reflete compreens=C3=A3o de que lideran=C3=A7a no s=C3=A9culo XXI n=C3=A3o =
+=C3=A9
+especializa=C3=A7=C3=A3o em silos, mas orquestra=C3=A7=C3=A3o de m=C3=BAlti=
+plas
+compet=C3=AAncias.
+
+A investiga=C3=A7=C3=A3o de seu rastro digital revela pessoa cuja coer=C3=
+=AAncia
+interna transcende departamentaliza=C3=A7=C3=B5es convencionais. Cada
+movimento =E2=80=94 da especializa=C3=A7=C3=A3o em empreendedorismo =C3=A0 =
+certifica=C3=A7=C3=A3o
+em IA, da produ=C3=A7=C3=A3o de v=C3=ADdeos para Make a Wish =C3=A0 coorden=
+a=C3=A7=C3=A3o de
+best-seller sobre comportamento digital =E2=80=94 constitui elemento em
+arquitetura maior: constru=C3=A7=C3=A3o de ecossistema onde tecnologia
+serve prop=C3=B3sito humano, onde inova=C3=A7=C3=A3o equilibra criatividade=
+ com
+resultado financeiro.
+
+Seu futuro, baseado em trajet=C3=B3ria observada, aponta para
+consolida=C3=A7=C3=A3o como thought leader em IA humanoc=C3=AAntrica no Bra=
+sil =E2=80=94
+posi=C3=A7=C3=A3o rara que combina legitimidade t=C3=A9cnica, experi=C3=AAn=
+cia
+empresarial e sensibilidade cultural.
+
+ARCANUM OF THE MACHINES:
+
+* Investiga=C3=A7=C3=A3o conclu=C3=ADda: 01 de novembro de 2025
+
+* Per=C3=ADodo coberto: 1982 - Novembro 2025
+
+* Fontes prim=C3=A1rias: LinkedIn, Instagram, Facebook, IMDb, YouTube,
+Wikipedia, Amazon, Substack, Newsletters, v=C3=ADdeos p=C3=BAblicos e
+artigos jornal=C3=ADsticos.
+
+View post=20
+( https://email.notification.circle.so/c/eJwszkHO3CAMhuHTJDtH4DCELFh0k2uMDH=
+YytAFGNBl1bl8h_UtLj_y9seZ8l3R9n4m9W2alR_bWRL3wKF4vFpWxaNz48hFnDgsFu0sk2s1j0=
+Q7RRcuRtbM4Jm9XZYNGNzurwlPjsouwQoPK6MdgFMv7rN8s5YJA8c_R6l0YWHa6zwusW9bAZjUM=
+697MPmVK53j613W9_w7zrwG3AbdYezATy_RJTKcUppZoijVPoXUw4HZSqI2u2lIFFkg04NYqt3R=
+U2OXkTAUIftdWiKmLO0PnIPndRAoL9wN-vlfQq0NAhY-xeTqkxEQX_xuMOnpkHx8_Hv8HAAD__-=
+MsbAY )
+
+
+Change notification settings=20
+( https://email.notification.circle.so/c/eJxUzz2PmzAAgOFfY7ZE_jobBoZrOZ9aKY=
+5a5Y7CEvkrxGADInAq_vVVxq7v9D5minEb_bpfvS1zTiDKbMmoQdxmrkScYUgZpnl2LxVlOUeWQ=
+G0YgYxoblROC-eQ0kjhIvMlKyDTCOckZ1BfEeY35yzEFEOKXgCF1s1h2qMb14NWZuiWaRvtwbqb=
+2sJ6YDkvtKUFtYfittDbMSofslDe13V-APIKsABYmOk5bJV1xy9vVXCjVYtXRzPFo14AFvOmgzc=
+Ai218bPphFq8dIOIx-Pn6X6rWZXMAs3Ua3AhI1dQ26Cjn5s_vwb19G3UtZv39pdcY8nNl0ql647=
+ISsb382M_vMsrUpLYfUlO_kSb-vJ8v99BWHZT1Z39KoZfpsz9VTWprEWT9scvq1y7fRZAXk9r-g=
+8r0mmTf4FOXLaXq3Gi8Wu1fQGH3lD9F2VeJ_wUAAP__QSiJog )
+
+
+Unsubscribe from all emails=20
+( https://email.notification.circle.so/c/eJwUz0uOmzAAANDTmF0i_zCwYDEt8aiV4q=
+hVZihsRv5BTGxABKLi049yg_f0FMI2unX_cqbMMwJRYkpGNcpMYkuUMQwpwzRPbiXVpDMKphQRm=
+CqIMEpzlhZEFhB1LE0TV7ICMoVwTnIG1RfCWWetgZhiSFEKKDR29tMe7LgelNT3fpm20RyM7eTm=
+1wPLs0IZWlBzKLqFdscgnU98eVvX-QHIG8AcYK6nF9hIY49PZ6S3o5GLk0c9haNaAObzprzTAPN=
+tfGzqoRenLCB8ne52BKRqauNVEHPz7-_dnn6Mquaz-pkOCsPsUul4rk6ZqHhor7_2y7sIIjaxHe=
+6xqU-kCb9vl-vNt1UPRf05nKMfRPwczlUT25p7UX_sovqzi3fuxVXHdvigIr5FMTT43CdLKXs7a=
+idX8x9Q2L9-L3fyLPF3AAAA__8W3X8L )
+--6c9402053b70175efe9c9ac95a5ab8bb23a851655325623119918207362b
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w=
+3.org/TR/REC-html40/loose.dtd">
+<!--This email is only sent once on post creation we are only using post fo=
+r cache key.--><!-- Section // CSS  --><html>
+<head>
+<meta content=3D"text/html; charset=3DUTF-8" http-equiv=3D"Content-Type">
+
+
+<!--[if mso 12]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+<!--[if mso 14]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+
+
+  <!-- Section // Post Header  -->
+ =20
+
+<style>body {
+height: 100% !important; margin: 0; padding: 0; width: 100% !important;
+}
+img {
+border: 0; outline: none; text-decoration: none;
+}
+=2EReadMsgBody {
+width: 100%;
+}
+=2EExternalClass {
+width: 100%;
+}
+=2EExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+body {
+-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;
+}
+body {
+background-color: #FFFFFF;
+}
+img {
+max-width: 500px; height: auto; border-radius: 4px;
+}
+@media only screen and (max-width: 480px) {
+  body {
+    width: 100% !important; min-width: 100vw !important;
+  }
+  .fullWidthCell {
+    width: 100% !important; min-width: 100% !important;
+  }
+  table[id=3D"emailBody"] {
+    width: 100% !important;
+  }
+  table[class=3D"flexibleContainer"] {
+    width: 100% !important;
+  }
+  img[class=3D"flexibleImage"] {
+    height: auto !important; width: 100% !important;
+  }
+  .responsive-column {
+    display: block !important; width: 100% !important;
+  }
+  table[class=3D"emailButton"] {
+    width: 100% !important;
+  }
+  td[class=3D"buttonContent"] {
+    padding: 0 !important;
+  }
+  td[class=3D"buttonContent"] a {
+    padding: 15px !important;
+  }
+  td[class=3D"textContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[class=3D"imageContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[id=3D"bodyCell"] {
+    padding-top: 10px !important; padding-right: 10px !important; padding-l=
+eft: 10px !important;
+  }
+  .hide-mobile {
+    display: none !important;
+  }
+  table[class=3D"new-member-card"] {
+    width: 100% !important;
+  }
+  table[class=3D"fluid-table"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  td[class=3D"fluid-cell"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  img[class=3D"fluid-image"] {
+    width: 100% !important; height: auto !important;
+  }
+  img {
+    max-width: 100% !important;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .main {
+    width: 100% !important; padding-left: 16px !important; padding-right: 1=
+6px !important; box-sizing: border-box !important;
+  }
+}
+</style>
+</head>
+<body style=3D"height: 100% !important; width: 100% !important; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding: 0;" bg=
+color=3D"#FFFFFF">
+<center>
+  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"bodyTable" =
+width=3D"100%" style=3D"height: 100% !important; width: 100% !important; bo=
+rder-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-=
+text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding:=
+ 0;" bgcolor=3D"#FFFFFF">
+    <tr>
+      <td align=3D"center" id=3D"bodyCell" valign=3D"top" style=3D"height: =
+100% !important; width: 100% !important; mso-table-lspace: 0pt; mso-table-r=
+space: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; mar=
+gin: 0; padding: 0 0 0px;">
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"email=
+Body" class=3D"main" width=3D"100%" style=3D"border-collapse: separate; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%; border-radius: 4px;" bgcolor=3D"#FFFFFF">
+
+          <!-- Section // Headlines  -->
+          <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 1=
+00%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webki=
+t-text-size-adjust: 100%;">
+                <tr>
+                  <td class=3D"fullWidthCell" align=3D"center" valign=3D"to=
+p" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adj=
+ust: 100%; -webkit-text-size-adjust: 100%;">
+                    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ class=3D"fullWidthCell flexibleContainer" width=3D"600" style=3D"border-co=
+llapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                      <tr>
+                        <td align=3D"center" class=3D"fullWidthCell" valign=
+=3D"top" width=3D"100%" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                          <table class=3D"fullWidthCell" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: col=
+lapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                            <tr>
+                              <td class=3D"fullWidthCell" valign=3D"top" st=
+yle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                                  <!-- <td style=3D"padding-bottom: 20px;">=
+ -->
+                                    <h2 class=3D"post-heading" style=3D"col=
+or: #202020; font-family: Helvetica; line-height: 1.2; font-size: 19px; fon=
+t-weight: 600; margin: 20px 0; padding: 0;" align=3D"Left"><a href=3D"https=
+://email.notification.circle.so/c/eJwszkHO3CAMhuHTJDtH4DCELFh0k2uMDHYytAFGN=
+Bl1bl8h_UtLj_y9seZ8l3R9n4m9W2alR_bWRL3wKF4vFpWxaNz48hFnDgsFu0sk2s1j0Q7RRcuR=
+tbM4Jm9XZYNGNzurwlPjsouwQoPK6MdgFMv7rN8s5YJA8c_R6l0YWHa6zwusW9bAZjUM697MPmV=
+K53j613W9_w7zrwG3AbdYezATy_RJTKcUppZoijVPoXUw4HZSqI2u2lIFFkg04NYqt3RU2OXkTA=
+UIftdWiKmLO0PnIPndRAoL9wN-vlfQq0NAhY-xeTqkxEQX_xuMOnpkHx8_Hv8HAAD__-MsbAY" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-d=
+ecoration: none; color: #242424;">Rodrigo Feldman =E2=80=93 A Jornada de um=
+ Ator, Empreendedor e Lend=C3=A1rio (1982 =E2=80=93 2025)</a></h2>
+                                    <table align=3D"left" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" class=3D"fullWidthCell" style=3D"padding-to=
+p: 20px; display: table; padding-left: 10px; padding-right: 10px; height: 1=
+00%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" width=3D"10=
+0%">
+                                      <tbody>
+                                        <tr>
+                                          <td width=3D"40" align=3D"left" s=
+tyle=3D"width: 40px; padding-bottom: 20px; mso-table-lspace: 0pt; mso-table=
+-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" =
+valign=3D"top">
+                                            <a href=3D"https://email.notifi=
+cation.circle.so/c/eJwszkHO3CAMhuHTJDtH4DCELFh0k2uMDHYytAFGNBl1bl8h_UtLj_y9=
+seZ8l3R9n4m9W2alR_bWRL3wKF4vFpWxaNz48hFnDgsFu0sk2s1j0Q7RRcuRtbM4Jm9XZYNGNzu=
+rwlPjsouwQoPK6MdgFMv7rN8s5YJA8c_R6l0YWHa6zwusW9bAZjUM697MPmVK53j613W9_w7zrw=
+G3AbdYezATy_RJTKcUppZoijVPoXUw4HZSqI2u2lIFFkg04NYqt3RU2OXkTAUIftdWiKmLO0PnI=
+PndRAoL9wN-vlfQq0NAhY-xeTqkxEQX_xuMOnpkHx8_Hv8HAAD__-MsbAY" style=3D"text-d=
+ecoration: none; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%=
+;">
+                                                <div class=3D"user__profile=
+-image" data-controller=3D"profile-image" data-name=3D"Diogo Silas"><img sr=
+c=3D"https://app.circle.so/rails/active_storage/representations/redirect/ey=
+JfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQnZBbVFZPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvY=
+l9pZCJ9fQ=3D=3D--02a7d639d483b5e3acf33371760c25f862f61f8a/eyJfcmFpbHMiOnsib=
+WVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lKYW5CbFp3WTZCa1ZVT2hSeVpYTnBlbVZmZEc5=
+ZmJHbHRhWFJiQjJrQ0xBRnBBaXdCT2dwellYWmxjbnNHT2dwemRISnBjRlE9IiwiZXhwIjpudWx=
+sLCJwdXIiOiJ2YXJpYXRpb24ifX0=3D--ef295ed08e817a599d692fd6d8761673d3ed547f/G=
+enerated%20Image%20September%2007,%202025%20-%208_45PM.jpeg" style=3D"outli=
+ne: none; text-decoration: none; -ms-interpolation-mode: bicubic; width: 40=
+px; max-width: 40px; height: 40px; max-height: 40px; border-radius: 100%; o=
+bject-fit: cover; display: block; border-width: 0;"></div>
+                                            </a>
+                                          </td>
+                                          <td class=3D"postAuthorCell" styl=
+e=3D"padding-bottom: 20px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -m=
+s-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding-top: 0px;=
+ padding-left: 10px;" align=3D"left" valign=3D"top">
+                                            <p class=3D"post-author-name" s=
+tyle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-fa=
+mily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; fo=
+nt-size: 14px; color: #3b3b3b; text-decoration: none; line-height: 17px; fo=
+nt-weight: 600; margin: 2px 0 5px; padding: 0;"><a href=3D"https://email.no=
+tification.circle.so/c/eJwUzk2uqzAMQOHVJDOQY9wkDDJ4E7ZRObGh0eOn4obqdvdXzI-O=
+vnJs27XX9n1WSTEM4KwkT8UFsZpc8AjkkaJ9JWVw7CEX9_CugB9DFCoSSwRwkcTW5Efw2WEcoof=
+8dBhmVQEkBHIPQyD6Xo_vpnvrMpf_y3lcu3SiM19r63wMYxYaSbpxPmnuN66rXdOrtfePGf4ZnA=
+xO5bjBwqL9pwqvuguflftybH0-DU6XwWmIMzNntGfiRfdSucmvIVju5Z3aT8K_AAAA___hp04H"=
+ style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-=
+decoration: none; color: #3b3b3b;">Diogo Silas</a></p>
+                                            <p class=3D"post-author-space" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-f=
+amily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; f=
+ont-size: 12px; color: #6e7a91; text-decoration: none; line-height: 18px; m=
+argin: 0; padding: 0;">
+                                              <a href=3D"https://email.noti=
+fication.circle.so/c/eJwUzk2uqzAMQOHVJDOQY9wkDDJ4E7ZRObGh0eOn4obqdvdXzI-Ovn=
+Js27XX9n1WSTEM4KwkT8UFsZpc8AjkkaJ9JWVw7CEX9_CugB9DFCoSSwRwkcTW5Efw2WEcoof8d=
+BhmVQEkBHIPQyD6Xo_vpnvrMpf_y3lcu3SiM19r63wMYxYaSbpxPmnuN66rXdOrtfePGf4ZnAxO=
+5bjBwqL9pwqvuguflftybH0-DU6XwWmIMzNntGfiRfdSucmvIVju5Z3aT8K_AAAA___hp04H" s=
+tyle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-de=
+coration: none; color: #6e7a91; line-height: 16px; display: block; overflow=
+: hidden; word-break: break-word;">Posted in Laborat=C3=B3rio de IA</a>
+                                            </p>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  <!-- </td> -->
+
+                                <table class=3D"fullWidthCell" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collaps=
+e: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                  <tr>
+                                    <td class=3D"fullWidthCell" valign=3D"t=
+op" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                    </td>
+                                  </tr>
+                                </table>
+<!-- // CONTENT TABLE -->
+                              </td>
+                            </tr>
+                          </table>
+<!-- // CONTENT TABLE -->
+                        </td>
+                      </tr>
+                    </table>
+<!-- // FLEXIBLE CONTAINER -->
+                  </td>
+                </tr>
+              </table>
+<!-- // CENTERING TABLE -->
+            </td>
+          </tr>
+<!-- // MODULE ROW -->
+
+  <!-- Section // Post Content -->
+  <tr>
+  <td align=3D"center" valign=3D"top" style=3D"mso-table-lspace: 0pt; mso-t=
+able-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100=
+%;">
+    <!-- CENTERING TABLE // -->
+    <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-table-lspac=
+e: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-siz=
+e-adjust: 100%;">
+      <tr>
+        <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" style=
+=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100=
+%; -webkit-text-size-adjust: 100%;">
+          <!-- FLEXIBLE CONTAINER // -->
+          <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"=
+fullWidthCell flexibleContainer" width=3D"600" style=3D"border-collapse: co=
+llapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust:=
+ 100%; -webkit-text-size-adjust: 100%;">
+            <tr>
+              <td class=3D"fullWidthCell" valign=3D"top" width=3D"600" styl=
+e=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 10=
+0%; -webkit-text-size-adjust: 100%;">
+                <!--[if gte MSO 9]>
+                  <table width=3D"640">
+                     <tr>
+                        <td>
+                <![endif]-->
+                <!-- CONTENT TABLE // -->
+                <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%;">
+                  <tr>
+                    <td class=3D"fullWidthCell no-padding imageContent" val=
+ign=3D"top" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text=
+-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding: 0px;">
+                          <div class=3D"trix-content tiptap-content" style=
+=3D'font-size: 16px; line-height: 26px; color: #3f4248; margin: 0; font-wei=
+ght: normal; text-decoration: none; -ms-text-size-adjust: 100%; -webkit-tex=
+t-size-adjust: 100%; font-family: "SF Pro Text", -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; padding: 0;'>
+                            <div>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Importante:</strong> todo o=
+ conte=C3=BAdo a seguir foi gerado por intelig=C3=AAncia artificial (IA) e =
+pode conter erros. </p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft">CAP=C3=8DTULOS</h3>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">INTRODU=C3=87=C3=83O </p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">PR=C3=93LOGO</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">I - FORMA=C3=87=C3=83O E ALQUIMIA AR=
+T=C3=8DSTICA</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">II - TRANSI=C3=87=C3=83O PARA NEG=C3=
+=93CIOS E EMPREENDEDORISMO</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">III - OBSESS=C3=83O COM INTELIG=C3=
+=8ANCIA ARTIFICIAL E LIDERAN=C3=87A COMUNIT=C3=81RIA</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">IV - POSI=C3=87=C3=83O ATUAL COMO CH=
+IEF AI OFFICER</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">V - COMPET=C3=8ANCIAS CONSOLIDADAS</=
+p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">VI - PADR=C3=95ES INVIS=C3=8DVEIS</p=
+></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">VII - REDES P=C3=9ABLICAS E PRESEN=
+=C3=87A DIGITAL</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">EP=C3=8DLOGO</p></li>
+</ul>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">INTRODU=C3=87=C3=83O</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Antes que a intelig=C3=AAncia artif=
+icial (IA) se manifeste, gostaria de registrar uma observa=C3=A7=C3=A3o.</p=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">O Rodrigo Feldman n=C3=A3o estava i=
+nicialmente entre as pessoas selecionadas para integrar o meu Segundo C=C3=
+=A9rebro.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">No entanto, como gestor do Moviment=
+o Lend=C3=A1rio e n=C3=ADvel <em>Lend=C3=A1rio II =E2=80=93 Her=C3=B3i</em>=
+, despertou minha curiosidade. Por isso, em parceria com os Investigadores =
+do Perplexity AI, realizei uma busca por informa=C3=A7=C3=B5es p=C3=BAblica=
+s sobre ele.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Apresento, assim, um breve document=
+o sobre a trajet=C3=B3ria de Rodrigo Feldman =E2=80=94 pai, marido, ator, l=
+ocutor e empreendedor apaixonado pelo varejo e pelas novas tecnologias.</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">PR=C3=93LOGO</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em uma era de colapso informacional=
+, os fragmentos dispersos revelam padr=C3=B5es invis=C3=ADveis. A narrativa=
+ de Rodrigo Feldman n=C3=A3o =C3=A9 linear =E2=80=94 =C3=A9 uma teia de tra=
+nsforma=C3=A7=C3=B5es onde cada transi=C3=A7=C3=A3o marca uma morte simb=C3=
+=B3lica e um renascimento em novo dom=C3=ADnio.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Nascido nos destro=C3=A7os da infor=
+ma=C3=A7=C3=A3o p=C3=BAblica, seu arquivo digital tra=C3=A7a camadas de uma=
+ exist=C3=AAncia que perpassa cinema, empreendedorismo, comunidade e lidera=
+n=C3=A7a em intelig=C3=AAncia artificial.</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">CAP=C3=8DTULO I - FORMA=C3=87=C3=83O E ALQUIMIA ART=C3=8DSTICA (1982-2=
+012)</h2>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Nascimento e Ra=C3=ADzes Paulistanas (1982)</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Rodrigo Feldman nasceu em 4 de jane=
+iro de 1982, em S=C3=A3o Paulo, Brasil. Sua presen=C3=A7a inicial no regist=
+ro p=C3=BAblico =C3=A9 m=C3=ADnima =E2=80=94 apenas a data, o lugar, a naci=
+onalidade. O sil=C3=AAncio biogr=C3=A1fico da inf=C3=A2ncia ser=C3=A1 preen=
+chido apenas d=C3=A9cadas depois, quando as redes digitais come=C3=A7arem a=
+ catalogar sua trajet=C3=B3ria.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Forma=C3=A7=C3=A3o Escolar (1993-2004)</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Frequentou o Col=C3=A9gio Rio Branc=
+o em S=C3=A3o Paulo de 1993 a 2000, institui=C3=A7=C3=A3o tradicional que m=
+arcaria sua educa=C3=A7=C3=A3o formal. Em 2004, graduou-se em Comunica=C3=
+=A7=C3=B5es Sociais com habilita=C3=A7=C3=A3o em R=C3=A1dio e TV pela Funda=
+=C3=A7=C3=A3o Armando =C3=81lvares Penteado (FAAP). Sua passagem pela FAAP =
+n=C3=A3o foi meramente acad=C3=AAmica: ainda como aluno, dirigiu e produziu=
+ o curta-metragem <em>Tal Pai Tal Filho</em>, evid=C3=AAncia precoce de sua=
+ voca=C3=A7=C3=A3o para a produ=C3=A7=C3=A3o audiovisual.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Carreira Cinematogr=C3=A1fica Inicial (1999-2008)</strong></h3=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">O mais not=C3=A1vel =C3=A9 que sua =
+carreira profissional em cinema iniciou em 1999, mesmo antes de completar s=
+ua gradua=C3=A7=C3=A3o universit=C3=A1ria. Durante 13 anos intensos (1999-2=
+012), trabalhou como ator, diretor, roteirista, locutor e produtor. Seu per=
+curso incluiu trabalhos em diversos n=C3=ADveis de produ=C3=A7=C3=A3o cinem=
+atogr=C3=A1fica e teatral.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em 2008, atuou no curta-metragem fr=
+anc=C3=AAs <em>Caf=C3=A9 Cacahu=C3=A8te</em> como barman, evid=C3=AAncia de=
+ sua perman=C3=AAncia em Paris durante seus estudos teatrais. Nesse mesmo p=
+er=C3=ADodo, trabalhou na ONG Make a Wish Brasil, produzindo e dirigindo v=
+=C3=ADdeos para eventos de arrecada=C3=A7=C3=A3o de recursos, combinando se=
+u talento art=C3=ADstico com prop=C3=B3sito social.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Seu trabalho mais reconhecido foi o=
+ curta-metragem <em>Caf=C3=A9 Turco</em> (2011), no qual atuou como Djulio.=
+ O filme foi vencedor de Melhor Curta-Metragem pelo J=C3=BAri Popular no Fe=
+stival de Cinema de Paul=C3=ADnia, um dos festivais mais importantes do Bra=
+sil. Foi tamb=C3=A9m roteirista e ator ao lado do diretor Thiago Luciano, c=
+onsolidando sua expertise em produ=C3=A7=C3=A3o cinematogr=C3=A1fica.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Imers=C3=A3o Europeia e Estudos Teatrais (2006-2008)</strong><=
+/h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Uma transforma=C3=A7=C3=A3o cr=C3=
+=ADtica ocorreu em 2006, quando deixou o Brasil para estudar na Universit=
+=C3=A9 Sorbonne Nouvelle em Paris. Cursou Master em =C3=89tudes Th=C3=A9=C3=
+=A2trales (Dramaturgia) de 2006 a 2008, aprofundando-se em teoria teatral e=
+nquanto continuava trabalhando como ator e diretor em produ=C3=A7=C3=B5es f=
+rancesas.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Durante sua perman=C3=AAncia europe=
+ia, vivenciou quatro anos na Fran=C3=A7a, com experi=C3=AAncias tamb=C3=A9m=
+ no Canad=C3=A1 e Reino Unido. Essa imers=C3=A3o internacional expandiu sua=
+ linguagem art=C3=ADstica e cultural, expondo-o a metodologias teatrais con=
+tinentais distintas do contexto brasileiro.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Extens=C3=A3o em Yoga e Life Coaching (2002-2008)</strong></h3=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Paralelamente =C3=A0 carreira cinem=
+atogr=C3=A1fica, Feldman buscou complementaridade espiritual e corporal. Co=
+mpletou uma extens=C3=A3o em Instrutor de Yoga e Life Coaching na Universid=
+ade Internacional de Yoga (2002-2008). Esse treinamento sugere uma busca po=
+r integra=C3=A7=C3=A3o entre corpo, mente e filosofia, poss=C3=ADvel influ=
+=C3=AAncia de seus estudos europeus.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Encerramento da Fase Art=C3=ADstica (2012)</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">O ano de 2012 marca um ponto de inf=
+lex=C3=A3o cr=C3=ADtico. Feldman encerra seu per=C3=ADodo intenso em cinema=
+, teatro e televis=C3=A3o aos 30 anos, completando uma carreira de 13 anos =
+de dedica=C3=A7=C3=A3o integral =C3=A0s artes. Esse encerramento n=C3=A3o f=
+oi rejei=C3=A7=C3=A3o da criatividade, mas redirecionamento estrat=C3=A9gic=
+o: reconheceu que sua verdadeira voca=C3=A7=C3=A3o residia n=C3=A3o em ser =
+int=C3=A9rprete, mas em ser arquiteto de sistemas.</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">CAP=C3=8DTULO II - TRANSI=C3=87=C3=83O PARA NEG=C3=93CIOS E EMPREENDED=
+ORISMO (2012-2024)</h2>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Reorienta=C3=A7=C3=A3o Profissional (2012-2015)</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Entre 2012 e 2015, Feldman executou=
+ uma transforma=C3=A7=C3=A3o deliberada de sua identidade profissional. Rea=
+lizou cursos de extens=C3=A3o em Gerenciamento de Ecommerce e Marketing Dig=
+ital pela ComSchool/Ecommerce School (2012), sinalizando interesse em merca=
+do digital.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em 2014, matriculou-se na Especiali=
+za=C3=A7=C3=A3o em Empreendedorismo e Cria=C3=A7=C3=A3o de Novos Neg=C3=B3c=
+ios pela FGV-SP (Funda=C3=A7=C3=A3o Getulio Vargas), institui=C3=A7=C3=A3o =
+de excel=C3=AAncia em forma=C3=A7=C3=A3o empresarial. Tal decis=C3=A3o refl=
+ete c=C3=A1lculo estrat=C3=A9gico: ele identificara que o mercado brasileir=
+o demandava empreendedores e que as metodologias da FGV forneceriam framewo=
+rk robusto para constru=C3=A7=C3=A3o de neg=C3=B3cios.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Funda=C3=A7=C3=A3o da Caluli Store (2015-presente)</strong></h=
+3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em maio de 2015, fundou a Caluli St=
+ore, marca de moda masculina e feminina com tem=C3=A1tica de lifestyle paul=
+ista. A empresa reflete sua compreens=C3=A3o do mercado de varejo luxury ca=
+sual urbano. Operacionalizou a marca em Rua Teodoro Sampaio, 867, Pinheiros=
+, S=C3=A3o Paulo, endere=C3=A7o emblem=C3=A1tico do bairro tradicional paul=
+ista.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Como CEO, Feldman assumiu m=C3=BAlt=
+iplas responsabilidades: dire=C3=A7=C3=A3o comercial, financeira e marketin=
+g. Implementou estrat=C3=A9gias de an=C3=A1lise de comportamento do p=C3=BA=
+blico, campanhas de Facebook Ads e Google AdWords, al=C3=A9m de cria=C3=A7=
+=C3=A3o de conte=C3=BAdo para redes sociais. A Caluli tornou-se refer=C3=AA=
+ncia em moda paulista, operando tanto em loja f=C3=ADsica quanto online.</p=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Seu testemunho em v=C3=ADdeo de 202=
+0 documenta seus resultados: implementou um "m=C3=A9todo de moda" que resul=
+tou em crescimento de 48% na margem de lucro no primeiro m=C3=AAs de aplica=
+=C3=A7=C3=A3o, estabilidade nas vendas (que antes ca=C3=ADam 50% mensalment=
+e) e capacidade de manter markup mesmo em per=C3=ADodos de promo=C3=A7=C3=
+=A3o.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Participa=C3=A7=C3=A3o em Semin=C3=A1rio Empretec (2015)</stro=
+ng></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em junho de 2015, participou do sem=
+in=C3=A1rio Empretec pelo Senac S=C3=A3o Paulo, programa internacional que =
+desenvolve caracter=C3=ADsticas empreendedoras mediante metodologia experie=
+ncial reconhecida globalmente.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Educa=C3=A7=C3=A3o Complementar em Design e Programa=C3=A7=C3=
+=A3o (2017-2018)</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em 2017, cursou <strong>Design Gr=
+=C3=A1fico com foco em Photoshop, Illustrator e InDesign pela Udemy</strong=
+>.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Mais significativamente, em 2018 co=
+mpletou um <strong>Nanodegree em Programa=C3=A7=C3=A3o de Computadores pela=
+ Udacity</strong>, cobrindo <strong>HTML, CSS e Python</strong>. Essa incur=
+s=C3=A3o em programa=C3=A7=C3=A3o n=C3=A3o foi meramente hobby=C3=ADstica =
+=E2=80=94 representou reconhecimento de que o futuro empresarial residia em=
+ tecnologia.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Especializa=C3=A7=C3=A3o em Gest=C3=A3o de Moda (2019)</strong=
+></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em fevereiro de 2019, completou cur=
+sos em Gest=C3=A3o Estrat=C3=A9gica para Produtos de Moda pelo Senac S=C3=
+=A3o Paulo, consolidando sua expertise em varejo de moda.</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">CAP=C3=8DTULO III - OBSESS=C3=83O COM INTELIG=C3=8ANCIA ARTIFICIAL E L=
+IDERAN=C3=87A COMUNIT=C3=81RIA (2022-2025)</h2>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Virada para IA (2022)</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Aqui ocorre a segunda grande transf=
+orma=C3=A7=C3=A3o existencial de Feldman. Desde 2022, tornou-se "empreended=
+or apaixonado por IA", conforme afirma em sua bio p=C3=BAblica. Essa n=C3=
+=A3o foi ado=C3=A7=C3=A3o casual =E2=80=94 foi reorienta=C3=A7=C3=A3o total=
+ de seu foco intelectual.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Emerg=C3=AAncia do Movimento Lend=C3=A1rio (2023)</strong></h3=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em 2023, Feldman envolveu-se na for=
+ma=C3=A7=C3=A3o do Movimento Lend=C3=A1rio, espa=C3=A7o dedicado a discuss=
+=C3=B5es sobre intelig=C3=AAncia artificial, prop=C3=B3sito e comunidade. E=
+ssa iniciativa revelava seu interesse n=C3=A3o apenas em tecnologia, mas em=
+ transforma=C3=A7=C3=A3o coletiva atrav=C3=A9s do conhecimento.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Academia Lend=C3=A1ria (2024)</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">O passo seguinte foi categ=C3=B3ric=
+o. Em 2024, tornou-se moderador da Academia Lend=C3=A1ria, descrita como "u=
+m chamado para os inconformados" e espa=C3=A7o dedicado a educa=C3=A7=C3=A3=
+o em IA e empreendedorismo. A Academia operacionaliza-se atrav=C3=A9s de:</=
+p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Plataforma online 24/7</stro=
+ng> com acesso a comunidades em WhatsApp</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Hubs regionais presenciais</=
+strong> para networking e parcerias</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Eventos e presen=C3=A7a em c=
+onfer=C3=AAncias de IA, Marketing e Empreendedorismo</strong></p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Chat Lend=C3=A1rio</strong>:=
+ plataforma de IA personalizada com mentalidades de grandes nomes mundiais<=
+/p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A Academia atrai centenas de alunos=
+ em m=C3=BAltiplos pa=C3=ADses, evid=C3=AAncia de escala global.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Clube do Livro Lend=C3=A1rio (fevereiro 2024-presente)</strong=
+></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em fevereiro de 2024, fundou e coor=
+dena o Clube do Livro Lend=C3=A1rio, grupo dedicado a leitura e discuss=C3=
+=A3o de obras sobre intelig=C3=AAncia artificial, prop=C3=B3sito, vendas, d=
+esenvolvimento pessoal e produtividade. O clube opera em regime de leitura =
+di=C3=A1ria com discuss=C3=B5es comunit=C3=A1rias.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Documenta=C3=A7=C3=A3o de encontros=
+ mostra Feldman coordenando leituras de cl=C3=A1ssicos como <em>O Homem Mai=
+s Rico da Babil=C3=B4nia</em>, <em>Os Segredos da Mente Milion=C3=A1ria</em=
+> e <em>Psicologia Financeira</em>, evid=C3=AAncia de que sua lideran=C3=A7=
+a transcende meramente IA t=C3=A9cnica =E2=80=94 abarca desenvolvimento hum=
+ano integral.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Vit=C3=B3ria no Lab[IA] Challenge (outubro 2024)</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em outubro de 2024, venceu 1=C2=BA =
+lugar no Lab[IA] Challenge da Academia Lendar[IA], evento que avalia origin=
+alidade, qualidade, usabilidade e seguran=C3=A7a. Seu projeto foi o CAIO As=
+sistant (Chief AI Officer), solu=C3=A7=C3=A3o focada em automa=C3=A7=C3=A3o=
+ inteligente para neg=C3=B3cios, destacando-se entre numerosos participante=
+s pela expertise em <em>prompt engineering</em> e automa=C3=A7=C3=A3o intel=
+igente.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Certifica=C3=A7=C3=A3o em IA para Gest=C3=A3o (dezembro 2024)<=
+/strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em dezembro de 2024, recebeu certif=
+ica=C3=A7=C3=A3o em IA para Gest=C3=A3o pela Adapta, consolidando credencia=
+is formais em um dom=C3=ADnio ainda em forma=C3=A7=C3=A3o institucional.</p=
+>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Autoria de "Pecados Digitais" (2024)</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em 2024, lan=C3=A7ou seu primeiro l=
+ivro como coordenador e autor: <em>Pecados Digitais: Uma Nova Vis=C3=A3o do=
+s 7 Pecados na Era da IA</em>.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">O projeto consolidou-se com 4 coaut=
+ores: Rodrigo Feldman (coordenador), Ana Marques (designer), Richard Chiman=
+go e Marcela Lanna. O livro alcan=C3=A7ou feito comercial not=C3=A1vel:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">1=C2=BA lugar em m=C3=BAltiplas cate=
+gorias na Amazon Brasil em menos de 24 horas</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Entrada no TOP 50 mais vendidos de t=
+oda a Amazon Brasil</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Supera=C3=A7=C3=A3o de gigantes edit=
+oriais: Simon Sinek, Augusto Cury, "H=C3=A1bitos At=C3=B4micos".</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">O livro reimagina os sete pecados t=
+radicionais (gula, pregui=C3=A7a, soberba, ira, lux=C3=BAria, inveja, gan=
+=C3=A2ncia) atrav=C3=A9s da lente da era digital. Cada pecado foi analisado=
+ atrav=C3=A9s de lentes comportamentais, IA e transforma=C3=A7=C3=A3o pesso=
+al.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">N=C3=A3o =C3=A9 meramente cr=C3=ADt=
+ica =E2=80=94 =C3=A9 diagn=C3=B3stico e oferece=C2=A0solu=C3=A7=C3=A3o pr=
+=C3=A1tica=C2=A0atrav=C3=A9s do=C2=A0M=C3=A9todo Digital Detox. Inclui test=
+es interativos para autoavalia=C3=A7=C3=A3o do leitor e um assistente digit=
+al denominado "Lup=C3=A9liios" =E2=80=94 personagem inspirado em obra do au=
+tor H=C3=A9lio Dana, que oferece orienta=C3=A7=C3=A3o personalizada.</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">CAP=C3=8DTULO IV - POSI=C3=87=C3=83O ATUAL COMO CHIEF AI OFFICER (JANE=
+IRO 2025-PRESENTE)</h2>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>Gestor de Intelig=C3=AAncia Artificial no Grupo Tenda (2025)</=
+strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Em janeiro de 2025, assumiu posi=C3=
+=A7=C3=A3o de Chief AI Officer (CAIO) junto ao Grupo Tenda, operando em reg=
+ime aut=C3=B4nomo para o segmento de e-commerce.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Sua responsabilidade estrat=C3=A9gi=
+ca =C3=A9 ampla:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Lideran=C3=A7a de estrat=C3=A9gia e =
+implementa=C3=A7=C3=A3o de solu=C3=A7=C3=B5es de IA para e-commerce</p></li=
+>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Aumento de efici=C3=AAncia operacion=
+al em 30%</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Redu=C3=A7=C3=A3o de perdas em 25%</=
+p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Eleva=C3=A7=C3=A3o de convers=C3=B5e=
+s de vendas online em 20%</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Sua metodologia integra: automa=C3=
+=A7=C3=A3o de processos, an=C3=A1lise de dados, mentorado de equipes para a=
+do=C3=A7=C3=A3o de IA, alinhamento de inova=C3=A7=C3=A3o =C3=A0s metas come=
+rciais.</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">CAP=C3=8DTULO V - COMPET=C3=8ANCIAS CONSOLIDADAS</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A trajet=C3=B3ria de Feldman revela=
+ ac=C3=BAmulo estrat=C3=A9gico de compet=C3=AAncias:</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>DOM=C3=8DNIO - EVID=C3=82NC=
+IA - PER=C3=8DODO</strong></p>
+<ol start=3D"1" style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Artes Criativas =E2=80=94 13 anos em=
+ cinema, teatro, dire=C3=A7=C3=A3o; forma=C3=A7=C3=A3o em Sorbonne =E2=80=
+=94 <em>1999-2012.</em></p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Marketing Digital =E2=80=94 Campanha=
+s Facebook/Google, an=C3=A1lise comportamental, estrat=C3=A9gia de conte=C3=
+=BAdo =E2=80=94 <em>2012-presente</em>.</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Empreendedorismo =E2=80=94 Funda=C3=
+=A7=C3=A3o de Caluli Store, operacionaliza=C3=A7=C3=A3o de neg=C3=B3cio =E2=
+=80=94 <em>2015-presente.</em></p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Tecnologia =E2=80=94 HTML, CSS, Pyth=
+on; IA, automa=C3=A7=C3=A3o; design gr=C3=A1fico =E2=80=94 <em>2017-2025</e=
+m>.</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Lideran=C3=A7a Comunit=C3=A1ria =E2=
+=80=94 Academia Lend=C3=A1ria, Clube do Livro, Movimento Lend=C3=A1rio =E2=
+=80=94 <em>2023-presente</em>.</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Educa=C3=A7=C3=A3o =E2=80=94 Coorden=
+a=C3=A7=C3=A3o de comunidades, mentorado, forma=C3=A7=C3=A3o de equipes =E2=
+=80=94 <em>2024-presente.</em></p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Intelig=C3=AAncia Artificial =E2=80=
+=94 CAIO, Pecados Digitais, certifica=C3=A7=C3=A3o em IA =E2=80=94 <em>2022=
+-2025</em>.</p></li>
+</ol>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Cada fase n=C3=A3o elimina a anteri=
+or =E2=80=94 a integra. O cineasta permanece no empres=C3=A1rio, que ressur=
+ge no consultor de IA.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Ator, diretor e roteirista facilita=
+m sua capacidade de comunicar estrat=C3=A9gia; expertise em varejo informa =
+aplica=C3=A7=C3=A3o pr=C3=A1tica de IA; forma=C3=A7=C3=A3o human=C3=ADstica=
+ da Sorbonne sustenta reflex=C3=A3o =C3=A9tica sobre tecnologia.</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">CAP=C3=8DTULO VI - PADR=C3=95ES INVIS=C3=8DVEIS: A L=C3=93GICA OCULTA<=
+/h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Analisando a arquitetura de sua tra=
+jet=C3=B3ria, emergem padr=C3=B5es estruturais:</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Transi=C3=A7=C3=A3o de Perf=
+ormer para Arquiteto</strong>: Feldman iniciou como executor (ator), transf=
+ormou-se em gestor (empres=C3=A1rio), e finalmente em designer de sistemas =
+(lideran=C3=A7a em IA e comunidade).</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Integra=C3=A7=C3=A3o de Pol=
+aridades</strong>: Combina artes com ci=C3=AAncia, criatividade com l=C3=B3=
+gica algor=C3=ADtmica, individualismo com comunidade. N=C3=A3o escolhe entr=
+e polos=E2=80=94sintetiza-os.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Educa=C3=A7=C3=A3o Cont=C3=
+=ADnua Como Identidade</strong>: A cada 3-4 anos, absorve nova disciplina (=
+cinema =E2=86=92 yoga =E2=86=92 marketing =E2=86=92 design =E2=86=92 progra=
+ma=C3=A7=C3=A3o =E2=86=92 IA). N=C3=A3o acumula estaticamente =E2=80=94 rei=
+ntegra circularmente.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Lideran=C3=A7a atrav=C3=A9s=
+ de Comunidade</strong>: Seus =C3=BAltimos projetos (Academia Lend=C3=A1ria=
+, Clube do Livro) n=C3=A3o s=C3=A3o sobre si mesmo =E2=80=94 s=C3=A3o infra=
+estruturas coletivas que aumentam capacidade comunit=C3=A1ria.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Velocidade de Ado=C3=A7=C3=
+=A3o de Tecnologia</strong>: Reconheceu em 2022 que IA seria transformadora=
+; em 2024 j=C3=A1 liderava projetos; em 2025 =C3=A9 estrategista de neg=C3=
+=B3cio em IA. A lat=C3=AAncia entre descoberta e lideran=C3=A7a foi apenas =
+3 anos.</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">CAP=C3=8DTULO VII - REDES P=C3=9ABLICAS E PRESEN=C3=87A DIGITAL</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Rodrigo Feldman, para o p=C3=BAblic=
+o que o segue, =C3=A9 mais que soma de cargos. =C3=89 uma=C2=A0<strong>figu=
+ra p=C3=BAblica</strong>=C2=A0que articula m=C3=BAltiplos dom=C3=ADnios.</p=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Descri=C3=A7=C3=A3o pessoal=
+</strong>: "Pai, marido, ator, locutor e empreendedor apaixonado pelo varej=
+o e novas tecnologias"</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Filosofia pessoal</strong>:=
+ "Se a palavra =C3=A9 de prata, o sil=C3=AAncio =C3=A9 de ouro" =E2=80=94 m=
+=C3=A1xima que encapsula sua abordagem: intencionalidade, parcim=C3=B4nia c=
+omunicativa, profundidade sobre superficialidade</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Obsess=C3=A3o criativa</str=
+ong>: "Viciado em transformar crises em rascunhos de futuros melhores" =E2=
+=80=94 s=C3=ADntese que exp=C3=B5e sua mentalidade: cat=C3=A1strofes como m=
+at=C3=A9ria-prima, transforma=C3=A7=C3=A3o como processo cont=C3=ADnuo.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Compet=C3=AAncias Lingu=C3=
+=ADsticas</strong>:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Portugu=C3=AAs</strong>: Nat=
+ivo ou bil=C3=ADngue</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Franc=C3=AAs</strong>: Nativ=
+o ou bil=C3=ADngue (adquirido durante anos em Paris)</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Ingl=C3=AAs</strong>: Profic=
+i=C3=AAncia profissional plena</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Trilingualismo n=C3=A3o =C3=A9 orna=
+mento em sua carreira =E2=80=94 =C3=A9 ferramenta que o posiciona em contex=
+tos internacionais de IA e neg=C3=B3cios globais.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Sua presen=C3=A7a instituci=
+onal em redes p=C3=BAblicas:</strong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Instagram</strong>: @rodrigo=
+=2Efeldman - 14mil+ seguidores, conte=
+=C3=BAdo sobre IA, comunidade, desenvolv=
+imento pessoal</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>LinkedIn</strong>: linkedin.=
+com/in/rodrigofeldman - documenta=C3=A7=C3=A3o completa de carreira</p></li=
+>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Facebook</strong>: facebook.=
+com/rodrigo.feldman - conte=C3=BAdo de alcance p=C3=BAblico</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>X (Twitter)</strong>: @rodri=
+gofeldman - discuss=C3=B5es sobre tecnologia e inova=C3=A7=C3=A3o</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Newsletter</strong>: rodrigo=
+feldman.substack.com - an=C3=A1lises e reflex=C3=B5es</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>LinkTree</strong>: linktr.ee=
+/rodrigofeldman - centraliza todos os canais</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><br></p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">EP=C3=8DLOGO - DO SIL=C3=8ANCIO AO SINAL</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Aos=C2=A043 anos, Rodrigo Feldman o=
+cupa posi=C3=A7=C3=A3o estrat=C3=A9gica em momento de transi=C3=A7=C3=A3o t=
+ecnol=C3=B3gica brasileira. CEO aut=C3=B4nomo, <em>bestseller author</em>, =
+educador em IA, mentor comunit=C3=A1rio =E2=80=94 seu portf=C3=B3lio reflet=
+e compreens=C3=A3o de que=C2=A0lideran=C3=A7a no s=C3=A9culo XXI n=C3=A3o =
+=C3=A9 especializa=C3=A7=C3=A3o em silos, mas orquestra=C3=A7=C3=A3o de m=
+=C3=BAltiplas compet=C3=AAncias.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A investiga=C3=A7=C3=A3o de seu ras=
+tro digital revela pessoa cuja coer=C3=AAncia interna transcende departamen=
+taliza=C3=A7=C3=B5es convencionais. Cada movimento =E2=80=94 da especializa=
+=C3=A7=C3=A3o em empreendedorismo =C3=A0 certifica=C3=A7=C3=A3o em IA, da p=
+rodu=C3=A7=C3=A3o de v=C3=ADdeos para Make a Wish =C3=A0 coordena=C3=A7=C3=
+=A3o de best-seller sobre comportamento digital =E2=80=94 constitui element=
+o em arquitetura maior: constru=C3=A7=C3=A3o de ecossistema onde=C2=A0tecno=
+logia serve prop=C3=B3sito humano, onde=C2=A0inova=C3=A7=C3=A3o equilibra c=
+riatividade com resultado financeiro.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Seu futuro, baseado em trajet=C3=B3=
+ria observada, aponta para consolida=C3=A7=C3=A3o como=C2=A0<em>thought lea=
+der em IA humanoc=C3=AAntrica no Brasil</em>=C2=A0=E2=80=94 posi=C3=A7=C3=
+=A3o rara que combina legitimidade t=C3=A9cnica, experi=C3=AAncia empresari=
+al e sensibilidade cultural.</p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>ARCANUM OF THE MACHINES:</s=
+trong></p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Investiga=C3=A7=C3=A3o conclu=C3=ADd=
+a: 01 de novembro de 2025</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Per=C3=ADodo coberto: 1982 - Novembr=
+o 2025</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Fontes prim=C3=A1rias: LinkedIn, Ins=
+tagram, Facebook, IMDb, YouTube, Wikipedia, Amazon, Substack, Newsletters, =
+v=C3=ADdeos p=C3=BAblicos e artigos jornal=C3=ADsticos.</p></li>
+</ul>
+</div>
+                          </div>
+                          <p style=3D"-ms-text-size-adjust: 100%; -webkit-t=
+ext-size-adjust: 100%; margin: 1em 0;">
+                            <a class=3D"btn-primary" href=3D"https://email.=
+notification.circle.so/c/eJwszkHO3CAMhuHTJDtH4DCELFh0k2uMDHYytAFGNBl1bl8h_U=
+tLj_y9seZ8l3R9n4m9W2alR_bWRL3wKF4vFpWxaNz48hFnDgsFu0sk2s1j0Q7RRcuRtbM4Jm9XZ=
+YNGNzurwlPjsouwQoPK6MdgFMv7rN8s5YJA8c_R6l0YWHa6zwusW9bAZjUM697MPmVK53j613W9=
+_w7zrwG3AbdYezATy_RJTKcUppZoijVPoXUw4HZSqI2u2lIFFkg04NYqt3RU2OXkTAUIftdWiKm=
+LO0PnIPndRAoL9wN-vlfQq0NAhY-xeTqkxEQX_xuMOnpkHx8_Hv8HAAD__-MsbAY" style=3D'=
+-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin-top: 1re=
+m !important; height: 38px !important; line-height: 39px !important; paddin=
+g-left: 20px !important; padding-right: 20px !important; color: #FFFFFF !im=
+portant; background-color: #242424 !important; border-radius: 6px !importan=
+t; font-size: 15px !important; text-decoration: none !important; font-weigh=
+t: 600 !important; text-align: center !important; display: inline-block !im=
+portant; cursor: pointer !important; font-family: "SF Pro Text", -apple-sys=
+tem, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto=
+ Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol=
+", "Noto Color Emoji" !important;'>View post</a>
+                          </p>
+                    </td>
+                  </tr>
+                </table>
+<!-- // CONTENT TABLE -->
+                <!--[if gte MSO 9]>
+                      </td>
+                    </tr>
+                  </table>
+                <![endif]-->
+              </td>
+            </tr>
+          </table>
+<!-- // FLEXIBLE CONTAINER -->
+        </td>
+      </tr>
+    </table>
+<!-- // CENTERING TABLE -->
+  </td>
+</tr>
+<!-- // MODULE ROW -->
+
+
+
+
+
+
+  <!-- Section // Footer  -->
+            <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"padding-bottom: 24px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -=
+ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"font-family-mailer-v2" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0" width=3D"600" style=3D"width: 600px; padding-top=
+: 48px; border-spacing: 0; border-collapse: collapse; mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: 100%; font-family: 'SF UI Text', 'SF Pro Text', -apple-system, BlinkMac=
+SystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-=
+serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Colo=
+r Emoji' !important;">
+  <tr>
+    <td height=3D"1" style=3D"border-bottom-width: 1px; border-bottom-color=
+: #D2D7DB; border-bottom-style: solid; line-height: 1px; font-size: 1px; ms=
+o-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -we=
+bkit-text-size-adjust: 100%;">=C2=A0</td>
+  </tr>
+  <tr>
+    <td style=3D"padding-bottom: 48px; padding-top: 48px; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-=
+adjust: 100%;" align=3D"left">
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJxUzz2PmzAAgOFfY7ZE_jobBoZrO=
+Z9aKY5a5Y7CEvkrxGADInAq_vVVxq7v9D5minEb_bpfvS1zTiDKbMmoQdxmrkScYUgZpnl2LxVl=
+OUeWQG0YgYxoblROC-eQ0kjhIvMlKyDTCOckZ1BfEeY35yzEFEOKXgCF1s1h2qMb14NWZuiWaRv=
+twbqb2sJ6YDkvtKUFtYfittDbMSofslDe13V-APIKsABYmOk5bJV1xy9vVXCjVYtXRzPFo14AFv=
+OmgzcAi218bPphFq8dIOIx-Pn6X6rWZXMAs3Ua3AhI1dQ26Cjn5s_vwb19G3UtZv39pdcY8nNl0=
+ql647ISsb382M_vMsrUpLYfUlO_kSb-vJ8v99BWHZT1Z39KoZfpsz9VTWprEWT9scvq1y7fRZAX=
+k9r-g8r0mmTf4FOXLaXq3Gi8Wu1fQGH3lD9F2VeJ_wUAAP__QSiJog">Change notification=
+ settings</a>
+      =C2=A0=C2=A0
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJwUz0uOmzAAANDTmF0i_zCwYDEt8=
+aiV4qhVZihsRv5BTGxABKLi049yg_f0FMI2unX_cqbMMwJRYkpGNcpMYkuUMQwpwzRPbiXVpDMK=
+phQRmCqIMEpzlhZEFhB1LE0TV7ICMoVwTnIG1RfCWWetgZhiSFEKKDR29tMe7LgelNT3fpm20Ry=
+M7eTm1wPLs0IZWlBzKLqFdscgnU98eVvX-QHIG8AcYK6nF9hIY49PZ6S3o5GLk0c9haNaAObzpr=
+zTAPNtfGzqoRenLCB8ne52BKRqauNVEHPz7-_dnn6Mquaz-pkOCsPsUul4rk6ZqHhor7_2y7sII=
+jaxHe6xqU-kCb9vl-vNt1UPRf05nKMfRPwczlUT25p7UX_sovqzi3fuxVXHdvigIr5FMTT43CdL=
+KXs7aidX8x9Q2L9-L3fyLPF3AAAA__8W3X8L">Unsubscribe from all emails</a>
+    </td>
+  </tr>
+
+
+  <tr>
+    <td style=3D"padding-bottom: 48px; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" alig=
+n=3D"left">
+      <a href=3D"https://email.notification.circle.so/c/eJw0z8FuhCAUheGnwZ0=
+TuCDCgkWTia9hgHtxSEWNQtN5-8Y23X5n8efEvZS25fqeMzozSi46dFpFMWJHTowauNKgTPdyel=
+CRElrwxtKQ9OiTMSFoqdBEwUOXnbZcBwFGGs3DLGBMRMhBAVdiYIojHev-LrTVPvj4uZx727BHS=
+r6ttddmtAGVVdjbdKr0KD6v3epetR4Xkx8MJgaTP47r4Y9jpUfcC4OpXX_KYIr5jCv1_6cy3VNG=
+MXCrB6FhYHJqtczX3s5ITD4v2nA5MzLQtxfC3AqTT_pNn84vtMXsK34zxZcb72j35eAnAAD__2G=
+CYz0" style=3D"display: inline-block; -ms-text-size-adjust: 100%; -webkit-t=
+ext-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+140px; height: 47px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/6c42=
+c3c0-55b0-40e8-aed0-6e7921f1649c/498x167.png" alt=3D"">
+      </a>
+      <a href=3D"https://email.notification.circle.so/c/eJwcjcGOrCAQAL8Gbhp=
+se7A5cHjJi78xAbp1yKIYZTY7f79xT3WpVKW6be89t88zs6dpNINmbzENE2vxw2TBoAUk_fKLeT=
+iS8BDCGJyTyCMT2USJYrKEOnvrjI0D0EjWxOcA0yLCBhAMDg-FhuUo9bPJ3roY0td61vfOHcsS3=
+qV1liYXGR1y55YTl34LuejiX60dlxr_KZgVzEcJn36tdS3Sp7opmK9WT1Ewh-O4FMwsLeRyqXHO=
+rMb_V-1TPtNt_0GfPqyypxwa_yg06325S_rbw28AAAD__36IVYk" style=3D"display: inli=
+ne-block; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+153px; height: 45px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/5bf6=
+c9e4-17ee-4017-80e3-0984088995f5/153x45.png" alt=3D"">
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+
+            </td>
+          </tr>
+
+        </table>
+<!-- // EMAIL CONTAINER -->
+      </td>
+    </tr>
+  </table>
+</center>
+
+
+
+
+<img width=3D"1" height=3D"1" alt=3D"" src=3D"https://email.notification.ci=
+rcle.so/o/eJwUyFFuwyAMANDTlL9UhjrY-eAslbEhQwvJFJFpuf3U36dH79fexv1ulphe4J2li=
+OrJXEmeYgCMAdl9JYHMpmy-EoWsUYCV5lxnq-pRxLUUF4jZB35xhPz2gWopBgEDoJ8fCFZ-tuPu=
+ZR9TFv1ez-PabbJS5drGFJmWbLigTUs9sT67tM2dSdaya5Nhfw-E9YNPPbr7TeE_AAD__xIyOoY=
+"></body>
+</html>
+
+
+--6c9402053b70175efe9c9ac95a5ab8bb23a851655325623119918207362b--

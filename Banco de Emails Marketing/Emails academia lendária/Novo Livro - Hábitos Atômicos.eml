@@ -1,0 +1,1127 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:a207:b0:670:f42f:46e5 with SMTP id fp7csp746303pxc;
+        Sun, 26 Oct 2025 05:11:11 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IGhfihBWZKGNKN9UePSO9wThqL4KAFl+Z3AgGwDq78vZqrTChRZ2EoQiceaNrJ9yGR21lcZ
+X-Received: by 2002:a17:903:32c9:b0:290:c0ed:de3a with SMTP id d9443c01a7336-2948ba0d9acmr89608145ad.30.1761480670965;
+        Sun, 26 Oct 2025 05:11:10 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761480670; cv=none;
+        d=google.com; s=arc-20240605;
+        b=dvtdt5dcrcGPWsXvNPMa7X3vlYdy0jXZmY0oRqJw6qO9Zfe3Yz7xNJGw/OQ9m+vAJ5
+         Uaho1EJoPiPv/L/m7dIke0xV9o1YuCPYrLLaGW8mjEa2GniWimS0zksIYzsqsGTatN3B
+         PXe/jt41vSbKeqYoSUqpf8Nbgl3HXh1mDS6RpB72g4fsd+YmUjx3zO6GSvUhQOKchXgt
+         XEdrRfhm1xJOqTMaU0bG7Wx6Wc2anT8H3DMyjDL3goVMrPNn/X6sHKqJLKlcWui2LqqC
+         Pw6BjhRlsMhITICQIuctvMqvtl6GUv4E9mFRz7LBBlYc19FtqPN1laWKV5AjILIeZObR
+         MG1g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=date:reply-to:message-id:to:from:subject:mime-version:sender
+         :dkim-signature:dkim-signature;
+        bh=bVG6jJ0lXoE8NvBAHv96He6mEg9qPXWNeyDugDeVuw4=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=F4/1Id0jZiQuxL2QG5ENex0E5mg0VVvhvDRvAoGugdwX13QrEqDje3QOAhfPP867S2
+         Fm2/y4vIpXyxh9hscwBpE8I442fOA32YbXKYIUm3tGRBqgzdatCO5/RCvQ8KjwL+uokt
+         4qQTEXRWVWEZuq2kijUiDYHjRwRbW5cJlIJYMYvSz8Rgk+U2t10Z1EXIIoOztcu6vXnj
+         7ZzRE0nq/7tDtz+Z2DD754KnmH5M0ZqV35RqinnT0DaT/k3prLXSS0N8Zo37QM58dhKs
+         UeDY2sWKu4KG04EzR39GcN7vxwwkVf6fCEiImEv4uvfRuW5uPNdlrC+KGGhkwIixBBMe
+         BDAg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=QKbOagK8;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=WBcLorhx;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.154 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+Return-Path: <bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so>
+Received: from c154.c09224bb.usw1.send.mailgun.net (c154.c09224bb.usw1.send.mailgun.net. [198.244.59.154])
+        by mx.google.com with UTF8SMTPS id 41be03b00d2f7-b71f534c3f5si1940689a12.1170.2025.10.26.05.11.10
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Sun, 26 Oct 2025 05:11:10 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.154 as permitted sender) client-ip=198.244.59.154;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=QKbOagK8;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=WBcLorhx;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.154 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=notification.circle.so; q=dns/txt; s=pdk1; t=1761480670; x=1761487870;
+ h=Date: Reply-To: Message-Id: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=bVG6jJ0lXoE8NvBAHv96He6mEg9qPXWNeyDugDeVuw4=;
+ b=QKbOagK88w7HxfU6DzYRNprEh0Ew+EtS1YgXNpypNyuI7KQHcREhlSdJ0RkCxN1z2e1hrDM6TH0plqaTRVq66mFywVea/i/foApuNXcR6RKD1Fs2Snzv1IjTQh8j0QTRZ04mU1bXNYJmZAzvf7LidyDeMQ7yGeGGDPG4pGQ2XQmlV1kFIybZwAfk8VM1vl3DJMAO6nzI+QMASsMb3i9QrHcHD0XUUWZlqpaCP1oTKDmY+O2O/0lBB0yd4lWcMrepOXU2vAMr5Q2MCjN45Fy2UthZ5xH1bM61lZS7rG0JlSVGB0Dq7N6F4MpRnczuHGiFkVZmYsXkmNxeWHy365a1Uw==
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1761480670; x=1761487870;
+ h=Date: Reply-To: Message-Id: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=bVG6jJ0lXoE8NvBAHv96He6mEg9qPXWNeyDugDeVuw4=;
+ b=WBcLorhxgD632wxHtVyNdhUItlkkvbY/OeTYNLmQv1O4hVI8JSoIkaZLUxLERBhpxQMt4+cGL51CmHxhIs6rB1I/pnqIBW7BOEqeorAX2HeVBAh8fH6j8MtaJBsthj8ySI9oITyYBSM3FATswijpFs/Vuzp6BSgEhHqbGmPywjY=
+X-Mailgun-Sid: WyIwOTNlOSIsImFnZW5jaWF0ZHhAZ21haWwuY29tIiwiNjRjMTdkIl0=
+X-Feedback-Id: no-reply@notification.circle.so::660e3b205c3e72e8db1f1517:mailgun
+Received: by e60f543b8b673cbbf54b7245b3bb09e092acb5e69d1477f329d62599f6a4f797 with HTTP
+ id 68fe0fdeada113f13fcdcf7c; Sun, 26 Oct 2025 12:11:10 GMT
+X-Mailgun-Sending-Ip-Pool-Name: Transactional Pool
+X-Mailgun-Sending-Ip-Pool: 67565f659e0296ea95ca87e0
+X-Mailgun-Sending-Ip: 198.244.59.154
+Sender: no-reply@notification.circle.so
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="fae01280f88d98649467c40b6dd6746411afc507407a8c197d463a214295"
+Subject: =?UTF-8?q?Novo_Livro_-_H=C3=A1bitos_At=C3=B4micos?=
+From: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <no-reply@notification.circle.so>
+To: agenciatdx@gmail.com
+Message-Id: <68fe0fde3b496_1236fc5802310454@deployment-background-default-666c54dd76-wzjmv.mail>
+X-Mailgun-Variables: {"community_id":87301}
+Reply-To: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <suporte@vidalendaria.com.br>
+Date: Sun, 26 Oct 2025 12:11:10 +0000
+
+--fae01280f88d98649467c40b6dd6746411afc507407a8c197d463a214295
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+-->
+
+-----------------------------------------------------------------
+Novo Livro - H=C3=A1bitos At=C3=B4micos=20
+( https://email.notification.circle.so/c/eJw0jr1u7CAUhJ_GdFiAMcYFxW32NVaHc2=
+CXG35WNnayefrIUlJMM_o082Er5aipv--JnF0mIRk5o1EuxIKTi5HaCrMI9nQqWjQraO8XmlZlN=
+QHGGFaDQdoZBUvO2BhEpDB5vZq7VJOJOFuhJin0rActKLxye5dQO_eAH4-tHZU4hQhH7twYg7Mm=
+Wgz__P5fzrFAyiy7Z--vfZj-Deo2qBu2y5iAwngmghwqwZZgxFZGv13AlXz4wKnxnM6t8V-oDep=
+W2_nXPsGn3nYOvZWEbWebg0eomKDT16DF4_q_dtnp1E8AAAD__zA-YbE )
+
+-----------------------------------------------------------------
+
+
+( https://email.notification.circle.so/c/eJw0jr1u7CAUhJ_GdFiAMcYFxW32NVaHc2=
+CXG35WNnayefrIUlJMM_o082Er5aipv--JnF0mIRk5o1EuxIKTi5HaCrMI9nQqWjQraO8XmlZlN=
+QHGGFaDQdoZBUvO2BhEpDB5vZq7VJOJOFuhJin0rActKLxye5dQO_eAH4-tHZU4hQhH7twYg7Mm=
+Wgz__P5fzrFAyiy7Z--vfZj-Deo2qBu2y5iAwngmghwqwZZgxFZGv13AlXz4wKnxnM6t8V-oDep=
+W2_nXPsGn3nYOvZWEbWebg0eomKDT16DF4_q_dtnp1E8AAAD__zA-YbE )
+
+
+Rodrigo Feldman=20
+( https://email.notification.circle.so/c/eJwUzk1ugzAQQOHT2DuQf4YxWXjRDdeIBs=
+84cYshooY2PX3F_unpS1utx1ra-144jsEbqzkiJBtYS7QBLYwGg9HPOHtyYsUxys0MNoDLwDMYD=
+jlQSlmXiGMWk1n8DDe8W-cxp2E0zlsDAygwLK9le1dZWzdT-nrs27Fyx5LpWFqHiGkA5oDdz99n=
+PftKZdFLfLb2-lb-Q7lJuSltl5iJpT8L0yIr016oT1vt51256VBusnwb0Q2g90gPWVOhxr8KzON=
+aXqk-o_sPAAD__xeiT0g )
+
+Posted in Clube do
+Livro Lend=C3=A1rio =E2=99=BE=EF=B8=8F=20
+( https://email.notification.circle.so/c/eJwUzk1ugzAQQOHT2DuQf4YxWXjRDdeIBs=
+84cYshooY2PX3F_unpS1utx1ra-144jsEbqzkiJBtYS7QBLYwGg9HPOHtyYsUxys0MNoDLwDMYD=
+jlQSlmXiGMWk1n8DDe8W-cxp2E0zlsDAygwLK9le1dZWzdT-nrs27Fyx5LpWFqHiGkA5oDdz99n=
+PftKZdFLfLb2-lb-Q7lJuSltl5iJpT8L0yIr016oT1vt51256VBusnwb0Q2g90gPWVOhxr8KzON=
+aXqk-o_sPAAD__xeiT0g )
+
+-->
+
+=F0=9F=93=9A LEITORES LEND=C3=81RIOS - FECHAMENTO 2025 =F0=9F=93=9A
+----------------------------------------
+
+Pessoal, depois de muita reflex=C3=A3o e an=C3=A1lise dos livros que foram
+mencionados, pedidos e sugeridos por voc=C3=AAs ao longo do ano,
+chegou a hora de definirmos como vamos encerrar 2025! =F0=9F=8E=AF
+
+Temos apenas 8 semanas pela frente (4 em novembro + 3 em dezembro
+at=C3=A9 o dia 20), ent=C3=A3o precisamos escolher livros que realmente
+agreguem ao aprendizado profundo que =C3=A9 o nosso foco no clube.
+
+----------------------------------------------
+=F0=9F=8E=AF NOSSA =C3=9ALTIMA FASE DE 2025: APLICA=C3=87=C3=83O PR=C3=81TI=
+CA
+----------------------------------------------
+
+Este foi um dos temas MAIS pedidos por voc=C3=AAs ao longo do ano!
+Depois de:
+
+* Q1: IA e Tecnologia
+
+* Q2: Empreendedorismo
+
+* Q3: Desenvolvimento Pessoal
+
+* Q4: Mindset Financeiro
+
+Chegou a hora de focar em EXECU=C3=87=C3=83O e APLICA=C3=87=C3=83O PR=C3=81=
+TICA de tudo
+que aprendemos! =F0=9F=9A=80
+
+-----------------------
+=F0=9F=97=B3=EF=B8=8F RESULTADO DA VOTA=C3=87=C3=83O
+-----------------------
+
+Como os dois foram MAIS votados, ao inv=C3=A9s de fazer UM ou OUTRO,
+faremos essa SEQU=C3=8ANCIA:
+
+1=EF=B8=8F=E2=83=A3 NOVEMBRO =E2=86=92 H=C3=81BITOS AT=C3=94MICOS (James Cl=
+ear) =F0=9F=A7=AC
+-----------------------------------------------
+
+2=EF=B8=8F=E2=83=A3 DEZEMBRO =E2=86=92 COMO SUPERAR SEUS LIMITES INTERNOS (=
+Steven
+Pressfield) =F0=9F=97=A1=EF=B8=8F
+-----------------------------------------------------------------
+
+---------------------
+=F0=9F=92=A1 POR QU=C3=8A ESSA ORDEM?
+---------------------
+
+=F0=9F=93=8C NOVEMBRO: Construir a FUNDA=C3=87=C3=83O
+--------------------------------
+
+H=C3=A1bitos At=C3=B4micos primeiro porque:
+
+* =E2=9C=85 4 semanas =C3=A9 tempo PERFEITO pra absorver e aplicar
+
+* =E2=9C=85 Pr=C3=A1tico e acion=C3=A1vel IMEDIATAMENTE
+
+* =E2=9C=85 As pessoas saem com SISTEMA j=C3=A1 funcionando
+
+* =E2=9C=85 Cria momentum real em dezembro
+
+=F0=9F=93=8C DEZEMBRO: Proteger e INSPIRAR
+-------------------------------
+
+Como Superar Seus Limites Internos depois porque:
+
+* =E2=9C=85 3 semanas =3D livro curto (160 p=C3=A1gs, voa!)
+
+* =E2=9C=85 Vem no m=C3=AAs mais tentador do ano
+
+* =E2=9C=85 Fortalece mentalidade pra manter os h=C3=A1bitos
+
+* =E2=9C=85 Combate procrastina=C3=A7=C3=A3o de fim de ano
+
+* =E2=9C=85 Termina 2025 com INSPIRA=C3=87=C3=83O e FOGO pro 2026
+
+Resultado: Sistema solidificado + Mentalidade fortalecida =3D 2026
+come=C3=A7a com TUDO! =F0=9F=9A=80
+
+-------------------
+=F0=9F=93=85 COME=C3=87AMOS AMANH=C3=83!
+-------------------
+
+=E2=8F=B0 SEGUNDA, 27 DE OUTUBRO
+------------------------
+
+-------------------
+=F0=9F=94=97 LINKS IMPORTANTES
+-------------------
+
+=F0=9F=93=8C Link da Reuni=C3=A3o
+-----------------
+
+=F0=9F=8E=A5 Acesse o Meet aqui ( https://email.notification.circle.so/c/eJ=
+wUzLGSgyAQANCvgQ4HFlxJQXGNv5FRdlUuIJkcJiZff5P-zYu1lGNP7X1NFPxgtZEU0EUzkORgB=
+jTOaxy03IJlRxzNjG5mIG80APDiL2AjewNepoB-Yb0Q29ld8GrA4hJ7r8Ea7XonnCa-5_ouvDc1=
+T_G2PuqxkyJepiM3hYixd0QDqtfntzy7MqUsc9hau_8J-yNgFDAW5tatta6Zu1iLgPF1i2r7tKb=
+OdMpHmFbeY5oancLp9Xt8nXwG-A8AAP__SX5Kvg )
+
+=F0=9F=93=8C Resumos e Insights das Reuni=C3=B5es
+---------------------------------
+
+=F0=9F=93=9D NotebookLM - Resumos e Discuss=C3=B5es=20
+( https://email.notification.circle.so/c/eJxMjzFywyAQAF8jOjxwwB0UFGn8DQ-CQ1=
+YshMfBTpzXZ9Sl3WJ3NvfWnvs63pe1RE9GaVEi2qypCI6aUFuvkJS4xkrEhVFxxUCcgLyCgESYH=
+UEIJNaIvrKqhc1sA140GKzZeQVGK-vsZFXh-9bfjfch55Rvy6M_9yIL1_TchkTE7GwphPL797O9=
+Ti2tm9jidYz712Q-JjhPcN774Ln329ZOS-_Lxqfc2z8-wRlq8IG9laRrljYZJ73DKlnDDM64Y0U=
+8Ylp4z2sa5Weyajlih0q8IvwFAAD__5WNVVs )
+
+
+Aqui voc=C3=AA encontra os resumos gerados das nossas reuni=C3=B5es,
+principais insights e discuss=C3=B5es! =E2=9C=A8
+
+---------------------------
+=F0=9F=93=9A COMO CONSEGUIR OS LIVROS?
+---------------------------
+
+OP=C3=87=C3=83O 1 - Compra (com desconto)
+-------------------------------
+
+--------------------------------
+=F0=9F=A7=AC H=C3=A1bitos At=C3=B4micos (James Clear)
+--------------------------------
+
+Comprar Agora ( https://email.notification.circle.so/c/eJwUyz1yqzAQAODTSB2M=
+fpaVKFS8hlcnF_CI3RUmQeBxhBP79Jkc4KOj1nNf2_OycorBG6s5IZANrCXZgBaiwWD0NTFI5BF=
+ZWMiNSMhSMEZ2vsyFpOg1YSxiCoufYcSLdR4LDdE4bw0MoMCw3LbjWWVv3Zzpc7kf584dS8nn1j=
+pEpAGYA3bfr4_66GteN72la2u3L-X_KTcpN-X62vt2KDdB-P_m36O-p7zITmtu_KPALH-sp6PqR=
+3K_AQAA__9RakY0 )
+
+---------------------------------------------------------
+=F0=9F=97=A1=EF=B8=8F Como Superar Seus Limites Internos (Steven Pressfield=
+)
+---------------------------------------------------------
+
+Comprar Agora ( https://email.notification.circle.so/c/eJwUy8FygyAQANCvgZsO=
+uyyLOXDoxUNn-g0ZZNHYimZStIlf38kHvLSVsq9zfV1nCZ23BrQEpgRedA7gGagz7I2-Bei8vwA=
+IoaPROWMQByecBrQgYLOeA3djNqNkO9CFr4CWx-Q6gxYMOVJkJN-X7VXyWpshpp_pse2rNJLHuC=
+-1YebkSMRz83d-l6MtcV70Em613n-V_VDYK-xjOde2bgp7-1me59ehHyFOeU1zrPJUZKY3a9NW9=
+BHwPwAA___z_ETU )
+
+-------------------------------------------------------
+OP=C3=87=C3=83O 2 - Nossa Biblioteca Lend=C3=A1ria (DOWNLOAD GRATUITO)
+-------------------------------------------------------
+
+=F0=9F=93=82 Biblioteca Principal: Acesse aqui=20
+( https://email.notification.circle.so/c/eJw0zTFr8zAQgOFfI20O0kk-S4OGDz4EoV=
+1SSqBdgqM7K25tyzh22vTXlwxd3-F9UhnHberX-6mn4BqjtKSANumGJAfdoLZOYaPkJXDtHWkP3=
+qTkzk4bawjZG6fAsbcg-4CuY9URm7P1eNJgsEu1U2C0srUVVhHPQ7mPPK3VuU2feSnbRBVx127D=
+WiFiqi1Rg9XXz8d4241tP8ghXNZ1vgrzT0AUEGnpb7zLpeSBd6mMf0lA3AREJSB2ZSBergKifj1=
+iVnPye0g5Hubt9OLAHI__9_D81L6_HeQS2sxT6tuVvoVV-WE-tvIW4DcAAP__slBYFQ )
+
+
+=F0=9F=A7=AC H=C3=A1bitos At=C3=B4micos: Download direto=20
+( https://email.notification.circle.so/c/eJw0zb1OwzAUQOGnsbdU_r1xBw-AyEBRBU=
+zAUrm-12kgjqvUKS1PjzqwnuF8seS8TEO97gb0rtVCcvRgomyRk5ctSOMEtIIfPEAidEEJlyhax=
+NZoG21A4cTeBG344MElEglJ780adlJpSNE6obQUxhpmBNJxLNdMU232IX73c1kmbJBSWMbaAEC0=
+BrGF5uf3K59XOQwjH_2h1uOJ6TumOqY6nIczrfpS-pFWseT_xFSXyog0n5jq5Lp_eXtIz_ebp9m=
+-lo90DJe6ax6b7ea6fV8-E5996GmKQ6h4YUb0N-u242ev_gIAAP__MHdYHQ )
+
+
+=F0=9F=97=A1=EF=B8=8F Como Superar Seus Limites Internos:  Download direto=
+=20
+( https://email.notification.circle.so/c/eJw0zb9u6jAUgPGnsbcg_8uxM3i4V1VWEJ=
+XaERmf45DixBCSlPTpK4au3_D9YhmGZezn7dSjd1YLydGDidIiJy8tSOMEWMEvPiQNrpG6TkBnk=
+awDm3SUUbnQhJQC7z24RCIh6bNp4CSVhhRrJ5SWwtSGGYF0y2UbaJyrc4jXbirLiBVSCkueKwCI=
+tUG0UH3_fA3rbgh95tlf5vn2YPofUy1TLU79SruulC7TLpbhLzHVppKRpgdTrbT363LIm9wf_z_=
+dW7h_HJrt83E7wv79Kui-8cmHjsbYhxmfzIjuZb12fPXqNwAA__9JtFiQ )
+
+
+Ambos j=C3=A1 est=C3=A3o l=C3=A1 para BAIXAR! =F0=9F=93=A5
+
+Quem gosta do f=C3=ADsico aproveita a promo=C3=A7=C3=A3o! =F0=9F=93=96
+
+---------------------
+=F0=9F=A4=96 ASSISTENTE DO CLUBE
+---------------------
+
+Quer saber todos os livros lidos, qual livro est=C3=A1 sendo lido,
+pedir link da reuni=C3=A3o e muito mais?
+
+Temos um GPT treinado com todas essas informa=C3=A7=C3=B5es! =F0=9F=A7=A0=
+=E2=9C=A8
+
+=F0=9F=91=89 Acesse Assistente Clube do Livro=20
+( https://email.notification.circle.so/c/eJwUzL12gyAUAOCngY0cfq9kYOji0JOpfY=
+Ac5KLSgliLNunT5zh86xdqKfuS2vOe0NlOcUHRgQ6iQxqd6EBoy6HjdHZXoSMIIY3ngzUSEKw1B=
+sCaoNUISJMDO0Y-YlSDvsJdSAVjMJZLJbg2mmiOcc31WeLS2ODD97TVfUGGcfR7bgwAgtGIHbC_=
+_69yXIpPmWY3t7b-EvVGZE9kH2bfprVdQi1E9tOJPd5vHzczfP6wkPchMqwsp2OrLMcF_ZYq3Zy=
+f4hKSb_ggmk9nfRb0cPIVAAD__3kuUWA )
+
+----------------------------------------------------
+=F0=9F=8E=AF BORA ENCERRAR 2025 COM TUDO, LEITORES LEND=C3=81RIOS? =F0=9F=
+=92=AA
+----------------------------------------------------
+
+Deixem nos coment=C3=A1rios: voc=C3=AAs j=C3=A1 t=C3=AAm o livro ou v=C3=A3=
+o baixar? Qual
+formato preferem?
+
+At=C3=A9 j=C3=A1,
+Rodrigo Feldman=E2=99=BE=EF=B8=8F
+Gestor Movimento Lend=C3=A1rio
+
+#ClubeDoLivroLend=C3=A1rio #Fechamento2025 #Aplica=C3=A7=C3=A3oPr=C3=A1tica
+#H=C3=A1bitosAt=C3=B4micos #GuerraDaArte #Leitura #Comunidade
+
+View post=20
+( https://email.notification.circle.so/c/eJw0jr1u7CAUhJ_GdFiAMcYFxW32NVaHc2=
+CXG35WNnayefrIUlJMM_o082Er5aipv--JnF0mIRk5o1EuxIKTi5HaCrMI9nQqWjQraO8XmlZlN=
+QHGGFaDQdoZBUvO2BhEpDB5vZq7VJOJOFuhJin0rActKLxye5dQO_eAH4-tHZU4hQhH7twYg7Mm=
+Wgz__P5fzrFAyiy7Z--vfZj-Deo2qBu2y5iAwngmghwqwZZgxFZGv13AlXz4wKnxnM6t8V-oDep=
+W2_nXPsGn3nYOvZWEbWebg0eomKDT16DF4_q_dtnp1E8AAAD__zA-YbE )
+
+
+Change notification settings=20
+( https://email.notification.circle.so/c/eJxUzz2PmzAcgPFPY7ZEtnEMGRiuJZxaKY=
+5a5Y7CEvnlDzHYgAikxZ--ynjrMz0_PXq_DnbZbtZkaRJjEpmMM00SE0FGEk5YinmCo3tGZIobC=
+pyDVnA0DTFHBvTINWBsCEkim_G0AdwYiBU78huhMW_0IcU0JpgdGGLYwOTGzcOw7JTUfTuP62B2=
+Bhq5umXHOdcHZkzCd39D5597L62LXHZflumB4jdEC0QLPb6OjTSwf1ojHQxGzlbu9ej3aka0mFb=
+lrEa0WIfHqh56tgpQXDx6O92-pHyZV0CUL2MPA4rzqjROeTFVf373cPo2qLKY1PdDpyhOLrkO5_=
+yUiLzw9fXHdnkXXoQq1F0fqvIUV_7n_XK9uzpvsSg_u3NwnQif3TmvQl0WTpQfm8h_beK9cOKqQ=
+919MBHegugqem6jOZMtDNrKxfxDDLcv-UsUPTP6PwAA__9k1Is7 )
+
+
+Unsubscribe from all emails=20
+( https://email.notification.circle.so/c/eJwUz9GumyAYAOCn0bs2CIh64cXZLCdbUp=
+otPcfpzQnwo8WCGqvd5OmXvsH36cn7bbTr_mWhzDOCkhhKRnWSQWzKJGMJzRHLUHwrC6AFIhQzK=
+HTBOgpKpxJLnKIuM5DT2JYs7wzqwBBFC_aVYMI6neYIkwTRlEYUgZndtHszrgcl9b1fpm2EA5hO=
+bm49MMZ0SgEydvgbBv88emld7Mrbus6PiLxFmEeY6-klBgnm-LQgnRlBLlYe9eSPaokwnzflrI4=
+w38bHph56scpEhK_T3YwRqZoanPJibv78vpvTt1HVfFbf00FhlF0qHc7VKRMV9-31x355F16EJr=
+TDPTT1iTT-5-1yvbm26pGoP4dzcIMIn8O5akJbcyfqj11Uv3bxzp246tAOH1SEtyCGBp_7eCllb=
+0Zt5Qr_Ior61-_ljp8l_h8AAP__zeKBQg )
+--fae01280f88d98649467c40b6dd6746411afc507407a8c197d463a214295
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w=
+3.org/TR/REC-html40/loose.dtd">
+<!--This email is only sent once on post creation we are only using post fo=
+r cache key.--><!-- Section // CSS  --><html>
+<head>
+<meta content=3D"text/html; charset=3DUTF-8" http-equiv=3D"Content-Type">
+
+
+<!--[if mso 12]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+<!--[if mso 14]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+
+
+  <!-- Section // Post Header  -->
+ =20
+
+<style>body {
+height: 100% !important; margin: 0; padding: 0; width: 100% !important;
+}
+img {
+border: 0; outline: none; text-decoration: none;
+}
+=2EReadMsgBody {
+width: 100%;
+}
+=2EExternalClass {
+width: 100%;
+}
+=2EExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+body {
+-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;
+}
+body {
+background-color: #FFFFFF;
+}
+img {
+max-width: 500px; height: auto; border-radius: 4px;
+}
+@media only screen and (max-width: 480px) {
+  body {
+    width: 100% !important; min-width: 100vw !important;
+  }
+  .fullWidthCell {
+    width: 100% !important; min-width: 100% !important;
+  }
+  table[id=3D"emailBody"] {
+    width: 100% !important;
+  }
+  table[class=3D"flexibleContainer"] {
+    width: 100% !important;
+  }
+  img[class=3D"flexibleImage"] {
+    height: auto !important; width: 100% !important;
+  }
+  .responsive-column {
+    display: block !important; width: 100% !important;
+  }
+  table[class=3D"emailButton"] {
+    width: 100% !important;
+  }
+  td[class=3D"buttonContent"] {
+    padding: 0 !important;
+  }
+  td[class=3D"buttonContent"] a {
+    padding: 15px !important;
+  }
+  td[class=3D"textContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[class=3D"imageContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[id=3D"bodyCell"] {
+    padding-top: 10px !important; padding-right: 10px !important; padding-l=
+eft: 10px !important;
+  }
+  .hide-mobile {
+    display: none !important;
+  }
+  table[class=3D"new-member-card"] {
+    width: 100% !important;
+  }
+  table[class=3D"fluid-table"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  td[class=3D"fluid-cell"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  img[class=3D"fluid-image"] {
+    width: 100% !important; height: auto !important;
+  }
+  img {
+    max-width: 100% !important;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .main {
+    width: 100% !important; padding-left: 16px !important; padding-right: 1=
+6px !important; box-sizing: border-box !important;
+  }
+}
+</style>
+</head>
+<body style=3D"height: 100% !important; width: 100% !important; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding: 0;" bg=
+color=3D"#FFFFFF">
+<center>
+  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"bodyTable" =
+width=3D"100%" style=3D"height: 100% !important; width: 100% !important; bo=
+rder-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-=
+text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding:=
+ 0;" bgcolor=3D"#FFFFFF">
+    <tr>
+      <td align=3D"center" id=3D"bodyCell" valign=3D"top" style=3D"height: =
+100% !important; width: 100% !important; mso-table-lspace: 0pt; mso-table-r=
+space: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; mar=
+gin: 0; padding: 0 0 0px;">
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"email=
+Body" class=3D"main" width=3D"100%" style=3D"border-collapse: separate; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%; border-radius: 4px;" bgcolor=3D"#FFFFFF">
+
+          <!-- Section // Headlines  -->
+          <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 1=
+00%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webki=
+t-text-size-adjust: 100%;">
+                <tr>
+                  <td class=3D"fullWidthCell" align=3D"center" valign=3D"to=
+p" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adj=
+ust: 100%; -webkit-text-size-adjust: 100%;">
+                    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ class=3D"fullWidthCell flexibleContainer" width=3D"600" style=3D"border-co=
+llapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                      <tr>
+                        <td align=3D"center" class=3D"fullWidthCell" valign=
+=3D"top" width=3D"100%" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                          <table class=3D"fullWidthCell" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: col=
+lapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                            <tr>
+                              <td class=3D"fullWidthCell" valign=3D"top" st=
+yle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                                  <!-- <td style=3D"padding-bottom: 20px;">=
+ -->
+                                    <h2 class=3D"post-heading" style=3D"col=
+or: #202020; font-family: Helvetica; line-height: 1.2; font-size: 19px; fon=
+t-weight: 600; margin: 20px 0; padding: 0;" align=3D"Left"><a href=3D"https=
+://email.notification.circle.so/c/eJw0jr1u7CAUhJ_GdFiAMcYFxW32NVaHc2CXG35WN=
+nayefrIUlJMM_o082Er5aipv--JnF0mIRk5o1EuxIKTi5HaCrMI9nQqWjQraO8XmlZlNQHGGFaD=
+QdoZBUvO2BhEpDB5vZq7VJOJOFuhJin0rActKLxye5dQO_eAH4-tHZU4hQhH7twYg7MmWgz__P5=
+fzrFAyiy7Z--vfZj-Deo2qBu2y5iAwngmghwqwZZgxFZGv13AlXz4wKnxnM6t8V-oDepW2_nXPs=
+Gn3nYOvZWEbWebg0eomKDT16DF4_q_dtnp1E8AAAD__zA-YbE" style=3D"-ms-text-size-a=
+djust: 100%; -webkit-text-size-adjust: 100%; text-decoration: none; color: =
+#242424;">Novo Livro - H=C3=A1bitos At=C3=B4micos</a></h2>
+                                    <table align=3D"left" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" class=3D"fullWidthCell" style=3D"padding-to=
+p: 20px; display: table; padding-left: 10px; padding-right: 10px; height: 1=
+00%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" width=3D"10=
+0%">
+                                      <tbody>
+                                        <tr>
+                                          <td width=3D"40" align=3D"left" s=
+tyle=3D"width: 40px; padding-bottom: 20px; mso-table-lspace: 0pt; mso-table=
+-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" =
+valign=3D"top">
+                                            <a href=3D"https://email.notifi=
+cation.circle.so/c/eJw0jr1u7CAUhJ_GdFiAMcYFxW32NVaHc2CXG35WNnayefrIUlJMM_o0=
+82Er5aipv--JnF0mIRk5o1EuxIKTi5HaCrMI9nQqWjQraO8XmlZlNQHGGFaDQdoZBUvO2BhEpDB=
+5vZq7VJOJOFuhJin0rActKLxye5dQO_eAH4-tHZU4hQhH7twYg7MmWgz__P5fzrFAyiy7Z--vfZ=
+j-Deo2qBu2y5iAwngmghwqwZZgxFZGv13AlXz4wKnxnM6t8V-oDepW2_nXPsGn3nYOvZWEbWebg=
+0eomKDT16DF4_q_dtnp1E8AAAD__zA-YbE" style=3D"text-decoration: none; -ms-tex=
+t-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                                                <div class=3D"user__profile=
+-image" data-controller=3D"profile-image" data-name=3D"Rodrigo Feldman"><im=
+g src=3D"https://app.circle.so/rails/active_storage/representations/redirec=
+t/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCUDg5bndZPSIsImV4cCI6bnVsbCwicHVyIjoiY=
+mxvYl9pZCJ9fQ=3D=3D--a73849993441bd78fe9b6c35b846c0065cdc4a6e/eyJfcmFpbHMiO=
+nsibWVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2RkhKbGMybDZaVjkw=
+YjE5c2FXMXBkRnNIYVFJc0FXa0NMQUU2Q25OaGRtVnlld1k2Q25OMGNtbHdWQT09IiwiZXhwIjp=
+udWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=3D--86d5a93b1fb9d9a40ce4e61c041294c46ab790=
+a5/ROD4-camiseta.png" style=3D"outline: none; text-decoration: none; -ms-in=
+terpolation-mode: bicubic; width: 40px; max-width: 40px; height: 40px; max-=
+height: 40px; border-radius: 100%; object-fit: cover; display: block; borde=
+r-width: 0;"></div>
+                                            </a>
+                                          </td>
+                                          <td class=3D"postAuthorCell" styl=
+e=3D"padding-bottom: 20px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -m=
+s-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding-top: 0px;=
+ padding-left: 10px;" align=3D"left" valign=3D"top">
+                                            <p class=3D"post-author-name" s=
+tyle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-fa=
+mily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; fo=
+nt-size: 14px; color: #3b3b3b; text-decoration: none; line-height: 17px; fo=
+nt-weight: 600; margin: 2px 0 5px; padding: 0;"><a href=3D"https://email.no=
+tification.circle.so/c/eJwUzk1ugzAQQOHT2DuQf4YxWXjRDdeIBs84cYshooY2PX3F_unp=
+S1utx1ra-144jsEbqzkiJBtYS7QBLYwGg9HPOHtyYsUxys0MNoDLwDMYDjlQSlmXiGMWk1n8DDe=
+8W-cxp2E0zlsDAygwLK9le1dZWzdT-nrs27Fyx5LpWFqHiGkA5oDdz99nPftKZdFLfLb2-lb-Q7=
+lJuSltl5iJpT8L0yIr016oT1vt51256VBusnwb0Q2g90gPWVOhxr8KzONaXqk-o_sPAAD__xeiT=
+0g" style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; te=
+xt-decoration: none; color: #3b3b3b;">Rodrigo Feldman</a></p>
+                                            <p class=3D"post-author-space" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-f=
+amily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; f=
+ont-size: 12px; color: #6e7a91; text-decoration: none; line-height: 18px; m=
+argin: 0; padding: 0;">
+                                              <a href=3D"https://email.noti=
+fication.circle.so/c/eJwUzk1ugzAQQOHT2DuQf4YxWXjRDdeIBs84cYshooY2PX3F_unpS1=
+utx1ra-144jsEbqzkiJBtYS7QBLYwGg9HPOHtyYsUxys0MNoDLwDMYDjlQSlmXiGMWk1n8DDe8W=
+-cxp2E0zlsDAygwLK9le1dZWzdT-nrs27Fyx5LpWFqHiGkA5oDdz99nPftKZdFLfLb2-lb-Q7lJ=
+uSltl5iJpT8L0yIr016oT1vt51256VBusnwb0Q2g90gPWVOhxr8KzONaXqk-o_sPAAD__xeiT0g=
+" style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text=
+-decoration: none; color: #6e7a91; line-height: 16px; display: block; overf=
+low: hidden; word-break: break-word;">Posted in Clube do Livro Lend=C3=A1ri=
+o =E2=99=BE=EF=B8=8F</a>
+                                            </p>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  <!-- </td> -->
+
+                                <table class=3D"fullWidthCell" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collaps=
+e: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                  <tr>
+                                    <td class=3D"fullWidthCell" valign=3D"t=
+op" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                    </td>
+                                  </tr>
+                                </table>
+<!-- // CONTENT TABLE -->
+                              </td>
+                            </tr>
+                          </table>
+<!-- // CONTENT TABLE -->
+                        </td>
+                      </tr>
+                    </table>
+<!-- // FLEXIBLE CONTAINER -->
+                  </td>
+                </tr>
+              </table>
+<!-- // CENTERING TABLE -->
+            </td>
+          </tr>
+<!-- // MODULE ROW -->
+
+  <!-- Section // Post Content -->
+  <tr>
+  <td align=3D"center" valign=3D"top" style=3D"mso-table-lspace: 0pt; mso-t=
+able-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100=
+%;">
+    <!-- CENTERING TABLE // -->
+    <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-table-lspac=
+e: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-siz=
+e-adjust: 100%;">
+      <tr>
+        <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" style=
+=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100=
+%; -webkit-text-size-adjust: 100%;">
+          <!-- FLEXIBLE CONTAINER // -->
+          <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"=
+fullWidthCell flexibleContainer" width=3D"600" style=3D"border-collapse: co=
+llapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust:=
+ 100%; -webkit-text-size-adjust: 100%;">
+            <tr>
+              <td class=3D"fullWidthCell" valign=3D"top" width=3D"600" styl=
+e=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 10=
+0%; -webkit-text-size-adjust: 100%;">
+                <!--[if gte MSO 9]>
+                  <table width=3D"640">
+                     <tr>
+                        <td>
+                <![endif]-->
+                <!-- CONTENT TABLE // -->
+                <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%;">
+                  <tr>
+                    <td class=3D"fullWidthCell no-padding imageContent" val=
+ign=3D"top" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text=
+-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding: 0px;">
+                          <div class=3D"trix-content tiptap-content" style=
+=3D'font-size: 16px; line-height: 26px; color: #3f4248; margin: 0; font-wei=
+ght: normal; text-decoration: none; -ms-text-size-adjust: 100%; -webkit-tex=
+t-size-adjust: 100%; font-family: "SF Pro Text", -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; padding: 0;'>
+                            <div>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=93=9A LEITORES LEND=C3=81RIOS - FECHAMENTO 2025 =F0=9F=
+=93=9A</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Pessoal, depois de muita reflex=C3=
+=A3o e an=C3=A1lise dos livros que foram mencionados, pedidos e sugeridos p=
+or voc=C3=AAs ao longo do ano, chegou a hora de definirmos como vamos encer=
+rar 2025! =F0=9F=8E=AF</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Temos <strong>apenas 8 semanas</str=
+ong> pela frente (4 em novembro + 3 em dezembro at=C3=A9 o dia 20), ent=C3=
+=A3o precisamos escolher livros que realmente agreguem ao aprendizado profu=
+ndo que =C3=A9 o nosso foco no clube.</p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=8E=AF NOSSA =C3=9ALTIMA FASE DE 2025: APLICA=C3=87=C3=
+=83O PR=C3=81TICA</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Este foi um dos temas <strong>MAIS =
+pedidos</strong> por voc=C3=AAs ao longo do ano! Depois de:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Q1:</strong> IA e Tecnologia=
+</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Q2:</strong> Empreendedorism=
+o</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Q3:</strong> Desenvolvimento=
+ Pessoal</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Q4:</strong> Mindset Finance=
+iro</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Chegou a hora de focar em <strong>E=
+XECU=C3=87=C3=83O e APLICA=C3=87=C3=83O PR=C3=81TICA</strong> de tudo que a=
+prendemos! =F0=9F=9A=80</p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=97=B3=EF=B8=8F RESULTADO DA VOTA=C3=87=C3=83O</strong><=
+/h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Como os dois foram <strong>MAIS vot=
+ados</strong>, ao inv=C3=A9s de fazer UM ou OUTRO, faremos essa <strong>SEQ=
+U=C3=8ANCIA:</strong></p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft">
+<strong>1=EF=B8=8F=E2=83=A3 NOVEMBRO =E2=86=92 H=C3=81BITOS AT=C3=94MICOS <=
+/strong><strong><em>(James Clear)</em></strong><strong> =F0=9F=A7=AC</stron=
+g>
+</h3>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft">
+<strong>2=EF=B8=8F=E2=83=A3 DEZEMBRO =E2=86=92 COMO SUPERAR SEUS LIMITES IN=
+TERNOS </strong><strong><em>(Steven Pressfield)</em></strong><strong> =F0=
+=9F=97=A1=EF=B8=8F</strong>
+</h3>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=92=A1 POR QU=C3=8A ESSA ORDEM?</strong></h2>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=93=8C NOVEMBRO: Construir a FUNDA=C3=87=C3=83O</strong>=
+</h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>H=C3=A1bitos At=C3=B4micos =
+primeiro</strong> porque:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">=E2=9C=85 4 semanas =C3=A9 tempo <st=
+rong>PERFEITO</strong> pra absorver e aplicar</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">=E2=9C=85 Pr=C3=A1tico e acion=C3=A1=
+vel <strong>IMEDIATAMENTE</strong></p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">=E2=9C=85 As pessoas saem com <stron=
+g>SISTEMA j=C3=A1 funcionando</strong></p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">=E2=9C=85 Cria <strong>momentum real=
+</strong> em dezembro</p></li>
+</ul>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=93=8C DEZEMBRO: Proteger e INSPIRAR</strong></h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Como Superar Seus Limites I=
+nternos</strong> depois porque:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">=E2=9C=85 3 semanas =3D livro curto =
+(160 p=C3=A1gs, voa!)</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">=E2=9C=85 Vem no m=C3=AAs <strong>ma=
+is tentador do ano</strong></p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">=E2=9C=85 Fortalece <strong>mentalid=
+ade</strong> pra manter os h=C3=A1bitos</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">=E2=9C=85 Combate <strong>procrastin=
+a=C3=A7=C3=A3o</strong> de fim de ano</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">=E2=9C=85 Termina 2025 com <strong>I=
+NSPIRA=C3=87=C3=83O e FOGO</strong> pro 2026</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>Resultado:</strong> Sistema=
+ solidificado + Mentalidade fortalecida =3D <strong>2026 come=C3=A7a com TU=
+DO!</strong> =F0=9F=9A=80</p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=93=85 COME=C3=87AMOS AMANH=C3=83!</strong></h2>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>=E2=8F=B0 SEGUNDA, 27 DE OUTUBRO</strong></h3>
+<img src=3D"https://assets-v2.circle.so/h96w9dxrius0qmfw97v6etjpeqe4" style=
+=3D"width: 50%; max-width: 100%; outline: none; text-decoration: none; -ms-=
+interpolation-mode: bicubic; border-radius: 5px; height: auto; border-width=
+: 0;"><hr style=3D"margin-top: 20px !important; margin-bottom: 20px !import=
+ant; height: 1px; background-color: #eaeaea; border-style: none;">
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=94=97 LINKS IMPORTANTES</strong></h2>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=93=8C Link da Reuni=C3=A3o</strong></h3>
+<div class=3D"cta-full-width" style=3D"width: 100%; display: flex; justify-=
+content: center;" align=3D"center"><a class=3D"tiptap-cta" href=3D"https://=
+email.notification.circle.so/c/eJwUzLGSgyAQANCvgQ4HFlxJQXGNv5FRdlUuIJkcJiZf=
+f5P-zYu1lGNP7X1NFPxgtZEU0EUzkORgBjTOaxy03IJlRxzNjG5mIG80APDiL2AjewNepoB-Yb0=
+Q29ld8GrA4hJ7r8Ea7XonnCa-5_ouvDc1T_G2PuqxkyJepiM3hYixd0QDqtfntzy7MqUsc9hau_=
+8J-yNgFDAW5tatta6Zu1iLgPF1i2r7tKbOdMpHmFbeY5oancLp9Xt8nXwG-A8AAP__SX5Kvg" t=
+arget=3D"_blank" style=3D"background-color: #1b8e00; color: #ffffff !import=
+ant; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; width: 350=
+px; font-size: 1rem; font-weight: 700; border-radius: 9999px; text-decorati=
+on: none; margin: 1.5rem 0; padding: 0.625rem 1.5rem;" rel=3D"noopener nore=
+ferrer">=F0=9F=8E=A5 Acesse o Meet aqui</a></div>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=93=8C Resumos e Insights das Reuni=C3=B5es</strong></h3=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><a href=3D"https://email.notificati=
+on.circle.so/c/eJxMjzFywyAQAF8jOjxwwB0UFGn8DQ-CQ1YshMfBTpzXZ9Sl3WJ3NvfWnvs6=
+3pe1RE9GaVEi2qypCI6aUFuvkJS4xkrEhVFxxUCcgLyCgESYHUEIJNaIvrKqhc1sA140GKzZeQV=
+GK-vsZFXh-9bfjfch55Rvy6M_9yIL1_TchkTE7GwphPL797O9Ti2tm9jidYz712Q-JjhPcN774L=
+n329ZOS-_Lxqfc2z8-wRlq8IG9laRrljYZJ73DKlnDDM64Y0U8Ylp4z2sa5Weyajlih0q8IvwFA=
+AD__5WNVVs" target=3D"_blank" rel=3D"noopener noreferrer" style=3D"-ms-text=
+-size-adjust: 100%; -webkit-text-size-adjust: 100%; color: #242424;"><stron=
+g>=F0=9F=93=9D NotebookLM - Resumos e Discuss=C3=B5es</strong></a></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><em>Aqui voc=C3=AA encontra os resu=
+mos gerados das nossas reuni=C3=B5es, principais insights e discuss=C3=B5es=
+!</em> =E2=9C=A8</p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=93=9A COMO CONSEGUIR OS LIVROS?</strong></h2>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft"><strong>OP=C3=87=C3=83O 1 - Compra (com desconto)</strong></h3>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>=F0=9F=A7=AC H=C3=A1bitos At=C3=B4micos</strong> <em>(James Clear) =
+ </em>
+</h2>
+<div class=3D"cta-text-left" style=3D"margin: 1.5rem 0;" align=3D"left"><a =
+class=3D"tiptap-cta" href=3D"https://email.notification.circle.so/c/eJwUyz1=
+yqzAQAODTSB2MfpaVKFS8hlcnF_CI3RUmQeBxhBP79Jkc4KOj1nNf2_OycorBG6s5IZANrCXZgB=
+aiwWD0NTFI5BFZWMiNSMhSMEZ2vsyFpOg1YSxiCoufYcSLdR4LDdE4bw0MoMCw3LbjWWVv3Zzpc=
+7kf584dS8nn1jpEpAGYA3bfr4_66GteN72la2u3L-X_KTcpN-X62vt2KDdB-P_m36O-p7zITmtu=
+_KPALH-sp6PqR3K_AQAA__9RakY0" target=3D"_blank" style=3D"background-color: =
+#148a00; color: #ffffff !important; -ms-text-size-adjust: 100%; -webkit-tex=
+t-size-adjust: 100%; font-size: 1rem; font-weight: 700; border-radius: 9999=
+px; text-decoration: none; margin: 1.5rem 0; padding: 0.625rem 1.5rem;" rel=
+=3D"noopener noreferrer">Comprar Agora</a></div>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">
+<strong>=F0=9F=97=A1=EF=B8=8F Como Superar Seus Limites Internos</strong> <=
+em>(Steven Pressfield)</em>
+</h2>
+<div class=3D"cta-text-left" style=3D"margin: 1.5rem 0;" align=3D"left"><a =
+class=3D"tiptap-cta" href=3D"https://email.notification.circle.so/c/eJwUy8F=
+ygyAQANCvgZsOuyyLOXDoxUNn-g0ZZNHYimZStIlf38kHvLSVsq9zfV1nCZ23BrQEpgRedA7gGa=
+gz7I2-Bei8vwAIoaPROWMQByecBrQgYLOeA3djNqNkO9CFr4CWx-Q6gxYMOVJkJN-X7VXyWpshp=
+p_pse2rNJLHuC-1YebkSMRz83d-l6MtcV70Em613n-V_VDYK-xjOde2bgp7-1me59ehHyFOeU1z=
+rPJUZKY3a9NW9BHwPwAA___z_ETU" target=3D"_blank" style=3D"background-color: =
+#148a00; color: #ffffff !important; -ms-text-size-adjust: 100%; -webkit-tex=
+t-size-adjust: 100%; font-size: 1rem; font-weight: 700; border-radius: 9999=
+px; text-decoration: none; margin: 1.5rem 0; padding: 0.625rem 1.5rem;" rel=
+=3D"noopener noreferrer">Comprar Agora</a></div>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>OP=C3=87=C3=83O 2 - Nossa Biblioteca Lend=C3=A1ria (DOWNLOAD G=
+RATUITO)</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>=F0=9F=93=82 Biblioteca Pri=
+ncipal:</strong> <a href=3D"https://email.notification.circle.so/c/eJw0zTFr=
+8zAQgOFfI20O0kk-S4OGDz4EoV1SSqBdgqM7K25tyzh22vTXlwxd3-F9UhnHberX-6mn4BqjtKS=
+ANumGJAfdoLZOYaPkJXDtHWkP3qTkzk4bawjZG6fAsbcg-4CuY9URm7P1eNJgsEu1U2C0srUVVh=
+HPQ7mPPK3VuU2feSnbRBVx127DWiFiqi1Rg9XXz8d4241tP8ghXNZ1vgrzT0AUEGnpb7zLpeSBd=
+6mMf0lA3AREJSB2ZSBergKifj1iVnPye0g5Hubt9OLAHI__9_D81L6_HeQS2sxT6tuVvoVV-WE-=
+tvIW4DcAAP__slBYFQ" target=3D"_blank" rel=3D"noopener noreferrer" style=3D"=
+-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; color: #242424;=
+">Acesse aqui</a></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>=F0=9F=A7=AC H=C3=A1bitos A=
+t=C3=B4micos:</strong> <a href=3D"https://email.notification.circle.so/c/eJ=
+w0zb1OwzAUQOGnsbdU_r1xBw-AyEBRBUzAUrm-12kgjqvUKS1PjzqwnuF8seS8TEO97gb0rtVCc=
+vRgomyRk5ctSOMEtIIfPEAidEEJlyhaxNZoG21A4cTeBG344MElEglJ780adlJpSNE6obQUxhpm=
+BNJxLNdMU232IX73c1kmbJBSWMbaAEC0BrGF5uf3K59XOQwjH_2h1uOJ6TumOqY6nIczrfpS-pF=
+WseT_xFSXyog0n5jq5Lp_eXtIz_ebp9m-lo90DJe6ax6b7ea6fV8-E5996GmKQ6h4YUb0N-u242=
+ev_gIAAP__MHdYHQ" target=3D"_blank" rel=3D"noopener noreferrer" style=3D"-m=
+s-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; color: #242424;">=
+Download direto</a></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>=F0=9F=97=A1=EF=B8=8F Como =
+Superar Seus Limites Internos: </strong> <a href=3D"https://email.notificat=
+ion.circle.so/c/eJw0zb9u6jAUgPGnsbcg_8uxM3i4V1VWEJXaERmf45DixBCSlPTpK4au3_D=
+9YhmGZezn7dSjd1YLydGDidIiJy8tSOMEWMEvPiQNrpG6TkBnkawDm3SUUbnQhJQC7z24RCIh6b=
+Np4CSVhhRrJ5SWwtSGGYF0y2UbaJyrc4jXbirLiBVSCkueKwCItUG0UH3_fA3rbgh95tlf5vn2Y=
+PofUy1TLU79SruulC7TLpbhLzHVppKRpgdTrbT363LIm9wf_z_dW7h_HJrt83E7wv79Kui-8cmH=
+jsbYhxmfzIjuZb12fPXqNwAA__9JtFiQ" target=3D"_blank" rel=3D"noopener norefer=
+rer" style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; c=
+olor: #242424;">Download direto</a></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Ambos j=C3=A1 est=C3=A3o l=C3=A1 pa=
+ra <strong>BAIXAR!</strong> =F0=9F=93=A5</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Quem gosta do f=C3=ADsico aproveita=
+ a promo=C3=A7=C3=A3o! =F0=9F=93=96</p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=A4=96 ASSISTENTE DO CLUBE</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Quer saber <strong>todos os livros =
+lidos</strong>, qual livro est=C3=A1 sendo lido, pedir link da reuni=C3=A3o=
+ e muito mais?</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Temos um <strong>GPT treinado</stro=
+ng> com todas essas informa=C3=A7=C3=B5es! =F0=9F=A7=A0=E2=9C=A8</p>
+<div class=3D"cta-full-width" style=3D"width: 100%; display: flex; justify-=
+content: center;" align=3D"center"><a class=3D"tiptap-cta" href=3D"https://=
+email.notification.circle.so/c/eJwUzL12gyAUAOCngY0cfq9kYOji0JOpfYAc5KLSgliL=
+NunT5zh86xdqKfuS2vOe0NlOcUHRgQ6iQxqd6EBoy6HjdHZXoSMIIY3ngzUSEKw1BsCaoNUISJM=
+DO0Y-YlSDvsJdSAVjMJZLJbg2mmiOcc31WeLS2ODD97TVfUGGcfR7bgwAgtGIHbC__69yXIpPmW=
+Y3t7b-EvVGZE9kH2bfprVdQi1E9tOJPd5vHzczfP6wkPchMqwsp2OrLMcF_ZYq3Zyf4hKSb_ggm=
+k9nfRb0cPIVAAD__3kuUWA" target=3D"_blank" style=3D"background-color: #00730=
+b; color: #ffffff !important; -ms-text-size-adjust: 100%; -webkit-text-size=
+-adjust: 100%; width: 350px; font-size: 1rem; font-weight: 700; border-radi=
+us: 9999px; text-decoration: none; margin: 1.5rem 0; padding: 0.625rem 1.5r=
+em;" rel=3D"noopener noreferrer">=F0=9F=91=89 Acesse Assistente Clube do Li=
+vro</a></div>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft"><strong>=F0=9F=8E=AF BORA ENCERRAR 2025 COM TUDO, LEITORES LEND=C3=81R=
+IOS? =F0=9F=92=AA</strong></h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Deixem nos coment=C3=A1rios: voc=C3=
+=AAs j=C3=A1 t=C3=AAm o livro ou v=C3=A3o baixar? Qual formato preferem?</p=
+>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><em>At=C3=A9 j=C3=A1, </em><br><str=
+ong>Rodrigo Feldman=E2=99=BE=EF=B8=8F</strong><br><strong>Gestor Movimento =
+Lend=C3=A1rio</strong></p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">#ClubeDoLivroLend=C3=A1rio #Fechame=
+nto2025 #Aplica=C3=A7=C3=A3oPr=C3=A1tica #H=C3=A1bitosAt=C3=B4micos #Guerra=
+DaArte #Leitura #Comunidade</p>
+</div>
+                          </div>
+                          <p style=3D"-ms-text-size-adjust: 100%; -webkit-t=
+ext-size-adjust: 100%; margin: 1em 0;">
+                            <a class=3D"btn-primary" href=3D"https://email.=
+notification.circle.so/c/eJw0jr1u7CAUhJ_GdFiAMcYFxW32NVaHc2CXG35WNnayefrIUl=
+JMM_o082Er5aipv--JnF0mIRk5o1EuxIKTi5HaCrMI9nQqWjQraO8XmlZlNQHGGFaDQdoZBUvO2=
+BhEpDB5vZq7VJOJOFuhJin0rActKLxye5dQO_eAH4-tHZU4hQhH7twYg7MmWgz__P5fzrFAyiy7=
+Z--vfZj-Deo2qBu2y5iAwngmghwqwZZgxFZGv13AlXz4wKnxnM6t8V-oDepW2_nXPsGn3nYOvZW=
+EbWebg0eomKDT16DF4_q_dtnp1E8AAAD__zA-YbE" style=3D'-ms-text-size-adjust: 10=
+0%; -webkit-text-size-adjust: 100%; margin-top: 1rem !important; height: 38=
+px !important; line-height: 39px !important; padding-left: 20px !important;=
+ padding-right: 20px !important; color: #FFFFFF !important; background-colo=
+r: #242424 !important; border-radius: 6px !important; font-size: 15px !impo=
+rtant; text-decoration: none !important; font-weight: 600 !important; text-=
+align: center !important; display: inline-block !important; cursor: pointer=
+ !important; font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont,=
+ "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "App=
+le Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !i=
+mportant;'>View post</a>
+                          </p>
+                    </td>
+                  </tr>
+                </table>
+<!-- // CONTENT TABLE -->
+                <!--[if gte MSO 9]>
+                      </td>
+                    </tr>
+                  </table>
+                <![endif]-->
+              </td>
+            </tr>
+          </table>
+<!-- // FLEXIBLE CONTAINER -->
+        </td>
+      </tr>
+    </table>
+<!-- // CENTERING TABLE -->
+  </td>
+</tr>
+<!-- // MODULE ROW -->
+
+
+
+
+
+
+  <!-- Section // Footer  -->
+            <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"padding-bottom: 24px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -=
+ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"font-family-mailer-v2" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0" width=3D"600" style=3D"width: 600px; padding-top=
+: 48px; border-spacing: 0; border-collapse: collapse; mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: 100%; font-family: 'SF UI Text', 'SF Pro Text', -apple-system, BlinkMac=
+SystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-=
+serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Colo=
+r Emoji' !important;">
+  <tr>
+    <td height=3D"1" style=3D"border-bottom-width: 1px; border-bottom-color=
+: #D2D7DB; border-bottom-style: solid; line-height: 1px; font-size: 1px; ms=
+o-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -we=
+bkit-text-size-adjust: 100%;">=C2=A0</td>
+  </tr>
+  <tr>
+    <td style=3D"padding-bottom: 48px; padding-top: 48px; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-=
+adjust: 100%;" align=3D"left">
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJxUzz2PmzAcgPFPY7ZEtnEMGRiuJ=
+ZxaKY5a5Y7CEvnlDzHYgAikxZ--ynjrMz0_PXq_DnbZbtZkaRJjEpmMM00SE0FGEk5YinmCo3tG=
+ZIobCpyDVnA0DTFHBvTINWBsCEkim_G0AdwYiBU78huhMW_0IcU0JpgdGGLYwOTGzcOw7JTUfTu=
+P62B2Bhq5umXHOdcHZkzCd39D5597L62LXHZflumB4jdEC0QLPb6OjTSwf1ojHQxGzlbu9ej3ak=
+a0mFblrEa0WIfHqh56tgpQXDx6O92-pHyZV0CUL2MPA4rzqjROeTFVf373cPo2qLKY1PdDpyhOL=
+rkO5_yUiLzw9fXHdnkXXoQq1F0fqvIUV_7n_XK9uzpvsSg_u3NwnQif3TmvQl0WTpQfm8h_beK9=
+cOKqQ919MBHegugqem6jOZMtDNrKxfxDDLcv-UsUPTP6PwAA__9k1Is7">Change notificati=
+on settings</a>
+      =C2=A0=C2=A0
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJwUz9GumyAYAOCn0bs2CIh64cXZL=
+CdbUpotPcfpzQnwo8WCGqvd5OmXvsH36cn7bbTr_mWhzDOCkhhKRnWSQWzKJGMJzRHLUHwrC6AF=
+IhQzKHTBOgpKpxJLnKIuM5DT2JYs7wzqwBBFC_aVYMI6neYIkwTRlEYUgZndtHszrgcl9b1fpm2=
+EA5hObm49MMZ0SgEydvgbBv88emld7Mrbus6PiLxFmEeY6-klBgnm-LQgnRlBLlYe9eSPaokwnz=
+flrI4w38bHph56scpEhK_T3YwRqZoanPJibv78vpvTt1HVfFbf00FhlF0qHc7VKRMV9-31x355F=
+16EJrTDPTT1iTT-5-1yvbm26pGoP4dzcIMIn8O5akJbcyfqj11Uv3bxzp246tAOH1SEtyCGBp_7=
+eCllb0Zt5Qr_Ior61-_ljp8l_h8AAP__zeKBQg">Unsubscribe from all emails</a>
+    </td>
+  </tr>
+
+
+  <tr>
+    <td style=3D"padding-bottom: 48px; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" alig=
+n=3D"left">
+      <a href=3D"https://email.notification.circle.so/c/eJw0z8FuhCAQxvGnwZs=
+bGGDUA4cmG1_DIDO6tKJGYdvt0ze26fX3Hf75wpZSWWN-DZFc22ipKnJogmqoYqcaVKaV2Mjq4T=
+TB1I7UjSQROmobO4JUqIiNBQZbRYftxHIi1qPpcFCgcQq2laCVNNYII4n3ZXslXnM9-vAxH1tZq=
+SaefFlyjYjBGqIG68_v9_S8JR-XanGPnPdT6DcBvYDe7_t58_u-8C1sSUBfzj8V0Id4hIXr_1eR=
+rymSsrJDqxCs0H3JaTi3cgQW-n7ySvMRSQBenphiSULf-Td9OD_zGqLP9CWMnC-8otXTwU8AAAD=
+__8mDY8Y" style=3D"display: inline-block; -ms-text-size-adjust: 100%; -webk=
+it-text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+140px; height: 47px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/6c42=
+c3c0-55b0-40e8-aed0-6e7921f1649c/498x167.png" alt=3D"">
+      </a>
+      <a href=3D"https://email.notification.circle.so/c/eJwcjc1uszAQAJ_GvoH=
+8x5ocfPikT7xGZHYX4tbGCJy06dNX9DSX0QzWUp5bau97ojB6q7SkAA61J8lBe9BuVOCVfARlkN=
+RIgzeWvAbCeba3GZi10TdUg0wBxoXVQmxnd4O7NhYWHEZlrFZucMIp4j3Xd-GtdXPEz_Woz4064=
+iU-c-sAAAdH5KH7-vkor77ElGUOj9b2U9h_wkzCTHuO736tdc3cYy3CTGerBwszxX0_hZmIW0z5=
+FHZKJOz_s_aYDrzsP8gjxJU3TLHRt3BqvS5XSb6C-Q0AAP__3q5WKg" style=3D"display: i=
+nline-block; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+153px; height: 45px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/5bf6=
+c9e4-17ee-4017-80e3-0984088995f5/153x45.png" alt=3D"">
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+
+            </td>
+          </tr>
+
+        </table>
+<!-- // EMAIL CONTAINER -->
+      </td>
+    </tr>
+  </table>
+</center>
+
+
+
+
+<img width=3D"1" height=3D"1" alt=3D"" src=3D"https://email.notification.ci=
+rcle.so/o/eJwUyFFuwyAMANDTlL9UJhhDPjhLBdjO2EIyVaRbdvqpv68evZ97G9ejcYrBgTWcC=
+KsNbCTZQBYjUADzkdQtLrq5aCgOrBYNUqpf7FJiQfDZtERRBZTFFVzoYWdHWn2E2VlAjzcElu_t=
+uLrsYyq5fq3P49x5YtF8bmMiouqROdD08_fZX_ee22aeKa-y15YH_94Q1jfe69HNK83_AQAA__8=
+rwzr-"></body>
+</html>
+
+
+--fae01280f88d98649467c40b6dd6746411afc507407a8c197d463a214295--

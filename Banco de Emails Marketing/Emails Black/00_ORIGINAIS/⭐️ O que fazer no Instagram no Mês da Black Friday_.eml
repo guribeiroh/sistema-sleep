@@ -1,0 +1,695 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:a207:b0:670:f42f:46e5 with SMTP id fp7csp1883211pxc;
+        Tue, 28 Oct 2025 05:46:09 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IFZyHvLcCQESnviYchfzoVrhYCjAa6D3c+rlMWm+JcjoF8QyrPtFgdu36B7yUHAhW143R55
+X-Received: by 2002:a05:620a:31a6:b0:89a:2f9b:10d3 with SMTP id af79cd13be357-8a6f48c78ddmr417708385a.30.1761655568517;
+        Tue, 28 Oct 2025 05:46:08 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761655568; cv=none;
+        d=google.com; s=arc-20240605;
+        b=RfaG3a2ISXZWX7N6o0JtqhGpzvpb6MuOvuOJXhU0dXE9mlxPdnntKJmPBWs3PASf2s
+         qOJVEAv7nyBmPnILWbo2C6B83k9aE5+LcmFaN1lNJW7PJyLDPXZYwgn6Y42/KdWDf6Gi
+         kgN9fbWmINYIptaVV0LnpH//Sxxwf3mD+1lQ+LEsU1K3UcA/de80tk5+fKlNatEnQ3/P
+         4gHTLqlN5lwf8Nb8MHCnWrKA3vB661Qp32CdDEwBcWX0+CGXbZX7y5AfTV2eBc9RSTfB
+         tR10WWJWQFa6ta8k6IguB1ll2hlIsjA5bh4Igqb5aSytmOxCsoUYlGoKlbEaX90ElorE
+         g6Dw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature
+         :dkim-signature;
+        bh=WuQSlOxkZHBL03nnETqyDU9ahUgxM1hiBLxKEd3+TSs=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=LfMKqGUVBz1foVMVw1z2v9aT7ICVvbeh7epKWbAZVMUhQOFW6/T5TJw4HU3+dNQzuf
+         ne65S2UD0FsLsl2hTF51r6ahOFHGV9vT/JJP9qVz2laK2gPxn3NT5Q0WSBkcQg/ZefoY
+         swP0SwUxeaWxvykXr3zJkOOlmgD1zpAjCnzSqlGjSDz6tCcJirt9R9BmQYP5i9xWuZjR
+         uU6gMfMNJMGNXMGceL5W1NBeOXXEXcPCNWaNbqD/j/eKifGpE8V1hpGRFcsdlzl2Xv/A
+         xmg7iABepoDC8OmRDnSb9dGkDlkwlm1Synr0I1dSTGz+jiYhWUHtHGOf3FEH7OFUhkIJ
+         aIEw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@diegosantana.me header.s=s1 header.b=GhFbDyXb;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=X54ouEH4;
+       spf=pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 149.72.188.14 as permitted sender) smtp.mailfrom="bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=diegosantana.me
+Return-Path: <bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me>
+Received: from wrqvbchz.outbound-mail.sendgrid.net (wrqvbchz.outbound-mail.sendgrid.net. [149.72.188.14])
+        by mx.google.com with ESMTPS id af79cd13be357-8a683926223si103864085a.1089.2025.10.28.05.46.08
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Tue, 28 Oct 2025 05:46:08 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 149.72.188.14 as permitted sender) client-ip=149.72.188.14;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@diegosantana.me header.s=s1 header.b=GhFbDyXb;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=X54ouEH4;
+       spf=pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 149.72.188.14 as permitted sender) smtp.mailfrom="bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=diegosantana.me
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=diegosantana.me;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=s1; bh=WuQSlOxkZHBL03nnETqyDU9ahUgxM1hiBLxKEd3+TSs=;
+	b=GhFbDyXbm0UlubvY2/Z7lwvZqiQeyl0Zsp/X9jQ7Bq9Am5lyZbCVM3Hxt9i8xRvNwVil
+	gSr0nDnoBCVNdUk1zr5wZha3GbPyCKiGwK+j2dRCQNK0eeYVhD1M8Y5sFdCl+lsePIPbff
+	x2FGfK51L9lpYSEBlHiKEUJoLAcCtvScQj8WoZey4ZFmCs6YfAoDN+f5FgtqnZgSQeIySP
+	WelnV/Yuxn3mshFPaIJEfwSkJbBeu6iNE5/u3whR/8yQkd3EEZz82nnP+zAZgV45a/VH6Z
+	j0OR6I6ZTEgUoO+ipLqYrXkqjx1TfGscOyGgGAvWcASv/fJR53JYrgj6x/SIy6Ww==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=smtpapi; bh=WuQSlOxkZHBL03nnETqyDU9ahUgxM1hiBLxKEd3+TSs=;
+	b=X54ouEH4ZcEJm/aqh1BesHdVfZMp4a1Mnf4AjwG3T5Xd9fyEKQ1AlM6z0fTxnIpMRSys
+	wKSb4nCHVRTHgPvPIwQLu9pNy3hFFrrVtkT70AKF3qo+tj67EvuMHW0bATWMZYagAqJOLP
+	M2UGiIeo4E7ROE/hba+Tu8OJa6rr6grZc=
+Received: by recvd-57884d8d65-dsqdh with SMTP id recvd-57884d8d65-dsqdh-1-6900BB06-13
+	2025-10-28 12:45:58.079238557 +0000 UTC m=+4800755.996299126
+Received: from MTU0MDUxMDk (unknown)
+	by geopod-ismtpd-3 (SG) with HTTP
+	id hsCoaVxGRUeHPdzQ9Lv7Xg
+	Tue, 28 Oct 2025 12:45:58.026 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=e3e8b06f515fee1e45f7e190bfa87ce60356dbef533be86f7ad35f0941cd
+Date: Tue, 28 Oct 2025 12:46:07 +0000 (UTC)
+From: Diego Santana <contato@diegosantana.me>
+Mime-Version: 1.0
+Message-ID: <hsCoaVxGRUeHPdzQ9Lv7Xg@geopod-ismtpd-3>
+Subject: =?UTF-8?B?4q2Q77iP?= O que fazer no Instagram no =?UTF-8?B?TcOqcw==?=
+ da Black Friday?
+Reply-To: contato@diegosantana.me
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Chttps=3A=2F=2Fapp=2Erdstation=2Ecom=2Ebr=2Funsubscribe=2Fone=5Fclick=2Fe79ca856-b?=
+ =?us-ascii?Q?09a-4257-979b-d80bd12f8d68=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EF12CZe+b0FcKZG14e4IahyD3MKV8VALd0IIH3zlV9Z6KSX+l62NNDWTby?=
+ =?us-ascii?Q?SyxV1mfsAoiUk3Bx=2FQDqO3mrmnIiB50zzGYr6zB?=
+ =?us-ascii?Q?NvQaMWZTnwzoMpVMcJee1mlHoEotWOdhZrrdsdU?=
+ =?us-ascii?Q?4VtA60wAo83NvcN=2F8G6Y0sY+7ZWSBECgWOsGIDO?=
+ =?us-ascii?Q?=2FX4JmmuKB4EkFbS4Ax2kPhhZ3zTlO0Wo4XZEo8f?=
+ =?us-ascii?Q?BtA7oQTcUxN+gEFa5DTSId7gacDEkl3x1qO+4qi?= =?us-ascii?Q?tSDq?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprCM2rNJ2WFf=2FtkKL?=
+ =?us-ascii?Q?iFgCDV=2F08Xs=2Fmuzk+c2dT3V=2FeD4gQoGnYI+7Nik?=
+ =?us-ascii?Q?Nq7DvJr0=2Fp3qkVqFNKGEj0jfV9ttpq5rNRbzWmh?=
+ =?us-ascii?Q?+tz+suqISPUjvz4iZNG6BYPdgM=2Fkrp5ITvhGRWe?=
+ =?us-ascii?Q?0+H9woQZ=2FxXProgt2FVuTNLCM4URaBw1hu7ZXXQ?=
+ =?us-ascii?Q?qSVLvmLWVapblhnZJYADWDhUziYeGPsofpl=2Fvc9?=
+ =?us-ascii?Q?GPUz2YiBPiuQHHCQPNB1npdLQMEYhG=2FLcE=2Fz8J9?=
+ =?us-ascii?Q?6kvs0SnJd0im1EeO9=2FOcRmO1y5rKadPBOLud4Bt?=
+ =?us-ascii?Q?L8toZ+NRyGkajO3uCegLoAFa1RIxO176ur9f0U+?=
+ =?us-ascii?Q?MW35s6KynlsIZ+c=2FtQKGr1sJf3hmBewH88HlzP6?=
+ =?us-ascii?Q?viukqa5MIoU=2Fxsj4ENOJOopI=2F3Y=2FJoegmYHFUop?=
+ =?us-ascii?Q?cNzlJySyCaYlBCuH5rituRg=3D=3D?=
+To: agenciatdx@gmail.com
+X-Entity-ID: u001.FumtixojUQ38ZAtKnfBYtw==
+
+--e3e8b06f515fee1e45f7e190bfa87ce60356dbef533be86f7ad35f0941cd
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Visualizar este e-mail como=C2=A0p=C3=A1gina web [ https://t.rdsv2.net/ls/c=
+lick?upn=3Du001.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9LMCGCInTFQiXZP9=
+3j4MRrZGFv9-2BaVn-2BkZeOYlCFi-2BQ60bwmXV4NBRYI0jO8-2FhwNNJS424uuj-2FfaxhwoC=
+gvVy17W6-2FV-2BlwO38YRgxHrFo2x3V9GOcvqM2HenPEqF9tLAETw15kG2wpSP2nQAFqey00HZ=
+gMP_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahh=
+BPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9aftfnLOf13=
+Z-2BNyAknBO8KTnJJE0sv314yAtrqfjiWmk5KmlMZhlW3zfvCRIrjPfDHeA8aREuG0PBo5ICo0S=
+pc2fqU-2BsqCmOYwKp-2F6iDCQ2lt3x4ufjwrCa9SIbQJ6mpxwMD5TqOcGAq2LOPtW3ARkbwAPq=
+l0xKGVQeiZn5kB5vup2lH42ua5JKVqfU2do34cqEO0nnks9yQN-2FK3DUppkaU03MXH3-2F6BSs=
+9H3AuPSCMBbmeKMjKvABU-2Bj6b2GFkzkC-2BocSCmMwb9QZG9aeXGlXsU8MVbBpWv63ko5jCbA=
+UqqvtkqVuSEvq7YMYFMJuAtSxRO8JQNk6U4IJvjfxC0bDSgUnUXnH5SrUJ5hd87toESVXYDbxV-=
+2F25GnxrjzupJDY-2BUMq43JFufaW-2Beq6QtIHQj0mvM-2FWd0xmASgjfjOO7W0ci-2BvTG15w=
+90rxQLMixmfLyh4udHRHI6DTlafsJJ-2Fp-2B2uSv1Ky5AauJSPuZ-2F0G5jx-2BRUn06c-2Blj=
+DHA43zMQpZ9 ]
+
+
+=E2=80=8A
+Ol=C3=A1, Gustavo=E2=80=8A
+   PNEWS =E2=80=A2 O que fazer no Instagram no m=C3=AAs da Black Friday    =
+   Tema da Semana O que fazer no Instagram no m=C3=AAs da Black Friday? Dur=
+ante novembro, o Instagram deixa de ser apenas vitrine e se torna um canal =
+direto de decis=C3=A3o. O consumidor passa o m=C3=AAs inteiro sendo impacta=
+do por ofertas =E2=80=94 e o diferencial de quem vende est=C3=A1 na const=
+=C3=A2ncia, no formato e na mensagem. Este =C3=A9 o plano completo para tra=
+nsformar seu Instagram em um motor de vendas durante a Black Friday.
+=20
+     Social que gera convers=C3=A3o O erro mais comum das marcas =C3=A9 usa=
+r o Instagram da Black Friday como um outdoor de desconto. Mas quem convert=
+e de verdade =C3=A9 quem entende o Instagram como um funil completo: aqueci=
+mento, prova, desejo e decis=C3=A3o =E2=80=94 tudo no mesmo feed.
+ O m=C3=AAs da Black n=C3=A3o =C3=A9 o momento de come=C3=A7ar a postar. =
+=C3=89 o momento de **aumentar a frequ=C3=AAncia e o prop=C3=B3sito do cont=
+e=C3=BAdo**. Seu p=C3=BAblico precisa estar pronto antes das campanhas de m=
+=C3=ADdia =E2=80=94 e o Instagram =C3=A9 o primeiro canal para isso.
+ 1) Crie a narrativa do m=C3=AAs Em vez de falar de =E2=80=9Cdescontos=E2=
+=80=9D, fale de prop=C3=B3sito: o que a Black Friday representa para o seu =
+cliente. Exemplo: =E2=80=9CO m=C3=AAs em que voc=C3=AA renova seu guarda-ro=
+upa com pe=C3=A7as que duram=E2=80=9D, =E2=80=9Co momento de cuidar da sua =
+pele com tudo o que voc=C3=AA ama=E2=80=9D. O storytelling =C3=A9 o que dif=
+erencia pre=C3=A7o de valor.
+ 2) Varie formatos e inten=C3=A7=C3=B5es Use os formatos certos para cada m=
+omento da jornada:
+  Reels: mostre bastidores, unboxing, comparativos e transforma=C3=A7=C3=B5=
+es.
+ Carrossel: storytelling, listas de benef=C3=ADcios e antes/depois.
+ Stories: bastidores + gatilhos de urg=C3=AAncia (=C3=BAltimas unidades, cu=
+pons, hor=C3=A1rio limite).
+ Lives: lan=C3=A7amentos, sorteios e produtos com exclusividade.
+  3) Trabalhe com calend=C3=A1rio tem=C3=A1tico Organize a comunica=C3=A7=
+=C3=A3o em tr=C3=AAs fases:
+  1 a 10/11: Aquecimento =E2=80=94 conte=C3=BAdos de bastidor e lista VIP.
+ 11 a 20/11: Constru=C3=A7=C3=A3o de desejo =E2=80=94 produtos em uso, revi=
+ews e provas sociais.
+ 21 a 30/11: Urg=C3=AAncia =E2=80=94 descontos, combos e chamadas diretas p=
+ara o site ou WhatsApp.
+  4) Use gatilhos visuais Crie identidade visual tempor=C3=A1ria para o m=
+=C3=AAs: use a cor preta, =C3=ADcones de cron=C3=B4metro, selos de =E2=80=
+=9Coferta limitada=E2=80=9D e CTA claros. A identidade do m=C3=AAs precisa =
+ser reconhecida no primeiro scroll.
+ 5) Engaje com inten=C3=A7=C3=A3o Engajamento sem prop=C3=B3sito n=C3=A3o g=
+era venda. Pe=C3=A7a para o p=C3=BAblico participar: enquetes (=E2=80=9Cqua=
+l kit voc=C3=AA quer ver na Black?=E2=80=9D), caixas de pergunta (=E2=80=9C=
+qual produto voc=C3=AA sonha em comprar com desconto?=E2=80=9D). Isso gera =
+dados de inten=C3=A7=C3=A3o que podem ser usados no CRM e nas campanhas.
+ O Instagram na Black Friday =C3=A9 o meio de campo entre o an=C3=BAncio e =
+o carrinho. =C3=89 onde o cliente se convence, sente confian=C3=A7a e decid=
+e. E se a sua marca n=C3=A3o estiver presente com consist=C3=AAncia, ele va=
+i comprar de quem estiver.
+=20
+     KPI do Dia Taxa de Convers=C3=A3o do Perfil O que =C3=A9: percentual d=
+e visitantes que se tornam seguidores ou compradores vindos do Instagram.
+ Como medir: novos seguidores =C3=B7 visitas ao perfil =C3=97 100 ou vendas=
+ atribu=C3=ADdas ao canal social =C3=B7 cliques.
+ Por que importa: =C3=A9 o indicador que mostra se o conte=C3=BAdo est=C3=
+=A1 realmente atraindo p=C3=BAblico qualificado. Crescer em engajamento =C3=
+=A9 bom. Converter =C3=A9 melhor.
+=20
+     Checklist r=C3=A1pido IA Instagram Black: 8 a=C3=A7=C3=B5es pr=C3=A1ti=
+cas  Defina a narrativa do m=C3=AAs (prop=C3=B3sito da sua Black)
+ Monte o calend=C3=A1rio: aquecimento, desejo e urg=C3=AAncia
+ Use reels com produto em uso e reviews reais
+ Adote identidade visual da Black no feed
+ Crie enquetes e perguntas estrat=C3=A9gicas nos stories
+ Transforme o direct em canal de vendas (Flowbiz)
+ Integre CRM e social para nutrir leads de Instagram
+ Analise taxa de convers=C3=A3o do perfil semanalmente
+ =20
+     Ferramenta da semana Flowbiz =E2=80=A2 CRM conversacional integrado ao=
+ Instagram e WhatsApp  Transforme coment=C3=A1rios e directs em conversas c=
+om inten=C3=A7=C3=A3o de compra.
+ Automatize respostas, capture dados e direcione para o atendimento certo.
+ Unifique CRM, WhatsApp e redes sociais para acompanhar convers=C3=A3o em t=
+empo real.
+  Conhecer a Flowbiz [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjp=
+NtuV2HEbhL8SmbgQkdrKifikaJwqP7z-2Fp8l-2F-2FgSxjqmiUFzh1DnFz5UqOILAyKHbFVEGW=
+7GeZSw7elO8zrWyxSj7GqSe2UyUKWyo2qk3cm023o1OPoacSTNNlEghK5XHslzZOIavVndLQ9as=
+UC-2BxmJpUQd0lq9Noo-3DXdzW_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvF=
+NCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2=
+Fv3TNc4yy0cU9aftfnLOf13Z-2BNyAknBO8KTnJJE0sv314yAtrqfjiWmk5KmlMZhlW3zfvCRIr=
+jPfDHeA8aREuG0PBo5ICo0Spc2fqU-2BsqCmOYwKp-2F6iDCQ2lt3x4ufjwrCa9SIbQJ6mpxwMD=
+5TqOcGAq2LOPtW3ARkbwAPql0xKGVQeiZn5kB5vup2lH42ua5JKVqfU2do34cqEO0nnks9yQN-2=
+FK3DUppkaU03MXH3-2F6BSs9H3AuPSCMBbmeKMjKvABU-2Bj6b2GFkzkC-2BocSCmMwb9QZG9ae=
+XGlXsU8MVbBpWv63ko5jCbAUqqvtkqVuSEvq7YMYFMJuAtSxRO8JQNk6U4IJvjfxC0bDSgUnUXn=
+H5SrUJ5hd87toERCSzMPPs15-2FavvQ1C3XYNl6OA5sBv4OQJLzqOpbYMSu1JxGXzlsRSlOEF94=
+yUJLbhDGB4AYiO66wfNO8mSwqmigGE8dV5hxTjgGYJ5ylf04TEX-2B6K0Z1AoevE-2FbIMRbtdb=
+fHq8M-2FDJHRQ94s9nq-2Buv ]=20
+     Indica=C3=A7=C3=A3o do Dih EDP EAD =E2=80=A2 Especial de Black Friday =
+O EDP EAD =C3=A9 o curso completo para dominar performance e crescimento no=
+ e-commerce. Aprenda a planejar campanhas, estruturar funis, otimizar criat=
+ivos e integrar redes sociais ao seu funil de vendas. Durante a Black Frida=
+y, o curso est=C3=A1 com condi=C3=A7=C3=A3o especial e b=C3=B4nus exclusivo=
+s.
+ Acessar o EDP EAD com pre=C3=A7o especial [ https://t.rdsv2.net/ls/click?u=
+pn=3Du001.Lufvio-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffCi2xPFHJShTuwOzFv7T=
+9IfnVAi3ghey6euLPC8cVWBE75aoOyhMGOU3hMiPQ85ycGuIM9pVcEgYvoAOUKDhEvn79PxUAdY=
+G3yA9rtb1Xr2-2BD2OjX7tPZCpIGN3iAf5hmvBciHdkzcnaGPblLEfpwDIvA6b_99JVOUU3oFW5=
+t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5=
+xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9aftfnLOf13Z-2BNyAknBO8KTnJ=
+JE0sv314yAtrqfjiWmk5KmlMZhlW3zfvCRIrjPfDHeA8aREuG0PBo5ICo0Spc2fqU-2BsqCmOYw=
+Kp-2F6iDCQ2lt3x4ufjwrCa9SIbQJ6mpxwMD5TqOcGAq2LOPtW3ARkbwAPql0xKGVQeiZn5kB5v=
+up2lH42ua5JKVqfU2do34cqEO0nnks9yQN-2FK3DUppkaU03MXH3-2F6BSs9H3AuPSCMBbmeKMj=
+KvABU-2Bj6b2GFkzkC-2BocSCmMwb9QZG9aeXGlXsU8MVbBpWv63ko5jCbAUqqvtkqVuSEvq7YM=
+YFMJuAtSxRO8JQNk6U4IJvjfxC0bDSgUnUXnH5SrUJ5hd87toERmTdSZI0-2FJ1bAQEiiccVulz=
+6Z17ZmMd-2BZR0Dc4zTuxdWf66I4FBO49zdQxwY7BLqJCvZPEc8tdAmp485bYB-2FSNeaO4dVZv=
+Raf-2BqXQYQcvdlOK95aGwIVTURbGxMhAouTegWKZ3tIat5M3LsP9hYBVL ]=20
+     Comunidade Entre no canal do WhatsApp Receba conte=C3=BAdos di=C3=A1ri=
+os sobre social commerce, performance e bastidores das maiores opera=C3=A7=
+=C3=B5es de e-commerce direto no seu WhatsApp.
+ Participar agora [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtu=
+V2HEbhL8Zz-2FJP-2FklTr5NY4BMM2chu8qXqZwCDltCCtpzZfrYVQAcvHIbJMCXJn-2BTo-2B4=
+8g4ot3jjS-2BR5iBVqsHNXXCnGxePe6QgoHL0drdsjnkpljR1tyq9Ht-2F5Kz4OtgYgL3AU-2BW=
+rpaN20iC90DDGSOCW9QBuc-3D-_rD_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXH=
+cvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2Bw=
+K-2Fv3TNc4yy0cU9aftfnLOf13Z-2BNyAknBO8KTnJJE0sv314yAtrqfjiWmk5KmlMZhlW3zfvC=
+RIrjPfDHeA8aREuG0PBo5ICo0Spc2fqU-2BsqCmOYwKp-2F6iDCQ2lt3x4ufjwrCa9SIbQJ6mpx=
+wMD5TqOcGAq2LOPtW3ARkbwAPql0xKGVQeiZn5kB5vup2lH42ua5JKVqfU2do34cqEO0nnks9yQ=
+N-2FK3DUppkaU03MXH3-2F6BSs9H3AuPSCMBbmeKMjKvABU-2Bj6b2GFkzkC-2BocSCmMwb9QZG=
+9aeXGlXsU8MVbBpWv63ko5jCbAUqqvtkqVuSEvq7YMYFMJuAtSxRO8JQNk6U4IJvjfxC0bDSgUn=
+UXnH5SrUJ5hd87toESE1WNyf9oJSeRMfWzd17pSoRC2fsp-2BWXQNg0Ks9JSTayhA8laM3yVwA-=
+2BAX0e6GfKj0-2BWCFHdwPYUf-2BLONmSIEeF1WMP6fQKen5z2w23Oa1AMLzt1LczElgFFj-2Fr=
+BNMFueKwUNOwxFK587yKru8bEaH ] =C2=A9 2025 PNEWS =E2=80=93 E-commerce de Per=
+formance. Voc=C3=AA est=C3=A1 recebendo este e-mail porque solicitou nossos=
+ conte=C3=BAdos.
+=20
+ =20
+=20
+=20
+
+Enviado por Diego Santana
+Travessa Manoel Ramos de Souza, 100 =E2=80=93 Sala 09, Florian=C3=B3polis/S=
+C, CEP 88058-180
+ Caso n=C3=A3o queira mais receber estes e-mails,=C2=A0 cancele sua inscri=
+=C3=A7=C3=A3o [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtuV2HE=
+bhL8XNJPt3MxqzSyO1MfDk1S9KP-2FH-2Fv8QfuchwWgakiGYRlSF0eSpFcIIwiCLAH5X3i30ML=
+fNRt2IA4BaQbk6FXivB5UUHg-2BVSt14FEq41380k48ux62kP0azGsDrQLf447rPRN5mbLzmLft=
+gdpVSOmPO53GVw71jx1FfAHGuVcC1pINoVZ_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD=
+-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0D=
+CQ-2BwK-2Fv3TNc4yy0cU9aftfnLOf13Z-2BNyAknBO8KTnJJE0sv314yAtrqfjiWmk5KmlMZhl=
+W3zfvCRIrjPfDHeA8aREuG0PBo5ICo0Spc2fqU-2BsqCmOYwKp-2F6iDCQ2lt3x4ufjwrCa9SIb=
+QJ6mpxwMD5TqOcGAq2LOPtW3ARkbwAPql0xKGVQeiZn5kB5vup2lH42ua5JKVqfU2do34cqEO0n=
+nks9yQN-2FK3DUppkaU03MXH3-2F6BSs9H3AuPSCMBbmeKMjKvABU-2Bj6b2GFkzkC-2BocSCmM=
+wb9QZG9aeXGlXsU8MVbBpWv63ko5jCbAUqqvtkqVuSEvq7YMYFMJuAtSxRO8JQNk6U4IJvjfxC0=
+bDSgUnUXnH5SrUJ5hd87toESQsV1gS16h7pX9oQPP-2F7bCyaltq0AWZerr-2BMc3khSpQ3mSnw=
+W5qACYUaCVtkKmDRvRKAMWcAWJvOFt5PyDuMBpQuKhZvDl-2B-2FN9I7kgQENiVoCG1HgVM4xiD=
+-2Bi8tiyo-2BygPKSuWlbZHsCl3zJDtZyhI ].
+--e3e8b06f515fee1e45f7e190bfa87ce60356dbef533be86f7ad35f0941cd
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-micr=
+osoft-com:office:office" lang=3D"en">
+<head>
+<title></title>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1">
+<!--[if mso]>
+<xml><w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com:office:word"><w:D=
+ontUseAdvancedTypographyReadingMail/></w:WordDocument>
+<o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch><o:AllowPNG/=
+></o:OfficeDocumentSettings></xml>
+<![endif]--><!--[if !mso]><!--><link href=3D"https://fonts.googleapis.com/c=
+ss2?family=3DOpen+Sans:wght@400;700&amp;display=3Dswap" rel=3D"stylesheet" =
+type=3D"text/css">
+<!--<![endif]--><style>
+*{box-sizing:border-box}body{margin:0;padding:0}a[x-apple-data-detectors]{c=
+olor:inherit!important;text-decoration:inherit!important}#MessageViewBody a=
+{color:inherit;text-decoration:none}p{line-height:inherit}.desktop_hide,.de=
+sktop_hide table{mso-hide:all;display:none;max-height:0;overflow:hidden}.im=
+age_block img+div{display:none}sub,sup{font-size:75%;line-height:0} @media =
+(max-width:620px){.mobile_hide{display:none}.row-content{width:100%!importa=
+nt}.stack .column{width:100%;display:block}.mobile_hide{min-height:0;max-he=
+ight:0;max-width:0;overflow:hidden;font-size:0}.desktop_hide,.desktop_hide =
+table{display:table!important;max-height:none!important}}
+</style>
+<!--[if mso ]><style>sup, sub { font-size: 100% !important; } sup { mso-tex=
+t-raise:10% } sub { mso-text-raise:-10% }</style> <![endif]-->
+</head>
+<body class=3D"body" style=3D"background-color:#fff;margin:0;padding:0;-web=
+kit-text-size-adjust:none;text-size-adjust:none"> <img src=3D"https://t.rds=
+v2.net/wf/open?upn=3Du001.KDFe8QsWax5QgjE00t6WwsEJwV651BCOuks8FSw7sFm91VvYT=
+twRoKFTpVg6SnIg2YUzK0l1qx8PebfnDVismeTE7bpaAr4heBVzb718vZ9SCMKZ4yUSdvx2wFHA=
+jxbkyPmzJYN-2Fmpan-2FWhXqrPyEsQ5RlRFXUSksgWwFgG5FgNsYc2GEyTTMr2AxjVVrHIxD9a=
+OGzpSQw93X6qwPi48jaZVr-2FZEWfb22ijTHHSRwMYkDdufEPX7jOvsV8sg8Trz1AhQUbFa9ZJS=
+fBMGrAbuRacXl-2BqJyRkOgBN157Ysb27fxtsLGFqlHpZUVxNmnIX3iDRKhdaOfxrNAznoWq8HM=
+dgxXfIn6rT-2BlzKsmbtuGZrQZ78OgKXkxx8XAsaPyEPFdQQhQ-2FdrnIci80nr43r1SMJNSwyY=
+Dx-2B6eQ-2Fph-2BPMs3i7XNo7Ac4EojcdgOmh9x2mU2uOwSBv0LJqaqLUPn5XdGsAQ1MmvrznB=
+7GpaKS7aD1CRD6Y-2BDm4mggzQ7jVwYNe27ecIRimBX9WAGDshgFi6irABqlr55hBb85Cg-2BKt=
+lUdkKh9fWFNf8vu2SP6pGtmR-2FioFgB-2Bl90tNuyCNWOseVGTqI5O-2BApaHeARXfTENPXjbK=
+QQhHgQLHOefiKy7zEhX" alt=3D"" width=3D"1" height=3D"1" border=3D"0" style=
+=3D"height:1px !important;width:1px !important;border-width:0 !important;ma=
+rgin-top:0 !important;margin-bottom:0 !important;margin-right:0 !important;=
+margin-left:0 !important;padding-top:0 !important;padding-bottom:0 !importa=
+nt;padding-right:0 !important;padding-left:0 !important;"/>=20
+<table class=3D"nl-container" width=3D"100%" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;mso-ta=
+ble-rspace:0;background-color:#fff"><tbody><tr><td>
+<table class=3D"row row-1" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;border-rad=
+ius:0;color:#000;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td cl=
+ass=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-tabl=
+e-rspace:0;font-weight:400;text-align:left;padding-bottom:8px;padding-left:=
+32px;padding-right:32px;padding-top:40px;vertical-align:top">
+<table class=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=
+=3D"10" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0=
+;mso-table-rspace:0;word-break:break-word"><tr><td class=3D"pad"><div style=
+=3D"font-family:sans-serif"><div class style=3D"font-size:12px;font-family:=
+Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif;mso-line-height-alt:14.=
+399999999999999px;color:#555;line-height:1.2"><p style=3D"margin:0;font-siz=
+e:12px;text-align:center;mso-line-height-alt:14.399999999999999px">Visualiz=
+ar este e-mail como=C2=A0<a href=3D"https://t.rdsv2.net/ls/click?upn=3Du001=
+.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9LMCGCInTFQiXZP93j4MRrZGFv9-2Ba=
+Vn-2BkZeOYlCFi-2BQ60bwmXV4NBRYI0jO8-2FhwNNJS424uuj-2FfaxhwoCgvVy17W6-2FV-2B=
+lwO38YRgxHrFo2x3V9GOcvqM2HenPEqF9tLAETw15kG2wpSP2nQAFqey00HY4zQ_99JVOUU3oFW=
+5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo=
+5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9aftfnLOf13Z-2BNyAknBO8KTn=
+JJE0sv314yAtrqfjiWmk5KmlMZhlW3zfvCRIrjPfDHeA8aREuG0PBo5ICo0Spc2fqU-2BsqCmOY=
+wKp-2F6iDCQ2lt3x4ufjwrCa9SIbQJ6mpxwMD5TqOcGAq2LOPtW3ARkbwAPql0xKGVQeiZn5kB5=
+vup2lH42ua5JKVqfU2do34cqEO0nnks9yQN-2FK3DUppkaU03MXH3-2F6BSs9H3AuPSCMBbmeKM=
+jKvABU-2Bj6b2GFkzkC-2BocSCmMwb9QZG9aeXGlXsU8MVbBpWv63ko5jCbAUqqvtkqVuSEvq7Y=
+MYFMJuAtSxRO8JQNk6U4IJvjfxC0bDSgUnUXnH5SrUJ5hd87toERguAfMidUfrC6GoOTEJHcANA=
+KsiT8plNaHJuioY-2BwskvSRhzY5AI46smTU5haP74QsdsmTnYU-2FGM0SCbW2ULhPDEKEuA0pi=
+DRfKNGS2uF5hrcPboxLRhwL049eSp8DButGcF7WfT98rVBL-2B2hPlx7Q" target=3D"_blank=
+" style=3D"text-decoration: underline; color: #555555;" rel=3D"noopener">p=
+=C3=A1gina web</a></p></div></div></td></tr></table>
+<div class=3D"spacer_block block-2" style=3D"height:24px;line-height:24px;f=
+ont-size:1px">=E2=80=8A</div>
+<table class=3D"heading_block block-3" width=3D"100%" border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace=
+:0;mso-table-rspace:0"><tr><td class=3D"pad" style=3D"text-align:center;wid=
+th:100%"><h3 style=3D"margin:0;color:#000;direction:ltr;font-family:Open Sa=
+ns,Helvetica Neue,Helvetica,Arial,sans-serif;font-size:16px;font-weight:700=
+;letter-spacing:normal;line-height:1.2;text-align:left;margin-top:0;margin-=
+bottom:0;mso-line-height-alt:19px"><strong>Ol=C3=A1, Gustavo</strong></h3><=
+/td></tr></table>
+<div class=3D"spacer_block block-4" style=3D"height:16px;line-height:16px;f=
+ont-size:1px">=E2=80=8A</div>
+<table class=3D"html_block block-5" width=3D"100%" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;=
+mso-table-rspace:0"><tr><td class=3D"pad"><div style=3D"font-family:Open Sa=
+ns,Helvetica Neue,Helvetica,Arial,sans-serif;text-align:center" align=3D"ce=
+nter">
+
+
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width">
+<title>PNEWS =E2=80=A2 O que fazer no Instagram no m=C3=AAs da Black Friday=
+</title>
+<style>
+  :root{
+    --ink:#0f1220; --text:#2a2f45; --muted:#657091;
+    --brand:#5b8cff; --brand-ink:#15306b; --ok:#09b27a;
+    --bg:#0f1220; --card:#ffffff;
+    --blue-50:#eef3ff; --blue-100:#dfe8ff; --gray-50:#f6f7fb;
+    --shadow:0 12px 28px rgba(15,18,32,.12); --radius:16px;
+  }
+  html,body{margin:0;background:var(--bg);font-family:Inter,Segoe UI,Helvet=
+ica,Arial,sans-serif;color:var(--text)}
+  .wrap{max-width:880px;margin:0 auto;padding:28px 16px}
+  .stack{display:grid;gap:18px}
+  .box{border-radius:16px;box-shadow:var(--shadow);overflow:hidden;border:1=
+px solid #e9ecf3}
+  .box .in{padding:28px}
+  .box--blue{background:var(--blue-50);border-color:var(--blue-100)}
+  .box--gray{background:var(--gray-50)}
+  .box--white{background:#fff}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spaci=
+ng:.5px;text-transform:uppercase;border-radius:999px;padding:6px 12px;backg=
+round:#e9edff;color:var(--brand-ink)}
+  h1{margin:12px 0 8px;font-size:28px;line-height:1.25;color:var(--ink);fon=
+t-weight:900}
+  h2{margin:0 0 10px;font-size:18px;color:var(--ink);text-transform:upperca=
+se;letter-spacing:.4px}
+  h3{margin:16px 0 8px;font-size:16px;color:var(--ink)}
+  p{margin:0 0 12px;font-size:16px;line-height:1.75}
+  ul,ol{margin:0 0 12px 18px}
+  li{margin:6px 0}
+  .muted{color:var(--muted);font-size:14px}
+  .btn{display:inline-block;padding:12px 18px;border-radius:12px;background=
+:var(--brand);color:#fff!important;text-decoration:none;font-weight:800}
+  .btn-dark{background:var(--ink);color:#fff!important}
+  .check{list-style:none;padding-left:0}
+  .check li{margin:8px 0;padding-left:22px;position:relative}
+  .check li:before{content:"";position:absolute;left:0;top:8px;width:10px;h=
+eight:10px;border-radius:3px;background:var(--ok)}
+</style>
+
+
+  <div class=3D"wrap">
+    <div class=3D"stack">
+
+      <!-- HERO -->
+      <section class=3D"box box--blue">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Tema da Semana</span>
+          <h1>O que fazer no Instagram no m=C3=AAs da Black Friday?</h1>
+          <p>Durante novembro, o Instagram deixa de ser apenas vitrine e se=
+ torna um canal direto de decis=C3=A3o. O consumidor passa o m=C3=AAs intei=
+ro sendo impactado por ofertas =E2=80=94 e o diferencial de quem vende est=
+=C3=A1 na const=C3=A2ncia, no formato e na mensagem. Este =C3=A9 o plano co=
+mpleto para transformar seu Instagram em um motor de vendas durante a Black=
+ Friday.</p>
+        </div>
+      </section>
+
+      <!-- EDITORIAL + CONTE=C3=9ADO PROFUNDO -->
+      <section class=3D"box box--white">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Social que gera convers=C3=A3o</span>
+          <p>O erro mais comum das marcas =C3=A9 usar o Instagram da Black =
+Friday como um outdoor de desconto. =20
+          Mas quem converte de verdade =C3=A9 quem entende o Instagram como=
+ um funil completo: aquecimento, prova, desejo e decis=C3=A3o =E2=80=94 tud=
+o no mesmo feed.</p>
+
+          <p>O m=C3=AAs da Black n=C3=A3o =C3=A9 o momento de come=C3=A7ar =
+a postar. =C3=89 o momento de **aumentar a frequ=C3=AAncia e o prop=C3=B3si=
+to do conte=C3=BAdo**. =20
+          Seu p=C3=BAblico precisa estar pronto antes das campanhas de m=C3=
+=ADdia =E2=80=94 e o Instagram =C3=A9 o primeiro canal para isso.</p>
+
+          <h3>1) Crie a narrativa do m=C3=AAs</h3>
+          <p>Em vez de falar de =E2=80=9Cdescontos=E2=80=9D, fale de prop=
+=C3=B3sito: o que a Black Friday representa para o seu cliente. =20
+          Exemplo: =E2=80=9CO m=C3=AAs em que voc=C3=AA renova seu guarda-r=
+oupa com pe=C3=A7as que duram=E2=80=9D, =E2=80=9Co momento de cuidar da sua=
+ pele com tudo o que voc=C3=AA ama=E2=80=9D. =20
+          O storytelling =C3=A9 o que diferencia pre=C3=A7o de valor.</p>
+
+          <h3>2) Varie formatos e inten=C3=A7=C3=B5es</h3>
+          <p>Use os formatos certos para cada momento da jornada:</p>
+          <ul>
+            <li>
+<b>Reels:</b> mostre bastidores, unboxing, comparativos e transforma=C3=A7=
+=C3=B5es.</li>
+            <li>
+<b>Carrossel:</b> storytelling, listas de benef=C3=ADcios e antes/depois.</=
+li>
+            <li>
+<b>Stories:</b> bastidores + gatilhos de urg=C3=AAncia (=C3=BAltimas unidad=
+es, cupons, hor=C3=A1rio limite).</li>
+            <li>
+<b>Lives:</b> lan=C3=A7amentos, sorteios e produtos com exclusividade.</li>
+          </ul>
+
+          <h3>3) Trabalhe com calend=C3=A1rio tem=C3=A1tico</h3>
+          <p>Organize a comunica=C3=A7=C3=A3o em tr=C3=AAs fases:</p>
+          <ul>
+            <li>
+<b>1 a 10/11:</b> Aquecimento =E2=80=94 conte=C3=BAdos de bastidor e lista =
+VIP.</li>
+            <li>
+<b>11 a 20/11:</b> Constru=C3=A7=C3=A3o de desejo =E2=80=94 produtos em uso=
+, reviews e provas sociais.</li>
+            <li>
+<b>21 a 30/11:</b> Urg=C3=AAncia =E2=80=94 descontos, combos e chamadas dir=
+etas para o site ou WhatsApp.</li>
+          </ul>
+
+          <h3>4) Use gatilhos visuais</h3>
+          <p>Crie identidade visual tempor=C3=A1ria para o m=C3=AAs: use a =
+cor preta, =C3=ADcones de cron=C3=B4metro, selos de =E2=80=9Coferta limitad=
+a=E2=80=9D e CTA claros. =20
+          A identidade do m=C3=AAs precisa ser reconhecida no primeiro scro=
+ll.</p>
+
+          <h3>5) Engaje com inten=C3=A7=C3=A3o</h3>
+          <p>Engajamento sem prop=C3=B3sito n=C3=A3o gera venda. =20
+          Pe=C3=A7a para o p=C3=BAblico participar: enquetes (=E2=80=9Cqual=
+ kit voc=C3=AA quer ver na Black?=E2=80=9D), caixas de pergunta (=E2=80=9Cq=
+ual produto voc=C3=AA sonha em comprar com desconto?=E2=80=9D). =20
+          Isso gera <b>dados de inten=C3=A7=C3=A3o</b> que podem ser usados=
+ no CRM e nas campanhas.</p>
+
+          <p>O Instagram na Black Friday =C3=A9 o meio de campo entre o an=
+=C3=BAncio e o carrinho. =20
+          =C3=89 onde o cliente se convence, sente confian=C3=A7a e decide.=
+ =20
+          E se a sua marca n=C3=A3o estiver presente com consist=C3=AAncia,=
+ ele vai comprar de quem estiver.</p>
+        </div>
+      </section>
+
+      <!-- KPI DO DIA -->
+      <section class=3D"box box--gray">
+        <div class=3D"in">
+          <span class=3D"eyebrow">KPI do Dia</span>
+          <h2>Taxa de Convers=C3=A3o do Perfil</h2>
+          <p><b>O que =C3=A9:</b> percentual de visitantes que se tornam se=
+guidores ou compradores vindos do Instagram.</p>
+          <p><b>Como medir:</b> novos seguidores =C3=B7 visitas ao perfil =
+=C3=97 100 ou vendas atribu=C3=ADdas ao canal social =C3=B7 cliques.</p>
+          <p><b>Por que importa:</b> =C3=A9 o indicador que mostra se o con=
+te=C3=BAdo est=C3=A1 realmente atraindo p=C3=BAblico qualificado. =20
+          Crescer em engajamento =C3=A9 bom. Converter =C3=A9 melhor.</p>
+        </div>
+      </section>
+
+      <!-- CHECKLIST R=C3=81PIDO -->
+      <section class=3D"box box--blue">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Checklist r=C3=A1pido IA</span>
+          <h2>Instagram Black: 8 a=C3=A7=C3=B5es pr=C3=A1ticas</h2>
+          <ul class=3D"check">
+            <li>Defina a narrativa do m=C3=AAs (prop=C3=B3sito da sua Black=
+)</li>
+            <li>Monte o calend=C3=A1rio: aquecimento, desejo e urg=C3=AAnci=
+a</li>
+            <li>Use reels com produto em uso e reviews reais</li>
+            <li>Adote identidade visual da Black no feed</li>
+            <li>Crie enquetes e perguntas estrat=C3=A9gicas nos stories</li=
+>
+            <li>Transforme o direct em canal de vendas (Flowbiz)</li>
+            <li>Integre CRM e social para nutrir leads de Instagram</li>
+            <li>Analise taxa de convers=C3=A3o do perfil semanalmente</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- FERRAMENTA DA SEMANA -->
+      <section class=3D"box box--white">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Ferramenta da semana</span>
+          <h2>Flowbiz =E2=80=A2 CRM conversacional integrado ao Instagram e=
+ WhatsApp</h2>
+          <ul>
+            <li>Transforme coment=C3=A1rios e directs em conversas com inte=
+n=C3=A7=C3=A3o de compra.</li>
+            <li>Automatize respostas, capture dados e direcione para o aten=
+dimento certo.</li>
+            <li>Unifique CRM, WhatsApp e redes sociais para acompanhar conv=
+ers=C3=A3o em tempo real.</li>
+          </ul>
+          <a class=3D"btn" href=3D"https://t.rdsv2.net/ls/click?upn=3Du001.=
+Lufvio-2FPjpNtuV2HEbhL8SmbgQkdrKifikaJwqP7z-2Fp8l-2F-2FgSxjqmiUFzh1DnFz5UqO=
+ILAyKHbFVEGW7GeZSw7elO8zrWyxSj7GqSe2UyUKWyo2qk3cm023o1OPoacSTNNlEghK5XHslzZ=
+OIavVndLQ9asUC-2BxmJpUQd0lq9Noo-3DPJZu_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJI=
+UMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrN=
+N0DCQ-2BwK-2Fv3TNc4yy0cU9aftfnLOf13Z-2BNyAknBO8KTnJJE0sv314yAtrqfjiWmk5KmlM=
+ZhlW3zfvCRIrjPfDHeA8aREuG0PBo5ICo0Spc2fqU-2BsqCmOYwKp-2F6iDCQ2lt3x4ufjwrCa9=
+SIbQJ6mpxwMD5TqOcGAq2LOPtW3ARkbwAPql0xKGVQeiZn5kB5vup2lH42ua5JKVqfU2do34cqE=
+O0nnks9yQN-2FK3DUppkaU03MXH3-2F6BSs9H3AuPSCMBbmeKMjKvABU-2Bj6b2GFkzkC-2BocS=
+CmMwb9QZG9aeXGlXsU8MVbBpWv63ko5jCbAUqqvtkqVuSEvq7YMYFMJuAtSxRO8JQNk6U4IJvjf=
+xC0bDSgUnUXnH5SrUJ5hd87toETG3CCAca-2BmcEZKEGmqDu1un5t7TySagYQFC93L-2FDjiUeN=
+tHyPZC-2FZolVBERyMsdTLbgHDdtBN-2Ba6iK7zU3nCPzg6ss0HCklIq2aqeoQiOd3Ul6J7ozlK=
+CUe5dj2zwWGP7Ul7THb7qglHXfbUIGhDAC" target=3D"_blank" rel=3D"noopener">Conh=
+ecer a Flowbiz</a>
+        </div>
+      </section>
+
+      <!-- INDICA=C3=87=C3=83O DO DIH -->
+      <section class=3D"box box--gray">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Indica=C3=A7=C3=A3o do Dih</span>
+          <h2>EDP EAD =E2=80=A2 Especial de Black Friday</h2>
+          <p>O <b>EDP EAD</b> =C3=A9 o curso completo para dominar performa=
+nce e crescimento no e-commerce. =20
+          Aprenda a planejar campanhas, estruturar funis, otimizar criativo=
+s e integrar redes sociais ao seu funil de vendas. =20
+          Durante a Black Friday, o curso est=C3=A1 com <b>condi=C3=A7=C3=
+=A3o especial e b=C3=B4nus exclusivos</b>.</p>
+          <a class=3D"btn-dark btn" href=3D"https://t.rdsv2.net/ls/click?up=
+n=3Du001.Lufvio-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffCi2xPFHJShTuwOzFv7T9=
+IfnVAi3ghey6euLPC8cVWBE75aoOyhMGOU3hMiPQ85ycGuIM9pVcEgYvoAOUKDhEvn79PxUAdYG=
+3yA9rtb1Xr2-2BD2OjX7tPZCpIGN3iAf5hmvBciHdkzcnaGPblLEfpwDIblSA_99JVOUU3oFW5t=
+6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5x=
+mmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9aftfnLOf13Z-2BNyAknBO8KTnJJ=
+E0sv314yAtrqfjiWmk5KmlMZhlW3zfvCRIrjPfDHeA8aREuG0PBo5ICo0Spc2fqU-2BsqCmOYwK=
+p-2F6iDCQ2lt3x4ufjwrCa9SIbQJ6mpxwMD5TqOcGAq2LOPtW3ARkbwAPql0xKGVQeiZn5kB5vu=
+p2lH42ua5JKVqfU2do34cqEO0nnks9yQN-2FK3DUppkaU03MXH3-2F6BSs9H3AuPSCMBbmeKMjK=
+vABU-2Bj6b2GFkzkC-2BocSCmMwb9QZG9aeXGlXsU8MVbBpWv63ko5jCbAUqqvtkqVuSEvq7YMY=
+FMJuAtSxRO8JQNk6U4IJvjfxC0bDSgUnUXnH5SrUJ5hd87toERArVJdMXtUxTEl73SowN9IAXcp=
+Nhde0Frv4zm7dfIdR7k2PLtgdMdtrNELb1BGAzwNiUzI42M5M3q6gpoNW3SVge-2FGanyGlPzRT=
+hG1Mg8aYQZ7t-2Bbj6MDSZQoV2W0dNx3mPsQaN8gRmxTXQUunoBmN" target=3D"_blank" re=
+l=3D"noopener">Acessar o EDP EAD com pre=C3=A7o especial</a>
+        </div>
+      </section>
+
+      <!-- COMUNIDADE -->
+      <section class=3D"box box--blue">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Comunidade</span>
+          <h2>Entre no canal do WhatsApp</h2>
+          <p>Receba conte=C3=BAdos di=C3=A1rios sobre social commerce, perf=
+ormance e bastidores das maiores opera=C3=A7=C3=B5es de e-commerce direto n=
+o seu WhatsApp.</p>
+          <a class=3D"btn" href=3D"https://t.rdsv2.net/ls/click?upn=3Du001.=
+Lufvio-2FPjpNtuV2HEbhL8Zz-2FJP-2FklTr5NY4BMM2chu8qXqZwCDltCCtpzZfrYVQAcvHIb=
+JMCXJn-2BTo-2B48g4ot3jjS-2BR5iBVqsHNXXCnGxePe6QgoHL0drdsjnkpljR1tyq9Ht-2F5K=
+z4OtgYgL3AU-2BWrpaN20iC90DDGSOCW9QBuc-3DLF1w_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B=
+1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQd=
+ppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9aftfnLOf13Z-2BNyAknBO8KTnJJE0sv314yAtrqfjiWm=
+k5KmlMZhlW3zfvCRIrjPfDHeA8aREuG0PBo5ICo0Spc2fqU-2BsqCmOYwKp-2F6iDCQ2lt3x4uf=
+jwrCa9SIbQJ6mpxwMD5TqOcGAq2LOPtW3ARkbwAPql0xKGVQeiZn5kB5vup2lH42ua5JKVqfU2d=
+o34cqEO0nnks9yQN-2FK3DUppkaU03MXH3-2F6BSs9H3AuPSCMBbmeKMjKvABU-2Bj6b2GFkzkC=
+-2BocSCmMwb9QZG9aeXGlXsU8MVbBpWv63ko5jCbAUqqvtkqVuSEvq7YMYFMJuAtSxRO8JQNk6U=
+4IJvjfxC0bDSgUnUXnH5SrUJ5hd87toET7vRavVxamzdsnCIvEp-2BVagqVZIeUiEOGkbtrmkSN=
+WMb4j6YNH1NfpdD-2Bq9JwGEoG7JSksxZJAPXlhWNbgE7tNDBpd4Vs2kSCqzufkenbvzmPqTlwK=
+7bmO0q5rovFpuymRgI7xwKALcTVHFnmDIRE-2F" target=3D"_blank" rel=3D"noopener">=
+Participar agora</a>
+          <p class=3D"muted">=C2=A9 2025 PNEWS =E2=80=93 E-commerce de Perf=
+ormance. Voc=C3=AA est=C3=A1 recebendo este e-mail porque solicitou nossos =
+conte=C3=BAdos.</p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+</div></td></tr></table>
+</td></tr></tbody></table></td></tr></tbody></table>
+<table class=3D"row row-2" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;border-rad=
+ius:0;color:#000;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td cl=
+ass=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-tabl=
+e-rspace:0;font-weight:400;text-align:left;padding-bottom:5px;padding-top:5=
+px;vertical-align:top"><table class=3D"empty_block block-1" width=3D"100%" =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" styl=
+e=3D"mso-table-lspace:0;mso-table-rspace:0"><tr><td class=3D"pad"><div></di=
+v></td></tr></table></td></tr></tbody></table></td></tr></tbody></table>
+<table class=3D"row row-3" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;color:#000=
+;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td class=3D"column co=
+lumn-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-table-rspace:0;font-=
+weight:400;text-align:left;border-bottom:0 solid transparent;border-left:0 =
+solid transparent;border-right:0 solid transparent;border-top:0 solid trans=
+parent;padding-bottom:5px;padding-top:5px;vertical-align:top"><table class=
+=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=3D"10" cell=
+spacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;mso-table-r=
+space:0;word-break:break-word"><tr><td class=3D"pad"><div style=3D"font-fam=
+ily:sans-serif"><div class style=3D"font-size:12px;font-family:Open Sans,He=
+lvetica Neue,Helvetica,Arial,sans-serif;mso-line-height-alt:14.399999999999=
+999px;color:#555;line-height:1.2"><p style=3D"margin:0;text-align:center;ms=
+o-line-height-alt:14.399999999999999px">Enviado por Diego Santana<br>Traves=
+sa Manoel Ramos de Souza, 100 =E2=80=93 Sala 09, Florian=C3=B3polis/SC, CEP=
+ 88058-180<br>
+Caso n=C3=A3o queira mais receber estes e-mails,=C2=A0 <a href=3D"https://t=
+.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9=
+KP-2FH-2Fv8QfuchwWgakiGYRlSF0eSpFcIIwiCLAH5X3i30MLfNRt2IA4BaQbk6FXivB5UUHg-=
+2BVSt14FEq41380k48ux62kP0azGsDrQLf447rPRN5mbLzmLftgdpVSOmPO53GVw71jx1FfAHGu=
+VcC1pInQf1_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSu=
+oPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9aft=
+fnLOf13Z-2BNyAknBO8KTnJJE0sv314yAtrqfjiWmk5KmlMZhlW3zfvCRIrjPfDHeA8aREuG0PB=
+o5ICo0Spc2fqU-2BsqCmOYwKp-2F6iDCQ2lt3x4ufjwrCa9SIbQJ6mpxwMD5TqOcGAq2LOPtW3A=
+RkbwAPql0xKGVQeiZn5kB5vup2lH42ua5JKVqfU2do34cqEO0nnks9yQN-2FK3DUppkaU03MXH3=
+-2F6BSs9H3AuPSCMBbmeKMjKvABU-2Bj6b2GFkzkC-2BocSCmMwb9QZG9aeXGlXsU8MVbBpWv63=
+ko5jCbAUqqvtkqVuSEvq7YMYFMJuAtSxRO8JQNk6U4IJvjfxC0bDSgUnUXnH5SrUJ5hd87toEQJ=
+O3TUdOipZ6TiGRV0UkdTKLKfGYYNjpkh6Tti5xVHH3H0erT1hgLWBUUZYY4aTjdwDYQUBKt-2Fg=
+vlLfXI3LOk5NmuYVal17kGDQC5FiW-2F2tLTyV1DRzYGoa29-2FF4M28G3BpeqUoSwIQa2Tlz7p=
+QJnF" target=3D"_blank" rel=3D"noopener" style=3D"text-decoration: underlin=
+e; color: #555555;">cancele sua inscri=C3=A7=C3=A3o</a>.</p></div></div></t=
+d></tr></table></td></tr></tbody></table></td></tr></tbody></table>
+</td></tr></tbody></table>
+<!-- End -->
+</body>
+</html>
+
+--e3e8b06f515fee1e45f7e190bfa87ce60356dbef533be86f7ad35f0941cd--

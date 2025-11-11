@@ -1,0 +1,516 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:f504:b0:670:f42f:46e5 with SMTP id ib4csp577525pxc;
+        Wed, 5 Nov 2025 08:32:44 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IFf6Y9KXoDBzD/f6KFb3Ej7Rc8LJprSg6l0l74C1EHzcrFXmdWZ6dtT6Ls3OxBzZfDj4ZPQ
+X-Received: by 2002:a05:6000:210c:b0:429:c851:69b3 with SMTP id ffacd0b85a97d-429e3307472mr2585695f8f.30.1762360363909;
+        Wed, 05 Nov 2025 08:32:43 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762360363; cv=none;
+        d=google.com; s=arc-20240605;
+        b=Uj6izoLjlTKm76JubwfE1G1Vaquvl+zssuNP/dJYHfSPpw9tuCwBOukQcACE7SpXjO
+         Avxfv+CQDYnjYXQFq/d3K739wyvheLl3GCALwY0+7tYLnvjF5SMjIZbNkEjGLU21vz0b
+         9M8oi/Pk1XUsU+MGYO98i2wwkAALBB/c1gNPSD9k7D5eXR5jQ406Gp4oyoDuhV2YRe2J
+         84ckHwz2ZnuUg8l6txtZ3NQKPoOPeh8XDraWrjXBnYq9FhguGLp8qImGbiIoeqG8UraI
+         jO8QYeJVXYyD0V2I9Q5iB1TIhcQYrVb3FkmOGnfjJUi/i1aWC3V8OIaHzIcx0V6D7bdI
+         y5BA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=message-id:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :content-transfer-encoding:mime-version:date:subject:reply-to:from
+         :to:cfbl-address:dkim-signature:dkim-signature;
+        bh=5han2sgb8VjC+d3lE5wnnZxNvRVaPnLe5v3R4t94PKg=;
+        fh=Xiv9xSh34dgqvGHCFi2Su5bwum8fD716c9fklp44PqY=;
+        b=lQtnpqtvwRCNsq1FZigYpB3SdcnoQ/G1aHCfIbi5pE7U/dMQz5KyA+JIy3PprD7uXZ
+         rEloQRsg8vGNIo+b6C+uGrKSSZOMSDBrCJMxO0BWRubQyQDI6Y5KGdrQ2lD/QFr2mVxn
+         bYFMCbEJ2JAuzhoLHfEJiWRHNIpsEbWbLpIkWKn7DBdZjO1ReurLV9iFH4Pjsu8iLHeZ
+         R52TS+RhOeV0IJJAEkBVqNi+VOPCwHqzNO1ki2/M/K9fT+Dysx5G7W50o5v4a+od8loS
+         rD3K5O+2KrmEkc3l7RA+8ARHdTUNYhlRGty7WR1SbfMdrFOV9bRWONrdlcd0fukkovPY
+         1yPw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@academialendaria.ai header.s=acdkim1 header.b=cniRJs4c;
+       dkim=pass header.i=@acems3.com header.s=acdkim1 header.b=Phn2VknW;
+       spf=pass (google.com: domain of bounce-3997823-404-24147-agenciatdx=gmail.com@mail135.euc1.acems3.com designates 217.8.118.137 as permitted sender) smtp.mailfrom="bounce-3997823-404-24147-agenciatdx=gmail.com@mail135.euc1.acems3.com"
+Return-Path: <bounce-3997823-404-24147-agenciatdx=gmail.com@mail135.euc1.acems3.com>
+Received: from mail137.euc1.acems3.com (mail137.euc1.acems3.com. [217.8.118.137])
+        by mx.google.com with ESMTPS id ffacd0b85a97d-429c52c7cc2si9138541f8f.821.2025.11.05.08.32.43
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Wed, 05 Nov 2025 08:32:43 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce-3997823-404-24147-agenciatdx=gmail.com@mail135.euc1.acems3.com designates 217.8.118.137 as permitted sender) client-ip=217.8.118.137;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@academialendaria.ai header.s=acdkim1 header.b=cniRJs4c;
+       dkim=pass header.i=@acems3.com header.s=acdkim1 header.b=Phn2VknW;
+       spf=pass (google.com: domain of bounce-3997823-404-24147-agenciatdx=gmail.com@mail135.euc1.acems3.com designates 217.8.118.137 as permitted sender) smtp.mailfrom="bounce-3997823-404-24147-agenciatdx=gmail.com@mail135.euc1.acems3.com"
+X-KumoRef: eyJfQF8iOiJcXF8vIiwicmVjaXBpZW50IjoiYWdlbmNpYXRkeEBnbWFpbC5jb20ifQ==
+DKIM-Signature: v=1; a=rsa-sha256; d=academialendaria.ai; s=acdkim1; c=relaxed/relaxed;
+	bh=5han2sgb8VjC+d3lE5wnnZxNvRVaPnLe5v3R4t94PKg=;
+	h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id:
+		list-unsubscribe:list-unsubscribe-post; t=1762360363; x=1762446763;
+	b=cniRJs4cM9l92IBMjiPmZdFcbJXgO1RFX5CUDQG4H9a8mdp+G8GcpbQ0exDtXsCPR9sTlbO4h
+	9SK0nq9H4n5a19/tHxIi1P4VUx6cr/NZp+rCrUcr25bl8sKvZom7ksCYl1PoWweZSdToRCmUq4b
+	MTfQnVAHW5gydBJbZX+kpyK7fnb7nmzyeJv3IGTlnr8gx0hqFSykqbTwgEO+mMasZ036/0GXsDB
+	pFUGf3KXITz/PPt0TQU07xbryMFDwS9mdLRp1LKAUnfXN2Vce2fsc0dJ0HYSPVAGx9UnLOZyp5P
+	pxXJ9EqlO1pY+bQ/d/R66g61QfuZooLdMduOvWr8Wpzg==;
+DKIM-Signature: v=1; a=rsa-sha256; d=acems3.com; s=acdkim1; c=relaxed/relaxed;
+	bh=5han2sgb8VjC+d3lE5wnnZxNvRVaPnLe5v3R4t94PKg=;
+	h=from:to:subject:date:mime-version:content-type:sender:cc:date:message-id:
+		list-unsubscribe:list-unsubscribe-post; t=1762360363; x=1762446763;
+	b=Phn2VknWOfdcYDitXsvKnUMykrPYPSoOPn1C8kfWXutaRdg3q+p+WZfaiuyC+5m2VIdziN/iO
+	GOjtPIRzh2SHfCadnIcxlvuAUghtLOzElpZNZ5xT/mxEj5nH4agz1nI0zELXHVTHAnhSirjDF92
+	UNyltJhbyEoRjgnO10Es1e0x1l9cRMs2QwzrpL6/8pOj6mnF5vPvhTWkGH0LaBdYTPi/bC1hsnI
+	+/koYuROoBx560/AAYl0GPJKZ7CV+Xl6l/rHhPXOh7NCy07D7Da5/e5qowm+Meni2RXQV6JhSGG
+	7XmLELb4VoGiTUi7nTsT3EVJ6aTJ0KQgKCGEgm80Ze5g==;
+CFBL-Address: fbl-report@acems1.com; report=arf
+X-Mailer: ActiveCampaign Mailer
+Received: from localhost.localdomain (10.64.106.121)
+  by acems1.com (KumoMTA 10.64.52.58) 
+  with ESMTP id 0de227a0ba6511f08ed606bcd6463bbf for <agenciatdx@gmail.com>;
+  Wed, 5 Nov 2025 16:32:43 +0000
+Return-Path: <bounce-3997823-404-24147-agenciatdx=gmail.com@mail135.euc1.acems3.com>
+To: "Gustavo Ribeiro Ribeiro" <agenciatdx@gmail.com>
+From: "Alan Nicolas" <contato@academialendaria.ai>
+Reply-To: suporte@academialendaria.ai
+Subject: =?UTF-8?Q?=C3=89=20HOJE=2E=20=31=39H=2E?=
+Date: Wed, 05 Nov 2025 10:31:00 -0600
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="_=_swift-1993294734690b7bc476f520.07331712_=_"
+Content-Transfer-Encoding: 7bit
+X-Report-Abuse: Please report abuse here: abuse@acemserv.com
+X-mid: YWdlbmNpYXRkeEBnbWFpbC5jb20gLCBjNDA0ICwgbTM3OCAsIHMxNDA0NA
+x-virtual-mta: camp-euc1-b-c3-135-139
+Feedback-ID: 3997823:3997823.404:camp-euc1-b-c3-135-139:activecampaign
+X-250ok-CID: 3997823-404
+List-Unsubscribe: <https://academialendariaoficial.activehosted.com/box.php?nl=10&c=404&m=378&s=dc0c3185bac9fb1d28366ef36bbb1309&funcml=unsub2&luha=1&runid=0>,<mailto:unsubscribe-4ffd7c220db0855eaa05bc196c14164f-404-dc0c3185bac9fb1d28366ef36bbb1309-0@mail135.euc1.acems3.com>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-DKIM-Options: s=acdkim1
+Message-ID: <20251105163243.367934.2131556342.swift@academialendariaoficial.activehosted.com>
+
+
+
+
+--_=_swift-1993294734690b7bc476f520.07331712_=_
+Content-Type: text/plain; charset=utf-8
+
+Por 2 anos você pediu.‌ Hoje,‌ 19h,‌ eu abro.‌ Pela primeira (e última) vez.‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ 
+
+É hoje, Gustavo Ribeiro
+
+19h.
+
+Por 2 anos, a mesma pergunta aparecia nas mentorias, nos comentários, nas DMs: "
+
+**Alan, abre teu segundo cérebro pra gente**."
+
+Minha resposta sempre foi não.
+
+Não por ser egoísta. Mas porque algumas coisas precisam do momento
+certo.
+
+**Hoje é esse momento.**
+
+É onde eu estruturei 20 anos de tentativa e erro. 
+
+**Mais de R$ 500 mil**
+
+**investidos** em cursos, mentorias, fracassos caros.
+
+**Cada framework que uso pra escalar negócios está lá**. Cada 
+
+**sistema** que aplica pra tomar decisões sem perder horas ruminando. Cada 
+
+**atalho** que descobri queimando milhões em teste.
+
+**Hoje, na live de Black Friday**, além da maior oferta que já fizemos na história da Academia, eu vou fazer algo que jurei nunca fazer.
+
+Vou DAR o meu 
+
+**SEGUNDO CÉREBRO** completo como bônus.
+
+É literalmente baixar 20 anos de experiência estruturada no teu cérebro.
+
+ Salve na agenda AGORA https://academialendariaoficial.emlnk9.com/lt.php?x=4lZy~GE5UFDM5X3~zQ24gumh~n3Uidbxk-tkkXPJU6LL55_50Uy.zuRr2I2jjtc~juVAXHTEIMHNU539y_9JwSbc1k
+
+Você literalmente não vai querer perder essa oferta e essa oportunidade, vai por mim.
+
+Clique aqui
+https://academialendariaoficial.emlnk9.com/lt.php?x=4lZy~GE5UFDM5X3~zQ24gumh~n3Uidbxk-tkkXPJU6LL55_50Uy.zuRr2I2jjtc~juVAXHTEIMHNU539y_9JwSbc1k e adicione o evento na sua agenda para não perder. 
+
+**A melhor oferta da história**. Mas só se você estiver ao vivo.
+
+Nos vemos lá.
+
+- Alan Nicolas 
+
+P.S.: Eu nunca fiz isso, e sinceramente nunca mais vou fazer. Só isso já valeria a oferta toda, sendo bem sincero... É literalmente ter acesso ao meu cérebro. Pense nisso.
+
+Enviado para: agenciatdx@gmail.com
+
+Cancelar inscrição https://academialendariaoficial.emlnk9.com/proc.php?nl=10&c=404&m=378&s=dc0c3185bac9fb1d28366ef36bbb1309&act=unsub
+
+ACADEMIA DE LENDÁRIOS LTDA, RUA JAIR HAMMS, 38 SALA 102, Palhoça - Santa Catarina, 88137-084, Brasil
+--_=_swift-1993294734690b7bc476f520.07331712_=_
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html>=0A<head><meta http-equiv=3D"Content-Type" content=3D"=
+text/html; charset=3Dutf-8"><meta name=3D"viewport" content=3D"width=3Ddevi=
+ce-width, minimal-ui, initial-scale=3D1.0, maximum-scale=3D1.0, user-scalab=
+le=3D0;"><meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"><meta n=
+ame=3D"format-detection" content=3D"telephone=3Dno, date=3Dno, email=3Dno, =
+address=3Dno"><meta name=3D"x-apple-disable-message-reformatting">=0A <!--[=
+if (mso 16)]><style type=3D"text/css"> a { text-decoration: none; } =0A</st=
+yle><![endif]--><!--[if gte mso 9]><style> sup { font-size: 100% !important=
+; } </style><![endif]--><!--[if gte mso 9]><noscript>=0A         <xml>=0A  =
+         <o:OfficeDocumentSettings>=0A           <o:AllowPNG></o:AllowPNG>=
+=0A           <o:PixelsPerInch>96</o:PixelsPerInch>=0A           </o:Office=
+DocumentSettings>=0A         </xml>=0A      </noscript><![endif]--><!--[if =
+gte mso 9]><style>sup { font-size: 100% !important; }</style><![endif]--><!=
+--[if mso]><xml>=0A    <w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com=
+:office:word">=0A      <w:DontUseAdvancedTypographyReadingMail></w:DontUseA=
+dvancedTypographyReadingMail>=0A    </w:WordDocument>=0A    </xml><![endif]=
+--><!--[if !mso]><!-- --><link href=3D"https://fonts.googleapis.com/css?fam=
+ily=3DLora:400,400i,700,700i" rel=3D"stylesheet"><link href=3D"https://font=
+s.googleapis.com/css?family=3DOpen+Sans:400,400i,700,700i" rel=3D"styleshee=
+t"><link href=3D"https://fonts.googleapis.com/css?family=3DRoboto:400,400i,=
+700,700i" rel=3D"stylesheet"><!--<![endif]--><style type=3D"text/css">#outl=
+ook a {=09padding:0;}.es-button {=09mso-style-priority:100!important;=09tex=
+t-decoration:none!important;}a[x-apple-data-detectors] {=09color:inherit!im=
+portant;=09text-decoration:none!important;=09font-size:inherit!important;=
+=09font-family:inherit!important;=09font-weight:inherit!important;=09line-h=
+eight:inherit!important;}.es-desk-hidden {=09display:none;=09float:left;=09=
+overflow:hidden;=09width:0;=09max-height:0;=09line-height:0;=09mso-hide:all=
+;}@media only screen and (max-width:600px) {p, ul li, ol li, a { line-heigh=
+t:150%!important } h1, h2, h3, h1 a, h2 a, h3 a { line-height:120%!importan=
+t } h1 { font-size:30px!important;=0Atext-align:inherit } h2 { font-size:26=
+px!important; text-align:inherit } h3 { font-size:20px!important; text-alig=
+n:inherit } .es-header-body h1 a, .es-content-body h1 a, .es-footer-body h1=
+ a { font-size:30px!important } .es-header-body h2 a, .es-content-body h2 a=
+, .es-footer-body h2 a { font-size:26px!important } .es-header-body h3 a, .=
+es-content-body h3 a, .es-footer-body h3 a { font-size:20px!important } .es=
+-menu td a { font-size:13px!important } .es-header-body p, .es-header-body =
+ul li, .es-header-body ol li, .es-header-body a { font-size:16px!important =
+} .es-content-body p, .es-content-body ul li, .es-content-body ol li, .es-c=
+ontent-body a { font-size:16px!important } .es-footer-body p, .es-footer-bo=
+dy ul li, .es-footer-body ol li, .es-footer-body a { font-size:16px!importa=
+nt } .es-infoblock p, .es-infoblock ul li, .es-infoblock ol li, .es-infoblo=
+ck a { font-size:12px!important } *[class=3D"gmail-fix"] { display:none!imp=
+ortant } .es-m-txt-c, .es-m-txt-c h1,=0A.es-m-txt-c h2, .es-m-txt-c h3 { te=
+xt-align:center!important } .es-m-txt-r, .es-m-txt-r h1, .es-m-txt-r h2, .e=
+s-m-txt-r h3 { text-align:right!important } .es-m-txt-l, .es-m-txt-l h1, .e=
+s-m-txt-l h2, .es-m-txt-l h3 { text-align:left!important } .es-m-txt-r img,=
+ .es-m-txt-c img, .es-m-txt-l img { display:inline!important } .es-button-b=
+order { display:inline-block!important } a.es-button, button.es-button { di=
+splay:inline-block!important; font-size:16px!important } .es-adaptive table=
+, .es-left, .es-right { width:100%!important } .ac-footer, .es-content tabl=
+e, .es-header table, .es-footer table, .es-content, .es-footer, .es-header =
+{ width:100%!important; max-width:600px!important } .ac-footer td, .ac-foot=
+er p, .es-adapt-td { display:block!important; width:100%!important } .adapt=
+-img { width:100%!important; height:auto!important } .es-m-p0 { padding:0!i=
+mportant } .es-m-p0r { padding-right:0!important } .es-m-p0l { padding-left=
+:0!important } .es-m-p0t {=0Apadding-top:0!important } .es-m-p0b { padding-=
+bottom:0!important } .es-m-p20b { padding-bottom:20px!important } .es-mobil=
+e-hidden, .es-hidden { display:none!important } tr.es-desk-hidden, td.es-de=
+sk-hidden, table.es-desk-hidden { width:auto!important; overflow:visible!im=
+portant; float:none!important; max-height:inherit!important; line-height:in=
+herit!important } tr.es-desk-hidden { display:table-row!important } table.e=
+s-desk-hidden { display:table!important } td.es-desk-menu-hidden { display:=
+table-cell!important } .es-menu td { width:1%!important } .es-adapt-td { di=
+splay:block!important; width:100%!important } table.es-table-not-adapt, .es=
+d-block-html table { width:auto!important } table.es-social { display:inlin=
+e-block!important } table.es-social td { display:inline-block!important } .=
+es-desk-hidden { display:table-row!important; width:auto!important; overflo=
+w:visible!important; max-height:inherit!important } .es-m-p5 { padding:5px!=
+important } .es-m-p5t {=0Apadding-top:5px!important } .es-m-p5b { padding-b=
+ottom:5px!important } .es-m-p5r { padding-right:5px!important } .es-m-p5l {=
+ padding-left:5px!important } .es-m-p10 { padding:10px!important } .es-m-p1=
+0t { padding-top:10px!important } .es-m-p10b { padding-bottom:10px!importan=
+t } .es-m-p10r { padding-right:10px!important } .es-m-p10l { padding-left:1=
+0px!important } .es-m-p15 { padding:15px!important } .es-m-p15t { padding-t=
+op:15px!important } .es-m-p15b { padding-bottom:15px!important } .es-m-p15r=
+ { padding-right:15px!important } .es-m-p15l { padding-left:15px!important =
+} .es-m-p20 { padding:20px!important } .es-m-p20t { padding-top:20px!import=
+ant } .es-m-p20r { padding-right:20px!important } .es-m-p20l { padding-left=
+:20px!important } .es-m-p25 { padding:25px!important } .es-m-p25t { padding=
+-top:25px!important } .es-m-p25b { padding-bottom:25px!important } .es-m-p2=
+5r { padding-right:25px!important } .es-m-p25l { padding-left:25px!importan=
+t } .es-m-p30 {=0Apadding:30px!important } .es-m-p30t { padding-top:30px!im=
+portant } .es-m-p30b { padding-bottom:30px!important } .es-m-p30r { padding=
+-right:30px!important } .es-m-p30l { padding-left:30px!important } .es-m-p3=
+5 { padding:35px!important } .es-m-p35t { padding-top:35px!important } .es-=
+m-p35b { padding-bottom:35px!important } .es-m-p35r { padding-right:35px!im=
+portant } .es-m-p35l { padding-left:35px!important } .es-m-p40 { padding:40=
+px!important } .es-m-p40t { padding-top:40px!important } .es-m-p40b { paddi=
+ng-bottom:40px!important } .es-m-p40r { padding-right:40px!important } .es-=
+m-p40l { padding-left:40px!important } }@media screen and (max-width:384px)=
+ {.mail-message-content { width:414px!important } }</style>=0A </head>=0A <=
+body class=3D"es-wrapper-color" lang=3D"und" style=3D"font-family:lora, geo=
+rgia, 'times new roman', serif;width:100%;-webkit-text-size-adjust:100%;-ms=
+-text-size-adjust:100%;padding:0;Margin:0;background-color:#FFFFFF">       =
+ <div style=3D"display: none !important; padding: 0; height: 1px; font-size=
+: 1px; background-color: inherit !important; opacity: 0; color: transparent=
+; mso-line-height-rule: exactly; line-height:1px; mso-hide:all;">=0A       =
+     Por 2 anos voc=C3=AA pediu.&zwnj; Hoje,&zwnj; 19h,&zwnj; eu abro.&zwnj=
+; Pela primeira (e =C3=BAltima) vez.&zwnj;=0A            <div style=3D"disp=
+lay: none; max-height: 0px; overflow: hidden;">=0A               =0A&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=
+=E2=80=8C=0A            </div>=0A=0A        </div>=0A<table class=3D"es-wra=
+pper" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" role=3D"none" styl=
+e=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;bor=
+der-spacing:0px;padding:0;Margin:0;width:100%;background-repeat:repeat;back=
+ground-position:center top;height:100%;background-color:#FFFFFF"><tr><td va=
+lign=3D"top" style=3D"padding:0;Margin:0"><table class=3D"es-content" cells=
+pacing=3D"0" cellpadding=3D"0" align=3D"center" role=3D"none" style=3D"mso-=
+table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spaci=
+ng:0px;table-layout:fixed !important;width:100%"><tr><td align=3D"center" s=
+tyle=3D"padding:0;Margin:0"><table class=3D"es-content-body" cellspacing=3D=
+"0" cellpadding=3D"0" align=3D"center" role=3D"none" style=3D"mso-table-lsp=
+ace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;ba=
+ckground-color:#FFFFFF;width:650px"><tr><td align=3D"left" style=3D"padding=
+:0;Margin:0"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" role=
+=3D"none"=0Astyle=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-colla=
+pse:collapse;border-spacing:0px"><tr><td valign=3D"top" align=3D"center" st=
+yle=3D"padding:0;Margin:0;width:650px"><table width=3D"100%" cellspacing=3D=
+"0" cellpadding=3D"0" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;bo=
+rder-collapse:collapse;border-spacing:0px;border-width:2px;border-style:sol=
+id;border-color:#333333;background-color:#efefef" bgcolor=3D"#efefef" role=
+=3D"presentation"><tr><td align=3D"center" style=3D"padding:0;Margin:0;font=
+-size:0px"><img class=3D"adapt-img" src=3D"https://academialendariaoficial.=
+activehosted.com/cdn-cgi/image/width=3D650,dpr=3D2,fit=3Dscale-down,format=
+=3Dauto,onerror=3Dredirect/content/PpxRL9/2025/10/17/1e057419-ad78-4b21-a3b=
+9-9729c87cbcab.png" alt=3D"" style=3D"display:block;border:0;outline:none;t=
+ext-decoration:none;-ms-interpolation-mode:bicubic" data-cf-ir-is-resized=
+=3D"true" width=3D"646"></td>=0A=0A </tr>=0A</table>=0A</td>=0A</tr>=0A</ta=
+ble>=0A</td>=0A</tr>=0A</table>=0A</td>=0A</tr>=0A</table>=0A=0A <table cel=
+lpadding=3D"0" cellspacing=3D"0" class=3D"es-content" align=3D"center" role=
+=3D"none" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collaps=
+e:collapse;border-spacing:0px;table-layout:fixed !important;width:100%"><tr=
+><td align=3D"center" style=3D"padding:0;Margin:0"><table class=3D"es-conte=
+nt-body" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" role=3D"none"=
+ style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collaps=
+e;border-spacing:0px;background-color:#FFFFFF;width:650px"><tr><td align=3D=
+"left" style=3D"padding:0;Margin:0"><table cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"100%" role=3D"none" style=3D"mso-table-lspace:0pt;mso-table-rs=
+pace:0pt;border-collapse:collapse;border-spacing:0px"><tr><td align=3D"cent=
+er" valign=3D"top" style=3D"padding:0;Margin:0;width:650px"><table cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" style=3D"m=
+so-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-sp=
+acing:0px"><tr><td align=3D"left"=0Astyle=3D"padding:0;Margin:0;padding-top=
+:10px;padding-left:10px;padding-right:10px"><p style=3D"Margin:0;-webkit-te=
+xt-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;=
+font-family:lora, georgia, 'times new roman', serif;line-height:27px;color:=
+#333333;font-size:18px">=C3=89 hoje, Gustavo Ribeiro</p>=0A=0A<p style=3D"M=
+argin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-he=
+ight-rule:exactly;font-family:lora, georgia, 'times new roman', serif;line-=
+height:27px;color:#333333;font-size:18px">19h.</p>=0A<p style=3D"Margin:0;-=
+webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule=
+:exactly;font-family:lora, georgia, 'times new roman', serif;line-height:27=
+px;color:#333333;font-size:18px"><br></p>=0A<p style=3D"Margin:0;-webkit-te=
+xt-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;=
+font-family:lora, georgia, 'times new roman', serif;line-height:27px;color:=
+#333333;font-size:18px">Por 2 anos, a mesma pergunta aparecia nas mentorias=
+, nos coment=C3=A1rios, nas DMs: "<strong>Alan, abre teu segundo c=C3=A9reb=
+ro pra gente</strong>."</p>=0A=0A<p style=3D"Margin:0;-webkit-text-size-adj=
+ust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family=
+:lora, georgia, 'times new roman', serif;line-height:27px;color:#333333;fon=
+t-size:18px"><br></p>=0A<p style=3D"Margin:0;-webkit-text-size-adjust:none;=
+-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:lora, ge=
+orgia, 'times new roman', serif;line-height:27px;color:#333333;font-size:18=
+px">Minha resposta sempre foi n=C3=A3o.</p>=0A<p style=3D"Margin:0;-webkit-=
+text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactl=
+y;font-family:lora, georgia, 'times new roman', serif;line-height:27px;colo=
+r:#333333;font-size:18px"><br></p>=0A<p style=3D"Margin:0;-webkit-text-size=
+-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-fa=
+mily:lora, georgia, 'times new roman', serif;line-height:27px;color:#333333=
+;font-size:18px">N=C3=A3o por ser ego=C3=ADsta. Mas porque algumas coisas p=
+recisam do momento certo.</p>=0A=0A<p style=3D"Margin:0;-webkit-text-size-a=
+djust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-fami=
+ly:lora, georgia, 'times new roman', serif;line-height:27px;color:#333333;f=
+ont-size:18px"><br></p>=0A<p style=3D"Margin:0;-webkit-text-size-adjust:non=
+e;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:lora, =
+georgia, 'times new roman', serif;line-height:27px;color:#333333;font-size:=
+18px"><strong>Hoje =C3=A9 esse momento.</strong></p>=0A<p style=3D"Margin:0=
+;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-ru=
+le:exactly;font-family:lora, georgia, 'times new roman', serif;line-height:=
+27px;color:#333333;font-size:18px"><br></p>=0A=0A<p style=3D"Margin:0;-webk=
+it-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exa=
+ctly;font-family:lora, georgia, 'times new roman', serif;line-height:27px;c=
+olor:#333333;font-size:18px">=C3=89 onde eu estruturei 20 anos de tentativa=
+ e erro. <strong>Mais de R$ 500 mil</strong></p>=0A<p style=3D"Margin:0;-we=
+bkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:e=
+xactly;font-family:lora, georgia, 'times new roman', serif;line-height:27px=
+;color:#333333;font-size:18px"><strong>investidos</strong> em cursos, mento=
+rias, fracassos caros.</p>=0A<p style=3D"Margin:0;-webkit-text-size-adjust:=
+none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:lor=
+a, georgia, 'times new roman', serif;line-height:27px;color:#333333;font-si=
+ze:18px"><br></p>=0A=0A<p style=3D"Margin:0;-webkit-text-size-adjust:none;-=
+ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:lora, geo=
+rgia, 'times new roman', serif;line-height:27px;color:#333333;font-size:18p=
+x"><strong>Cada framework que uso pra escalar neg=C3=B3cios est=C3=A1 l=
+=C3=A1</strong>. Cada <strong>sistema</strong> que aplica pra tomar decis=
+=C3=B5es sem perder horas ruminando. Cada <strong>atalho</strong> que desco=
+bri queimando milh=C3=B5es em teste.</p>=0A<p style=3D"Margin:0;-webkit-tex=
+t-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;f=
+ont-family:lora, georgia, 'times new roman', serif;line-height:27px;color:#=
+333333;font-size:18px"><br></p>=0A=0A<p style=3D"Margin:0;-webkit-text-size=
+-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-fa=
+mily:lora, georgia, 'times new roman', serif;line-height:27px;color:#333333=
+;font-size:18px"><strong>Hoje, na live de Black Friday</strong>, al=C3=
+=A9m da maior oferta que j=C3=A1 fizemos na hist=C3=B3ria da Academia, eu v=
+ou fazer algo que jurei nunca fazer.</p>=0A<p style=3D"Margin:0;-webkit-tex=
+t-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;f=
+ont-family:lora, georgia, 'times new roman', serif;line-height:27px;color:#=
+333333;font-size:18px"><br></p>=0A<p style=3D"Margin:0;-webkit-text-size-ad=
+just:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-famil=
+y:lora, georgia, 'times new roman', serif;line-height:27px;color:#333333;fo=
+nt-size:18px">Vou DAR o meu <b>SEGUNDO C=C3=89REBRO</b> completo como b=
+=C3=B4nus.</p>=0A=0A<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-=
+text-size-adjust:none;mso-line-height-rule:exactly;font-family:lora, georgi=
+a, 'times new roman', serif;line-height:27px;color:#333333;font-size:18px">=
+<br></p>=0A<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size=
+-adjust:none;mso-line-height-rule:exactly;font-family:lora, georgia, 'times=
+ new roman', serif;line-height:27px;color:#333333;font-size:18px">=C3=89 li=
+teralmente baixar 20 anos de experi=C3=AAncia estruturada no teu c=C3=A9reb=
+ro.</p>=0A</td>=0A</tr>=0A=0A <tr><td align=3D"left" style=3D"padding:0;Mar=
+gin:0;padding-top:15px;padding-bottom:15px;padding-left:15px"><!--[if mso]>=
+<a href=3D"https://academialendariaoficial.emlnk9.com/lt.php?x=3D4lZy~GE5UF=
+DM5X3~zQ24gumh~n3Uidbxk-tkkXPJU6LL55_50Uy.zuRr2I2jjtc~juVAXHTEIMHNU539y_9Jw=
+Sbc1k" target=3D"_blank" hidden>=0A=09<v:roundrect xmlns:v=3D"urn:schemas-m=
+icrosoft-com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" esdevVm=
+lButton href=3D"https://academialendariaoficial.emlnk9.com/lt.php?x=3D4lZy~=
+GE5UFDM5X3~zQ24gumh~n3Uidbxk-tkkXPJU6LL55_50Uy.zuRr2I2jjtc~juVAXHTEIMHNU539=
+y_9JwSbc1k" =0A                style=3D"height:51px; v-text-anchor:middle; =
+width:302px" arcsize=3D"22%" strokecolor=3D"#d78914" strokeweight=3D"2px" f=
+illcolor=3D"#ff9f0b">=0A=09=09<w:anchorlock></w:anchorlock>=0A=09=09<center=
+ style=3D'color:#ffffff; font-family:"open sans", "helvetica neue", helveti=
+ca, arial, sans-serif; font-size:18px; font-weight:700; line-height:18px;  =
+mso-text-raise:1px'>&#128467; Salve na agenda AGORA</center>=0A=09</v:round=
+rect></a>=0A<![endif]--><!--[if !mso]><!-- --><span class=3D"msohide es-but=
+ton-border" style=3D"border-style:solid;border-color:#d78914;background:#ff=
+9f0b;border-width:2px;display:inline-block;border-radius:11px;width:auto;ms=
+o-hide:all"><a href=3D"https://academialendariaoficial.emlnk9.com/lt.php?x=
+=3D4lZy~GE5UFDM5X3~zQ24gumh~n3Uidbxk-tkkXPJU6LL55_50Uy.zuRr2I2jjtc~juVAXHTE=
+IMHNU539y_9JwSbc1k" class=3D"es-button" target=3D"_blank" style=3D"mso-styl=
+e-priority:100 !important;text-decoration:none;-webkit-text-size-adjust:non=
+e;-ms-text-size-adjust:none;mso-line-height-rule:exactly;color:#FFFFFF;font=
+-size:18px;display:inline-block;background:#ff9f0b;border-radius:11px;font-=
+family:'open sans', 'helvetica neue', helvetica, arial, sans-serif;font-wei=
+ght:bold;font-style:normal;line-height:21.6px;width:auto;text-align:center;=
+padding:15px 20px;mso-padding-alt:0;mso-border-alt:10px solid #ff9f0b">&#12=
+8467; Salve na agenda AGORA</a>=0A</span><!--<![endif]--></td>=0A</tr>=0A<t=
+r><td align=3D"left" style=3D"padding:0;Margin:0;padding-top:10px;padding-l=
+eft:10px;padding-right:10px"><p style=3D"Margin:0;-webkit-text-size-adjust:=
+none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:lor=
+a, georgia, 'times new roman', serif;line-height:27px;color:#333333;font-si=
+ze:18px">Voc=C3=AA literalmente n=C3=A3o vai querer perder essa oferta e es=
+sa oportunidade, vai por mim.</p>=0A<p style=3D"Margin:0;-webkit-text-size-=
+adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-fam=
+ily:lora, georgia, 'times new roman', serif;line-height:27px;color:#333333;=
+font-size:18px"><br></p>=0A=0A<p style=3D"Margin:0;-webkit-text-size-adjust=
+:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:lo=
+ra, georgia, 'times new roman', serif;line-height:27px;color:#333333;font-s=
+ize:18px"><u></u><a target=3D"_blank" href=3D"https://academialendariaofici=
+al.emlnk9.com/lt.php?x=3D4lZy~GE5UFDM5X3~zQ24gumh~n3Uidbxk-tkkXPJU6LL55_50U=
+y.zuRr2I2jjtc~juVAXHTEIMHNU539y_9JwSbc1k" style=3D"-webkit-text-size-adjust=
+:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;text-decoratio=
+n:underline;color:#888888;font-size:18px"><span style=3D"color:#2660F5">Cli=
+que aqui</span></a><span style=3D"color:#2660F5"> </span>e adicione o event=
+o na sua agenda para n=C3=A3o perder.=C2=A0</p>=0A<p style=3D"Margin:0;-web=
+kit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:ex=
+actly;font-family:lora, georgia, 'times new roman', serif;line-height:27px;=
+color:#333333;font-size:18px"><br></p>=0A=0A<p style=3D"Margin:0;-webkit-te=
+xt-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;=
+font-family:lora, georgia, 'times new roman', serif;line-height:27px;color:=
+#333333;font-size:18px"><strong>A melhor oferta da hist=C3=B3ria</strong>. =
+Mas s=C3=B3 se voc=C3=AA estiver ao vivo.</p>=0A<p style=3D"Margin:0;-webki=
+t-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exac=
+tly;font-family:lora, georgia, 'times new roman', serif;line-height:27px;co=
+lor:#333333;font-size:18px"><br></p>=0A<p style=3D"Margin:0;-webkit-text-si=
+ze-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-=
+family:lora, georgia, 'times new roman', serif;line-height:27px;color:#3333=
+33;font-size:18px">Nos vemos l=C3=A1.</p>=0A<p style=3D"Margin:0;-webkit-te=
+xt-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;=
+font-family:lora, georgia, 'times new roman', serif;line-height:27px;color:=
+#333333;font-size:18px"><br></p>=0A=0A<p style=3D"Margin:0;-webkit-text-siz=
+e-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-f=
+amily:lora, georgia, 'times new roman', serif;line-height:27px;color:#33333=
+3;font-size:18px">=E2=80=94 Alan Nicolas=C2=A0</p>=0A<p style=3D"Margin:0;-=
+webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule=
+:exactly;font-family:lora, georgia, 'times new roman', serif;line-height:27=
+px;color:#333333;font-size:18px"><br></p>=0A<p style=3D"Margin:0;-webkit-te=
+xt-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;=
+font-family:lora, georgia, 'times new roman', serif;line-height:27px;color:=
+#333333;font-size:18px">P.S.: Eu nunca fiz isso, e sinceramente nunca mais =
+vou fazer. S=C3=B3 isso j=C3=A1 valeria a oferta toda, sendo bem sincero...=
+ =C3=89 literalmente ter acesso ao meu c=C3=A9rebro. Pense nisso.</p>=0A=0A=
+<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:non=
+e;mso-line-height-rule:exactly;font-family:lora, georgia, 'times new roman'=
+, serif;line-height:21px;color:#333333;font-size:14px"><br></p>=0A</td>=0A<=
+/tr>=0A</table>=0A</td>=0A</tr>=0A</table>=0A</td>=0A</tr>=0A</table>=0A</t=
+d>=0A</tr>=0A</table>=0A</td>=0A</tr>=0A</table>=0A=0A <table class=3D"es-f=
+ooter ac-footer" cellspacing=3D"0" cellpadding=3D"0" align=3D"center" role=
+=3D"none" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;border-collaps=
+e:collapse;border-spacing:0px;table-layout:fixed !important;width:100%;back=
+ground-color:transparent;background-repeat:repeat;background-position:cente=
+r top"><tr><td align=3D"center" class=3D"es-footer-body" style=3D"padding:0=
+;Margin:0;background-color:#808080;padding-top:20px;padding-bottom:20px;bac=
+kground:inherit;font-family:inherit;font-size:12px;color:inherit"><p style=
+=3D"Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-li=
+ne-height-rule:exactly;font-family:inherit;line-height:150%;color:inherit;f=
+ont-size:inherit"><font dir=3D"auto" style=3D"vertical-align:inherit"><font=
+ dir=3D"auto" style=3D"vertical-align:inherit">Enviado para: agenciatdx@gma=
+il.com</font></font></p>=0A=0A<p style=3D"Margin:0;-webkit-text-size-adjust=
+:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:lo=
+ra, georgia, 'times new roman', serif;line-height:21px;color:#333333;font-s=
+ize:14px"><br></p>=0A<p style=3D"Margin:0;-webkit-text-size-adjust:none;-ms=
+-text-size-adjust:none;mso-line-height-rule:exactly;font-family:lora, georg=
+ia, 'times new roman', serif;line-height:21px;color:#333333;font-size:14px"=
+><a style=3D"-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-li=
+ne-height-rule:exactly;text-decoration:underline;color:inherit;font-size:in=
+herit;font-family:inherit;font-weight:inherit" href=3D"https://academialend=
+ariaoficial.emlnk9.com/proc.php?nl=3D10&c=3D404&m=3D378&s=3Ddc0c3185bac9fb1=
+d28366ef36bbb1309&act=3Dunsub" target=3D"_blank"><font dir=3D"auto" style=
+=3D"vertical-align:inherit"><font dir=3D"auto" style=3D"vertical-align:inhe=
+rit">Cancelar inscri=C3=A7=C3=A3o</font></font></a></p>=0A=0A<p style=3D"Ma=
+rgin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-hei=
+ght-rule:exactly;font-family:lora, georgia, 'times new roman', serif;line-h=
+eight:21px;color:#333333;font-size:14px"><br></p>=0A<p style=3D"Margin:0;-w=
+ebkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:=
+exactly;font-family:lora, georgia, 'times new roman', serif;line-height:21p=
+x;color:#333333;font-size:14px"><span class=3D"perstag_address" style=3D"co=
+lor:inherit;font-family:inherit;font-size:inherit"><font dir=3D"auto" style=
+=3D"vertical-align:inherit"><font dir=3D"auto" style=3D"vertical-align:inhe=
+rit">ACADEMIA DE LEND=C3=81RIOS LTDA, RUA JAIR HAMMS, 38 SALA 102, Palho=
+=C3=A7a - Santa Catarina, 88137-084, Brasil</font></font></span></p>=0A</td=
+>=0A</tr>=0A</table>=0A<img src=3D"https://academialendariaoficial.emlnk9.c=
+om/lt.php?x=3D4TZy~GE5UFDM5X3~zQ24gumh~n3Uidbxk-tkkXPJU6LL55_50U2DjFJs1O3T-=
+tLuklZsznPKKeHNU539y_9JwRzfC7zVxkA0_uc" border=3D"0" width=3D"1" height=3D"=
+1" alt=3D"" style=3D"display:block;width:1px!important;min-width:1px!import=
+ant;max-width:1px!important;height:1px!important;border:0;overflow:hidden;"=
+ /><br /><br clear=3D"all" /></body>=0A</html>
+--_=_swift-1993294734690b7bc476f520.07331712_=_--
+
+

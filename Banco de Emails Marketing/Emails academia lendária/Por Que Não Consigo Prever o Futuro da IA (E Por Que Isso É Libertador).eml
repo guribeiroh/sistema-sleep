@@ -1,0 +1,1006 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:850b:b0:668:933f:b0c9 with SMTP id cg11csp3833496pxc;
+        Tue, 14 Oct 2025 06:02:12 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IHpEkNUuMTssP9Kx34Sm+p9zZEvSCliHNsaUetUZa+RO0AImtCxQKAgQJQdYXgQo2C16QzE
+X-Received: by 2002:a17:902:f541:b0:27e:f018:d312 with SMTP id d9443c01a7336-29027356928mr368305625ad.1.1760446932245;
+        Tue, 14 Oct 2025 06:02:12 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1760446932; cv=none;
+        d=google.com; s=arc-20240605;
+        b=H4o4MFU2Dd+vfADdk28eFQ9i4HRFnXhHMGSmg3rYNZQlvZNhPX8dum1Wjj3eaHILgt
+         fIlvK+bsQIqUHR+XH8jmB/dcv2z7WgVeYxBiVC3YhHabdKJyEErQuQCWE/DTO0KI2/Aq
+         QGdAzE9Mp67OGKBQOP8Rt5OxFh8BuCzD6adtLmkXVH4k5tMJENopNVXVLksKHTcxPTFv
+         hMTQUAwIKqR4wFDwqzcAz63iMLJqjCF7gsph4csiM6+YgwNgpYXBiCDVsferA7CY91mK
+         k0/XoBaTgj9LAGiTreV+bTvK/BuNFOYD5Se85ghPBZubFoSo5qqSVhnpoUM/Upy3CnbR
+         Lgfw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=date:reply-to:message-id:to:from:subject:mime-version:sender
+         :dkim-signature:dkim-signature;
+        bh=WcAc6EOObSvQUnPTXN3Lifpgqfx5Y9AZ8tkEQijpqUE=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=MYOU+9HEDPWXGKWzTCCoc5C9/F/Kb+eBpLCMeo/X9+ogP8qMzEC/jGo+wKWtcjPOvk
+         8qfn9AcQr2Dz8uPgU6FyduUsDiMvJHHik+7/iseNI0Sa8bW2WgG31aH/vlr4PyUdUDT1
+         tUm3ynglITSfpcCrJe9tDI5F0x7fhuZNzZFxNZYBVyiCE3aay4QX1FAs1ShllY2Rj+pb
+         8EPEbjJ0CIPTx3SwZ4jWoTYGTBycps33KfiNi3aUTs3wc58l8mnSI7A17ZlMT20IPZ9c
+         nmabwahFe8zgfkEXZueMr+9xXDP9qiLWVOfN8WHqI++uDERZMkC96AlT8rIpMcmDbbTV
+         HP4A==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=nXbXH37s;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=P6qAe4Jx;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.200 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+Return-Path: <bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so>
+Received: from c200.c09224bb.usw1.send.mailgun.net (c200.c09224bb.usw1.send.mailgun.net. [198.244.59.200])
+        by mx.google.com with UTF8SMTPS id 41be03b00d2f7-b67904a35b1si7548723a12.1438.2025.10.14.06.02.11
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Tue, 14 Oct 2025 06:02:12 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.200 as permitted sender) client-ip=198.244.59.200;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk1 header.b=nXbXH37s;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=P6qAe4Jx;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.200 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=notification.circle.so; q=dns/txt; s=pdk1; t=1760446931; x=1760454131;
+ h=date: reply-to: message-id: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=WcAc6EOObSvQUnPTXN3Lifpgqfx5Y9AZ8tkEQijpqUE=;
+ b=nXbXH37s/1J27YQpzxLWJ9fWD09enuiH7OG6Q4nd82xdpfZ3y2yRgCTQH/MvFdegDghe4kMAntKAlgbhHLhyXErvPvZA+EeyWX7hX9W4ku2tOGfJ7w38liv3fayru6rthmsdIhLY2WvOpDt40z9xET5KXvYMGevIF9X0PeiUdzib7QpFGbJjnkicigv9D+bCo+xm/T9iqLrS+bP4s3Gm+uKjWFUFaaVJ1A3OFyRbL924+T4sd8fXMJgz0mGmXmazq/cOY9p6qnngldI8GijFBuYnCzzKxt1/83fF+EzCYfXmv7+cGdy1iZFVbuafuwXcRRVzH3LNrUs5+mKXS42Zog==
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1760446931; x=1760454131;
+ h=date: reply-to: message-id: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=WcAc6EOObSvQUnPTXN3Lifpgqfx5Y9AZ8tkEQijpqUE=;
+ b=P6qAe4JxjjmxU/wVk121xQkTCJfysgewb4KgCsmjaQaodRAcdB9phJW33l0aaTPXo7Wr3PyTt1ebIN3m4zWlBtO6ZL7Aoq404xsfEb5HDegYJVznI8Sc0MPK7zHo9E9vPZIYgRsUOHiBmugS6wLbDFPWVZwG+8aYiCGMF79VEE0=
+X-Mailgun-Sid: WyIwOTNlOSIsImFnZW5jaWF0ZHhAZ21haWwuY29tIiwiNjRjMTdkIl0=
+X-Feedback-Id: no-reply@notification.circle.so::660e3b205c3e72e8db1f1517:mailgun
+Received: by 665a235888b8dfe220ee0d14f1e220d49d09a731f012f6254fdaef17ad0f9463 with HTTP
+ id 68ee49d1cfabb7eb51ee7a9b; Tue, 14 Oct 2025 13:02:09 GMT
+X-Mailgun-Sending-Ip-Pool-Name: Transactional Pool
+X-Mailgun-Sending-Ip-Pool: 67565f659e0296ea95ca87e0
+X-Mailgun-Sending-Ip: 198.244.59.200
+Sender: no-reply@notification.circle.so
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="99c514594d6cbecd2917735d6a23511571db9ee11ee623f884afd220e56a"
+Subject: =?UTF-8?q?Por_Que_N=C3=A3o_Consigo_Prever_o_Futuro_da_IA_(E_Por_Que_Isso_?=
+ =?UTF-8?q?=C3=89_Libertador)?=
+From: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <no-reply@notification.circle.so>
+To: agenciatdx@gmail.com
+message-id: <68ee49d177b40_12383b05283a6@deployment-background-default-54f9d9cc4b-4vm8q.mail>
+reply-to: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <suporte@vidalendaria.com.br>
+date: Tue, 14 Oct 2025 13:02:09 +0000
+x-mailgun-variables: {"community_id":87301}
+
+--99c514594d6cbecd2917735d6a23511571db9ee11ee623f884afd220e56a
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+-->
+
+-----------------------------------------------------------------
+Por Que N=C3=A3o Consigo Prever o Futuro da IA (E Por Que Isso =C3=89
+Libertador)=20
+( https://email.notification.circle.so/c/eJw0zjHOnDAQQOHTQDfINgZD4SLNXuPX2D=
+OwVgzDGoOyt4-QkuJ1r_iibNu1p_r9SeQn1yvdkh9t1I5a9tqNytpx7nX79iFaJk3k3ICOjepRs=
+V7sQCMOymnTJj9OzHYm7Vyw6kebfuqDGszU49hYRXxk-W68VwgYf69Frp2AeMErVxjsMtMcow1g=
+7236dBum3Gb_rvU4m_5XY16NeUV5uITE3Z0IM--EJWEXZetCeYanfAUGEsjpLgL_JmnM65ACn4t=
+hR4Eo-5lWgaPwzQUElqteRYAQEgLD_zedpwBDToFLRZLSFo8r7zFhpT-NVesjfQTt7c3fAAAA__=
+-Z3G8d )
+
+-----------------------------------------------------------------
+
+
+( https://email.notification.circle.so/c/eJw0zjHOnDAQQOHTQDfINgZD4SLNXuPX2D=
+OwVgzDGoOyt4-QkuJ1r_iibNu1p_r9SeQn1yvdkh9t1I5a9tqNytpx7nX79iFaJk3k3ICOjepRs=
+V7sQCMOymnTJj9OzHYm7Vyw6kebfuqDGszU49hYRXxk-W68VwgYf69Frp2AeMErVxjsMtMcow1g=
+7236dBum3Gb_rvU4m_5XY16NeUV5uITE3Z0IM--EJWEXZetCeYanfAUGEsjpLgL_JmnM65ACn4t=
+hR4Eo-5lWgaPwzQUElqteRYAQEgLD_zedpwBDToFLRZLSFo8r7zFhpT-NVesjfQTt7c3fAAAA__=
+-Z3G8d )
+
+
+Rodrigo Feldman=20
+( https://email.notification.circle.so/c/eJwUzk2OhCAQQOHTwE4DRcnPgsVsvEanoL=
+CbjGiPg2b69hP3Ly9f3ls7t9o_j8rRO6O05Ggxa8eyRO2sQrTBaPmKBpA8ZtIaPPglWcsusPETc=
+CqLA1mj9aVgYO1cQvXQYLxJagJvyApUXN7r_mll60Oi_P089nPjgctC59qHCZfAIWdMA17N_4yN=
+6irX-Or9_SvMl4BZwJz3m8vEZbwq01o2pqPSmPc2pkPAfAqYNQdvYUJ5RHqWLVfq_CdQPe_lnco=
+rwn8AAAD__5h2TX0 )
+
+Posted in Clube do
+Livro Lend=C3=A1rio =E2=99=BE=EF=B8=8F=20
+( https://email.notification.circle.so/c/eJwUzk2OhCAQQOHTwE4DRcnPgsVsvEanoL=
+CbjGiPg2b69hP3Ly9f3ls7t9o_j8rRO6O05Ggxa8eyRO2sQrTBaPmKBpA8ZtIaPPglWcsusPETc=
+CqLA1mj9aVgYO1cQvXQYLxJagJvyApUXN7r_mll60Oi_P089nPjgctC59qHCZfAIWdMA17N_4yN=
+6irX-Or9_SvMl4BZwJz3m8vEZbwq01o2pqPSmPc2pkPAfAqYNQdvYUJ5RHqWLVfq_CdQPe_lnco=
+rwn8AAAD__5h2TX0 )
+
+-->
+
+H=C3=A1 alguns meses, tive uma ideia que achei brilhante enquanto lia
+no nosso #Clube do Livro Lend=C3=A1rio =E2=99=BE=EF=B8=8F=20
+( https://email.notification.circle.so/c/eJwszruO8yAUBOCnMR0WlxMuBcXf5DWiA4=
+c46AeT9WJr8_YrpC2m-0Yzqbd27mV8HoWCs1pIRsFAkpZYDtIaAWC8luwVUCtCTRgNOG9uCHZ6a=
+6Q3WiEqVoJxOYMnaW0E8ZBKOx3FTTmNZgFB-V37p-V98Ijp_3b0cydO-YlnHfwGT08-JYgcrua-=
+1oalshpeY7y_F_1vUfdF3VOfdwkpr1chrHknPAquqbc1HhPM1DNmTp3Xch2d_6HOjoBb3lPBQT8=
+LiG0uzCa7gvoNAAD__1EcVAo )
+ o livro "Zero a Um=E2=80=9D do vision=C3=A1rio Peter Tiel. Estava fascinad=
+o
+com a explos=C3=A3o da intelig=C3=AAncia artificial e, como qualquer pessoa
+tentando entender o futuro, pensei: =E2=80=9CE se eu usar o passado como
+mapa?=E2=80=9D
+
+----------------------------
+A Busca pelo Padr=C3=A3o Perfeito
+----------------------------
+
+Pedi para uma IA analisar as grandes inven=C3=A7=C3=B5es disruptivas da
+humanidade: a prensa de Gutenberg, a eletricidade, o petr=C3=B3leo, a
+internet, as redes sociais. Minha hip=C3=B3tese era simples e, na
+=C3=A9poca, parecia elegante: quem inventa a tecnologia raramente =C3=A9
+quem lucra com ela.
+
+Pense bem:
+
+* Quem inventou a eletricidade n=C3=A3o fundou as gigantes do setor
+el=C3=A9trico que conhecemos hoje
+
+* Os criadores da internet n=C3=A3o se tornaram o Google
+
+* Quando a internet possibilitou as redes sociais, ningu=C3=A9m
+imaginou que viria um Facebook para dominar o mercado
+
+* A televis=C3=A3o e o cinema n=C3=A3o estavam na mente de quem dominou a
+eletricidade
+
+O padr=C3=A3o parecia claro: a tecnologia disruptiva cria o campo de
+jogo, mas os verdadeiros vencedores s=C3=A3o aqueles que, anos depois,
+encontram aplica=C3=A7=C3=B5es que ningu=C3=A9m havia imaginado.
+
+Ent=C3=A3o fiz a pergunta de um bilh=C3=A3o de d=C3=B3lares: quem ser=C3=A1=
+ o pr=C3=B3ximo
+Google ou Facebook da era da IA? Seria a Anthropic? A pr=C3=B3pria
+OpenAI? O Google se reinventando? Ou alguma startup que ainda nem
+existe?
+
+---------------------------------
+A Frustra=C3=A7=C3=A3o das Respostas Vazias
+---------------------------------
+
+N=C3=A3o importava quantas vezes eu reformulasse a pergunta ou quantos
+dados hist=C3=B3ricos eu fornecesse. As respostas da IA eram sempre...
+insatisfat=C3=B3rias. Gen=C3=A9ricas. Cheias de =E2=80=9Cpode ser que=E2=80=
+=9D e =E2=80=9C=C3=A9
+poss=C3=ADvel que=E2=80=9D.
+
+Eu sabia que havia um padr=C3=A3o ali, mas n=C3=A3o conseguia transform=C3=
+=A1-lo
+em previs=C3=A3o =C3=BAtil. E isso me frustrava profundamente.
+
+---------------------------------
+A Revela=C3=A7=C3=A3o nos Cap=C3=ADtulos 11 e 12
+---------------------------------
+
+At=C3=A9 que, lendo os cap=C3=ADtulos 11 e 12 do livro A Psicologia
+Financeira de Morgan Housel, encontrei algo que mudou
+completamente minha perspectiva. O autor apresenta uma s=C3=A9rie de
+cita=C3=A7=C3=B5es e reflex=C3=B5es que, juntas, explicavam perfeitamente m=
+inha
+frustra=C3=A7=C3=A3o.
+
+Scott Sagan e a Frase que Deveria Estar na Parede
+-------------------------------------------------
+
+Housel sugere que todo investidor deveria emoldurar e pendurar
+esta frase de Scott Sagan:
+
+=E2=80=9CCoisas que nunca aconteceram antes acontecem o tempo todo.=E2=80=
+=9D
+
+Parece contradit=C3=B3rio, n=C3=A3o =C3=A9? Mas =C3=A9 exatamente isso que =
+torna o
+futuro imprevis=C3=ADvel. N=C3=A3o importa quantos padr=C3=B5es eu encontre=
+ no
+passado, o futuro n=C3=A3o =C3=A9 uma repeti=C3=A7=C3=A3o. =C3=89 uma novid=
+ade constante.
+
+Feynman e os El=C3=A9trons Sentimentais
+----------------------------------
+
+O f=C3=ADsico Richard Feynman provocou: por que a f=C3=ADsica seria mais
+dif=C3=ADcil se os el=C3=A9trons tivessem sentimentos?
+
+A resposta ilustra perfeitamente por que investimentos (e
+previs=C3=B5es sobre tecnologia) s=C3=A3o t=C3=A3o complicados: ao contr=C3=
+=A1rio dos
+el=C3=A9trons, investidores e empreendedores t=C3=AAm sentimentos,
+ambi=C3=A7=C3=B5es, medos e reagem de formas imprevis=C3=ADveis. Eles n=C3=
+=A3o seguem
+leis f=C3=ADsicas. Eles inovam, pivotam, fracassam por raz=C3=B5es
+emocionais, t=C3=AAm insights inesperados.
+
+Eu estava tentando encontrar uma f=C3=B3rmula f=C3=ADsica para um fen=C3=B4=
+meno
+humano.
+
+O Erro de Fukushima
+-------------------
+
+Nassim Taleb cita o caso dos engenheiros do reator de Fukushima:
+eles constru=C3=ADram a usina para resistir ao pior terremoto do
+passado. O problema? Um evento ainda pior e sem precedentes
+ocorreu.
+
+Eu estava fazendo exatamente isso: usando as =E2=80=9Cpiores disrup=C3=A7=
+=C3=B5es
+do passado=E2=80=9D para definir os limites do que poderia acontecer com
+a IA. Mas e se a IA criar aplica=C3=A7=C3=B5es que n=C3=A3o se parecem em n=
+ada
+com Google ou Facebook? E se o vencedor for uma categoria que
+ainda nem tem nome?
+
+A Li=C3=A7=C3=A3o de Kahneman
+-------------------
+
+Daniel Kahneman encerra com a sabedoria mais dif=C3=ADcil de aceitar:
+
+=E2=80=9CA li=C3=A7=C3=A3o correta =C3=A9 que o mundo =C3=A9 surpreendente,=
+ n=C3=A3o que devemos
+usar surpresas passadas para definir os limites do que pode
+acontecer no futuro.=E2=80=9D
+
+-------------------------------------------
+O Que Aprendi (E Por Que Isso =C3=89 Libertador)
+-------------------------------------------
+
+Aqui est=C3=A1 a verdade inconveniente: minha an=C3=A1lise hist=C3=B3rica e=
+stava
+correta, mas minha conclus=C3=A3o estava errada.
+
+Sim, existe um padr=C3=A3o de que a tecnologia disruptiva raramente
+enriquece seus inventores diretos. Mas usar esse padr=C3=A3o para
+prever quem ser=C3=A3o os vencedores da IA =C3=A9 um exerc=C3=ADcio f=C3=BA=
+til.
+
+Por qu=C3=AA?
+
+* O futuro n=C3=A3o =C3=A9 uma vers=C3=A3o maior do passado - A aplica=C3=
+=A7=C3=A3o
+matadora da IA pode ser algo que hoje soa absurdo
+
+* Os humanos s=C3=A3o imprevis=C3=ADveis - Um fundador desconhecido pode
+ter um insight que muda tudo amanh=C3=A3
+
+* Eventos sem precedentes acontecem constantemente - Pode surgir
+uma regula=C3=A7=C3=A3o, uma descoberta cient=C3=ADfica ou uma crise que mu=
+de
+completamente as regras do jogo
+
+--------
+E Agora?
+--------
+
+Ent=C3=A3o desisti de prever o futuro?
+
+N=C3=A3o exatamente. Mudei minha abordagem. Em vez de tentar adivinhar
+quem vencer=C3=A1, foco em:
+
+* Entender os princ=C3=ADpios que tornam uma empresa resiliente
+
+* Diversificar meus investimentos e apostas
+
+* Permanecer flex=C3=ADvel para quando a novidade surgir
+
+* Aceitar que serei surpreendido
+
+Porque se h=C3=A1 algo que a hist=C3=B3ria nos ensina =C3=A9 isto: coisas q=
+ue
+nunca aconteceram antes acontecem o tempo todo. E talvez a
+verdadeira sabedoria n=C3=A3o seja prever essas novidades, mas estar
+preparado para se adaptar quando elas chegarem.
+
+E voc=C3=AA? J=C3=A1 tentou prever o futuro usando o passado? Como foi sua
+experi=C3=AAncia?
+
+View post=20
+( https://email.notification.circle.so/c/eJw0zjHOnDAQQOHTQDfINgZD4SLNXuPX2D=
+OwVgzDGoOyt4-QkuJ1r_iibNu1p_r9SeQn1yvdkh9t1I5a9tqNytpx7nX79iFaJk3k3ICOjepRs=
+V7sQCMOymnTJj9OzHYm7Vyw6kebfuqDGszU49hYRXxk-W68VwgYf69Frp2AeMErVxjsMtMcow1g=
+7236dBum3Gb_rvU4m_5XY16NeUV5uITE3Z0IM--EJWEXZetCeYanfAUGEsjpLgL_JmnM65ACn4t=
+hR4Eo-5lWgaPwzQUElqteRYAQEgLD_zedpwBDToFLRZLSFo8r7zFhpT-NVesjfQTt7c3fAAAA__=
+-Z3G8d )
+
+
+Change notification settings=20
+( https://email.notification.circle.so/c/eJxUz8GSmyAcgPGnwVsyCETMwcO2hp12Jm=
+Taya41lwzwJwYFtUYzlafv5LjX7_T9zBDC0rt5vToock5xmkCRMZNySGyR8gwzlu1pmtwLnd641=
+krdcpYCy7m1hnMAbGHHOKY8cUWWW8v2kHKuGb6mhOZU4x3JqcoQw2BHP6zB9vNGK9M107D0sAF7=
+U4ufNzt228PeGKY37Bnyv9ugnE98cZ_n8YHoGyICEWGG1y4osNunA-VtD2pyamuGsNUTImJctHc=
+GEbH0j0U_zOS0RVQ8Ojdev6RynhaLSDYPne0RLesKvA5yrP_87uzhW68rMervu1YTzE-licfywG=
+UpwuX8Yz29yyBjHS9tF-vqQOvw83463_2lbLCsPttj9K2Mn-2xrOOlEl5WH6ssf63yXXh5NvHSf=
+jAZ36Jsa3JskqlQje2NUzP8Qww3L_lLlDwL8j8AAP___3aKVQ )
+
+
+Unsubscribe from all emails=20
+( https://email.notification.circle.so/c/eJwUz0uOmzAAANDTmF0iYzsYFiymJR61Uh=
+y1ygyFzcg_iME2lEBUfPoqN3hPTd5vwa77l9VlTjFME11mRKVUJ6ZMaQYJyQqcJvcSpV3RGSVze=
+CK06EhOUUFSU-QZRlpomNgyy40hhU4plQR-pQjnWMITyrHIAIHazG7avQnrQQo19su0BX3QphOb=
+Ww8n0hW6UIrIA3n6_O_RC-sSV97XdX4A_AYQA4ip6cXVQpvj02rhTNBiseKoJn-UC0Bs3qSzCiC=
+2hccmH2qx0gDM1mk0AeCqqbWTns_Nn9-jOX8Lsmaz_H4aJIL0Wql4qc6UV8y3tx_79Z17HpvYDm=
+Ns6jNu_M_79XZ3bdVDXn8Ol-gGHj-HS9XEtmaO1x87r37t_J05flOxHT4Ij2-RDw269MlSit4EZ=
+cWq_wEC-9fv5U6eJfofAAD__855f9E )
+--99c514594d6cbecd2917735d6a23511571db9ee11ee623f884afd220e56a
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w=
+3.org/TR/REC-html40/loose.dtd">
+<!--This email is only sent once on post creation we are only using post fo=
+r cache key.--><!-- Section // CSS  --><html>
+<head>
+<meta content=3D"text/html; charset=3DUTF-8" http-equiv=3D"Content-Type">
+
+
+<!--[if mso 12]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+<!--[if mso 14]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+
+
+  <!-- Section // Post Header  -->
+ =20
+
+<style>body {
+height: 100% !important; margin: 0; padding: 0; width: 100% !important;
+}
+img {
+border: 0; outline: none; text-decoration: none;
+}
+=2EReadMsgBody {
+width: 100%;
+}
+=2EExternalClass {
+width: 100%;
+}
+=2EExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+body {
+-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;
+}
+body {
+background-color: #FFFFFF;
+}
+img {
+max-width: 500px; height: auto; border-radius: 4px;
+}
+@media only screen and (max-width: 480px) {
+  body {
+    width: 100% !important; min-width: 100vw !important;
+  }
+  .fullWidthCell {
+    width: 100% !important; min-width: 100% !important;
+  }
+  table[id=3D"emailBody"] {
+    width: 100% !important;
+  }
+  table[class=3D"flexibleContainer"] {
+    width: 100% !important;
+  }
+  img[class=3D"flexibleImage"] {
+    height: auto !important; width: 100% !important;
+  }
+  .responsive-column {
+    display: block !important; width: 100% !important;
+  }
+  table[class=3D"emailButton"] {
+    width: 100% !important;
+  }
+  td[class=3D"buttonContent"] {
+    padding: 0 !important;
+  }
+  td[class=3D"buttonContent"] a {
+    padding: 15px !important;
+  }
+  td[class=3D"textContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[class=3D"imageContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[id=3D"bodyCell"] {
+    padding-top: 10px !important; padding-right: 10px !important; padding-l=
+eft: 10px !important;
+  }
+  .hide-mobile {
+    display: none !important;
+  }
+  table[class=3D"new-member-card"] {
+    width: 100% !important;
+  }
+  table[class=3D"fluid-table"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  td[class=3D"fluid-cell"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  img[class=3D"fluid-image"] {
+    width: 100% !important; height: auto !important;
+  }
+  img {
+    max-width: 100% !important;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .main {
+    width: 100% !important; padding-left: 16px !important; padding-right: 1=
+6px !important; box-sizing: border-box !important;
+  }
+}
+</style>
+</head>
+<body style=3D"height: 100% !important; width: 100% !important; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding: 0;" bg=
+color=3D"#FFFFFF">
+<center>
+  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"bodyTable" =
+width=3D"100%" style=3D"height: 100% !important; width: 100% !important; bo=
+rder-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-=
+text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding:=
+ 0;" bgcolor=3D"#FFFFFF">
+    <tr>
+      <td align=3D"center" id=3D"bodyCell" valign=3D"top" style=3D"height: =
+100% !important; width: 100% !important; mso-table-lspace: 0pt; mso-table-r=
+space: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; mar=
+gin: 0; padding: 0 0 0px;">
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"email=
+Body" class=3D"main" width=3D"100%" style=3D"border-collapse: separate; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%; border-radius: 4px;" bgcolor=3D"#FFFFFF">
+
+          <!-- Section // Headlines  -->
+          <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 1=
+00%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webki=
+t-text-size-adjust: 100%;">
+                <tr>
+                  <td class=3D"fullWidthCell" align=3D"center" valign=3D"to=
+p" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adj=
+ust: 100%; -webkit-text-size-adjust: 100%;">
+                    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ class=3D"fullWidthCell flexibleContainer" width=3D"600" style=3D"border-co=
+llapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                      <tr>
+                        <td align=3D"center" class=3D"fullWidthCell" valign=
+=3D"top" width=3D"100%" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                          <table class=3D"fullWidthCell" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: col=
+lapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                            <tr>
+                              <td class=3D"fullWidthCell" valign=3D"top" st=
+yle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                                  <!-- <td style=3D"padding-bottom: 20px;">=
+ -->
+                                    <h2 class=3D"post-heading" style=3D"col=
+or: #202020; font-family: Helvetica; line-height: 1.2; font-size: 19px; fon=
+t-weight: 600; margin: 20px 0; padding: 0;" align=3D"Left"><a href=3D"https=
+://email.notification.circle.so/c/eJw0zjHOnDAQQOHTQDfINgZD4SLNXuPX2DOwVgzDG=
+oOyt4-QkuJ1r_iibNu1p_r9SeQn1yvdkh9t1I5a9tqNytpx7nX79iFaJk3k3ICOjepRsV7sQCMO=
+ymnTJj9OzHYm7Vyw6kebfuqDGszU49hYRXxk-W68VwgYf69Frp2AeMErVxjsMtMcow1g7236dBu=
+m3Gb_rvU4m_5XY16NeUV5uITE3Z0IM--EJWEXZetCeYanfAUGEsjpLgL_JmnM65ACn4thR4Eo-5=
+lWgaPwzQUElqteRYAQEgLD_zedpwBDToFLRZLSFo8r7zFhpT-NVesjfQTt7c3fAAAA__-Z3G8d"=
+ style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-=
+decoration: none; color: #242424;">Por Que N=C3=A3o Consigo Prever o Futuro=
+ da IA (E Por Que Isso =C3=89 Libertador)</a></h2>
+                                    <table align=3D"left" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" class=3D"fullWidthCell" style=3D"padding-to=
+p: 20px; display: table; padding-left: 10px; padding-right: 10px; height: 1=
+00%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" width=3D"10=
+0%">
+                                      <tbody>
+                                        <tr>
+                                          <td width=3D"40" align=3D"left" s=
+tyle=3D"width: 40px; padding-bottom: 20px; mso-table-lspace: 0pt; mso-table=
+-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" =
+valign=3D"top">
+                                            <a href=3D"https://email.notifi=
+cation.circle.so/c/eJw0zjHOnDAQQOHTQDfINgZD4SLNXuPX2DOwVgzDGoOyt4-QkuJ1r_ii=
+bNu1p_r9SeQn1yvdkh9t1I5a9tqNytpx7nX79iFaJk3k3ICOjepRsV7sQCMOymnTJj9OzHYm7Vy=
+w6kebfuqDGszU49hYRXxk-W68VwgYf69Frp2AeMErVxjsMtMcow1g7236dBum3Gb_rvU4m_5XY1=
+6NeUV5uITE3Z0IM--EJWEXZetCeYanfAUGEsjpLgL_JmnM65ACn4thR4Eo-5lWgaPwzQUElqteR=
+YAQEgLD_zedpwBDToFLRZLSFo8r7zFhpT-NVesjfQTt7c3fAAAA__-Z3G8d" style=3D"text-=
+decoration: none; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100=
+%;">
+                                                <div class=3D"user__profile=
+-image" data-controller=3D"profile-image" data-name=3D"Rodrigo Feldman"><im=
+g src=3D"https://app.circle.so/rails/active_storage/representations/redirec=
+t/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQkErWHdZPSIsImV4cCI6bnVsbCwicHVyIjoiY=
+mxvYl9pZCJ9fQ=3D=3D--69c4cc7f69cbb901316c5e4505867e4345b8d575/eyJfcmFpbHMiO=
+nsibWVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2RkhKbGMybDZaVjkw=
+YjE5c2FXMXBkRnNIYVFJc0FXa0NMQUU2Q25OaGRtVnlld1k2Q25OMGNtbHdWQT09IiwiZXhwIjp=
+udWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=3D--86d5a93b1fb9d9a40ce4e61c041294c46ab790=
+a5/ROD4-grisalho2.png" style=3D"outline: none; text-decoration: none; -ms-i=
+nterpolation-mode: bicubic; width: 40px; max-width: 40px; height: 40px; max=
+-height: 40px; border-radius: 100%; object-fit: cover; display: block; bord=
+er-width: 0;"></div>
+                                            </a>
+                                          </td>
+                                          <td class=3D"postAuthorCell" styl=
+e=3D"padding-bottom: 20px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -m=
+s-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding-top: 0px;=
+ padding-left: 10px;" align=3D"left" valign=3D"top">
+                                            <p class=3D"post-author-name" s=
+tyle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-fa=
+mily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; fo=
+nt-size: 14px; color: #3b3b3b; text-decoration: none; line-height: 17px; fo=
+nt-weight: 600; margin: 2px 0 5px; padding: 0;"><a href=3D"https://email.no=
+tification.circle.so/c/eJwUzk2OhCAQQOHTwE4DRcnPgsVsvEanoLCbjGiPg2b69hP3Ly9f=
+3ls7t9o_j8rRO6O05Ggxa8eyRO2sQrTBaPmKBpA8ZtIaPPglWcsusPETcCqLA1mj9aVgYO1cQvX=
+QYLxJagJvyApUXN7r_mll60Oi_P089nPjgctC59qHCZfAIWdMA17N_4yN6irX-Or9_SvMl4BZwJ=
+z3m8vEZbwq01o2pqPSmPc2pkPAfAqYNQdvYUJ5RHqWLVfq_CdQPe_lncorwn8AAAD__5h2TX0" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-d=
+ecoration: none; color: #3b3b3b;">Rodrigo Feldman</a></p>
+                                            <p class=3D"post-author-space" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-f=
+amily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; f=
+ont-size: 12px; color: #6e7a91; text-decoration: none; line-height: 18px; m=
+argin: 0; padding: 0;">
+                                              <a href=3D"https://email.noti=
+fication.circle.so/c/eJwUzk2OhCAQQOHTwE4DRcnPgsVsvEanoLCbjGiPg2b69hP3Ly9f3l=
+s7t9o_j8rRO6O05Ggxa8eyRO2sQrTBaPmKBpA8ZtIaPPglWcsusPETcCqLA1mj9aVgYO1cQvXQY=
+LxJagJvyApUXN7r_mll60Oi_P089nPjgctC59qHCZfAIWdMA17N_4yN6irX-Or9_SvMl4BZwJz3=
+m8vEZbwq01o2pqPSmPc2pkPAfAqYNQdvYUJ5RHqWLVfq_CdQPe_lncorwn8AAAD__5h2TX0" st=
+yle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-dec=
+oration: none; color: #6e7a91; line-height: 16px; display: block; overflow:=
+ hidden; word-break: break-word;">Posted in Clube do Livro Lend=C3=A1rio =
+=E2=99=BE=EF=B8=8F</a>
+                                            </p>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  <!-- </td> -->
+
+                                <table class=3D"fullWidthCell" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collaps=
+e: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                  <tr>
+                                    <td class=3D"fullWidthCell" valign=3D"t=
+op" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                    </td>
+                                  </tr>
+                                </table>
+<!-- // CONTENT TABLE -->
+                              </td>
+                            </tr>
+                          </table>
+<!-- // CONTENT TABLE -->
+                        </td>
+                      </tr>
+                    </table>
+<!-- // FLEXIBLE CONTAINER -->
+                  </td>
+                </tr>
+              </table>
+<!-- // CENTERING TABLE -->
+            </td>
+          </tr>
+<!-- // MODULE ROW -->
+
+  <!-- Section // Post Content -->
+  <tr>
+  <td align=3D"center" valign=3D"top" style=3D"mso-table-lspace: 0pt; mso-t=
+able-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100=
+%;">
+    <!-- CENTERING TABLE // -->
+    <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-table-lspac=
+e: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-siz=
+e-adjust: 100%;">
+      <tr>
+        <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" style=
+=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100=
+%; -webkit-text-size-adjust: 100%;">
+          <!-- FLEXIBLE CONTAINER // -->
+          <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"=
+fullWidthCell flexibleContainer" width=3D"600" style=3D"border-collapse: co=
+llapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust:=
+ 100%; -webkit-text-size-adjust: 100%;">
+            <tr>
+              <td class=3D"fullWidthCell" valign=3D"top" width=3D"600" styl=
+e=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 10=
+0%; -webkit-text-size-adjust: 100%;">
+                <!--[if gte MSO 9]>
+                  <table width=3D"640">
+                     <tr>
+                        <td>
+                <![endif]-->
+                <!-- CONTENT TABLE // -->
+                <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%;">
+                  <tr>
+                    <td class=3D"fullWidthCell no-padding imageContent" val=
+ign=3D"top" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text=
+-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding: 0px;">
+                          <div class=3D"trix-content tiptap-content" style=
+=3D'font-size: 16px; line-height: 26px; color: #3f4248; margin: 0; font-wei=
+ght: normal; text-decoration: none; -ms-text-size-adjust: 100%; -webkit-tex=
+t-size-adjust: 100%; font-family: "SF Pro Text", -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; padding: 0;'>
+                            <div>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">H=C3=A1 alguns meses, tive uma idei=
+a que achei brilhante enquanto lia no nosso <a class=3D"entity" href=3D"htt=
+ps://email.notification.circle.so/c/eJwszruO8yAUBOCnMR0WlxMuBcXf5DWiA4c46Ae=
+T9WJr8_YrpC2m-0Yzqbd27mV8HoWCs1pIRsFAkpZYDtIaAWC8luwVUCtCTRgNOG9uCHZ6a6Q3Wi=
+EqVoJxOYMnaW0E8ZBKOx3FTTmNZgFB-V37p-V98Ijp_3b0cydO-YlnHfwGT08-JYgcrua-1oals=
+hpeY7y_F_1vUfdF3VOfdwkpr1chrHknPAquqbc1HhPM1DNmTp3Xch2d_6HOjoBb3lPBQT8LiG0u=
+zCa7gvoNAAD__1EcVAo" target=3D"_blank" rel=3D"noopener noreferrer" style=3D=
+"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; color: #242424=
+;">#Clube do Livro Lend=C3=A1rio =E2=99=BE=EF=B8=8F</a> o livro "Zero a Um=
+=E2=80=9D do vision=C3=A1rio Peter Tiel. Estava fascinado com a explos=C3=
+=A3o da intelig=C3=AAncia artificial e, como qualquer pessoa tentando enten=
+der o futuro, pensei: =E2=80=9CE se eu usar o passado como mapa?=E2=80=9D</=
+p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">A Busca pelo Padr=C3=A3o Perfeito</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Pedi para uma IA analisar as grande=
+s inven=C3=A7=C3=B5es disruptivas da humanidade: a prensa de Gutenberg, a e=
+letricidade, o petr=C3=B3leo, a internet, as redes sociais. Minha hip=C3=B3=
+tese era simples e, na =C3=A9poca, parecia elegante: <strong>quem inventa a=
+ tecnologia raramente =C3=A9 quem lucra com ela</strong>.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Pense bem:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Quem inventou a eletricidade n=C3=A3=
+o fundou as gigantes do setor el=C3=A9trico que conhecemos hoje</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Os criadores da internet n=C3=A3o se=
+ tornaram o Google</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">Quando a internet possibilitou as re=
+des sociais, ningu=C3=A9m imaginou que viria um Facebook para dominar o mer=
+cado</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;">A televis=C3=A3o e o cinema n=C3=A3o=
+ estavam na mente de quem dominou a eletricidade</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">O padr=C3=A3o parecia claro: a tecn=
+ologia disruptiva cria o campo de jogo, mas os verdadeiros vencedores s=C3=
+=A3o aqueles que, anos depois, encontram aplica=C3=A7=C3=B5es que ningu=C3=
+=A9m havia imaginado.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Ent=C3=A3o fiz a pergunta de um bil=
+h=C3=A3o de d=C3=B3lares: <strong>quem ser=C3=A1 o pr=C3=B3ximo Google ou F=
+acebook da era da IA?</strong> Seria a Anthropic? A pr=C3=B3pria OpenAI? O =
+Google se reinventando? Ou alguma startup que ainda nem existe?</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">A Frustra=C3=A7=C3=A3o das Respostas Vazias</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">N=C3=A3o importava quantas vezes eu=
+ reformulasse a pergunta ou quantos dados hist=C3=B3ricos eu fornecesse. As=
+ respostas da IA eram sempre... insatisfat=C3=B3rias. Gen=C3=A9ricas. Cheia=
+s de =E2=80=9Cpode ser que=E2=80=9D e =E2=80=9C=C3=A9 poss=C3=ADvel que=E2=
+=80=9D.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Eu sabia que havia um padr=C3=A3o a=
+li, mas n=C3=A3o conseguia transform=C3=A1-lo em previs=C3=A3o =C3=BAtil. E=
+ isso me frustrava profundamente.</p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">A Revela=C3=A7=C3=A3o nos Cap=C3=ADtulos 11 e 12</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">At=C3=A9 que, lendo os cap=C3=ADtul=
+os 11 e 12 do livro <em>A Psicologia Financeira</em> de Morgan Housel, enco=
+ntrei algo que mudou completamente minha perspectiva. O autor apresenta uma=
+ s=C3=A9rie de cita=C3=A7=C3=B5es e reflex=C3=B5es que, juntas, explicavam =
+perfeitamente minha frustra=C3=A7=C3=A3o.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft">Scott Sagan e a Frase que Deveria Estar na Parede</h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Housel sugere que todo investidor d=
+everia emoldurar e pendurar esta frase de Scott Sagan:</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>=E2=80=9CCoisas que nunca a=
+conteceram antes acontecem o tempo todo.=E2=80=9D</strong></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Parece contradit=C3=B3rio, n=C3=A3o=
+ =C3=A9? Mas =C3=A9 exatamente isso que torna o futuro imprevis=C3=ADvel. N=
+=C3=A3o importa quantos padr=C3=B5es eu encontre no passado, o futuro n=C3=
+=A3o =C3=A9 uma repeti=C3=A7=C3=A3o. =C3=89 uma <strong>novidade constante<=
+/strong>.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft">Feynman e os El=C3=A9trons Sentimentais</h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">O f=C3=ADsico Richard Feynman provo=
+cou: por que a f=C3=ADsica seria mais dif=C3=ADcil se os el=C3=A9trons tive=
+ssem sentimentos?</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A resposta ilustra perfeitamente po=
+r que investimentos (e previs=C3=B5es sobre tecnologia) s=C3=A3o t=C3=A3o c=
+omplicados: <strong>ao contr=C3=A1rio dos el=C3=A9trons, investidores e emp=
+reendedores t=C3=AAm sentimentos, ambi=C3=A7=C3=B5es, medos e reagem de for=
+mas imprevis=C3=ADveis</strong>. Eles n=C3=A3o seguem leis f=C3=ADsicas. El=
+es inovam, pivotam, fracassam por raz=C3=B5es emocionais, t=C3=AAm insights=
+ inesperados.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Eu estava tentando encontrar uma f=
+=C3=B3rmula f=C3=ADsica para um fen=C3=B4meno humano.</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft">O Erro de Fukushima</h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Nassim Taleb cita o caso dos engenh=
+eiros do reator de Fukushima: eles constru=C3=ADram a usina para resistir a=
+o <strong>pior terremoto do passado</strong>. O problema? Um evento ainda p=
+ior e sem precedentes ocorreu.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Eu estava fazendo exatamente isso: =
+usando as =E2=80=9Cpiores disrup=C3=A7=C3=B5es do passado=E2=80=9D para def=
+inir os limites do que poderia acontecer com a IA. Mas e se a IA criar apli=
+ca=C3=A7=C3=B5es que n=C3=A3o se parecem em nada com Google ou Facebook? E =
+se o vencedor for uma categoria que ainda nem tem nome?</p>
+<h3 style=3D"color: #202020; font-family: Helvetica; line-height: 1.5; font=
+-size: 16px; font-weight: 600; margin: 15px 0 10px; padding: 0;" align=3D"L=
+eft">A Li=C3=A7=C3=A3o de Kahneman</h3>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Daniel Kahneman encerra com a sabed=
+oria mais dif=C3=ADcil de aceitar:</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><strong>=E2=80=9CA li=C3=A7=C3=A3o =
+correta =C3=A9 que o mundo =C3=A9 surpreendente, n=C3=A3o que devemos usar =
+surpresas passadas para definir os limites do que pode acontecer no futuro.=
+=E2=80=9D</strong></p>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">O Que Aprendi (E Por Que Isso =C3=89 Libertador)</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Aqui est=C3=A1 a verdade inconvenie=
+nte: minha an=C3=A1lise hist=C3=B3rica estava correta, mas minha conclus=C3=
+=A3o estava errada.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Sim, existe um padr=C3=A3o de que a=
+ tecnologia disruptiva raramente enriquece seus inventores diretos. Mas usa=
+r esse padr=C3=A3o para prever <strong>quem</strong> ser=C3=A3o os vencedor=
+es da IA =C3=A9 um exerc=C3=ADcio f=C3=BAtil.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Por qu=C3=AA?</p>
+<ol start=3D"1" style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>O futuro n=C3=A3o =C3=A9 uma=
+ vers=C3=A3o maior do passado</strong> - A aplica=C3=A7=C3=A3o matadora da =
+IA pode ser algo que hoje soa absurdo</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Os humanos s=C3=A3o imprevis=
+=C3=ADveis</strong> - Um fundador desconhecido pode ter um insight que muda=
+ tudo amanh=C3=A3</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Eventos sem precedentes acon=
+tecem constantemente</strong> - Pode surgir uma regula=C3=A7=C3=A3o, uma de=
+scoberta cient=C3=ADfica ou uma crise que mude completamente as regras do j=
+ogo</p></li>
+</ol>
+<h2 style=3D"color: #202020; font-family: Helvetica; line-height: 1.2; font=
+-size: 19px; font-weight: 600; margin: 25px 0 15px; padding: 0;" align=3D"L=
+eft">E Agora?</h2>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Ent=C3=A3o desisti de prever o futu=
+ro?</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">N=C3=A3o exatamente. Mudei minha ab=
+ordagem. Em vez de tentar adivinhar <strong>quem</strong> vencer=C3=A1, foc=
+o em:</p>
+<ul style=3D"padding-left: 16px;">
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Entender os princ=C3=ADpios<=
+/strong> que tornam uma empresa resiliente</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Diversificar</strong> meus i=
+nvestimentos e apostas</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Permanecer flex=C3=ADvel</st=
+rong> para quando a novidade surgir</p></li>
+<li style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;"><=
+p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; disp=
+lay: block !important; margin: 1em 0;"><strong>Aceitar</strong> que serei s=
+urpreendido</p></li>
+</ul>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Porque se h=C3=A1 algo que a hist=
+=C3=B3ria nos ensina =C3=A9 isto: coisas que nunca aconteceram antes aconte=
+cem o tempo todo. E talvez a verdadeira sabedoria n=C3=A3o seja prever essa=
+s novidades, mas estar preparado para se adaptar quando elas chegarem.</p>
+<hr style=3D"margin-top: 20px !important; margin-bottom: 20px !important; h=
+eight: 1px; background-color: #eaeaea; border-style: none;">
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><em>E voc=C3=AA? J=C3=A1 tentou pre=
+ver o futuro usando o passado? Como foi sua experi=C3=AAncia? </em></p>
+</div>
+                          </div>
+                          <p style=3D"-ms-text-size-adjust: 100%; -webkit-t=
+ext-size-adjust: 100%; margin: 1em 0;">
+                            <a class=3D"btn-primary" href=3D"https://email.=
+notification.circle.so/c/eJw0zjHOnDAQQOHTQDfINgZD4SLNXuPX2DOwVgzDGoOyt4-Qku=
+J1r_iibNu1p_r9SeQn1yvdkh9t1I5a9tqNytpx7nX79iFaJk3k3ICOjepRsV7sQCMOymnTJj9Oz=
+HYm7Vyw6kebfuqDGszU49hYRXxk-W68VwgYf69Frp2AeMErVxjsMtMcow1g7236dBum3Gb_rvU4=
+m_5XY16NeUV5uITE3Z0IM--EJWEXZetCeYanfAUGEsjpLgL_JmnM65ACn4thR4Eo-5lWgaPwzQU=
+ElqteRYAQEgLD_zedpwBDToFLRZLSFo8r7zFhpT-NVesjfQTt7c3fAAAA__-Z3G8d" style=3D=
+'-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin-top: 1r=
+em !important; height: 38px !important; line-height: 39px !important; paddi=
+ng-left: 20px !important; padding-right: 20px !important; color: #FFFFFF !i=
+mportant; background-color: #242424 !important; border-radius: 6px !importa=
+nt; font-size: 15px !important; text-decoration: none !important; font-weig=
+ht: 600 !important; text-align: center !important; display: inline-block !i=
+mportant; cursor: pointer !important; font-family: "SF Pro Text", -apple-sy=
+stem, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Not=
+o Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbo=
+l", "Noto Color Emoji" !important;'>View post</a>
+                          </p>
+                    </td>
+                  </tr>
+                </table>
+<!-- // CONTENT TABLE -->
+                <!--[if gte MSO 9]>
+                      </td>
+                    </tr>
+                  </table>
+                <![endif]-->
+              </td>
+            </tr>
+          </table>
+<!-- // FLEXIBLE CONTAINER -->
+        </td>
+      </tr>
+    </table>
+<!-- // CENTERING TABLE -->
+  </td>
+</tr>
+<!-- // MODULE ROW -->
+
+
+
+
+
+
+  <!-- Section // Footer  -->
+            <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"padding-bottom: 24px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -=
+ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"font-family-mailer-v2" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0" width=3D"600" style=3D"width: 600px; padding-top=
+: 48px; border-spacing: 0; border-collapse: collapse; mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: 100%; font-family: 'SF UI Text', 'SF Pro Text', -apple-system, BlinkMac=
+SystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-=
+serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Colo=
+r Emoji' !important;">
+  <tr>
+    <td height=3D"1" style=3D"border-bottom-width: 1px; border-bottom-color=
+: #D2D7DB; border-bottom-style: solid; line-height: 1px; font-size: 1px; ms=
+o-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -we=
+bkit-text-size-adjust: 100%;">=C2=A0</td>
+  </tr>
+  <tr>
+    <td style=3D"padding-bottom: 48px; padding-top: 48px; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-=
+adjust: 100%;" align=3D"left">
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJxUz8GSmyAcgPGnwVsyCETMwcO2h=
+p12JmTaya41lwzwJwYFtUYzlafv5LjX7_T9zBDC0rt5vToock5xmkCRMZNySGyR8gwzlu1pmtwL=
+nd641krdcpYCy7m1hnMAbGHHOKY8cUWWW8v2kHKuGb6mhOZU4x3JqcoQw2BHP6zB9vNGK9M107D=
+0sAF7U4ufNzt228PeGKY37Bnyv9ugnE98cZ_n8YHoGyICEWGG1y4osNunA-VtD2pyamuGsNUTIm=
+JctHcGEbH0j0U_zOS0RVQ8Ojdev6RynhaLSDYPne0RLesKvA5yrP_87uzhW68rMervu1YTzE-li=
+cfywGUpwuX8Yz29yyBjHS9tF-vqQOvw83463_2lbLCsPttj9K2Mn-2xrOOlEl5WH6ssf63yXXh5=
+NvHSfjAZ36Jsa3JskqlQje2NUzP8Qww3L_lLlDwL8j8AAP___3aKVQ">Change notification=
+ settings</a>
+      =C2=A0=C2=A0
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJwUz0uOmzAAANDTmF0iYzsYFiymJ=
+R61Uhy1ygyFzcg_iME2lEBUfPoqN3hPTd5vwa77l9VlTjFME11mRKVUJ6ZMaQYJyQqcJvcSpV3R=
+GSVzeCK06EhOUUFSU-QZRlpomNgyy40hhU4plQR-pQjnWMITyrHIAIHazG7avQnrQQo19su0BX3=
+QphObWw8n0hW6UIrIA3n6_O_RC-sSV97XdX4A_AYQA4ip6cXVQpvj02rhTNBiseKoJn-UC0Bs3q=
+SzCiC2hccmH2qx0gDM1mk0AeCqqbWTns_Nn9-jOX8Lsmaz_H4aJIL0Wql4qc6UV8y3tx_79Z17H=
+pvYDmNs6jNu_M_79XZ3bdVDXn8Ol-gGHj-HS9XEtmaO1x87r37t_J05flOxHT4Ij2-RDw269MlS=
+it4EZcWq_wEC-9fv5U6eJfofAAD__855f9E">Unsubscribe from all emails</a>
+    </td>
+  </tr>
+
+
+  <tr>
+    <td style=3D"padding-bottom: 48px; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" alig=
+n=3D"left">
+      <a href=3D"https://email.notification.circle.so/c/eJw0z01ugzAQxfHTmB2=
+RvzELLypFXCMaZgZiFQMFO2puX9Gq299b_PVwy7muqbwfiWLojFQNRW9RddRwVJ2X1vreqOYZnf=
+GAgLofR9VBoGDBK3BBkaOgpqlJ0Qdm25PqutHKh9ImmFE6HQx4YSXxvmzvzGtpR8DP-djqSi3xB=
+HUprbNTTz2iHVv7yuHrliEtzRKfpeynMB9CD0IPsO_nDfZ94RtuWeihnn8q9IDpwIXb_0uJrymR=
+crL3TnnthBlqyY9zqweyMPeTV5qPREL7yzNTqlmYO_-mjwgzr5ig0Lewcr7wijavqH8CAAD__xO=
+4Yzo" style=3D"display: inline-block; -ms-text-size-adjust: 100%; -webkit-t=
+ext-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+140px; height: 47px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/6c42=
+c3c0-55b0-40e8-aed0-6e7921f1649c/498x167.png" alt=3D"">
+      </a>
+      <a href=3D"https://email.notification.circle.so/c/eJwcjU2OtCAUAE8DOw0=
+_T5AFiy_5wjU6yHttkwFxlO6Mt584q9pUqlKr9b3lfj0y-tlqITl6A0la5OSlNQLAOC35y0fjrH=
+XJCbEYQRMZ0IrgSROkSWiLPHszE4FDae0C4iGVnvUiJjXraBgIpL20q9LWhyWmr_Vo7w0HpGd8l=
+z5M8HToUoJlgE-dv8cac-HFv3rfT6b_MRWYCnuJ17i2thYaU6tMhbO3g5gKcd9PpgJSj7mcTIeM=
+TP8_25jykW77D_zwcaUt5djxh4FY78td4h-vfgMAAP__kmNUxg" style=3D"display: inlin=
+e-block; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+153px; height: 45px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/5bf6=
+c9e4-17ee-4017-80e3-0984088995f5/153x45.png" alt=3D"">
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+
+            </td>
+          </tr>
+
+        </table>
+<!-- // EMAIL CONTAINER -->
+      </td>
+    </tr>
+  </table>
+</center>
+
+
+
+
+<img width=3D"1" height=3D"1" alt=3D"" src=3D"https://email.notification.ci=
+rcle.so/o/eJwUyF1uwyAMAODTlLdUNjj8PHCWytiQoYVkq0i13n7q6yfnGNfR5_vRNcfgAI1mT=
+4JBTc0YPBD55NB8ZWpclACKaiuBwspUoEW2KEkQrenZx1opKYZQCB5oXXQFVhsd-xuB1p_9fI96=
+zKWwfG_P8zp00dr42ueyUkuaRKgs9Brx9z647-aZeauHdJ76dyPYPniXc5hXtv8BAAD__6JROio=
+"></body>
+</html>
+
+--99c514594d6cbecd2917735d6a23511571db9ee11ee623f884afd220e56a--

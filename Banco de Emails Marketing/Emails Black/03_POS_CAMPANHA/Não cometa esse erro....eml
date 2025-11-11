@@ -1,0 +1,1177 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a10:fe07:b0:670:f42f:46e5 with SMTP id hd7csp3607213pxb;
+        Wed, 22 Oct 2025 12:08:24 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IEBhawe4fqac16eFf2gzdGFJ4papf6mOboDmczKw5pnrft+FgPdLeQA9xZH6bocrk9V1Mk0
+X-Received: by 2002:a05:622a:10a:b0:4e8:b3cf:a7cc with SMTP id d75a77b69052e-4e8b3cfaca0mr213047271cf.76.1761160104585;
+        Wed, 22 Oct 2025 12:08:24 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761160104; cv=none;
+        d=google.com; s=arc-20240605;
+        b=WvG/IyVA0LTUgCbOLv5obGRCSf7IdxMDEEVGrzRLdET94ghh3wEhz07wDbE5Ghpail
+         990DlV7/3WV83VQ1zagleAeFEK6f7fKX4wcP9mTTH7JrpIa/wcNd5TiOqTH2IrqkdbR7
+         C9xtSmuJYgNl70lPjFah3zkIR5TlLMgvfwpn7akJyR80SGyyxJTjSdBEH5Mu/uFJvndN
+         Hn+7qvHxCyMXg6vskpUG1Ob8yyj0o7hGJlCXhfFKiCic3OXBRkQ0GZjiJ1+D/RYRQH2m
+         jSblJ7Qyx0u+T3VNvUEs0SAs49VZSdqGh+9vhx/lQpa/TeKXb3kcSDhmn0VJ1+LDgGc7
+         LZZA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:list-unsubscribe-post:precedence:mime-version:subject
+         :message-id:to:reply-to:from:date:list-unsubscribe:dkim-signature
+         :dkim-signature;
+        bh=MGoZXuUM8bYzVra0YKXFhPQapi1e1XLukGam8ZgOQik=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=V/dlKAZZKVydDX81j6oTrD+l4ak4av1VUeNptKQIeUkhOuCuO9VhE4CV68wAwkJlLK
+         xzqiQEOxxK5x3UkjcMF/FaG6ahkpjbyiw6GZNycRBPmmTYReyOGprpneNY84Du1SZvH0
+         H3tWga0s998lTj+P8bMf57fb8HXUwp3nlmmDO2N14cdnK8Jk0Xe6E0CIhDu48nT0qZMf
+         54a0iQLE9z9BD8Fsi47oIidTjoiDCTMK6L+hcJFf0d8pNsH3ZxIx9QDMG4b/0IkexSRw
+         K/+V639j9giPD7tA0XyzIz5tkuOJ4l+Js69YyVeXLNlvTmabsVdUSxUIRFfaGO+iT8Gv
+         YX8Q==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@bf51x.hubspotemail.net header.s=hs2 header.b=Pr2qUH5q;
+       dkim=pass header.i=@rocketseat.com.br header.s=hs1-21922407 header.b=vup+k92L;
+       spf=pass (google.com: domain of 1axbw3pn3qlaxethbrwf4hamsvz60379ld0fuy-agenciatdx=gmail.com@bf51x.hubspotemail.net designates 143.244.89.219 as permitted sender) smtp.mailfrom="1axbw3pn3qlaxethbrwf4hamsvz60379ld0fuy-agenciatdx=gmail.com@bf51x.hubspotemail.net";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=rocketseat.com.br
+Return-Path: <1axbw3pn3qlaxethbrwf4hamsvz60379ld0fuy-agenciatdx=gmail.com@bf51x.hubspotemail.net>
+Received: from bd77gbx.bf51x.hubspotemail.net (bd77gbx.bf51x.hubspotemail.net. [143.244.89.219])
+        by mx.google.com with ESMTPS id d75a77b69052e-4e8ad8dc60dsi46007891cf.1428.2025.10.22.12.08.24
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Wed, 22 Oct 2025 12:08:24 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 1axbw3pn3qlaxethbrwf4hamsvz60379ld0fuy-agenciatdx=gmail.com@bf51x.hubspotemail.net designates 143.244.89.219 as permitted sender) client-ip=143.244.89.219;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@bf51x.hubspotemail.net header.s=hs2 header.b=Pr2qUH5q;
+       dkim=pass header.i=@rocketseat.com.br header.s=hs1-21922407 header.b=vup+k92L;
+       spf=pass (google.com: domain of 1axbw3pn3qlaxethbrwf4hamsvz60379ld0fuy-agenciatdx=gmail.com@bf51x.hubspotemail.net designates 143.244.89.219 as permitted sender) smtp.mailfrom="1axbw3pn3qlaxethbrwf4hamsvz60379ld0fuy-agenciatdx=gmail.com@bf51x.hubspotemail.net";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=rocketseat.com.br
+Received: by 172.16.139.55 with SMTP id a0b9znrox27ui22f8ummij4s6xzdvsc5nte0f6dlig5;
+        Wed, 22 Oct 2025 19:07:51 GMT
+DKIM-Signature: v=1; s=hs2; d=bf51x.hubspotemail.net; 
+        i=@bf51x.hubspotemail.net; 
+        h=sender:from:from:reply-to:to:to:cc:cc:subject:subject:list-unsubscribe:form-sub:feedback-id:list-unsubscribe-post; 
+        a=rsa-sha256; c=relaxed/relaxed; 
+        bh=MGoZXuUM8bYzVra0YKXFhPQapi1e1XLukGam8ZgOQik=; 
+        b=Pr2qUH5qMN7V6n9C8xQ4OAw/U9+9K+fiNfYljn1JUnVDSNUjoTHvMUE3gxs0BS
+         9yoUNw4dKqtDkcjdw9v2MRVp1G9ENHHW0+DNwauNOTr0yAioI3bIu9MnPBCl2pJ
+         4DJ7a9TwA2c+UDlWkb9oEwqWwqK6PRpOjxUisWYC9HJKDuz21y66lFpF9C100/2
+         SrCCNbg6k4UHLq/cpCJBJdHU7t2XuQ4YjBICtrcFD+ay9p51SQZjFOYGYDSlTOZ
+         YgeXo9VyrItf7shs6MxxWkRGwrmduwcLhERHsVhwdwbpGDAMLqx2NwAi5gbDMXa
+         K/ZqmU4N/EXsteclUJ0WIBvPNL5A==; q=dns/txt; t=1761160071; 
+        x=1761422871;
+DKIM-Signature: v=1; s=hs1-21922407; d=rocketseat.com.br; 
+        i=@rocketseat.com.br; 
+        h=sender:from:from:reply-to:to:to:cc:cc:subject:subject:list-unsubscribe:form-sub:feedback-id:list-unsubscribe-post; 
+        a=rsa-sha256; c=relaxed/relaxed; 
+        bh=MGoZXuUM8bYzVra0YKXFhPQapi1e1XLukGam8ZgOQik=; 
+        b=vup+k92LNdCqsGlUlgI6HwEWWNQicMKTfdwHo7YhLJWSwp+JIPT+PVXeS79MHq
+         agtnGt3PZzDq3FFUzCTWjKLVScr5PV7vktLRRuMqde6srXgjsg206djOfqZqhaL
+         F37hjEafYrZYByM+YDXaYhOWC8oxa48wFk+tYoWzeMFKoGmj1lCeBquTlCHEVI2
+         ESXrQ8RXfXTgu7AdEjqW7ZTFO5cjosZsYd/osfzybRidF15eDfgwXiQplmSoYxU
+         89SIt+cVkLbN5LeQnXnDFhgQRnSzBN6IujCi6J/Y+OtqVQTcRbAaGE/LBvp6n9G
+         LrdMN17GExkrOQDZKFRYKDBN/XCg==; q=dns/txt; t=1761160071; 
+        x=1761422871;
+Return-Path: <1axbw3pn3qlaxethbrwf4hamsvz60379ld0fuy-agenciatdx=gmail.com@bf51x.hubspotemail.net>
+X-HS-Cid: 1axe32zqlq3s8f18z4fo9phgairktdawucrwo6
+List-Unsubscribe: <mailto:1axc06cuc7hdk6cwokyq1rcp38ksqilvyelkqy-agenciatdx=gmail.com@bf51x.hubspotemail.net?subject=unsubscribe>, <https://hs-21922407.s.hubspotemail.net/subscription-preferences/v2/unsubscribe-all?data=W2nXS-N30h-H0W2-m-K-45vrxJW213gkF2KrXxCW3P01WP3bvbL3W1N6S0-1ScVw5W3gyBBg4fx2kvW3_MLJQ1Sb8rkW23f6T534zwcJW1XxxmY2PD0JnW2s__QY3VStXqW2q_sDd3yN_3MW2p75HL49Lj1LW1BPm7Y4cjFt7W3P5rxZ4fpQmxW2F-7-61W_KKYW1NkF7J4tj1RkW2-Dhj04hJRRgW3dtbbh30JDSXW368kp04rgxDLW4cPTsf343-yGW2PW0Sj3bq2N_W1Vq3ZR2CLTldW2WzpHf2HSNWyW3GJxdr1QcHxKW3H40vm1QxJ1hW1Nv2b53R5hgkW3STyYh3f_8sQW4ms-m93NMJ7nW24VmLy3Y1JXBW41rwh81Ly4s9W4tkccN1Z9CGVW4kJF4836y80yW32DgSM3H4pyDW3GTjzl1S1nb_W3M8ykD2sSgccW2RtpLR4klt1lW364Xjq3H9n1nW41RfT13P045sW2sLrtd34pRlwW2r4nrw2nW9L_W3jdkXB21cHj8W3LFKHv1SsKrWW1Nx2ZV4cqWyKW4hP2673FdznNW4cyy4S3gsy3vW3H9Qcm3JZ6pSW32bNDt3QD0S6W2sSMyF2nNwgqW1QdsdN3NXXxvW30nF5h3h_01lf2RNx9y04>
+Date: Wed, 22 Oct 2025 16:07:51 -0300
+From: Diego | Rocketseat <diego@rocketseat.com.br>
+Reply-To: oi@rocketseat.com.br
+To: agenciatdx@gmail.com
+Message-ID: <1761160071419.4cb31174-1d61-4931-9ad7-625d03b9b733@bf51x.hubspotemail.net>
+Subject: =?utf-8?Q?N=C3=A3o_cometa_esse_erro...?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_662709_1262941283.1761160071513"
+Precedence: bulk
+X-Report-Abuse-To: abuse@hubspot.com (see
+ https://policy.hubspot.com/abuse-complaints)
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: aenb5p1:aigocay2:aidf:HubSpot
+
+------=_Part_662709_1262941283.1761160071513
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Entre no Grupo VIP agora para n=C3=A3o perder nada! =F0=9F=92=A5
+
+Gustavo, voc=C3=AA j=C3=A1 faz parte da comunidade Rocketseat e o Grupo VIP=
+ da Black Friday =C3=A9 o pr=C3=B3ximo passo pra quem quer sair na frente. =
+=F0=9F=92=9C
+
+Mas tem 3 erros que fazem muita gente perder as melhores oportunidades, mes=
+mo sabendo que elas est=C3=A3o chegando.
+
+E eu n=C3=A3o quero que isso aconte=C3=A7a com voc=C3=AA.
+
+=E2=9D=8C ERRO 1: Achar que vai dar tempo depois
+
+=E2=80=9CQuando lan=C3=A7ar, eu vejo.=E2=80=9D
+
+O problema? As melhores vantagens e ofertas da Black Friday da Rocketseat v=
+=C3=A3o primeiro pra quem j=C3=A1 est=C3=A1 no grupo.
+
+=E2=98=91=EF=B8=8F Solu=C3=A7=C3=A3o: entra no Grupo VIP agora e receba tud=
+o em primeira m=C3=A3o, os conte=C3=BAdos, os b=C3=B4nus e o link antes de =
+todo mundo.
+
+=F0=9F=91=89 QUERO ENTRAR NO GRUPO VIP
+(https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w04/VVZ1Vc4f5CJZW1QV=
+cH63pxmyyW1TDTHt5DZHWCN99fzb23pyd0W95jsWP6lZ3lLW8fWQ6C4RljGZW6Pdrm88dptl_W3=
+KBcbJ97JcT7W5D7KpY5Sk71kW1tZjjg7lC8nLW8H8RCN4r2_4_W8RjBfY8myM0nW8lhk1X3gPq6=
+qW1xPXP38cKlbbVjCYvr1BpRM4W6S68f-8ccNcYW8K5vgR6F2GY2W98C0C88hmRRjVj4N5L7S-F=
+rwW7htsMV14SL7DW6r-GBT7pGrD0W5k3ln42KvY6_W14Zt3N5m9FK8VVQtT63Q0RX1W2ZcRmj6k=
+F_p_W7GNv5g6XW3hHN29ZQGBRzwhTW639fTt3hzYWdW2R0mGG6swBcLW1l3s-h58hVp7VWDfdy5=
+7Hl2_W1bX1R93bZdQBW8J09fD27XLNlW5NX7xK6mG_BdW8fgKzg3Nncp1f7t8QFs04 )
+
+=E2=9D=8C ERRO 2: Esperar pra se preparar
+
+=E2=80=9CDepois eu entendo o que vem a=C3=AD.=E2=80=9D
+
+O problema? Quem deixa pra entender depois, n=C3=A3o aproveita o que t=C3=
+=A1 rolando agora.
+
+No grupo VIP j=C3=A1 est=C3=A3o saindo conte=C3=BAdos de prepara=C3=A7=C3=
+=A3o do que vai ser revelado no dia 27/10.
+
+=E2=98=91=EF=B8=8F Solu=C3=A7=C3=A3o: entra no grupo e acompanha os conte=
+=C3=BAdos de aquecimento. =C3=89 l=C3=A1 que o futuro come=C3=A7a.
+
+=F0=9F=91=89 QUERO FAZER PARTE DO GRUPO VIP
+(https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w04/VVZ1Vc4f5CJZW1QV=
+cH63pxmyyW1TDTHt5DZHWCN99fzb23pyd0W95jsWP6lZ3lLW8fWQ6C4RljGZW6Pdrm88dptl_W3=
+KBcbJ97JcT7W5D7KpY5Sk71kW1tZjjg7lC8nLW8H8RCN4r2_4_W8RjBfY8myM0nW8lhk1X3gPq6=
+qW1xPXP38cKlbbVjCYvr1BpRM4W6S68f-8ccNcYW8K5vgR6F2GY2W98C0C88hmRRjVj4N5L7S-F=
+rwW7htsMV14SL7DW6r-GBT7pGrD0W5k3ln42KvY6_W14Zt3N5m9FK8VVQtT63Q0RX1W2ZcRmj6k=
+F_p_W7GNv5g6XW3hHN29ZQGBRzwhTW639fTt3hzYWdW2R0mGG6swBcLW1l3s-h58hVp7VWDfdy5=
+7Hl2_W1bX1R93bZdQBW8J09fD27XLNlW5NX7xK6mG_BdW8fgKzg3Nncp1f7t8QFs04 )
+
+=E2=9D=8C ERRO 3: N=C3=A3o estar onde as oportunidades acontecem
+
+=E2=80=9CVou ver pelas redes.=E2=80=9D
+
+O problema? O grupo =C3=A9 onde tudo acontece primeiro e quem fica fora, s=
+=C3=B3 v=C3=AA o resultado depois.
+
+=E2=98=91=EF=B8=8F Solu=C3=A7=C3=A3o: entra no grupo e garante acesso antec=
+ipado, bastidores e conte=C3=BAdos exclusivos da Black Friday Rocketseat.
+
+=F0=9F=91=89 ENTRAR AGORA NO GRUPO VIP
+(https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w04/VVZ1Vc4f5CJZW1QV=
+cH63pxmyyW1TDTHt5DZHWCN99fzb23pyd0W95jsWP6lZ3lLW8fWQ6C4RljGZW6Pdrm88dptl_W3=
+KBcbJ97JcT7W5D7KpY5Sk71kW1tZjjg7lC8nLW8H8RCN4r2_4_W8RjBfY8myM0nW8lhk1X3gPq6=
+qW1xPXP38cKlbbVjCYvr1BpRM4W6S68f-8ccNcYW8K5vgR6F2GY2W98C0C88hmRRjVj4N5L7S-F=
+rwW7htsMV14SL7DW6r-GBT7pGrD0W5k3ln42KvY6_W14Zt3N5m9FK8VVQtT63Q0RX1W2ZcRmj6k=
+F_p_W7GNv5g6XW3hHN29ZQGBRzwhTW639fTt3hzYWdW2R0mGG6swBcLW1l3s-h58hVp7VWDfdy5=
+7Hl2_W1bX1R93bZdQBW8J09fD27XLNlW5NX7xK6mG_BdW8fgKzg3Nncp1f7t8QFs04 )
+
+=C3=9Altimo recado...
+
+O futuro da tecnologia n=C3=A3o espera quem deixa pra depois, ele recompens=
+a quem decide se antecipar.
+
+E os primeiros a agir v=C3=A3o colher as melhores oportunidades do ano.
+
+Nos vemos l=C3=A1. =F0=9F=92=9C
+
+Icon2 (https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w04/VVZ1Vc4f5C=
+JZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz9M3pyd0W8wLKSR6lZ3nKW32G8Pb8CY4SsW7xHDHx2J=
+d74pW8XfQn55qCnnHW74L03Z97xz5zW5BlPnY8P_1LDW49_9zf6D1bBqW5xTKvj6WCnPqW6Hzsv=
+b2sJw1kW2gg51C96CWQ3W4HRKtd40mY6VW5p1lz_92826pN27PRKLhsS76W4nFYkv47jX6gW89R=
+t2d5Tnz0VW6PgmqJ3l3ZSqW8m1JMg7C5H76V5x1tj915WTgMzkJRNBpFVXW1_TNlN3h341WW9lz=
+SZ47XsMcGW5t6WQg4mpRmkW1tdFFv1gpzSRW46Jycw94DWnqW56X1883NnYVJW6NKMk95fKfwtW=
+238ckx3x4PD1Vj3NrZ1LhSDvW4yN_kW5z-VPHf8_X3ZP04 )
+
+Rocketseat, Rua Guilherme Gemballa, 260, Rio do Sul, SC, 89160-188, Brasil.
+
+Cancelar inscri=C3=A7=C3=A3o (https://hs-21922407.s.hubspotemail.net/hs/pre=
+ferences-center/pt-br/direct?data=3DW2nXS-N30h-zcW3JRvBZ43R1gWW41D3741Bw074=
+W2zFj0-3jdJvkW3GWN2l1Swg9-W1L3JC132GnQ4W3QRj0C3SPT2RW2r39bB2r58HpW3QFH-W1_l=
+8kpW1Qs5fV1_r4K4W1Qg3CS4pDT6WW3XLsmV4002m5W4cs-dB2Yw_VZW4kkGBm32jzCWW3z2VC6=
+3d0Gr2W1NdCCK3M91j-W3Y2Bqs253K-RW2KTKyc3QK3V0W45PzCr3HfvSLW3SNZMB36jbWMW2Pz=
+Wnw3bfG8vW2KQnLM38ChJRW4pn90F2PKs92W386ncD2nHx0qW1X8zcs4rwpB1W4pz-M93LXdMHW=
+2MnMjt4pqC4lW38B0Z42Mk31tW1Vy_YH2zV8FDW3VS1Ns43RX1VW3T0WnZ2TLLNcW348WM234qg=
+cqW4mCsXg3JRvGZW3DXSN_2qS3T-W45VF3n3ZXKkHW4t8zYF3JSJbmW43QdZ81-X7hZW1_r3zc1=
+Qc_pPW1Vbnnx3JPls2W3XyWpF2KpT6hW1ZcfHy3T4zsJW4mtlFJ3d3tclW3d0dCn2w13w7W4rkr=
+H_41SYrDW1BmWMB38x6SFW2-J3Bx1V8j08W4tlxMZ2p96slW2r7Kf32-9WBQW2vK1Pv1X6vxLW4=
+rqTKZ2zVFgDW3R4mws1Zc_Pp0&_hsenc=3Dp2ANqtz-_g5onDmxdhZRdbLKFysbIDPlUFbHO6jO=
+RO8WqKQ7oPGwislH-OyFQHnd2HXYkbGMl7mHubS5903PvhWGo7cQZigl-ESA&_hsmi=3D386405=
+884 )
+
+Gerenciar prefer=C3=AAncias (https://hs-21922407.s.hubspotemail.net/hs/pref=
+erences-center/pt-br/page?data=3DW2nXS-N30h-zcW3JRvBZ43R1gWW41D3741Bw074W2z=
+Fj0-3jdJvkW3GWN2l1Swg9-W1L3JC132GnQ4W3QRj0C3SPT2RW2r39bB2r58HpW3QFH-W1_l8kp=
+W1Qs5fV1_r4K4W1Qg3CS4pDT6WW3XLsmV4002m5W4cs-dB2Yw_VZW4kkGBm32jzCWW3z2VC63d0=
+Gr2W1NdCCK3M91j-W3Y2Bqs253K-RW2KTKyc3QK3V0W45PzCr3HfvSLW3SNZMB36jbWMW2PzWnw=
+3bfG8vW2KQnLM38ChJRW4pn90F2PKs92W386ncD2nHx0qW1X8zcs4rwpB1W4pz-M93LXdMHW2Mn=
+Mjt4pqC4lW38B0Z42Mk31tW1Vy_YH2zV8FDW3VS1Ns43RX1VW3T0WnZ2TLLNcW348WM234qgcqW=
+4mCsXg3JRvGZW3DXSN_2qS3T-W45VF3n3ZXKkHW4t8zYF3JSJbmW43QdZ81-X7hZW1_r3zc1Qc_=
+pPW1Vbnnx3JPls2W3XyWpF2KpT6hW1ZcfHy3T4zsJW4mtlFJ3d3tclW3d0dCn2w13w7W4rkrH_4=
+1SYrDW1BmWMB38x6SFW2-J3Bx1V8j08W4tlxMZ2p96slW2r7Kf32-9WBQW2vK1Pv1X6vxLW4rqT=
+KZ2zVFgDW3R4mws1Zc_Pp0&_hsenc=3Dp2ANqtz-_g5onDmxdhZRdbLKFysbIDPlUFbHO6jORO8=
+WqKQ7oPGwislH-OyFQHnd2HXYkbGMl7mHubS5903PvhWGo7cQZigl-ESA&_hsmi=3D386405884=
+ )
+
+Pol=C3=ADtica de Privacidade (https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+=
+113/d2Bc-w04/VVZ1Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8g2-dz0W5BW0B06lZ3m=
+NW7QGxwZ5Jyw51W4VBYfw2yCSmfW7NF-Pz11kt8TVvJ1BM8GrdQhW98YdS33kVKWNW88cYcJ2KV=
+gWBW8JWLVD2Nrq6kW8PS0r87lShzLW2fd-MV5SHx7ZW7SnYLH2MlkZgW2rL5r18VRhrsW29Qsz4=
+7qztdxW7QrVxl8DLh65W6KFWgR5gw0d5W7shvxh8x6xQgW1FYGnW44vMFGW58Qxgd8qf87TW6Qx=
+nc_7GS6PMf32QF6R04 )
+
+instagram-1 (https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w04/VVZ1=
+Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8g2-dz0W5BW0B06lZ3lHW2fMp-w71wf3mW3b=
+_Bd574FgBGW18NMl_4vgLKKW2rNZSf72x09TW7-hTqB1qR-BZW2b_glR7RW-ZtW59rtsd27rgXt=
+N64wqck7Lqp5VW-3vd6cPBFPMY04F-sBllgW5sR6LZ1rBmmRW1kKVrG7gwCjdW25Z8xQ35954DW=
+7KnM1P7mpww-W5KZ2Lz1w7GJ_W6gc1fn4Fjs0pN9jsqVVHXYp4W6Nh-C_3SKjnXf4qtvkb04 )
+
+linkedin-1 (https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w04/VVZ1V=
+c4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8z2-dz0W69sMD-6lZ3lnW2RwCPq6Vtk6CW79v=
+p7N3MYRMsW30ztx15zd0PmN2z-C0fhc2YlW7Ch-Y45HFnQsN3LMh7zS4g97W6ndsKq19BV1-W6_=
+Z2666qWQdMW8H6Vq564ndnFW2y9JbB69GMtMW8WJtbH5RK2kpW2NdC4_1MkPWzW8W_dn01pw5lG=
+W2XnVTM1fMhkfW2nHbz45gBpZkN8L5hX41Pss_W6tcRYg5ydXgRW6bMX8C5qCWBcW26Kljs6V-J=
+95N4c8kyRXMj17d__HdC04 )
+
+discord-4 (https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w04/VVZ1Vc=
+4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8g2-dz0W5BW0B06lZ3n8W59wHbp4BRJYsW1GWZ=
+Kz8cdCNdW6Kyg114WLyJWW3n9VTB6QkqCXW6hRfH-2gB0qYW5zmSPG5SQmRRW3ChkGq28F2MbW3=
+g7VGr5gG4ZvW5Z5zNq4CVY2CW6cTWpm5mf25dN28c-1RPqHDpW1dVN666HbzwbW30ZJC16-PF1k=
+W1WCWGS6sg9nJW5xf1QR6QWXCtW2GJ1VX3VvkbxW7wh05t35GjDlN6Wtd3MlPqvGf2F_MGK04 )
+
+youtube-1 (https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w04/VVZ1Vc=
+4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8g2-dz0W5BW0B06lZ3n9W5JRldJ69QjLmN2CDF=
+4CQX4yfW3Bz6yz7mN7X_W90j-Th6vCC2NW5f4HCD2nrKPhW3llH0R3XMtCCVjQ1pV4fcKhDW8F0=
+WWT3KVYnqW36vlYM4LzWD1MPqwchHc4PMW26kFj75V02FNV1pFMx2vGtydW3wq_4734nbnnW2Tt=
+cdP4vspLqVkn7LK7ZfKZdW863x4W43BgTPVBFwY62SQkV1N44W36WrM2JYf5zzwTW04 )
+
+tiktok (https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w04/VVZ1Vc4f5=
+CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8g2-dz0W5BW0B06lZ3kJW3mTvLV790zSjW8Fvv-T8=
+8yK3xW7DLNN91z45tdW5_97kC7KQ4RrW2FW8nD4l4XQrW3HGYDC9411mLN8j0HP0Ck9RbW2BjXP=
+N19xlzXW8sJNHv83W4S3W5jvpQX7VF5WzN8Q9ycGJB7RPW4t-FFN6hYbZcW6MTckm5wp1HkW5-3=
+8XY8nBmZKW1-VRP87hZBCqW78Pmgz3r0ZcGW36wm0F8ysw1zN216dPDTj64kf2YgwFs04 )
+
+Todos os direitos reservados | www.rocketseat.com.br
+------=_Part_662709_1262941283.1761160071513
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www=
+.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns=3D"http://www.w3=
+.org/1999/xhtml" xmlns:o=3D"urn:schemas-microsoft-com:office:office" xmlns:=
+v=3D"urn:schemas-microsoft-com:vml" lang=3D"pt"><head>
+    <title>N=C3=A3o cometa esse erro...</title>
+    <meta property=3D"og:title" content=3D"N=C3=A3o cometa esse erro...">
+    <meta name=3D"twitter:title" content=3D"N=C3=A3o cometa esse erro...">
+   =20
+   =20
+   =20
+<meta name=3D"x-apple-disable-message-reformatting">
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+    <!--[if gte mso 9]>
+  <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    <w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com:office:word">
+      <w:DontUseAdvancedTypographyReadingMail/>
+    </w:WordDocument>
+  </xml>
+ =20
+  <style>
+    ul > li {
+      text-indent: -1em;
+    }
+  </style>
+<![endif]-->
+<!--[if mso]>
+<style type=3D"text/css">
+ body, td {font-family: Arial, Helvetica, sans-serif;}
+ .hse-body-wrapper-table {background-color: #EAF0F6;}
+</style>
+<![endif]-->
+<!--[if mso | IE]>
+  <style type=3D"text/css">
+    .hse-column-container { border: none !important; padding: 0 !important;=
+ }
+  </style>
+<![endif]-->
+   =20
+     =20
+ =20
+ =20
+   =20
+  <meta name=3D"generator" content=3D"HubSpot"><meta property=3D"og:url" co=
+ntent=3D"http://21922407.hs-sites.com/-temporary-slug-726bce8d-30b8-48ef-93=
+be-6536d54c0374"><meta name=3D"robots" content=3D"noindex,follow"><!--[if !=
+((mso)|(IE))]><!-- --><style type=3D"text/css">@media only screen and (max-=
+width:639px){img.stretch-on-mobile,.hs_rss_email_entries_table img,.hs-stre=
+tch-cta .hs-cta-img{height:auto !important;width:100% !important}
+.display_block_on_small_screens{display:block}.hs_padded{padding-left:20px =
+!important;padding-right:20px !important}
+.hs-hm,table.hs-hm{display:none}.hs-hd{display:block !important}table.hs-hd=
+{display:table !important}
+}@media only screen and (max-width:639px){.hse-border-m{border-left:1px sol=
+id #eaf0f6 !important;border-right:1px solid #eaf0f6 !important;box-sizing:=
+border-box}
+.hse-border-bottom-m{border-bottom:1px solid #eaf0f6 !important}.hse-border=
+-top-m{border-top:1px solid #eaf0f6 !important}
+.hse-border-top-hm{border-top:none !important}.hse-border-bottom-hm{border-=
+bottom:none !important}
+}.moz-text-html .hse-column-container{max-width:600px !important;width:600p=
+x !important}
+.moz-text-html .hse-column{display:table-cell;vertical-align:top}.moz-text-=
+html .hse-section .hse-size-6{max-width:300px !important;width:300px !impor=
+tant}
+.moz-text-html .hse-section .hse-size-12{max-width:600px !important;width:6=
+00px !important}
+@media only screen and (min-width:640px){.hse-column-container{max-width:60=
+0px !important;width:600px !important}
+.hse-column{display:table-cell;vertical-align:top}.hse-section .hse-size-6{=
+max-width:300px !important;width:300px !important}
+.hse-section .hse-size-12{max-width:600px !important;width:600px !important=
+} }@media only screen and (max-width:639px){.hse-body-wrapper-td{padding-to=
+p:20px !important}
+#section_1741182286929 .hse-column-container{background-color:#fff !importa=
+nt} }@media only screen and (max-width:639px){ #section_17549165820103 .hse=
+-column-container{padding-top:0px !important;padding-bottom:0px !important}
+#section_17549165820103 .hse-column-container{background-color:#fff !import=
+ant} }
+@media only screen and (max-width:639px){ #section_17518164311093 .hse-colu=
+mn-container{padding-top:0px !important;padding-bottom:0px !important}
+#section_17518164311093 .hse-column-container{background-color:#fff !import=
+ant} }
+@media screen and (max-width:639px){.social-network-cell{display:inline-blo=
+ck} }@media only screen and (max-width:639px){.hse-body-wrapper-td{padding-=
+bottom:20px !important}
+#section_172132973578218 .hse-column-container{background-color:#e1e1e6 !im=
+portant}
+}</style><!--<![endif]--><style type=3D"text/css">#hs_body #hs_cos_wrapper_=
+main a[x-apple-data-detectors]{color:inherit !important;text-decoration:non=
+e !important;font-size:inherit !important;font-family:inherit !important;fo=
+nt-weight:inherit !important;line-height:inherit !important}
+a{text-decoration:underline}p{margin:0}body{-ms-text-size-adjust:100%;-webk=
+it-text-size-adjust:100%;-webkit-font-smoothing:antialiased;moz-osx-font-sm=
+oothing:grayscale}
+table{border-spacing:0;mso-table-lspace:0;mso-table-rspace:0}table,td{borde=
+r-collapse:collapse}
+img{-ms-interpolation-mode:bicubic}p,a,li,td,blockquote{mso-line-height-rul=
+e:exactly}
+.ShadowHTML p,.sh-modified-inline p{margin:0}</style></head>
+  <body id=3D"hs_body" bgcolor=3D"#EAF0F6" style=3D"margin:0 !important; pa=
+dding:0 !important; font-family:Arial, sans-serif; font-size:15px; color:#2=
+3496d; word-break:break-word">
+    <div id=3D"preview_text" style=3D"display:none;font-size:1px;color:#EAF=
+0F6;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;=
+" lang=3D"pt">Entre no Grupo VIP agora para n=C3=A3o perder nada! =F0=9F=92=
+=A5</div>
+   =20
+<!--[if gte mso 9]>
+<v:background xmlns:v=3D"urn:schemas-microsoft-com:vml" fill=3D"t">
+    <v:fill type=3D"tile" size=3D"100%,100%" color=3D"#ffffff"/>
+</v:background>
+<![endif]-->
+    <div class=3D"hse-body-background" lang=3D"pt" style=3D"background-colo=
+r:#eaf0f6" bgcolor=3D"#eaf0f6">
+      <table role=3D"presentation" class=3D"hse-body-wrapper-table" cellpad=
+ding=3D"0" cellspacing=3D"0" style=3D"margin:0; padding:0; width:100% !impo=
+rtant; min-width:320px !important; height:100% !important" width=3D"100%" h=
+eight=3D"100%">
+        <tbody><tr>
+          <td class=3D"hse-body-wrapper-td" valign=3D"top" style=3D"font-fa=
+mily:Arial, sans-serif; font-size:15px; color:#23496d; word-break:break-wor=
+d; padding-top:20px; padding-bottom:20px">
+            <div id=3D"hs_cos_wrapper_main" class=3D"hs_cos_wrapper hs_cos_=
+wrapper_widget hs_cos_wrapper_type_dnd_area" style=3D"color: inherit; font-=
+size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget" d=
+ata-hs-cos-type=3D"dnd_area">  <div id=3D"section_1741182286929" class=3D"h=
+se-section hse-section-first" style=3D"padding-left:10px; padding-right:10p=
+x">
+   =20
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; margin:0 auto; background-color:#ffffff" bgcolor=3D"#ffffff">
+   =20
+    <!--[if (mso)|(IE)]>
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column_1741182286930_0" class=3D"hse-column hse-size-12">
+  <div id=3D"hs_cos_wrapper_module_17273674966884" class=3D"hs_cos_wrapper =
+hs_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; =
+font-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widg=
+et" data-hs-cos-type=3D"module"><table class=3D"hse-image-wrapper" role=3D"=
+presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0">
+  <tbody>
+    <tr>
+      <td class=3D"hs_padded" align=3D"center" valign=3D"top" style=3D"font=
+-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align=
+:center; padding:34px 20px 20px; font-size:0px">
+        <img alt=3D"" src=3D"https://hs-21922407.f.hubspotemail.net/hub/219=
+22407/hubfs/Rocketseat_Logo4.png?width=3D318&amp;upscale=3Dtrue&amp;name=3D=
+Rocketseat_Logo4.png" style=3D"outline:none; text-decoration:none; max-widt=
+h:100%; font-size:16px" width=3D"159" align=3D"middle">
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_17549165820103" class=3D"hse-section" style=3D"padding=
+-left:10px; padding-right:10px">
+   =20
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; margin:0 auto; background-color:#ffffff" bgcolor=3D"#ffffff">
+   =20
+    <!--[if (mso)|(IE)]>
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-1754916582010-0" class=3D"hse-column hse-size-12">
+  <div id=3D"hs_cos_wrapper_module_17611543895121" class=3D"hs_cos_wrapper =
+hs_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; =
+font-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widg=
+et" data-hs-cos-type=3D"module"><table class=3D"hse-image-wrapper" role=3D"=
+presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0">
+  <tbody>
+    <tr>
+      <td class=3D"hs_padded" align=3D"center" valign=3D"top" style=3D"font=
+-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align=
+:center; padding:10px 20px; font-size:0px">
+        <img alt=3D"image-4-2" src=3D"https://hs-21922407.f.hubspotemail.ne=
+t/hub/21922407/hubfs/image-4-2.png?width=3D1120&amp;upscale=3Dtrue&amp;name=
+=3Dimage-4-2.png" style=3D"outline:none; text-decoration:none; max-width:10=
+0%; font-size:16px" width=3D"560" align=3D"middle">
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+  <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D"fo=
+nt-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:brea=
+k-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module_17586373599141"=
+ class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" =
+style=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs=
+-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_cos_=
+wrapper_module_17586373599141_" class=3D"hs_cos_wrapper hs_cos_wrapper_widg=
+et hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: inher=
+it; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-cos-=
+type=3D"rich_text"><p style=3D"font-size:14px; line-height:150%" data-block=
+-id=3D"block-6d5f13c7-5b46-4d89-b0d3-7829b465facb"><span style=3D"color: #0=
+00000;">Gustavo,&nbsp;voc=C3=AA j=C3=A1 faz parte da comunidade Rocketseat =
+e o <strong>Grupo VIP da Black Friday</strong> =C3=A9 o pr=C3=B3ximo passo =
+pra quem quer sair na frente. =F0=9F=92=9C</span></p>
+<p style=3D"line-height:150%">&nbsp;</p>
+<div style=3D"line-height:150%" data-block-id=3D"block-a016a184-5f6f-479c-8=
+0ff-6f0738f97c5f"><span style=3D"color: #000000;">Mas tem <strong>3 erros</=
+strong> que fazem muita gente <strong>perder as melhores oportunidades</str=
+ong>, mesmo sabendo que elas est=C3=A3o chegando.</span></div>
+<p style=3D"line-height:150%">&nbsp;</p>
+<div style=3D"line-height:150%" data-block-id=3D"block-19b59827-1bde-4a0e-8=
+dd5-0348982f979d"><span style=3D"color: #000000;">E eu n=C3=A3o quero que i=
+sso aconte=C3=A7a com voc=C3=AA.</span></div>
+<p style=3D"line-height:150%">&nbsp;</p>
+<h4 style=3D"font-size:15px; margin:0; line-height:175%"><span style=3D"tex=
+t-decoration: underline;"><span style=3D"color: #000000; text-decoration: u=
+nderline;">=E2=9D=8C ERRO 1: Achar que vai dar tempo depois</span></span></=
+h4>
+<p style=3D"line-height:175%">&nbsp;</p>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-a348=
+6994-965e-4efe-834e-e2f713620705"><span style=3D"color: #000000;"><em>=E2=
+=80=9CQuando lan=C3=A7ar, eu vejo.=E2=80=9D</em></span></div>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-59f3=
+7c2e-7bf5-4bc1-a3b4-91b3823cd50f"><span style=3D"color: #000000;">O problem=
+a? As melhores vantagens e ofertas da Black Friday da Rocketseat v=C3=A3o p=
+rimeiro pra quem j=C3=A1 est=C3=A1 no grupo.</span></div>
+<p style=3D"font-size:14px; line-height:150%">&nbsp;</p>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-a32c=
+1be2-4324-477d-84ed-dc75846feb37"><span style=3D"color: #000000;">=E2=98=91=
+=EF=B8=8F Solu=C3=A7=C3=A3o: entra no Grupo VIP agora e receba tudo em prim=
+eira m=C3=A3o, os conte=C3=BAdos, os b=C3=B4nus e o link antes de todo mund=
+o.</span></div></div></div></td></tr></tbody></table>
+  <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D"fo=
+nt-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:brea=
+k-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module_17549165820102"=
+ class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" =
+style=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs=
+-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><table align=3D"ce=
+nter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation=
+" style=3D"border-collapse:separate!important">
+    <tbody><tr>
+      <td align=3D"center" valign=3D"middle" bgcolor=3D"#02C59B" style=3D"f=
+ont-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:bre=
+ak-word; border-radius:7px; cursor:auto; background-color:#02C59B; mso-padd=
+ing-alt:12px 18px">
+        <a href=3D"https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w0=
+4/VVZ1Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz7-5nXHCW50kH_H6lZ3mFN7T4F2KQJg=
+nQW2Vvgxp8MDzSRW3HRgXp1gBqvxW5mKJZV9jYtbfW52zTmR25BH46W4wK77n7dMzMJW43BBhl6=
+vQPr5W7gt2rq1g9LXyN5BZmhrBhRzlW6C7vRc1H7LTgW13Vw7t9458QNN5vxTtmM5vytW4PpbtH=
+4sn8b7V7hPpp3P1RVBN2GLQFmgxQBsW8cS_g07J8MqlN8JnQzSCM_JyW10P4D77Q6NrgW5lYz_b=
+4DCJwNW4xyl9N8hJV6dVSg8Wg8DSTPfN5KCRVtNwh4VW706Yh35NzdC1W2_sLbQ8RwWhZW5NM96=
+L71XJztW3XVGvN1ZYN_9W3yC9LV22KL3qW9hXrw42qDf6WW588lYm32GmvsW90SN4n2lHjTlW8M=
+Swv-4hxXlVW5SbBtZ5D7Zrxf7Rm-GK04" target=3D"_blank" style=3D"color:#00a4bd;=
+ font-size:16px; font-family:Arial, sans-serif; Margin:0; text-transform:no=
+ne; text-decoration:none; padding:12px 18px; display:block" data-hs-link-id=
+=3D"0" data-hs-link-id-v2=3D"5VkhxGdw">
+          <strong style=3D"color:#000000;font-weight:bold;text-decoration:n=
+one;font-style:normal;">=F0=9F=91=89 QUERO ENTRAR NO GRUPO VIP</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+  <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D"fo=
+nt-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:brea=
+k-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module_17591806983451"=
+ class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" =
+style=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs=
+-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_cos_=
+wrapper_module_17591806983451_" class=3D"hs_cos_wrapper hs_cos_wrapper_widg=
+et hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: inher=
+it; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-cos-=
+type=3D"rich_text"><h4 style=3D"font-size:15px; margin:0; line-height:150%"=
+><span style=3D"text-decoration: underline;"><span style=3D"color: #000000;=
+ text-decoration: underline;">=E2=9D=8C <strong>ERRO 2: Esperar pra se prep=
+arar</strong></span></span></h4>
+<p style=3D"line-height:175%">&nbsp;</p>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-5ed2=
+40ec-c241-4d59-96fe-911e1358dc5a"><span style=3D"color: #000000;"><em>=E2=
+=80=9CDepois eu entendo o que vem a=C3=AD.=E2=80=9D</em></span></div>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-931c=
+548b-fb8a-4fb9-8400-4f025b35a934"><span style=3D"color: #000000;">O problem=
+a? Quem deixa pra entender depois, <strong>n=C3=A3o aproveita o que t=C3=A1=
+ rolando agora</strong>.</span></div>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-e456=
+a46f-7874-436f-83d8-e62f9519b8e9"><span style=3D"color: #000000;">No grupo =
+VIP j=C3=A1 est=C3=A3o saindo conte=C3=BAdos de prepara=C3=A7=C3=A3o do que=
+ vai ser revelado no dia <strong>27/10</strong>.</span></div>
+<p style=3D"font-size:14px; line-height:150%">&nbsp;</p>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-13df=
+81fc-7076-4d4d-82ec-954f8bc98879"><span style=3D"color: #000000;">=E2=98=91=
+=EF=B8=8F <strong>Solu=C3=A7=C3=A3o:</strong> entra no grupo e acompanha os=
+ conte=C3=BAdos de aquecimento. =C3=89 l=C3=A1 que o futuro come=C3=A7a.</s=
+pan></div></div></div></td></tr></tbody></table>
+  <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D"fo=
+nt-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:brea=
+k-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module_17611545999733"=
+ class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" =
+style=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs=
+-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><table align=3D"ce=
+nter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation=
+" style=3D"border-collapse:separate!important">
+    <tbody><tr>
+      <td align=3D"center" valign=3D"middle" bgcolor=3D"#02C59B" style=3D"f=
+ont-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:bre=
+ak-word; border-radius:7px; cursor:auto; background-color:#02C59B; mso-padd=
+ing-alt:12px 18px">
+        <a href=3D"https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w0=
+4/VVZ1Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz7-5nXHCW50kH_H6lZ3ntW32mJWB46X=
+rywV_Tb7z9f8WP0MDYF05v-rYGW6BKH5C1Hyrw-N7vl83SxpyTyW76k68X5sd8tbW30ysNG271g=
+twN48dK55_hzh_W3XtFZM2CNXt6W26YxYy3xCkM7W6kqhgR4YwV_jW1l3yMY8ChHkxW3DvXjv1y=
+QGcqW3LT7F-5hc3crV97Qph2bx99pW9lCd3m9b8h8GW48_SzN5cjqdYW280MfP8YvTPFW5NnTnZ=
+5kGDmZW8wfCz55nYcLJVmrBFB6GH-9VW14zwQy9cwyYtW6Sc5QB5pqx4TW5W--pv5v2_3TW16sg=
+P-53BrP4W5W-hNj3WCcqPW91g7N69b4zqBW464kZs3LTPZhW8T8QBJ3vTf1gW3mRxWZ49dPbDVz=
+Y5Cd6gx6z6W7npND68W_q4Tf1lg2cq04" target=3D"_blank" style=3D"color:#00a4bd;=
+ font-size:16px; font-family:Arial, sans-serif; Margin:0; text-transform:no=
+ne; text-decoration:none; padding:12px 18px; display:block" data-hs-link-id=
+=3D"1" data-hs-link-id-v2=3D"hq7Wv7Oh">
+          <strong style=3D"color:#000000;font-weight:bold;text-decoration:n=
+one;font-style:normal;">=F0=9F=91=89 QUERO FAZER PARTE DO GRUPO VIP</strong=
+>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+  <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D"fo=
+nt-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:brea=
+k-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module_17611546578044"=
+ class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" =
+style=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs=
+-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_cos_=
+wrapper_module_17611546578044_" class=3D"hs_cos_wrapper hs_cos_wrapper_widg=
+et hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: inher=
+it; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-cos-=
+type=3D"rich_text"><h4 style=3D"font-size:15px; margin:0; line-height:175%"=
+><span style=3D"text-decoration: underline;"><span style=3D"color: #000000;=
+ text-decoration: underline;">=E2=9D=8C <strong>ERRO 3: N=C3=A3o estar onde=
+ as oportunidades acontecem</strong></span></span></h4>
+<p style=3D"line-height:175%">&nbsp;</p>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-4691=
+b680-1880-4343-a946-a740f7d0e3e0"><span style=3D"color: #000000;"><em>=E2=
+=80=9CVou ver pelas redes.=E2=80=9D</em></span></div>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-cf3c=
+022d-a7d9-42ae-8a17-65794ed5140b"><span style=3D"color: #000000;">O problem=
+a? O grupo =C3=A9 <strong>onde tudo acontece primeiro</strong> e quem fica =
+fora, s=C3=B3 v=C3=AA o resultado depois.</span></div>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-6eb9=
+b2ec-0b2d-4b1c-a12d-17dd674928a6"><span style=3D"color: #000000;">=E2=98=91=
+=EF=B8=8F <strong>Solu=C3=A7=C3=A3o:</strong> entra no grupo e garante aces=
+so antecipado, bastidores e conte=C3=BAdos exclusivos da Black Friday Rocke=
+tseat.</span></div></div></div></td></tr></tbody></table>
+  <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D"fo=
+nt-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:brea=
+k-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module_17611546980555"=
+ class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" =
+style=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs=
+-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><table align=3D"ce=
+nter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation=
+" style=3D"border-collapse:separate!important">
+    <tbody><tr>
+      <td align=3D"center" valign=3D"middle" bgcolor=3D"#02C59B" style=3D"f=
+ont-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:bre=
+ak-word; border-radius:7px; cursor:auto; background-color:#02C59B; mso-padd=
+ing-alt:12px 18px">
+        <a href=3D"https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w0=
+4/VVZ1Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz7-5nXHCW50kH_H6lZ3lCW385Zvp2B9=
+9sWW6dV93d7NfTZlW49CT6b5c-9XVW3NqbBB3sGcnCW709rQF4Yrc2GN3wks_nLZ9BTW45zD8M5=
+dWBHMW2bM1Pn5__JhZW7ylhB14wWWpjN1SwgGT_RH9XW89lvFl2ClSqCW3fCZx-332CzmW7Djn_=
+K1x7jnHW4101gB4yYf4bW1XYgG976kZXZN7d60f-5pLb5N187Ncm6L6GQW30RgQs4BKGSbW87Vn=
+rG5qvHZkW4M-RZv85FgCzN8pnfG-sn8TdVx6KGK1CXmr_W6htwfl5vLJvZV66MpB6J8ShmW1cPx=
+9f1fq-MmW6mBTS79ftGXxW73lrNd5n2CLqN65Q24vZK12CW4s-JZP4dQ260W7vTXSJ4ZGcGZN47=
+7brwdSTwcW6Qdl3l9lvt2vf5rQTNb04" target=3D"_blank" style=3D"color:#00a4bd; =
+font-size:16px; font-family:Arial, sans-serif; Margin:0; text-transform:non=
+e; text-decoration:none; padding:12px 18px; display:block" data-hs-link-id=
+=3D"2" data-hs-link-id-v2=3D"iyrNfFWz">
+          <strong style=3D"color:#000000;font-weight:bold;text-decoration:n=
+one;font-style:normal;">=F0=9F=91=89 ENTRAR AGORA NO GRUPO VIP</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_17518164311093" class=3D"hse-section" style=3D"padding=
+-left:10px; padding-right:10px">
+   =20
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; margin:0 auto; background-color:#ffffff" bgcolor=3D"#ffffff">
+   =20
+    <!--[if (mso)|(IE)]>
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-1751816431109-0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:b=
+reak-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module_176115470822=
+26" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modul=
+e" style=3D"color: inherit; font-size: inherit; line-height: inherit;" data=
+-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_c=
+os_wrapper_module_17611547082226_" class=3D"hs_cos_wrapper hs_cos_wrapper_w=
+idget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: in=
+herit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-c=
+os-type=3D"rich_text"><div style=3D"font-size:14px; line-height:150%" data-=
+block-id=3D"block-23622df4-4fa2-4021-8f14-2bc61a732697"><span style=3D"colo=
+r: #000000;"><strong>=C3=9Altimo recado...</strong></span></div>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-2f01=
+8079-e712-492f-9aa1-b8aa9054b7ed"><span style=3D"color: #000000;">O futuro =
+da tecnologia n=C3=A3o espera quem deixa pra depois, ele recompensa quem de=
+cide se antecipar.</span></div>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-fcf6=
+a922-0ee1-4f93-9d08-9d81ffe059eb"><span style=3D"color: #000000;">E os prim=
+eiros a agir v=C3=A3o colher as melhores oportunidades do ano.</span></div>
+<p style=3D"font-size:14px; line-height:150%">&nbsp;</p>
+<div style=3D"font-size:14px; line-height:150%" data-block-id=3D"block-4971=
+f7c4-929d-4ca8-85b6-71f64a90675e"><span style=3D"color: #000000;">Nos vemos=
+ l=C3=A1. =F0=9F=92=9C</span></div></div></div></td></tr></tbody></table>
+<div id=3D"hs_cos_wrapper_module_17586342678413" class=3D"hs_cos_wrapper hs=
+_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; fo=
+nt-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget=
+" data-hs-cos-type=3D"module"><table class=3D"hse-image-wrapper" role=3D"pr=
+esentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0">
+  <tbody>
+    <tr>
+      <td class=3D"hs_padded" align=3D"center" valign=3D"top" style=3D"font=
+-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align=
+:center; padding:10px 20px; font-size:0px">
+        <img alt=3D"assinatura_de_email-1" src=3D"https://hs-21922407.f.hub=
+spotemail.net/hub/21922407/hubfs/assinatura_de_email-1.png?width=3D1120&amp=
+;upscale=3Dtrue&amp;name=3Dassinatura_de_email-1.png" style=3D"outline:none=
+; text-decoration:none; max-width:100%; font-size:16px" width=3D"560" align=
+=3D"middle">
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_172132972922311" class=3D"hse-section" style=3D"paddin=
+g-left:10px; padding-right:10px">
+   =20
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; margin:0 auto; background-color:#e1e1e6" bgcolor=3D"#e1e1e6">
+   =20
+    <!--[if (mso)|(IE)]>
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#e1e1e6">
+      <tr style=3D"background-color:#e1e1e6;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-1721329729223-0" class=3D"hse-column hse-size-12">
+  <div id=3D"hs_cos_wrapper_module_172132972922310" class=3D"hs_cos_wrapper=
+ hs_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit;=
+ font-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"wid=
+get" data-hs-cos-type=3D"module"><table class=3D"hse-image-wrapper" role=3D=
+"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0">
+  <tbody>
+    <tr>
+      <td class=3D"hs_padded" align=3D"center" valign=3D"top" style=3D"font=
+-family:Arial, sans-serif; color:#23496d; word-break:break-word; text-align=
+:center; padding:24px 20px; font-size:0px">
+        <a href=3D"https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113/d2Bc-w0=
+4/VVZ1Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fzb23qn9qW95jsWP6lZ3mzW87Qj1Z4PY=
+TfBW7zmKLF5FZJdYW3bcPX17Dl2LZW4Zf25P7fWpl0W8vCXgn4s5ggVW7NrBxl2cvzkQW16qQpX=
+133ZKdW5yFJY52bZBrgW6vn9JK4P42c1W4l90Sz2VwP-vN1RmwdZ-4tC_W8SLRZ11QGXyPW3Qnf=
+Qd2LcffNW33NqVy19QDbpW3YKkhM59T1G0W3sygkV66znQPN7TL-B3nQDF8VvqQrl5hnJXbW3T_=
+y4z64t-ZZW7dxnFL19cPb3W2klN95492NSfW2XYxcv3jR28_W8ZHjP525vlhdW4_V3Qt8MfkW_N=
+47vhmPgJQ5YW5VlHTv5QNhsbW379fdL3J1RNJW1cNrcv78-XwDF8CzVLF3s2RW6VfmmY97swlrf=
+4tjfnH04" target=3D"_blank" style=3D"color:#00a4bd" data-hs-link-id=3D"0" d=
+ata-hs-link-id-v2=3D"8pnN9vRp">
+        <img alt=3D"Icon2" src=3D"https://hs-21922407.f.hubspotemail.net/hu=
+b/21922407/hubfs/Icon2.png?width=3D46&amp;upscale=3Dtrue&amp;name=3DIcon2.p=
+ng" style=3D"outline:none; text-decoration:none; border:none; max-width:100=
+%; font-size:16px" width=3D"23" align=3D"middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_172132973161613" class=3D"hse-section" style=3D"paddin=
+g-left:10px; padding-right:10px">
+   =20
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; margin:0 auto; background-color:#e1e1e6" bgcolor=3D"#e1e1e6">
+   =20
+    <!--[if (mso)|(IE)]>
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#e1e1e6">
+      <tr style=3D"background-color:#e1e1e6;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:300px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"300" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:300px">
+<![endif]-->
+<div id=3D"column-1721329731616-0" class=3D"hse-column hse-size-6">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:b=
+reak-word; padding:12px 20px"><div id=3D"hs_cos_wrapper_module_172132973161=
+612" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modu=
+le" style=3D"color: inherit; font-size: inherit; line-height: inherit;" dat=
+a-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><table role=3D=
+"presentation" class=3D"hse-footer hse-secondary" width=3D"100%" cellpaddin=
+g=3D"0" cellspacing=3D"0" style=3D"font-family:Arial, sans-serif; font-size=
+:12px; line-height:135%; color:#23496d; margin-bottom:0; padding:0">
+  <tbody>
+    <tr>
+      <td align=3D"center" valign=3D"top" style=3D"font-family:Arial, sans-=
+serif; font-size:15px; color:#23496d; word-break:break-word; text-align:cen=
+ter; margin-bottom:0; line-height:135%; padding:10px 20px">
+          <p style=3D"text-align: left; font-size: 12px; line-height: 125%;=
+"><span style=3D"color: #7c7c8a;">Rocketseat, Rua Guilherme Gemballa, 260, =
+Rio do Sul, SC, 89160-188, Brasil.</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+<!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:300px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"300" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:300px">
+<![endif]-->
+<div id=3D"column-1721329731616-1" class=3D"hse-column hse-size-6">
+ =20
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_172132973376416" class=3D"hse-section" style=3D"paddin=
+g-left:10px; padding-right:10px">
+   =20
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; margin:0 auto; background-color:#e1e1e6" bgcolor=3D"#e1e1e6">
+   =20
+    <!--[if (mso)|(IE)]>
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#e1e1e6">
+      <tr style=3D"background-color:#e1e1e6;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:300px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"300" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:300px">
+<![endif]-->
+<div id=3D"column-1721329733764-0" class=3D"hse-column hse-size-6">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:b=
+reak-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module_172132973376=
+414" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modu=
+le" style=3D"color: inherit; font-size: inherit; line-height: inherit;" dat=
+a-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><table role=3D=
+"presentation" class=3D"hse-footer hse-secondary" width=3D"100%" cellpaddin=
+g=3D"0" cellspacing=3D"0" style=3D"font-family:Arial, sans-serif; font-size=
+:12px; line-height:135%; color:#23496d; margin-bottom:0; padding:0">
+  <tbody>
+    <tr>
+      <td align=3D"center" valign=3D"top" style=3D"font-family:Arial, sans-=
+serif; font-size:15px; color:#23496d; word-break:break-word; text-align:cen=
+ter; margin-bottom:0; line-height:135%; padding:10px 20px">
+          <p style=3D"font-size: 12px; line-height: 200%; text-align: left;=
+"><span style=3D"color: #7c7c8a;"><span style=3D"font-family: Arial, sans-s=
+erif;"><a href=3D"https://hs-21922407.s.hubspotemail.net/hs/preferences-cen=
+ter/pt-br/direct?data=3DW2nXS-N30h-zcW3JRvBZ43R1gWW41D3741Bw074W2zFj0-3jdJv=
+kW3GWN2l1Swg9-W1L3JC132GnQ4W3QRj0C3SPT2RW2r39bB2r58HpW3QFH-W1_l8kpW1Qs5fV1_=
+r4K4W1Qg3CS4pDT6WW3XLsmV4002m5W4cs-dB2Yw_VZW4kkGBm32jzCWW3z2VC63d0Gr2W1NdCC=
+K3M91j-W3Y2Bqs253K-RW2KTKyc3QK3V0W45PzCr3HfvSLW3SNZMB36jbWMW2PzWnw3bfG8vW2K=
+QnLM38ChJRW4pn90F2PKs92W386ncD2nHx0qW1X8zcs4rwpB1W4pz-M93LXdMHW2MnMjt4pqC4l=
+W38B0Z42Mk31tW1Vy_YH2zV8FDW3VS1Ns43RX1VW3T0WnZ2TLLNcW348WM234qgcqW4mCsXg3JR=
+vGZW3DXSN_2qS3T-W45VF3n3ZXKkHW4t8zYF3JSJbmW43QdZ81-X7hZW1_r3zc1Qc_pPW1Vbnnx=
+3JPls2W3XyWpF2KpT6hW1ZcfHy3T4zsJW4mtlFJ3d3tclW3d0dCn2w13w7W4rkrH_41SYrDW1Bm=
+WMB38x6SFW2-J3Bx1V8j08W4tlxMZ2p96slW2r7Kf32-9WBQW2vK1Pv1X6vxLW4rqTKZ2zVFgDW=
+3R4mws1Zc_Pp0&amp;_hsenc=3Dp2ANqtz-94ZRhaIcvn_x84sGI-yOAUOMO8GsVhhLC6pjOwue=
+s8ekEDQC-bEj98tVnOPU_-5pT1mkHGkPSkPabyxnoCPv3ijx54SQ&amp;_hsmi=3D386405884"=
+ style=3D"color:#7c7c8a" data-unsubscribe=3D"true" data-hs-link-id=3D"0" da=
+ta-hs-link-id-v2=3D"SFRZzEXk" target=3D"_blank">Cancelar inscri=C3=A7=C3=A3=
+o</a>&nbsp;</span></span></p>
+<p style=3D"font-size: 12px; line-height: 200%; text-align: left;"><span st=
+yle=3D"color: #7c7c8a;"><span style=3D"font-family: Arial, sans-serif;"><a =
+href=3D"https://hs-21922407.s.hubspotemail.net/hs/preferences-center/pt-br/=
+page?data=3DW2nXS-N30h-zcW3JRvBZ43R1gWW41D3741Bw074W2zFj0-3jdJvkW3GWN2l1Swg=
+9-W1L3JC132GnQ4W3QRj0C3SPT2RW2r39bB2r58HpW3QFH-W1_l8kpW1Qs5fV1_r4K4W1Qg3CS4=
+pDT6WW3XLsmV4002m5W4cs-dB2Yw_VZW4kkGBm32jzCWW3z2VC63d0Gr2W1NdCCK3M91j-W3Y2B=
+qs253K-RW2KTKyc3QK3V0W45PzCr3HfvSLW3SNZMB36jbWMW2PzWnw3bfG8vW2KQnLM38ChJRW4=
+pn90F2PKs92W386ncD2nHx0qW1X8zcs4rwpB1W4pz-M93LXdMHW2MnMjt4pqC4lW38B0Z42Mk31=
+tW1Vy_YH2zV8FDW3VS1Ns43RX1VW3T0WnZ2TLLNcW348WM234qgcqW4mCsXg3JRvGZW3DXSN_2q=
+S3T-W45VF3n3ZXKkHW4t8zYF3JSJbmW43QdZ81-X7hZW1_r3zc1Qc_pPW1Vbnnx3JPls2W3XyWp=
+F2KpT6hW1ZcfHy3T4zsJW4mtlFJ3d3tclW3d0dCn2w13w7W4rkrH_41SYrDW1BmWMB38x6SFW2-=
+J3Bx1V8j08W4tlxMZ2p96slW2r7Kf32-9WBQW2vK1Pv1X6vxLW4rqTKZ2zVFgDW3R4mws1Zc_Pp=
+0&amp;_hsenc=3Dp2ANqtz-94ZRhaIcvn_x84sGI-yOAUOMO8GsVhhLC6pjOwues8ekEDQC-bEj=
+98tVnOPU_-5pT1mkHGkPSkPabyxnoCPv3ijx54SQ&amp;_hsmi=3D386405884" style=3D"co=
+lor:#7c7c8a" data-unsubscribe=3D"true" data-hs-link-id=3D"0" data-hs-link-i=
+d-v2=3D"qjPJqCop" target=3D"_blank">Gerenciar prefer=C3=AAncias</a></span>&=
+nbsp;</span></p>
+<p style=3D"font-size: 12px; line-height: 200%; text-align: left;"><span st=
+yle=3D"color: #7c7c8a;"><a href=3D"https://d2Bc-w04.na1.hubspotlinks.com/Ct=
+c/L0+113/d2Bc-w04/VVZ1Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8z2_3wqW69sMD-=
+6lZ3krW9j7SPK3pLHdkN7-rwmQ8-M71W6xB_kB1CwwsYW5RlS4b1SD-MjVQs6Pp3dbqzZW1gPSK=
+l3LLhvSW6_DLP13C4tQHW21KHHk4NmGP6W2yNthZ1dZ_gcW6gLcxs2CWtGBW91qvbk7hP7vpW4n=
+lfQl7wM0W4W1fZqXC8Pm11WW1B-jz_4h-SBSW8GpM1W4df8QhW8F6-bf8Dr7GRW3vFkNp59WGxl=
+W8WK1rK1zc0H6W2x0W_42HfkGDW7MSkMC8rtx3ff7967zW04" style=3D"font-family:Aria=
+l, sans-serif; font-size:12px; color:#7c7c8a" rel=3D"noopener" data-hs-link=
+-id=3D"0" data-hs-link-id-v2=3D"Dgsk7qAW" target=3D"_blank">Pol=C3=ADtica d=
+e Privacidade</a></span></p>
+      </td>
+    </tr>
+  </tbody>
+</table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+<!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:300px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"300" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:300px">
+<![endif]-->
+<div id=3D"column-1721329733764-1" class=3D"hse-column hse-size-6">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:b=
+reak-word; padding:20px"><div id=3D"hs_cos_wrapper_module_172132973376415" =
+class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" s=
+tyle=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs-=
+cos-general-type=3D"widget" data-hs-cos-type=3D"module"><table role=3D"pres=
+entation" align=3D"center" style=3D"width: auto; text-align: center; margin=
+: 0 auto; " class=3D"hs_cos_wrapper_type_social_module">
+  <tbody>
+    <tr>
+      <td class=3D"social-network-cell" align=3D"center" style=3D"font-fami=
+ly:Arial, sans-serif; font-size:15px; color:#23496d; word-break:break-word"=
+>
+        <table role=3D"presentation" align=3D"center" style=3D"width: auto;=
+ text-align: center; margin: 0 auto; " class=3D"hs_cos_wrapper_type_social_=
+module_single">
+          <tbody>
+            <tr>
+              <td class=3D"display_block_on_small_screens" align=3D"center"=
+ style=3D"font-family:Arial, sans-serif; font-size:15px; color:#23496d; wor=
+d-break:break-word; padding:8px 8px; line-height:1; vertical-align:middle" =
+valign=3D"middle">
+                <a href=3D"https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113=
+/d2Bc-w04/VVZ1Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8z2_3wqW69sMD-6lZ3n3W3=
+-qHlC7XgGSYW4DlqTV1B9fSkW64l2dZ5dgZL4W50xYbq9chWhmW1vJ-l93H9HL0W4k6b7n7Cl5P=
+YVnz8-X5b6-ByW5hmvMJ3Gr2SGVR8-ct6vn38FW6P7f2Y3hSVc0W1-RH276Wq6FDN6-87wXNMlv=
+GW958hPr92f1D-W4LFXFR3MK5zDW30M8282zkRtQW5_qYcH92qj6BW641Zg66kHxV-W1xF_5L4T=
+cV_rW3SsfYY73w-C1W874xp560TC85f76kj-W04" style=3D"color:#00a4bd; text-decor=
+ation:none !important" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"6OCijQON=
+" target=3D"_blank"><img src=3D"https://hs-21922407.f.hubspotemail.net/hub/=
+21922407/hubfs/instagram-1.png?height=3D68&amp;upscale=3Dtrue&amp;name=3Din=
+stagram-1.png" alt=3D"instagram-1" height=3D"34" style=3D"outline:none; tex=
+t-decoration:none; border:none; width:auto!important; height:34px!important=
+; vertical-align:middle" valign=3D"middle" width=3D"auto">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td><td class=3D"social-network-cell" align=3D"center" style=3D"font=
+-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:break-=
+word">
+        <table role=3D"presentation" align=3D"center" style=3D"width: auto;=
+ text-align: center; margin: 0 auto; " class=3D"hs_cos_wrapper_type_social_=
+module_single">
+          <tbody>
+            <tr>
+              <td class=3D"display_block_on_small_screens" align=3D"center"=
+ style=3D"font-family:Arial, sans-serif; font-size:15px; color:#23496d; wor=
+d-break:break-word; padding:8px 8px; line-height:1; vertical-align:middle" =
+valign=3D"middle">
+                <a href=3D"https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113=
+/d2Bc-w04/VVZ1Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8T2_3wqW6N1vHY6lZ3mqW7=
+zGqwl1Qh03DW1FDDZZ1jfvQJW3YQtMW4-HJr1W1W3B4R74LMjhW4hP-2S6lxWPFN5HzfrZmC34k=
+W4w8z3-79p5y4W4g-P518WZgSSW7TDJ-J75PXL_W3TRz8k6PYMnHVD6Lmr5NBW5VW2sJtsS20Bd=
+MyW7pVhXy4gfWvyW91Qr7v4QhhgZW7C7c3F8JFjvCW93hNvX426J2RW5tNbKL2l3nVKMB5Zj0NR=
+n4wW2JT1Nc8Fy9VWW8457Y52vtF0XW8Cs2nX4nW3-gW6Ddmzd98lBVFf64cmDq04" style=3D"=
+color:#00a4bd; text-decoration:none !important" data-hs-link-id=3D"0" data-=
+hs-link-id-v2=3D"tH/7JZPf" target=3D"_blank"><img src=3D"https://hs-2192240=
+7.f.hubspotemail.net/hub/21922407/hubfs/linkedin-1.png?height=3D68&amp;upsc=
+ale=3Dtrue&amp;name=3Dlinkedin-1.png" alt=3D"linkedin-1" height=3D"34" styl=
+e=3D"outline:none; text-decoration:none; border:none; width:auto!important;=
+ height:34px!important; vertical-align:middle" valign=3D"middle" width=3D"a=
+uto">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td><td class=3D"social-network-cell" align=3D"center" style=3D"font=
+-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:break-=
+word">
+        <table role=3D"presentation" align=3D"center" style=3D"width: auto;=
+ text-align: center; margin: 0 auto; " class=3D"hs_cos_wrapper_type_social_=
+module_single">
+          <tbody>
+            <tr>
+              <td class=3D"display_block_on_small_screens" align=3D"center"=
+ style=3D"font-family:Arial, sans-serif; font-size:15px; color:#23496d; wor=
+d-break:break-word; padding:8px 8px; line-height:1; vertical-align:middle" =
+valign=3D"middle">
+                <a href=3D"https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113=
+/d2Bc-w04/VVZ1Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8g2_3wqW5BW0B06lZ3mRW5=
+WfxM62zKSlgW8tTQJH4WxgR7N5D0JpXGxjMrW3Gljxn737VMHW34bP-P91Hlq8W2y-Vf49gvBZw=
+W180-Tg8tFvZ3W3Jl9nZ3S0tQZW8vq1bJ63Gg5VW90H2vy6v8Hn1N2gX9shSQMSmN82zTPfqfVS=
+fW3XzxrW65d1tjW4y2vpQ8JwGV2N1bbWpWLsvqQW1yrnrd6G_mG0W4KfxJQ9b4x3hW25rTtp2FN=
+GDgf1bZW2d04" style=3D"color:#00a4bd; text-decoration:none !important" data=
+-hs-link-id=3D"0" data-hs-link-id-v2=3D"jANJ0dQD" target=3D"_blank"><img sr=
+c=3D"https://hs-21922407.f.hubspotemail.net/hub/21922407/hubfs/discord-4.pn=
+g?height=3D68&amp;upscale=3Dtrue&amp;name=3Ddiscord-4.png" alt=3D"discord-4=
+" height=3D"34" style=3D"outline:none; text-decoration:none; border:none; w=
+idth:auto!important; height:34px!important; vertical-align:middle" valign=
+=3D"middle" width=3D"auto">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td><td class=3D"social-network-cell" align=3D"center" style=3D"font=
+-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:break-=
+word">
+        <table role=3D"presentation" align=3D"center" style=3D"width: auto;=
+ text-align: center; margin: 0 auto; " class=3D"hs_cos_wrapper_type_social_=
+module_single">
+          <tbody>
+            <tr>
+              <td class=3D"display_block_on_small_screens" align=3D"center"=
+ style=3D"font-family:Arial, sans-serif; font-size:15px; color:#23496d; wor=
+d-break:break-word; padding:8px 8px; line-height:1; vertical-align:middle" =
+valign=3D"middle">
+                <a href=3D"https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+113=
+/d2Bc-w04/VVZ1Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8z2_3wqW69sMD-6lZ3lWW4=
+vf7gw4SZQ53W8vJNmP7y4RfVW2cFxBS7kRX7-N8dqg8klGZByW690kVk8rd0_zW92NjGT1J9dYm=
+W61pd9f2cFktnW2JHXxH8nG1wZW8QqFF91Nl0LGW6gBV4d7lvlp4W564Qyf19v08WW3jnCf64Ql=
+jNsW6CBnVJ2gGBq0W1Lbn5y3WzZtjW3hH-c-4Tkwr5MBBjF4sVy3fW5LSMYT6_fgjQW5f5LW379=
+XQ54V5n3cN7mJlFsW41NtNw52V8wvdsH50R04" style=3D"color:#00a4bd; text-decorat=
+ion:none !important" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"BgRO9CyP" =
+target=3D"_blank"><img src=3D"https://hs-21922407.f.hubspotemail.net/hub/21=
+922407/hubfs/youtube-1.png?height=3D68&amp;upscale=3Dtrue&amp;name=3Dyoutub=
+e-1.png" alt=3D"youtube-1" height=3D"34" style=3D"outline:none; text-decora=
+tion:none; border:none; width:auto!important; height:34px!important; vertic=
+al-align:middle" valign=3D"middle" width=3D"auto">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td><td class=3D"social-network-cell" align=3D"center" style=3D"font=
+-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:break-=
+word">
+        <table role=3D"presentation" align=3D"center" style=3D"width: auto;=
+ text-align: center; margin: 0 auto; " class=3D"hs_cos_wrapper_type_social_=
+module_single">
+          <tbody>
+            <tr>
+              <td class=3D"display_block_on_small_screens" align=3D"center"=
+ style=3D"font-family:Arial, sans-serif; font-size:15px; color:#23496d; wor=
+d-break:break-word; padding:8px 8px; line-height:1; vertical-align:middle" =
+valign=3D"middle">
+                <a  href=3D"https://d2Bc-w04.na1.hubspotlinks.com/Ctc/L0+11=
+3/d2Bc-w04/VVZ1Vc4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCN99fz8z2_3wqW69sMD-6lZ3nXW=
+3--yM-4wX86LW14LBZd9bGvtCW9lmLjq4SV8cnW6tqP157Q3K39W8LbQFx4Lhc6nW2lN5B22y6v=
+8MW2fS-xt3PwQ5yW8mp1Gm6WMSjNW79v2dk6V_GK9V2vNPw7Y3zLwW1Cx0yf31v01BW65SFyG28=
+yK8bV_0mWk53K5GSW3Tr_N-59tjWWW84M3Hd92Z8YkW7kfDg_35Z1V6W1XR2Q54kGPwmW242CLd=
+8k7q2PW5lF_Bw2n-n1FW4JsK2W7W2SMGf1mfS7P04" style=3D"color:#00a4bd; text-dec=
+oration:none !important" data-hs-link-id=3D"0" data-hs-link-id-v2=3D"Ary008=
+9Y" target=3D"_blank"><img src=3D"https://hs-21922407.f.hubspotemail.net/hu=
+b/21922407/hubfs/tiktok.png?height=3D68&amp;upscale=3Dtrue&amp;name=3Dtikto=
+k.png" alt=3D"tiktok" height=3D"34" style=3D"outline:none; text-decoration:=
+none; border:none; width:auto!important; height:34px!important; vertical-al=
+ign:middle" valign=3D"middle" width=3D"auto">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+  </tbody>
+</table>
+</div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_172132973578218" class=3D"hse-section hse-section-last=
+" style=3D"padding-left:10px; padding-right:10px">
+   =20
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; margin:0 auto; background-color:#e1e1e6" bgcolor=3D"#e1e1e6">
+   =20
+    <!--[if (mso)|(IE)]>
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#e1e1e6">
+      <tr style=3D"background-color:#e1e1e6;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-1721329735782-0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#23496d; word-break:b=
+reak-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module_172132973578=
+217" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modu=
+le" style=3D"color: inherit; font-size: inherit; line-height: inherit;" dat=
+a-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_=
+cos_wrapper_module_172132973578217_" class=3D"hs_cos_wrapper hs_cos_wrapper=
+_widget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: =
+inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs=
+-cos-type=3D"rich_text"><p style=3D"font-size:10px; line-height:175%; text-=
+align:center" align=3D"center"><span style=3D"color: #7c7c8a;">Todos os dir=
+eitos reservados | www.rocketseat.com.br</span></p></div></div></td></tr></=
+tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div></div>
+          </td>
+        </tr>
+      </tbody></table>
+    </div>
+ =20
+<img src=3D"https://d2Bc-w04.na1.hubspotlinks.com/Cto/L0+113/d2Bc-w04/VVZ1V=
+c4f5CJZW1QVcH63pxmyyW1TDTHt5DZHWCW99fyX-8fYJ2H2YT1" alt=3D"" width=3D"1" he=
+ight=3D"1" border=3D"0" style=3D"display:none!important;min-height:1px!impo=
+rtant;width:1px!important;border-width:0!important;margin-top:0!important;m=
+argin-bottom:0!important;margin-right:0!important;margin-left:0!important;p=
+adding-top:0!important;padding-bottom:0!important;padding-right:0!important=
+;padding-left:0!important"></body></html>
+------=_Part_662709_1262941283.1761160071513--
+

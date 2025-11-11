@@ -1,0 +1,749 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:f504:b0:670:f42f:46e5 with SMTP id ib4csp1468658pxc;
+        Thu, 6 Nov 2025 15:09:08 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IF5d8hmYRErj6f3A6ouN721Kq3QXRo9kF1pf2NI82Q+QNr31qSsQsOnPiPqDyi6rU/VakGW
+X-Received: by 2002:a17:90b:4d8a:b0:32e:72bd:6d5a with SMTP id 98e67ed59e1d1-3434a19fcc1mr1799176a91.1.1762470548259;
+        Thu, 06 Nov 2025 15:09:08 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762470548; cv=none;
+        d=google.com; s=arc-20240605;
+        b=YrK79wysa7gxQBMbP+7IJo+3lwIXFoq8BA/2gRuciF3E0QOD9mqkCtzIPMC9UDAIUz
+         xkCJOuMTF3Lc/UrM9979xjLC1QWQYNiMSt9v/tJzS4B7e7zCmO0E7PRRphtSYBhgA7qD
+         I64razsHDJgvrqhTcBc4JsU1z7J3pg44pRVVYRsOKvjX8wOkEJeIR/5oeDCcoZ5IkG9W
+         0gnKEfaCpBbx/J84lXc6qwRmhUBw4hkatVLYmIYodO0NOixmim/JHSNXDO83x7BRUfrH
+         SIwjZlIsJYYl4QTGifaux7A02aZHJDgFkqV1ORQNkzGghQSyRP04+95f7lwXo8i4JZH3
+         gMUQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=date:message-id:reply-to:to:from:subject:mime-version:sender
+         :dkim-signature:dkim-signature;
+        bh=tnSG8NGiQlzU5pgD968oxzKH1IHEeZq1tKc39OEtABg=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=DatSu/UQS4Xsr7gC1UmMaipdgrMmGIURYL2nFhs3OR8vUnekaqhQhYCK2JgGWTbe8O
+         vrEboLMg4AG4PeQbmYnL9XIn89ag3D5xwqtKiVxytQeeP8O9bZFiqC/aH3FKLjpFgXpK
+         gTgkOOzGA4pzKwfvnCUhDFKFkcgkGeOtx1BtpoVAjcHpFZSbiPYHnhkPLu8Bh+Rktv5K
+         ymof178a6HWmdunwtFUtUw6iK/ewRcxpYM7/JSvIZ1kElfdN9U8Zc4ICzitvm4O1CufO
+         /QLqf60qBwAfLbjclGIlHwThZyDX1AUnx+t12edYOXv4JOmR1+xYJylmBnDftkp6g7iw
+         tBmg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk2 header.b=dVG8XSoU;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=F8ekXF9c;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.136 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+Return-Path: <bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so>
+Received: from c136.c09224bb.usw1.send.mailgun.net (c136.c09224bb.usw1.send.mailgun.net. [198.244.59.136])
+        by mx.google.com with UTF8SMTPS id 41be03b00d2f7-ba9029bba8fsi2060753a12.1433.2025.11.06.15.09.07
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Thu, 06 Nov 2025 15:09:08 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.136 as permitted sender) client-ip=198.244.59.136;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@notification.circle.so header.s=pdk2 header.b=dVG8XSoU;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=F8ekXF9c;
+       spf=pass (google.com: domain of bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so designates 198.244.59.136 as permitted sender) smtp.mailfrom="bounce+0f107a.64c17d-agenciatdx=gmail.com@notification.circle.so";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=circle.so
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=notification.circle.so; q=dns/txt; s=pdk2; t=1762470547; x=1762477747;
+ h=Date: Message-Id: Reply-To: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=tnSG8NGiQlzU5pgD968oxzKH1IHEeZq1tKc39OEtABg=;
+ b=dVG8XSoU0ekomHL4gSLzhU1qpmpNUantRbx533xgtma9lqQD3qBWGYxyZwjC/L+i0fuREZgrGxL8Gti+wMY2y/yD/MJlcGULPbG8NygP5dYC+48yitBlslnvCrXT1DBIWnTU9SP2E+pXWX4cq1NqBmHsvRKY+rkOmXZE76OX0Tpgys0eY5cxqZU6u1utFbyuyGTfvmk4I8mKe96Z++u2jt7ddGrIT8JL+MISWyQPLfYD69kD/SBZR/rGinawkMC2DhcH1B9imSEr1xZPKoE1Y01CcBwNo5Dju7/u0t7OpjNW+PE+iLxMCyEj1FAeHzmL+pIkVPE1anL/fVpxQF1V4A==
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1762470547; x=1762477747;
+ h=Date: Message-Id: Reply-To: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Sender: Sender: X-Feedback-Id;
+ bh=tnSG8NGiQlzU5pgD968oxzKH1IHEeZq1tKc39OEtABg=;
+ b=F8ekXF9c214rbpun7peE1FOO7y2mz8XsnipIHAzgHsYVWq48oocWN+g6d/0IEiWTbmmBePCGSjo4OSFAx7ZFVLtxZgAlDSUazH/2GHtCmqbD2lapoEmLI2CxJPHH8vgGxk6HjId0RL/iXFYorrGa6/sXj5PlRnCVYl5MLSge10c=
+X-Mailgun-Sid: WyIwOTNlOSIsImFnZW5jaWF0ZHhAZ21haWwuY29tIiwiNjRjMTdkIl0=
+X-Feedback-Id: no-reply@notification.circle.so::660e3b205c3e72e8db1f1517:mailgun
+Received: by 81e6c99a3303fcc2dc319522afe0a981423bde7eda279bd051559676378b9b78 with HTTP
+ id 690d2a93e8fb9b6a58fc5e72; Thu, 06 Nov 2025 23:09:07 GMT
+X-Mailgun-Sending-Ip-Pool-Name: Transactional Pool
+X-Mailgun-Sending-Ip-Pool: 67565f659e0296ea95ca87e0
+X-Mailgun-Sending-Ip: 198.244.59.136
+Sender: no-reply@notification.circle.so
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="83138ce88ca41cfe9f062ae175c02a101aa6940a22dcba4a945c7b15ecb4"
+Subject: DEPOIMENTO: Obrigado Tia Day
+From: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <no-reply@notification.circle.so>
+To: agenciatdx@gmail.com
+Reply-To: =?utf-8?b?Q29tdW5pZGFkZSBMZW5kw6FyaWE=?= <suporte@vidalendaria.com.br>
+Message-Id: <690d2a93b56ad_11a81320191224a@deployment-background-default-88bbbdbb6-pdpps.mail>
+Date: Thu, 06 Nov 2025 23:09:07 +0000
+X-Mailgun-Variables: {"community_id":87301}
+
+--83138ce88ca41cfe9f062ae175c02a101aa6940a22dcba4a945c7b15ecb4
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+-->
+
+-----------------------------------------------------------------
+DEPOIMENTO: Obrigado Tia Day=20
+( https://email.notification.circle.so/c/eJwUzjGOwyAQheHTQIcFY8BOQbGNrxHNMB=
+MHrW0sQqLN7Vfun97357rv76P0771wmqfROs0p-uwm1pLcFMFPNvhJP5NEISczeecdWeaY3ezCQ=
+yAEmAIEXVK8WQa8jRQi8t05nN0I1t0cgEflLcu51e8uRzeE-Xdt9X2wYXnge-tmnomIiaI5-Txf=
+w45l01t69n6-1PijYFGw5Hr1MrIMn8K4ycHYCg657gO1a6Bg2ZBqw15bqYbFFFSwsJy1XHQ1lVp=
+ZkavpBQ3jV7eEqxy5YOc_5e16ydej_iT4DwAA__-fh14H )
+
+-----------------------------------------------------------------
+
+RC=20
+( https://email.notification.circle.so/c/eJwUzjGOwyAQheHTQIcFY8BOQbGNrxHNMB=
+MHrW0sQqLN7Vfun97357rv76P0771wmqfROs0p-uwm1pLcFMFPNvhJP5NEISczeecdWeaY3ezCQ=
+yAEmAIEXVK8WQa8jRQi8t05nN0I1t0cgEflLcu51e8uRzeE-Xdt9X2wYXnge-tmnomIiaI5-Txf=
+w45l01t69n6-1PijYFGw5Hr1MrIMn8K4ycHYCg657gO1a6Bg2ZBqw15bqYbFFFSwsJy1XHQ1lVp=
+ZkavpBQ3jV7eEqxy5YOc_5e16ydej_iT4DwAA__-fh14H )
+
+
+Renato Canteiro
+Garcia Lhamas ( https://email.notification.circle.so/c/eJwUzj2OwyAQQOHTQGcL=
+xniAgmIbXyMamImD1n9ycLS5_cr909NX9nW9ttq-j8op-MFYzQldsZ61JOsRnDej8_qV0A2jySx=
+YYgjeEXg3RhQBFxlDQV0TRsNAccgjEj-spWAHMDZaAEfKGZZj2b-rbK3LVH7nc7827liedC2tCy=
+HnzDljd_BxvPuV6qKX9GrteKvhR8GkYCr77WVi6T-VaZGN6azUl33t86lguhRMHghteVp9JpplK=
+5Ua_yln5nt5p_qT4D8AAP__7CFOZA )=20
+
+Posted in
+Laborat=C3=B3rio de IA=20
+( https://email.notification.circle.so/c/eJwUzj2OwyAQQOHTQGcLxniAgmIbXyMamI=
+mD1n9ycLS5_cr909NX9nW9ttq-j8op-MFYzQldsZ61JOsRnDej8_qV0A2jySxYYgjeEXg3RhQBF=
+xlDQV0TRsNAccgjEj-spWAHMDZaAEfKGZZj2b-rbK3LVH7nc7827liedC2tCyHnzDljd_BxvPuV=
+6qKX9GrteKvhR8GkYCr77WVi6T-VaZGN6azUl33t86lguhRMHghteVp9JpplK5Ua_yln5nt5p_q=
+T4D8AAP__7CFOZA )
+
+-->
+
+Sobre a aula da professora Day de segunda de manh=C3=A3 (03/11/2025).
+
+https://email.notification.circle.so/c/eJwUzUuK7CAUANDV6CzBX2IcOHjwCPQqiqvX=
+VEn7Q03TtfumxmdwfM35LnG-HxHtoSXjFO2uPNdIg-V6F0qzTWn6shdcmz-4ZpcCdFK6TZmLBQ7=
+aGXfthka7G4YCjHTbDvjgHA4uBeOGC6GAKIahpfrOoczFgf9-9noXXDBccKe5HIdzDp3bl4atjT=
+VDTDTZ15xtEPmPiJOIM4fseh0reMCQI6RQEHqEFeJHiThTGKOWQcTZei2zLqP62nsl8vQJxvhCI=
+v9rczDaLTxD8REm_hLFnp9w9TXTHyv-AgAA___golps
+
+Eu tenho (quer dizer, tinha) 3 projetos no LOVABLE.
+
+Consegui migrar para o VERCEL.
+
+FASE 1: Tentei migrar para o VERCEL diretamente a partir do
+GITHUB.
+
+Deram uns erros que n=C3=A3o consegui entender os erros (porque sou
+Vibe Coder Benninger).
+
+FASE 2
+
+A dica do colega, sobre usar CLI foi =C3=BAtil tamb=C3=A9m. Instalei o CLI
+do GEMINI, do GITHUB e do VERCEL.
+
+Falei com o GEMINI para me ajudar, tipo, dizendo passo a passo, e
+me perguntando passo a passo, explicando para leigos o porqu=C3=AA deu
+erro, caso desse erro.
+
+FASE 3
+
+Olha que coisa linda: =E2=80=9CA implanta=C3=A7=C3=A3o falhou. Parece que h=
+=C3=A1 um
+conflito de depend=C3=AAncia com o react-qr-reader, que n=C3=A3o =C3=A9
+compat=C3=ADvel com a vers=C3=A3o 18 do React que seu projeto est=C3=A1 usa=
+ndo.=E2=80=9D
+
+Coloquei essa frase no LOVABLE e pedi para ele corrigir. O
+LOVABLE colocou o =E2=80=9Creact-zxing=E2=80=9D no lugar do =E2=80=9Creact-=
+qr-reader=E2=80=9D.
+
+FASE 4
+
+No CLI do GEMINI, sincronizei o clone que estava desatualizado, e
+tentei de novo.
+
+L=C3=81GRIMAS, de alegria.
+
+No VERCEL, eu at=C3=A9 atualizei o dom=C3=ADnio. 100% up and running.
+
+FASE 5
+
+Agora, vou cancelar o LOVABLE, contratar o CLAUDE CODE, e fritar
+no curso VIBE CODING.  #=F0=9F=94=A5NEW - VIBECODING=20
+( https://email.notification.circle.so/c/eJwUjkGOhCAQRU8jOw0ggixYzKav0amiSp=
+uMglE007efsPi7_15eLPt-51S_70RhdqNUgoI1UTkSHJSz2jg5GSc-wavFgvWs2XoXvZ0W7zRKP=
+_FsvGESKVgvSYMfcbJAb6VgVqOWyiutDXRGEh9b-e6ca48Qf9ez3Jl64gXurfbzjIiEaPuDjuMa=
+dkib2MKn1uPqxp9Ovzr9iqX1EhAPTyLYOBOcCYZY9gHPdmi7z6v0T0KOhVJexRlg5RwTVPrrjFy=
+buiHiCfo_AAD__9XmUtg )
+
+#SouVital=C3=ADcio
+
+Obrigado Tia Day @Day Cavalcanti @adaycavalcanti=20
+( https://email.notification.circle.so/c/eJwUzk2OhCAQQOHTwE5TVdKACxaz8Rqdgk=
+KbjD_Exs707SfuX16-dGzbtZf2fRYJ3g2AWoI1CZ3oHNBZMg4exulX8JYdgAEzesDE6Gac0Q6Ub=
+eQ8y6xLsCMI8TjEh2V5IrLHgQBHJDKsDEiu6_Hd8t66yOl3OY9rl07yzNfaOu9jjBKj7arU-u43=
+Lqtew6u1-lbDj6JJ0ZSO2yssuf8U4TXvwmfhPh1bH09F06Vo8g8RIkn6DLzkPRVu8qcMLPfyTvU=
+n0H8AAAD__zR2TwE )
+
+Grande abra=C3=A7o a todos.
+
+View post=20
+( https://email.notification.circle.so/c/eJwUzjGOwyAQheHTQIcFY8BOQbGNrxHNMB=
+MHrW0sQqLN7Vfun97357rv76P0771wmqfROs0p-uwm1pLcFMFPNvhJP5NEISczeecdWeaY3ezCQ=
+yAEmAIEXVK8WQa8jRQi8t05nN0I1t0cgEflLcu51e8uRzeE-Xdt9X2wYXnge-tmnomIiaI5-Txf=
+w45l01t69n6-1PijYFGw5Hr1MrIMn8K4ycHYCg657gO1a6Bg2ZBqw15bqYbFFFSwsJy1XHQ1lVp=
+ZkavpBQ3jV7eEqxy5YOc_5e16ydej_iT4DwAA__-fh14H )
+
+
+Change notification settings=20
+( https://email.notification.circle.so/c/eJxUz8uOmzAYQOGnMbtExua6YDEt41ErxV=
+GrzFDYRLZ_DzHYYHEZFT99lWW3Z3U-NTu3T2Y77gaqIqc4jqDKEhXnEOkqzjOS5DhN8uhRgSqLB=
+JclxhkFJdJUfRIlCkFFJolOITJVVmIgoqQyzQTc41gUMSU4LmNCEoESDNrb-XB62k5SqLFf5n2C=
+E-hPsdvtVBRSSpAyO3nwfj07YWxkq8e2-RXRF0QYIkzNz18QoM9fBoTVE4jFiLOa3VkuiDC_S2s=
+UImyf1l2uajFSI8rW0fj7f6nell0jkm3zqCdE67YBKx337Z_fo379NsmGefk9HSTB-bVW4VK_5r=
+xmrrv9OK5v3PHQhm4YQ9u80tb9fFxvD9vVPebNx3AJduDhY7jUbegaZnnzfvD618HfmOU3FbrhP=
+eHhJfChJZc-WirR60kZscFflOD-KX-Koq-K_AsAAP__rSaK9w )
+
+
+Unsubscribe from all emails=20
+( https://email.notification.circle.so/c/eJwUz8FumzAYAOCnMbdEtjGQHDh0I642KY=
+42pWVwqfz7d4mJDYhANfz0Vd7g-8wYwjq4ZftwWB6KlLIEy1wYVmBiS1bkXBQ0E0VyK_NMCGGM0=
+QXLrbGoLWWUs-wIn4ZBiokr8yNFro8pZLnGD8b0gaWcsiPjXGgiKNrJj1uww7IDbe7dPK4D7tB-=
+6tUvu8MBABAg3004TY990M4nvrwty_Qg6QvhknBpxqcXNdr9l0Pt7YB6dnpvxrCHmXA5reCdIVy=
+uw2OFh5kdWJLKZbzbgaRVU6OHoKbm39-7Pf0YoJYT_Mx64LS4VCaeq1OhKhna66_t8qqCik1s-3=
+ts6lPahN-3y_Xm26qjqn7vz9H3Kr7356qJbS29qt82Vf3Z1Kv06mpi278JFV-i6ht-7pK51J0dj=
+NML_ieCds_f0518lfw7AAD__8FugXM )
+--83138ce88ca41cfe9f062ae175c02a101aa6940a22dcba4a945c7b15ecb4
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w=
+3.org/TR/REC-html40/loose.dtd">
+<!--This email is only sent once on post creation we are only using post fo=
+r cache key.--><!-- Section // CSS  --><html>
+<head>
+<meta content=3D"text/html; charset=3DUTF-8" http-equiv=3D"Content-Type">
+
+
+<!--[if mso 12]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+<!--[if mso 14]>
+    <style type=3D"text/css">
+        .flexibleContainer{display:block !important; width:100% !important;=
+}
+    </style>
+<![endif]-->
+
+
+  <!-- Section // Post Header  -->
+ =20
+
+<style>body {
+height: 100% !important; margin: 0; padding: 0; width: 100% !important;
+}
+img {
+border: 0; outline: none; text-decoration: none;
+}
+=2EReadMsgBody {
+width: 100%;
+}
+=2EExternalClass {
+width: 100%;
+}
+=2EExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+body {
+-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;
+}
+body {
+background-color: #FFFFFF;
+}
+img {
+max-width: 500px; height: auto; border-radius: 4px;
+}
+@media only screen and (max-width: 480px) {
+  body {
+    width: 100% !important; min-width: 100vw !important;
+  }
+  .fullWidthCell {
+    width: 100% !important; min-width: 100% !important;
+  }
+  table[id=3D"emailBody"] {
+    width: 100% !important;
+  }
+  table[class=3D"flexibleContainer"] {
+    width: 100% !important;
+  }
+  img[class=3D"flexibleImage"] {
+    height: auto !important; width: 100% !important;
+  }
+  .responsive-column {
+    display: block !important; width: 100% !important;
+  }
+  table[class=3D"emailButton"] {
+    width: 100% !important;
+  }
+  td[class=3D"buttonContent"] {
+    padding: 0 !important;
+  }
+  td[class=3D"buttonContent"] a {
+    padding: 15px !important;
+  }
+  td[class=3D"textContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[class=3D"imageContentLast"] {
+    padding-top: 20px !important;
+  }
+  td[id=3D"bodyCell"] {
+    padding-top: 10px !important; padding-right: 10px !important; padding-l=
+eft: 10px !important;
+  }
+  .hide-mobile {
+    display: none !important;
+  }
+  table[class=3D"new-member-card"] {
+    width: 100% !important;
+  }
+  table[class=3D"fluid-table"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  td[class=3D"fluid-cell"] {
+    width: 100% !important; padding: 20px 0px 20px 0px !important;
+  }
+  img[class=3D"fluid-image"] {
+    width: 100% !important; height: auto !important;
+  }
+  img {
+    max-width: 100% !important;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .main {
+    width: 100% !important; padding-left: 16px !important; padding-right: 1=
+6px !important; box-sizing: border-box !important;
+  }
+}
+</style>
+</head>
+<body style=3D"height: 100% !important; width: 100% !important; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding: 0;" bg=
+color=3D"#FFFFFF">
+<center>
+  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"bodyTable" =
+width=3D"100%" style=3D"height: 100% !important; width: 100% !important; bo=
+rder-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-=
+text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0; padding:=
+ 0;" bgcolor=3D"#FFFFFF">
+    <tr>
+      <td align=3D"center" id=3D"bodyCell" valign=3D"top" style=3D"height: =
+100% !important; width: 100% !important; mso-table-lspace: 0pt; mso-table-r=
+space: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; mar=
+gin: 0; padding: 0 0 0px;">
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" id=3D"email=
+Body" class=3D"main" width=3D"100%" style=3D"border-collapse: separate; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%; border-radius: 4px;" bgcolor=3D"#FFFFFF">
+
+          <!-- Section // Headlines  -->
+          <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 1=
+00%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webki=
+t-text-size-adjust: 100%;">
+                <tr>
+                  <td class=3D"fullWidthCell" align=3D"center" valign=3D"to=
+p" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adj=
+ust: 100%; -webkit-text-size-adjust: 100%;">
+                    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ class=3D"fullWidthCell flexibleContainer" width=3D"600" style=3D"border-co=
+llapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-si=
+ze-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                      <tr>
+                        <td align=3D"center" class=3D"fullWidthCell" valign=
+=3D"top" width=3D"100%" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+                          <table class=3D"fullWidthCell" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: col=
+lapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                            <tr>
+                              <td class=3D"fullWidthCell" valign=3D"top" st=
+yle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: =
+100%; -webkit-text-size-adjust: 100%;">
+                                  <!-- <td style=3D"padding-bottom: 20px;">=
+ -->
+                                    <h2 class=3D"post-heading" style=3D"col=
+or: #202020; font-family: Helvetica; line-height: 1.2; font-size: 19px; fon=
+t-weight: 600; margin: 20px 0; padding: 0;" align=3D"Left"><a href=3D"https=
+://email.notification.circle.so/c/eJwUzjGOwyAQheHTQIcFY8BOQbGNrxHNMBMHrW0sQ=
+qLN7Vfun97357rv76P0771wmqfROs0p-uwm1pLcFMFPNvhJP5NEISczeecdWeaY3ezCQyAEmAIE=
+XVK8WQa8jRQi8t05nN0I1t0cgEflLcu51e8uRzeE-Xdt9X2wYXnge-tmnomIiaI5-Txfw45l01t=
+69n6-1PijYFGw5Hr1MrIMn8K4ycHYCg657gO1a6Bg2ZBqw15bqYbFFFSwsJy1XHQ1lVpZkavpBQ=
+3jV7eEqxy5YOc_5e16ydej_iT4DwAA__-fh14H" style=3D"-ms-text-size-adjust: 100%=
+; -webkit-text-size-adjust: 100%; text-decoration: none; color: #242424;">D=
+EPOIMENTO: Obrigado Tia Day</a></h2>
+                                    <table align=3D"left" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" class=3D"fullWidthCell" style=3D"padding-to=
+p: 20px; display: table; padding-left: 10px; padding-right: 10px; height: 1=
+00%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" width=3D"10=
+0%">
+                                      <tbody>
+                                        <tr>
+                                          <td width=3D"40" align=3D"left" s=
+tyle=3D"width: 40px; padding-bottom: 20px; mso-table-lspace: 0pt; mso-table=
+-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" =
+valign=3D"top">
+                                            <a href=3D"https://email.notifi=
+cation.circle.so/c/eJwUzjGOwyAQheHTQIcFY8BOQbGNrxHNMBMHrW0sQqLN7Vfun97357rv=
+76P0771wmqfROs0p-uwm1pLcFMFPNvhJP5NEISczeecdWeaY3ezCQyAEmAIEXVK8WQa8jRQi8t0=
+5nN0I1t0cgEflLcu51e8uRzeE-Xdt9X2wYXnge-tmnomIiaI5-Txfw45l01t69n6-1PijYFGw5H=
+r1MrIMn8K4ycHYCg657gO1a6Bg2ZBqw15bqYbFFFSwsJy1XHQ1lVpZkavpBQ3jV7eEqxy5YOc_5=
+e16ydej_iT4DwAA__-fh14H" style=3D"text-decoration: none; -ms-text-size-adju=
+st: 100%; -webkit-text-size-adjust: 100%;">
+                                                <div class=3D"user-member-i=
+nitial">RC</div>
+                                            </a>
+                                          </td>
+                                          <td class=3D"postAuthorCell" styl=
+e=3D"padding-bottom: 20px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -m=
+s-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding-top: 0px;=
+ padding-left: 10px;" align=3D"left" valign=3D"top">
+                                            <p class=3D"post-author-name" s=
+tyle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-fa=
+mily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; fo=
+nt-size: 14px; color: #3b3b3b; text-decoration: none; line-height: 17px; fo=
+nt-weight: 600; margin: 2px 0 5px; padding: 0;"><a href=3D"https://email.no=
+tification.circle.so/c/eJwUzj2OwyAQQOHTQGcLxniAgmIbXyMamImD1n9ycLS5_cr909NX=
+9nW9ttq-j8op-MFYzQldsZ61JOsRnDej8_qV0A2jySxYYgjeEXg3RhQBFxlDQV0TRsNAccgjEj-=
+spWAHMDZaAEfKGZZj2b-rbK3LVH7nc7827liedC2tCyHnzDljd_BxvPuV6qKX9GrteKvhR8GkYC=
+r77WVi6T-VaZGN6azUl33t86lguhRMHghteVp9JpplK5Ua_yln5nt5p_qT4D8AAP__7CFOZA" s=
+tyle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-de=
+coration: none; color: #3b3b3b;">Renato Canteiro Garcia Lhamas</a></p>
+                                            <p class=3D"post-author-space" =
+style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; font-f=
+amily: system-ui,-apple-system, 'SF Pro Text',Helvetica,Arial,sans-serif; f=
+ont-size: 12px; color: #6e7a91; text-decoration: none; line-height: 18px; m=
+argin: 0; padding: 0;">
+                                              <a href=3D"https://email.noti=
+fication.circle.so/c/eJwUzj2OwyAQQOHTQGcLxniAgmIbXyMamImD1n9ycLS5_cr909NX9n=
+W9ttq-j8op-MFYzQldsZ61JOsRnDej8_qV0A2jySxYYgjeEXg3RhQBFxlDQV0TRsNAccgjEj-sp=
+WAHMDZaAEfKGZZj2b-rbK3LVH7nc7827liedC2tCyHnzDljd_BxvPuV6qKX9GrteKvhR8GkYCr7=
+7WVi6T-VaZGN6azUl33t86lguhRMHghteVp9JpplK5Ua_yln5nt5p_qT4D8AAP__7CFOZA" sty=
+le=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-deco=
+ration: none; color: #6e7a91; line-height: 16px; display: block; overflow: =
+hidden; word-break: break-word;">Posted in Laborat=C3=B3rio de IA</a>
+                                            </p>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  <!-- </td> -->
+
+                                <table class=3D"fullWidthCell" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collaps=
+e: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                  <tr>
+                                    <td class=3D"fullWidthCell" valign=3D"t=
+op" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-ad=
+just: 100%; -webkit-text-size-adjust: 100%;">
+                                    </td>
+                                  </tr>
+                                </table>
+<!-- // CONTENT TABLE -->
+                              </td>
+                            </tr>
+                          </table>
+<!-- // CONTENT TABLE -->
+                        </td>
+                      </tr>
+                    </table>
+<!-- // FLEXIBLE CONTAINER -->
+                  </td>
+                </tr>
+              </table>
+<!-- // CENTERING TABLE -->
+            </td>
+          </tr>
+<!-- // MODULE ROW -->
+
+  <!-- Section // Post Content -->
+  <tr>
+  <td align=3D"center" valign=3D"top" style=3D"mso-table-lspace: 0pt; mso-t=
+able-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100=
+%;">
+    <!-- CENTERING TABLE // -->
+    <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso-table-lspac=
+e: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-siz=
+e-adjust: 100%;">
+      <tr>
+        <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" style=
+=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100=
+%; -webkit-text-size-adjust: 100%;">
+          <!-- FLEXIBLE CONTAINER // -->
+          <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"=
+fullWidthCell flexibleContainer" width=3D"600" style=3D"border-collapse: co=
+llapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust:=
+ 100%; -webkit-text-size-adjust: 100%;">
+            <tr>
+              <td class=3D"fullWidthCell" valign=3D"top" width=3D"600" styl=
+e=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 10=
+0%; -webkit-text-size-adjust: 100%;">
+                <!--[if gte MSO 9]>
+                  <table width=3D"640">
+                     <tr>
+                        <td>
+                <![endif]-->
+                <!-- CONTENT TABLE // -->
+                <table class=3D"fullWidthCell" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse; mso=
+-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -web=
+kit-text-size-adjust: 100%;">
+                  <tr>
+                    <td class=3D"fullWidthCell no-padding imageContent" val=
+ign=3D"top" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text=
+-size-adjust: 100%; -webkit-text-size-adjust: 100%; padding: 0px;">
+                          <div class=3D"trix-content tiptap-content" style=
+=3D'font-size: 16px; line-height: 26px; color: #3f4248; margin: 0; font-wei=
+ght: normal; text-decoration: none; -ms-text-size-adjust: 100%; -webkit-tex=
+t-size-adjust: 100%; font-family: "SF Pro Text", -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; padding: 0;'>
+                            <div>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Sobre a aula da professora Day de s=
+egunda de manh=C3=A3 (03/11/2025).</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;"><a href=3D"https://email.notificati=
+on.circle.so/c/eJwUzUuK7CAUANDV6CzBX2IcOHjwCPQqiqvXVEn7Q03TtfumxmdwfM35LnG-=
+HxHtoSXjFO2uPNdIg-V6F0qzTWn6shdcmz-4ZpcCdFK6TZmLBQ7aGXfthka7G4YCjHTbDvjgHA4=
+uBeOGC6GAKIahpfrOoczFgf9-9noXXDBccKe5HIdzDp3bl4atjTVDTDTZ15xtEPmPiJOIM4fseh=
+0reMCQI6RQEHqEFeJHiThTGKOWQcTZei2zLqP62nsl8vQJxvhCIv9rczDaLTxD8REm_hLFnp9w9=
+TXTHyv-AgAA___golps" target=3D"_blank" rel=3D"noopener noreferrer" style=3D=
+"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; color: #242424=
+;">https://membros.academialendaria.ai/m/lessons/pronto-socorro?classId=3D7=
+980</a></p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Eu tenho (quer dizer, tinha) 3 proj=
+etos no LOVABLE.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Consegui migrar para o VERCEL.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">FASE 1: Tentei migrar para o VERCEL=
+ diretamente a partir do GITHUB.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Deram uns erros que n=C3=A3o conseg=
+ui entender os erros (porque sou Vibe Coder Benninger).</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">FASE 2</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">A dica do colega, sobre usar CLI fo=
+i =C3=BAtil tamb=C3=A9m. Instalei o CLI do GEMINI, do GITHUB e do VERCEL.</=
+p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Falei com o GEMINI para me ajudar, =
+tipo, dizendo passo a passo, e me perguntando passo a passo, explicando par=
+a leigos o porqu=C3=AA deu erro, caso desse erro.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">FASE 3</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Olha que coisa linda: =E2=80=9CA im=
+planta=C3=A7=C3=A3o falhou. Parece que h=C3=A1 um conflito de depend=C3=AAn=
+cia com o react-qr-reader, que n=C3=A3o =C3=A9 compat=C3=ADvel com a vers=
+=C3=A3o 18 do React que seu projeto est=C3=A1 usando.=E2=80=9D</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Coloquei essa frase no LOVABLE e pe=
+di para ele corrigir. O LOVABLE colocou o =E2=80=9Creact-zxing=E2=80=9D no =
+lugar do =E2=80=9Creact-qr-reader=E2=80=9D.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">FASE 4</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">No CLI do GEMINI, sincronizei o clo=
+ne que estava desatualizado, e tentei de novo.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">L=C3=81GRIMAS, de alegria.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">No VERCEL, eu at=C3=A9 atualizei o =
+dom=C3=ADnio. 100% up and running.</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">FASE 5</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Agora, vou cancelar o LOVABLE, cont=
+ratar o CLAUDE CODE, e fritar no curso VIBE CODING.  <a class=3D"entity" hr=
+ef=3D"https://email.notification.circle.so/c/eJwUjkGOhCAQRU8jOw0ggixYzKav0a=
+miSpuMglE007efsPi7_15eLPt-51S_70RhdqNUgoI1UTkSHJSz2jg5GSc-wavFgvWs2XoXvZ0W7=
+zRKP_FsvGESKVgvSYMfcbJAb6VgVqOWyiutDXRGEh9b-e6ca48Qf9ez3Jl64gXurfbzjIiEaPuD=
+juMadkib2MKn1uPqxp9Ovzr9iqX1EhAPTyLYOBOcCYZY9gHPdmi7z6v0T0KOhVJexRlg5RwTVPr=
+rjFybuiHiCfo_AAD__9XmUtg" target=3D"_blank" rel=3D"noopener noreferrer" sty=
+le=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; color: #2=
+42424;">#=F0=9F=94=A5NEW - VIBECODING </a> </p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">#SouVital=C3=ADcio</p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Obrigado Tia Day <a class=3D"mentio=
+n" href=3D"https://email.notification.circle.so/c/eJwUzk2OhCAQQOHTwE5TVdKAC=
+xaz8RqdgkKbjD_Exs707SfuX16-dGzbtZf2fRYJ3g2AWoI1CZ3oHNBZMg4exulX8JYdgAEzesDE=
+6Gac0Q6UbeQ8y6xLsCMI8TjEh2V5IrLHgQBHJDKsDEiu6_Hd8t66yOl3OY9rl07yzNfaOu9jjBK=
+j7arU-u43Lqtew6u1-lbDj6JJ0ZSO2yssuf8U4TXvwmfhPh1bH09F06Vo8g8RIkn6DLzkPRVu8q=
+cMLPfyTvUn0H8AAAD__zR2TwE" target=3D"_blank" rel=3D"noopener noreferrer" st=
+yle=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; color: #=
+242424;">@Day Cavalcanti @adaycavalcanti</a> </p>
+<p style=3D"-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; dis=
+play: block !important; margin: 1em 0;">Grande abra=C3=A7o a todos.</p>
+</div>
+                          </div>
+                          <p style=3D"-ms-text-size-adjust: 100%; -webkit-t=
+ext-size-adjust: 100%; margin: 1em 0;">
+                            <a class=3D"btn-primary" href=3D"https://email.=
+notification.circle.so/c/eJwUzjGOwyAQheHTQIcFY8BOQbGNrxHNMBMHrW0sQqLN7Vfun9=
+7357rv76P0771wmqfROs0p-uwm1pLcFMFPNvhJP5NEISczeecdWeaY3ezCQyAEmAIEXVK8WQa8j=
+RQi8t05nN0I1t0cgEflLcu51e8uRzeE-Xdt9X2wYXnge-tmnomIiaI5-Txfw45l01t69n6-1Pij=
+YFGw5Hr1MrIMn8K4ycHYCg657gO1a6Bg2ZBqw15bqYbFFFSwsJy1XHQ1lVpZkavpBQ3jV7eEqxy=
+5YOc_5e16ydej_iT4DwAA__-fh14H" style=3D'-ms-text-size-adjust: 100%; -webkit=
+-text-size-adjust: 100%; margin-top: 1rem !important; height: 38px !importa=
+nt; line-height: 39px !important; padding-left: 20px !important; padding-ri=
+ght: 20px !important; color: #FFFFFF !important; background-color: #242424 =
+!important; border-radius: 6px !important; font-size: 15px !important; text=
+-decoration: none !important; font-weight: 600 !important; text-align: cent=
+er !important; display: inline-block !important; cursor: pointer !important=
+; font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI"=
+, Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Em=
+oji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !important;'>=
+View post</a>
+                          </p>
+                    </td>
+                  </tr>
+                </table>
+<!-- // CONTENT TABLE -->
+                <!--[if gte MSO 9]>
+                      </td>
+                    </tr>
+                  </table>
+                <![endif]-->
+              </td>
+            </tr>
+          </table>
+<!-- // FLEXIBLE CONTAINER -->
+        </td>
+      </tr>
+    </table>
+<!-- // CENTERING TABLE -->
+  </td>
+</tr>
+<!-- // MODULE ROW -->
+
+
+
+
+
+
+  <!-- Section // Footer  -->
+            <tr>
+            <td class=3D"fullWidthCell" align=3D"center" valign=3D"top" sty=
+le=3D"padding-bottom: 24px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; -=
+ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+              <table class=3D"font-family-mailer-v2" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0" width=3D"600" style=3D"width: 600px; padding-top=
+: 48px; border-spacing: 0; border-collapse: collapse; mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: 100%; font-family: 'SF UI Text', 'SF Pro Text', -apple-system, BlinkMac=
+SystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-=
+serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Colo=
+r Emoji' !important;">
+  <tr>
+    <td height=3D"1" style=3D"border-bottom-width: 1px; border-bottom-color=
+: #D2D7DB; border-bottom-style: solid; line-height: 1px; font-size: 1px; ms=
+o-table-lspace: 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -we=
+bkit-text-size-adjust: 100%;">=C2=A0</td>
+  </tr>
+  <tr>
+    <td style=3D"padding-bottom: 48px; padding-top: 48px; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-=
+adjust: 100%;" align=3D"left">
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJxUz8uOmzAYQOGnMbtExua6YDEt4=
+1ErxVGrzFDYRLZ_DzHYYHEZFT99lWW3Z3U-NTu3T2Y77gaqIqc4jqDKEhXnEOkqzjOS5DhN8uhR=
+gSqLBJclxhkFJdJUfRIlCkFFJolOITJVVmIgoqQyzQTc41gUMSU4LmNCEoESDNrb-XB62k5SqLF=
+f5n2CE-hPsdvtVBRSSpAyO3nwfj07YWxkq8e2-RXRF0QYIkzNz18QoM9fBoTVE4jFiLOa3VkuiD=
+C_S2sUImyf1l2uajFSI8rW0fj7f6nell0jkm3zqCdE67YBKx337Z_fo379NsmGefk9HSTB-bVW4=
+VK_5rxmrrv9OK5v3PHQhm4YQ9u80tb9fFxvD9vVPebNx3AJduDhY7jUbegaZnnzfvD618HfmOU3=
+FbrhPeHhJfChJZc-WirR60kZscFflOD-KX-Koq-K_AsAAP__rSaK9w">Change notification=
+ settings</a>
+      =C2=A0=C2=A0
+      <a target=3D"_blank" style=3D"font-size: 14px; color: #717680; line-h=
+eight: 14px; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" h=
+ref=3D"https://email.notification.circle.so/c/eJwUz8FumzAYAOCnMbdEtjGQHDh0I=
+642KY42pWVwqfz7d4mJDYhANfz0Vd7g-8wYwjq4ZftwWB6KlLIEy1wYVmBiS1bkXBQ0E0VyK_NM=
+CGGM0QXLrbGoLWWUs-wIn4ZBiokr8yNFro8pZLnGD8b0gaWcsiPjXGgiKNrJj1uww7IDbe7dPK4=
+D7tB-6tUvu8MBABAg3004TY990M4nvrwty_Qg6QvhknBpxqcXNdr9l0Pt7YB6dnpvxrCHmXA5re=
+CdIVyuw2OFh5kdWJLKZbzbgaRVU6OHoKbm39-7Pf0YoJYT_Mx64LS4VCaeq1OhKhna66_t8qqCi=
+k1s-3ts6lPahN-3y_Xm26qjqn7vz9H3Kr7356qJbS29qt82Vf3Z1Kv06mpi278JFV-i6ht-7pK5=
+1J0djNML_ieCds_f0518lfw7AAD__8FugXM">Unsubscribe from all emails</a>
+    </td>
+  </tr>
+
+
+  <tr>
+    <td style=3D"padding-bottom: 48px; mso-table-lspace: 0pt; mso-table-rsp=
+ace: 0pt; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;" alig=
+n=3D"left">
+      <a href=3D"https://email.notification.circle.so/c/eJw0z0FugzAQheHTmB2=
+RZ2wMLLyoFHGNaOyZEKsYENhVc_uKVt1-b_HrxS3nuqbyfiT2Q280NOydjdBzIx56h7bXne2bl5=
+fRGjJPa7RmFgQhbYOGZwdMQwzcJO9GzUijCZ0jfgDQAAY1jIBoSVnNsi_bO8ta2kDxcz62unLL8=
+qS6lHYYQggcgmt33vfzliktzeJfpeynMh8KJ4UTXQvt-yK3uGWFUz3_VOEU0xEXaf8_JbmmxNDp=
+0XXgsFNmqiU_zq0eUZS5n7LyfCRW6C7PwqlmZe7ymz48zbLGRIW_ldXzhVe0-fL4EwAA___U-WQ=
+r" style=3D"display: inline-block; -ms-text-size-adjust: 100%; -webkit-text=
+-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+140px; height: 47px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/6c42=
+c3c0-55b0-40e8-aed0-6e7921f1649c/498x167.png" alt=3D"">
+      </a>
+      <a href=3D"https://email.notification.circle.so/c/eJwcjU2OrCAYAE8DOw1=
+_Ai5YvOSFa3Q--GibDAoRnIy3nzir2lSqYt3368jjfmV01kjGKTqtIjdIk-NGC2XYogz9uPWtUr=
+BGyYUvJqzS2AUUi0kmYFphoNnplaGAVYZFA744B8ulYHzlQiggimFqpd57OsYUIH5tZ70OnDC94=
+SpjsjaEgCHoqWFrfd4hF1rcZ4zWifxHhCfCtwL3vNW6lTTHuhPh-6hnIsJDa50Ij2lALp1In5HI=
+_73OMZ_xsf9ATwdbOmKGgT9Ese25PCX67cRvAAAA__9CJVXP" style=3D"display: inline-=
+block; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;">
+        <img loading=3D"lazy" border=3D"0" style=3D"display: block; width: =
+153px; height: 45px; outline: none; text-decoration: none; -ms-interpolatio=
+n-mode: bicubic; max-width: 500px; border-radius: 4px; border-width: 0;" sr=
+c=3D"http://cdn.mcauto-images-production.sendgrid.net/476f06e260665afe/5bf6=
+c9e4-17ee-4017-80e3-0984088995f5/153x45.png" alt=3D"">
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+
+            </td>
+          </tr>
+
+        </table>
+<!-- // EMAIL CONTAINER -->
+      </td>
+    </tr>
+  </table>
+</center>
+
+
+
+
+<img width=3D"1" height=3D"1" alt=3D"" src=3D"https://email.notification.ci=
+rcle.so/o/eJwUyFFugzAMANDTNH9UsWOc8JGzVHYcWDQCqINp3H7q7yt779fWzvvVLKcYPDjLT=
+AWiuZohMlL0I0X3lUWDaMHg52lGIgbFuY6-EKXKxtG1zJM3lCnoyGIvAEkQ0MMEiCQP8laPdb97=
+3c5BpXwv7_3abLA6y7WeQ0qqaqo8HHYcP88ubXXvLEvdSpPT_h7klw8-y97db8b_AAAA__--5Dq=
+1"></body>
+</html>
+
+
+--83138ce88ca41cfe9f062ae175c02a101aa6940a22dcba4a945c7b15ecb4--

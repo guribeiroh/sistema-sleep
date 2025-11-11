@@ -1,0 +1,347 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a10:fe07:b0:670:f42f:46e5 with SMTP id hd7csp4667347pxb;
+        Fri, 24 Oct 2025 05:50:51 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IHrVXlcGlnw5I+bv1leev123jMVdgxOXmIEHZw9VxA5heeoqO0JhUuqEx1dDAyVLcw6eiyZ
+X-Received: by 2002:a05:620a:1712:b0:891:6891:5682 with SMTP id af79cd13be357-891689161e9mr2916848085a.59.1761310250935;
+        Fri, 24 Oct 2025 05:50:50 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761310250; cv=none;
+        d=google.com; s=arc-20240605;
+        b=QjX94rqP9Qdvj4wBdkoHjvgNNRM/KfSyOvnp9Cnx/fCqT6WdISAjo55A7USexYTjb2
+         Q9saWwkuZRE5zr7ixutfUV4WyrQhx1KCYfAZCKH494uegZsPRJXs8TwfD1X5hc5mhXBm
+         Q/zZcLu5vwYBerf/YN8BsH1UK3gjxUbTegWSKKJ5mA37P35WGAPk+HMuIW7SemU5htdB
+         rlI7GPvi+L3j8UyBTQG28T9KS/wSBSjfojbASU6E4DjpxVAqRSxDFsicC4jHIAtbxLlE
+         2aScj0TgQO1c+kVdLoKwNB5yvrgF3YDCaz7JHO56KDib9Gx3bOZQFbZhxXy7UEUXDCOb
+         og9A==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature
+         :dkim-signature;
+        bh=+ev1dbvKYxOSvx7voz7lNkhjvHKcNJNJOimz+XPMW3w=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=TR6W2qUHA1DTneXCpvusprmSZwyA8VclijwKwm7AS+ZpO2aVx28AMnZQWZM1ePbQSn
+         YFZFalWZvoCtbqYhvhtj1edGpAekoKazCtqduTAmOJcV2Nq5dTkDuHPYD8oN9MkK4HrM
+         sII+XguncxAsIHqeqiYFEGnuvrIjtAu9ZU6pQX3qaOgEGcfsrgzpN6r4EGYrgwC26dkq
+         CCYtQWEsxvvXUQ6dbhtn52drHDTuMQluJGWHv8YKQBpwtrvqE/vPxR4l1nUifQmUlQHF
+         oBxh8lr5xyApDt6UFyD8WGBXF0Mjqaj1HCamVyTemuuRKy5Aym2oQZYcYVHsV/lQW46G
+         788w==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@influency.me header.s=s1 header.b=cVjnusWU;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b="Abf/x8nL";
+       spf=pass (google.com: domain of bounces+24461766-7c3e-agenciatdx=gmail.com@marketing.influency.me designates 168.245.106.10 as permitted sender) smtp.mailfrom="bounces+24461766-7c3e-agenciatdx=gmail.com@marketing.influency.me";
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=influency.me
+Return-Path: <bounces+24461766-7c3e-agenciatdx=gmail.com@marketing.influency.me>
+Received: from xvfrsxhx.outbound-mail.sendgrid.net (xvfrsxhx.outbound-mail.sendgrid.net. [168.245.106.10])
+        by mx.google.com with ESMTPS id af79cd13be357-89c0dcc62f1si167112285a.206.2025.10.24.05.50.50
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Fri, 24 Oct 2025 05:50:50 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+24461766-7c3e-agenciatdx=gmail.com@marketing.influency.me designates 168.245.106.10 as permitted sender) client-ip=168.245.106.10;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@influency.me header.s=s1 header.b=cVjnusWU;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b="Abf/x8nL";
+       spf=pass (google.com: domain of bounces+24461766-7c3e-agenciatdx=gmail.com@marketing.influency.me designates 168.245.106.10 as permitted sender) smtp.mailfrom="bounces+24461766-7c3e-agenciatdx=gmail.com@marketing.influency.me";
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=influency.me
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=influency.me;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=s1; bh=+ev1dbvKYxOSvx7voz7lNkhjvHKcNJNJOimz+XPMW3w=;
+	b=cVjnusWUkdY2y9suCgKNPT1vYu9Hv+huJ2qZ9wzHC7OeFy9Oh0YrttoLxeAGTBRe/BO2
+	lOJB7ykyAXTqqgVP4i0Vx+7oLbvcjUjz9yeAvYjTJVldcXf/RbZXrul3Y9WTHRxB9aCz8V
+	jOuTMAVSTgkzEsLmSVc2sfyP7q0RJ54a2BcrLxj6TrjJYe7KyJQi0oeh0iixKqH5kojAeg
+	zQUcGB1hRyr/97tQ/4cwyDfoaDQr9BrCkEpD7IRsRh7s5LeinJKTsAwkAyl5boq19m5xAp
+	SnYyUhoXM3Rjn5TK0PwmWHGQEZ8jp++bxj9B0/agGytwLiHSd2xPxP5tCkYAOsRg==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=smtpapi; bh=+ev1dbvKYxOSvx7voz7lNkhjvHKcNJNJOimz+XPMW3w=;
+	b=Abf/x8nLgK9P3r198MTT6MAn6hkK83qHbv7nRAozN+k9EqTkjmipNxWgBkxsRw7Re3Jx
+	XqJixnN0wzlqAezY6Dr4RFFew/Vn+N2vBRiM7cuFxXdLbjlHLDlTvPTGyN9AiDPyQk3d8d
+	ceiMKy3mig5ad+ZYT3DseXibFXvVvrV90=
+Received: by recvd-566f48c6f7-h8zkt with SMTP id recvd-566f48c6f7-h8zkt-1-68FB762A-11
+	2025-10-24 12:50:50.497410358 +0000 UTC m=+4454973.630846440
+Received: from MjQ0NjE3NjY (unknown)
+	by geopod-ismtpd-16 (SG) with HTTP
+	id 8uXB-0_4RW2Ejyj6inDHKw
+	Fri, 24 Oct 2025 12:50:50.453 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=13b9a4a7f57d1811b5702bcc58f2fc14201585fcf59b7b792dc4f213f078
+Date: Fri, 24 Oct 2025 12:50:50 +0000 (UTC)
+From: Alison <a.moraes@influency.me>
+Mime-Version: 1.0
+Message-ID: <8uXB-0_4RW2Ejyj6inDHKw@geopod-ismtpd-16>
+Subject: Influencers para Agencia TDX - black antecipada
+Reply-To: a.moraes@influency.me
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Chttps=3A=2F=2Fapp=2Erdstation=2Ecom=2Ebr=2Funsubscribe=2Fone=5Fclick=2F6b38a4b8-f?=
+ =?us-ascii?Q?efc-45d1-a3bb-cb3e020fe8d6=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EqvHDp8ynzlaOslR9FQrzA1CnEVByh8mZwfisxOYXUuF2Xl8MO4gcTVDyc?=
+ =?us-ascii?Q?HQ0QXn5XTqFMXIGO4qsw=2FZzifANOB3oOakRjfJ=2F?=
+ =?us-ascii?Q?WSXcb+lh4GU6LrlnsFOpI94RVP7up+7NEZgMdEY?=
+ =?us-ascii?Q?20Tc5CwAPuM5qhtL24XwQfM3smdhWgzgSnOVEfY?=
+ =?us-ascii?Q?iBpBDp5R1fTjHTBFaCAmPBEC7ekD40RFQGPYJ5i?=
+ =?us-ascii?Q?1syq43ELcEJbdZDam=2Fu5Rw=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprC8WKLTZDp+UKUrN?=
+ =?us-ascii?Q?uhOwNouwl8rfb88k4u2Ii8Gne4vJ2iX5YHTLVyj?=
+ =?us-ascii?Q?u0D3=2FiIAQiIORf89IqABN9G3=2FhrrI8EjGBGpBMK?=
+ =?us-ascii?Q?U+Yr+W=2FUHl=2FgXkv1koA=2FbcIoNyTiIL5lNtVKR8=2F?=
+ =?us-ascii?Q?ldhrAh1X6Xhb8+EFLIlnzwqj9wOukJfO55wx3+n?=
+ =?us-ascii?Q?mw9+QGPflnlTe1V0lV9jbOjCcSnHOZbRxMfZ107?=
+ =?us-ascii?Q?GMpXkL4BO6L1BuTzRto7FbR52gWIzU9oC0badx2?=
+ =?us-ascii?Q?Pm9Jo39=2F9dSj1m9huHnX0ud4+eH3GU2V6VLDs72?=
+ =?us-ascii?Q?HW3iLm+O=2FIQT0Igj=2FS1Ds+FFSvWFceWwHNne9mL?=
+ =?us-ascii?Q?DnKE3iaumP9bWn+bz5eqbcOirUWE6uc6ZjYIdAH?=
+ =?us-ascii?Q?CDX387yEpTLPKMrxyHuIoZwM6m4co6w+KSq+l+0?=
+ =?us-ascii?Q?R7u=2FYDDEGINuoGrROG7w0kQP6itjFMtXEPfzbEM?=
+ =?us-ascii?Q?ICGLg0yKOQK4Ve338RNOpcxbyIVkse0FTMnBkT0?=
+ =?us-ascii?Q?cHx1xHNvKTPYsw9m8b3KPxdKLgOPiccQzxkxhSA?=
+ =?us-ascii?Q?=2Fp0ZD12KcKpAgYT+GT6tzEzttzLlfcrHu4ixTfm?=
+ =?us-ascii?Q?agdD=2FBN5Ev7nHbknUABthAmF5iyUpVBDpX86KMH?=
+ =?us-ascii?Q?9T48i+mmkoVa5=2FAxnpcgf0qnp5E+5T7SZOvy5gG?=
+ =?us-ascii?Q?HTHHj6jPxScu=2FCJsBZpEScA+6IWdnqucmNiAH7j?=
+ =?us-ascii?Q?c3Xujri+TDrKWpL+Iv17plUk0tc=3D?=
+To: agenciatdx@gmail.com
+X-Entity-ID: u001.nFM1rkLKYBM7V91r94EvRg==
+
+--13b9a4a7f57d1811b5702bcc58f2fc14201585fcf59b7b792dc4f213f078
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=iso-8859-1
+Mime-Version: 1.0
+
+Opa, bom dia! Aqui =E9 o Alison, da Influency.me
+=A0
+Se voc=EAs j=E1 ativam ou pensam em ativar influenciadores, tenho uma not=
+=EDcia boa para compartilhar.
+
+=A0
+ Estamos antecipando a Black Friday com condi=E7=F5es exclusivas para poten=
+cializar seus resultados com marketing de influ=EAncia.
+
+=A0
+ Encontrar o perfil ideal de influenciadores, ativar campanhas estrat=E9gic=
+as e acompanhar tudo com efici=EAncia nunca foi t=E3o simples.
+=A0
+Segue o fio das condi=E7=F5es:
+50% de desconto=A0na assinatura da nossa plataforma para mapeamento e an=E1=
+lise de influenciadores + opera=E7=E3o e gest=E3o de campanhas;
+ Monitoramento autom=E1tico=A0em dobro: receba relat=F3rios e resultados em=
+ tempo real (IG, YT e TKTK); + relat=F3rio com resultados da campanha e por=
+ influenciador (views, intera=E7=F5es, cliques, CPM, CPE e CPC)
+ Logins adicionais:=A0usu=E1rios extras para sua equipe acompanhar tudo de =
+perto, colaborando na mesma conta.
+Certifica=E7=E3o IMAP:=A0garanta sua certifica=E7=E3o oficial em Influencer=
+ Marketing, com conte=FAdo exclusivo e reconhecimento no mercado
+ Para aproveitar as condi=E7=F5es, basta me responder por aqui que eu te en=
+vio os pr=F3ximos passos.
+=A0
+Vamos conversar?
+
+
+
+
+Enviado por Influency.me
+Avenida Pedroso de Morais, 251 - Conjuntos 91 e 92 - Pinheiros - S=E3o Paul=
+o/SP
+ Caso n=E3o queira mais receber estes e-mails,=A0 cancele sua inscri=E7=E3o=
+ [ https://t.rdsv1.net/ls/click?upn=3Du001.d2WnZGhPS1eleNy1VE8MwZOYMWct93dx=
+fmaWmD7rQTQFX2YIq-2BVuAECEm14jHY-2Bm0HV4tVj3OddcamQ11Hc-2BNbol14mtbBBDFN1Fj=
+-2B44-2Boq5L9C7rwU1-2FX1giGil3suh3OGz_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIU=
+MD-2FMXHcszsXY9-2FZFQ7rIKN2tEc42NipqFJ2HlTA3-2FfdqUXSInFozJnFgiS2enqqyYUkqx=
+-2Fp-2Fv4c37sXW4gNWgHhpn9SOu0b6OhhE7CcdX8DV4cY0GLtLxE-2Bbw5VPcZu1-2ByiqNOBl=
+8HXQ42m6CG09A1yFdoNmx6LH-2FZSsP9RaE-2BCns5l7qumOYZVbpXsJKgiaXFCWnaG8Y5aEgo8=
+SPLJK6E-2BouKPRKA1FuMp3oxwnSOxTUr7So3ikPYZoajKvCB7dPx67ovcqMq8GIyw-2Fwls5Nn=
+k3WQySjVR9x65WrCDh2mBgH6IE-2FPiW5mmx31qUrf12AqVkTeY1Pl0phIZ3PhOG1O4JH-2Bhtw=
+alMBJgAFB9Da1rN37aX0VR-2FovEf9DvpCchWnftCzqmCDMmfOXx4fSrgnXedmjLnUvKGQC-2Fb=
+02-2BqUU4rAbCOxyXlQUZ7dnckhWKnMforxunS9CV9lvzhfRW0ru-2FieW2nS6Ymd-2BBwKSt69=
+TBjyhYaXm5K2BHp5Q30cQ4RIQfHEnIuCOyBG9dr-2BfHnmryQ2ZCZQNESjL1fav6OioraKsed7d=
+K3DsBlzUFDsJZY0rA9MPugAFxsPsiHHW3N0-2FejTDCmHgRd2N0W0hQuGEhoZU0nLtyLrGuweBO=
+zeh3wu9fp9sGzWTQABl9k8sfyl4I77UBNWgD2gLpNzBJZmcK-2BRRwpwS7IpmBoNpJpmY48a4tL=
+5auHY9XeU-2FcJg2eJsq136ICSvUFVyKm9yfJCRa2Ywg5ehM7wfGjeiKG7MwlkgvMTJFnrgtUv0=
+r4-2FP-2BpKTEvavssxvh-2Fbf97J75MxmSPvOeCXzxoQCLLsd1-2FPWb5Eyf0EjErAB3zO307g=
+TvpOBMzOdIbqhLBMJKcANuu380EmZ9cp7fA-3D-3D ].
+--13b9a4a7f57d1811b5702bcc58f2fc14201585fcf59b7b792dc4f213f078
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=iso-8859-1
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-micr=
+osoft-com:office:office" lang=3D"en">
+<head>
+<title></title>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1">
+<!--[if mso]>
+<xml><w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com:office:word"><w:D=
+ontUseAdvancedTypographyReadingMail/></w:WordDocument>
+<o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch><o:AllowPNG/=
+></o:OfficeDocumentSettings></xml>
+<![endif]--><style>
+*{box-sizing:border-box}body{margin:0;padding:0}a[x-apple-data-detectors]{c=
+olor:inherit!important;text-decoration:inherit!important}#MessageViewBody a=
+{color:inherit;text-decoration:none}p{line-height:inherit}.desktop_hide,.de=
+sktop_hide table{mso-hide:all;display:none;max-height:0;overflow:hidden}.im=
+age_block img+div{display:none}sub,sup{font-size:75%;line-height:0} @media =
+(max-width:520px){.mobile_hide{display:none}.row-content{width:100%!importa=
+nt}.stack .column{width:100%;display:block}.mobile_hide{min-height:0;max-he=
+ight:0;max-width:0;overflow:hidden;font-size:0}.desktop_hide,.desktop_hide =
+table{display:table!important;max-height:none!important}}
+</style>
+<!--[if mso ]><style>sup, sub { font-size: 100% !important; } sup { mso-tex=
+t-raise:10% } sub { mso-text-raise:-10% }</style> <![endif]-->
+</head>
+<body class=3D"body" style=3D"background-color:#fff;margin:0;padding:0;-web=
+kit-text-size-adjust:none;text-size-adjust:none"> <img src=3D"https://t.rds=
+v1.net/wf/open?upn=3Du001.KDFe8QsWax5QgjE00t6WwsEJwV651BCOuks8FSw7sFnxON8hu=
+qO6N7lzW2CgDqvT3T3NBWVKQwrjL0AzSa4Ld1w-2FDrq3ujtcG-2FKRBjiG-2Bl1Gb5zJ7lYnf6=
+0GfRXWweKfcfbBY-2F0A3eCYZt7-2FLOW7infh-2BWHaB3T9H2TcPlU3fjvJYJQHywvwnbxHGv3=
+sL1yOSdN-2FuZCt5lNbRRk8cB-2Fjn8ixLJAzzFYDNDFQ6n7D-2Ff-2B-2FMKTPmDJgwbNk12pG=
+Gj7TiLO8codYFtEYgwGmosdjSECmXDCXomO3hLOLmh0GcVI6yKGujjvXy1d1rDDiHbGMW6rRbxT=
+00kiD4UAT5Y2zOce9CHC7FxxRQRUZJ-2BuPzFB6JpboDQZPuWEPfnuhcg1vb-2BBk1Vyn4bw-2F=
+HuM2iA-2BPt-2B1H1Cxu-2B1tFIwqzuY7q7OwiEYya-2BhFMLmiIa1vjh6-2B4XGRT0FRMoqpub=
+tnf-2FZZN-2FhuV1955PdKlYkG2B5IkgzMpm3ifn6lDDKF63Z9NCz6Hg24Uoulag9aK8-2FAPad=
+A88xa3tIHBTXtMaoPEqZudm5aDHYv1Qn5s1YwRSsB0xrLOftkd4LbW-2Fx-2FE8H2Rlu4NvLrl7=
+oo5bQEFJbfow0JD8B6CqgN4SnweDh7YK6m8CaGZWqJ-2FEtzUKxgzqEayMeHXjPxqp-2BuzXgxN=
+vvH8qF7DD-2F5-2F69V394GVkXP3kmZjpj6wUYnSIiDaHRmkWaXobinaRilLmT6F0R2YPtGbqR8=
+MlNxvP-2FtSwxwCX8-2BbCnUl8biMIH5nvppESulWgfIEO0uuxmnIKV3AkAD2wQaEJI3XiF1bos=
+yDGAbqERVdxWV7fFydf-2FiHWjzYmv3Ac0j7ZKR2wFvVNkhfuRrJz2lO6MYWInaiDX83rfURARf=
+bSAbdCkE5bKOtF-2Fod0SPofFBDu478pw-3D-3D" alt=3D"" width=3D"1" height=3D"1" =
+border=3D"0" style=3D"height:1px !important;width:1px !important;border-wid=
+th:0 !important;margin-top:0 !important;margin-bottom:0 !important;margin-r=
+ight:0 !important;margin-left:0 !important;padding-top:0 !important;padding=
+-bottom:0 !important;padding-right:0 !important;padding-left:0 !important;"=
+/>=20
+<table class=3D"nl-container" width=3D"100%" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;mso-ta=
+ble-rspace:0;background-color:#fff"><tbody><tr><td>
+<table class=3D"row row-1" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;color:#000=
+;width:500px;margin:0 auto" width=3D"500"><tbody><tr><td class=3D"column co=
+lumn-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-table-rspace:0;font-=
+weight:400;text-align:left;border-bottom:0 solid transparent;border-left:0 =
+solid transparent;border-right:0 solid transparent;border-top:0 solid trans=
+parent;padding-bottom:5px;padding-top:5px;vertical-align:top">
+<table class=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=
+=3D"10" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0=
+;mso-table-rspace:0;word-break:break-word"><tr><td class=3D"pad"><div style=
+=3D"font-family:Arial,sans-serif"><div class style=3D"font-size:12px;font-f=
+amily:Arial,'Helvetica Neue',Helvetica,sans-serif;mso-line-height-alt:14.39=
+9999999999999px;color:#555;line-height:1.2">
+<p style=3D"margin:0;font-size:14px;mso-line-height-alt:16.8px"><span style=
+=3D"word-break: break-word; font-size: 14px; color: #000000;">Opa, bom dia!=
+ Aqui =E9 o Alison, da Influency.me</span></p>
+<p style=3D"margin:0;font-size:14px;mso-line-height-alt:14.399999999999999p=
+x">=A0</p>
+<p style=3D"margin:0;font-size:14px;mso-line-height-alt:16.8px"><span style=
+=3D"word-break: break-word; font-size: 14px; color: #000000;">Se voc=EAs <s=
+trong>j=E1 ativam ou pensam em ativar influenciadores</strong>, tenho uma n=
+ot=EDcia boa para compartilhar.<br></span></p>
+<p style=3D"margin:0;font-size:14px;mso-line-height-alt:14.399999999999999p=
+x">=A0</p>
+<p style=3D"margin:0;font-size:14px;mso-line-height-alt:16.8px">
+<span style=3D"word-break: break-word; font-size: 14px; color: #000000;">Es=
+tamos antecipando a Black Friday com condi=E7=F5es exclusivas para potencia=
+lizar seus resultados com <strong>marketing de influ=EAncia</strong>.<br></=
+span></p>
+<p style=3D"margin:0;font-size:14px;mso-line-height-alt:14.399999999999999p=
+x">=A0</p>
+<p style=3D"margin:0;font-size:14px;mso-line-height-alt:16.8px">
+<span style=3D"word-break: break-word; font-size: 14px; color: #000000;">En=
+contrar o perfil ideal de influenciadores, ativar campanhas estrat=E9gicas =
+e acompanhar tudo com efici=EAncia nunca foi t=E3o simples.</span></p>
+<p style=3D"margin:0;font-size:14px;mso-line-height-alt:14.399999999999999p=
+x">=A0</p>
+<p style=3D"margin:0;font-size:14px;mso-line-height-alt:16.8px"><strong><sp=
+an style=3D"word-break: break-word; font-size: 14px; color: #000000;">Segue=
+ o fio das condi=E7=F5es:</span></strong></p>
+<ul style=3D"line-height:1.2;mso-line-height-alt:16.8px;font-size:14px">
+<li><span style=3D"word-break: break-word; font-size: 14px; color: #000000;=
+"><strong>50% de desconto</strong>=A0na assinatura da nossa plataforma para=
+ mapeamento e an=E1lise de influenciadores + opera=E7=E3o e gest=E3o de cam=
+panhas;</span></li>
+<li>
+<span style=3D"word-break: break-word; font-size: 14px; color: #000000;"><s=
+trong>Monitoramento autom=E1tico=A0</strong>em dobro: receba relat=F3rios e=
+ resultados em tempo real (IG, YT e TKTK); + relat=F3rio com resultados da =
+campanha e por influenciador (views, intera=E7=F5es, cliques, CPM, CPE e CP=
+C)</span>
+</li>
+<li>
+<span style=3D"word-break: break-word; font-size: 14px; color: #000000;"><s=
+trong>Logins adicionais:=A0</strong>usu=E1rios extras para sua equipe acomp=
+anhar tudo de perto, colaborando na mesma conta.</span>
+</li>
+<li><span style=3D"word-break: break-word; font-size: 14px; color: #000000;=
+"><strong>Certifica=E7=E3o IMAP:</strong>=A0garanta sua certifica=E7=E3o of=
+icial em Influencer Marketing, com conte=FAdo exclusivo e reconhecimento no=
+ mercado</span></li>
+</ul>
+<p style=3D"margin:0;mso-line-height-alt:16.8px">
+<span style=3D"word-break: break-word; font-size: 14px; color: #000000;">Pa=
+ra aproveitar as condi=E7=F5es, basta me responder por aqui que eu te envio=
+ os pr=F3ximos passos.</span></p>
+<p style=3D"margin:0;font-size:14px;mso-line-height-alt:14.399999999999999p=
+x">=A0</p>
+<p style=3D"margin:0;font-size:14px;mso-line-height-alt:16.8px"><span style=
+=3D"word-break: break-word; font-size: 14px; color: #000000;">Vamos convers=
+ar?</span></p>
+</div></div></td></tr></table>
+<table class=3D"image_block block-2" width=3D"100%" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0=
+;mso-table-rspace:0"><tr><td class=3D"pad" style=3D"width:100%"><div class=
+=3D"alignment" align=3D"center"><div style=3D"max-width:500px"><img src=3D"=
+https://email-editor-production.s3.amazonaws.com/images/405465/assinatura%2=
+0alison.png" style=3D"display:block;height:auto;border:0;width:100%" width=
+=3D"500" alt title height=3D"auto"></div></div></td></tr></table>
+</td></tr></tbody></table></td></tr></tbody></table>
+<table class=3D"row row-2" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;border-rad=
+ius:0;color:#000;width:500px;margin:0 auto" width=3D"500"><tbody><tr><td cl=
+ass=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-tabl=
+e-rspace:0;font-weight:400;text-align:left;padding-bottom:5px;padding-top:5=
+px;vertical-align:top"><table class=3D"text_block block-1" width=3D"100%" b=
+order=3D"0" cellpadding=3D"10" cellspacing=3D"0" role=3D"presentation" styl=
+e=3D"mso-table-lspace:0;mso-table-rspace:0;word-break:break-word"><tr><td c=
+lass=3D"pad"><div style=3D"font-family:sans-serif"><div class style=3D"font=
+-size:12px;font-family:Arial,Helvetica Neue,Helvetica,sans-serif;mso-line-h=
+eight-alt:14.399999999999999px;color:#555;line-height:1.2"><p style=3D"marg=
+in:0;text-align:center;mso-line-height-alt:14.399999999999999px">Enviado po=
+r Influency.me<br>Avenida Pedroso de Morais, 251 - Conjuntos 91 e 92 - Pinh=
+eiros - S=E3o Paulo/SP<br>
+Caso n=E3o queira mais receber estes e-mails,=A0 <a href=3D"https://t.rdsv1=
+.net/ls/click?upn=3Du001.d2WnZGhPS1eleNy1VE8MwZOYMWct93dxfmaWmD7rQTQFX2YIq-=
+2BVuAECEm14jHY-2Bm0HV4tVj3OddcamQ11Hc-2BNbol14mtbBBDFN1Fj-2B44-2BooMpP-2FMp=
+WfoiFtnSUjUyp4LjQ6kERhZeKzo-2FVcKDXuNTPC-2F9AgPKShBOSP1hSOCiP3OBMnnvyGMSgF-=
+2FxXlUP0iv8XUFQYZDtyN1WAQgMzdq8WH6OHywuIKEwc5nMDoJukviOlZ-2BoSIFl-2FqBUnZ61=
+pEa4EFy2oDsIfPczA5uekwYCi7-2FdEt7UXNGUF0Hva-2F82rA-3Dbvgk_99JVOUU3oFW5t6cgM=
+CxYL1CZeV1-2B1U6pJIUMD-2FMXHcszsXY9-2FZFQ7rIKN2tEc42NipqFJ2HlTA3-2FfdqUXSIn=
+FozJnFgiS2enqqyYUkqx-2Fp-2Fv4c37sXW4gNWgHhpn9SOu0b6OhhE7CcdX8DV4cY0GLtLxE-2=
+Bbw5VPcZu1-2ByiqNOBl8HXQ42m6CG09A1yFdoNmx6LH-2FZSsP9RaE-2BCns5l7qumOYZVbpXs=
+JKgiaXFCWnaG8Y5aEgo8SPLJK6E-2BouKPRKA1FuMp3oxwnSOxTUr7So3ikPYZoajKvCB7dPx67=
+ovcqMq8GIyw-2Fwls5Nnk3WQySjVR9x65WrCDh2mBgH6IE-2FPiW5mmx31qUrf12AqVkTeY1Pl0=
+phIZ3PhOG1O4JH-2BhtwalMBJgAFB9Da1rN37aX0VR-2FovEf9DvpCchWnftCzqmCDMmfOXx4fS=
+rgnXedmjLnUvKGQC-2Fb02-2BqUU4rAbCOxyXlQUZ7dnckhWKnMforxunS9CV9lvzhfRW0ru-2F=
+ieW2nS6Ymd-2BBwKSt69TBjyhYaXm5K2BHp5Q30cQ4RIQfHEnIuCOyBG9dr-2BfHnmryQ2ZCZQN=
+ESjL1fav6OioraKsed7dK3DsBlzUFDsJZY0rA9MPugAFxsPsiHHW3N0-2FejTDCmHgRd2N0W0hQ=
+uGEhoZU0nLtyLrGuweBOzeh3wu9fp9sGzWTQABl9k8sfyl4I77UBNWgD2gLpNzBJZmcK-2BRRwp=
+wS7IpmBoNpJpmY48a4tL5auHY9XeU-2FcJg2eJsq136ICSv87Pe-2BU7oRKF-2BjTbSyph4WJWA=
+9lekXVsRS1sMRZv1u-2F597wXcpnMnPz7-2BQpsi-2FQTt5n-2B7Ln5zAkR-2Fobet3opvCIDyb=
+XNuVfl5FvvwvxVV9Yf6xeHCnvQZt3ZX-2FHPYHNo3Alid9NVjWnUOk7-2FncgbI6Q-3D-3D" ta=
+rget=3D"_blank" rel=3D"noopener" style=3D"text-decoration: underline; color=
+: #555555;">cancele sua inscri=E7=E3o</a>.</p></div></div></td></tr></table=
+></td></tr></tbody></table></td></tr></tbody></table>
+</td></tr></tbody></table>
+<!-- End -->
+</body>
+</html>
+
+--13b9a4a7f57d1811b5702bcc58f2fc14201585fcf59b7b792dc4f213f078--

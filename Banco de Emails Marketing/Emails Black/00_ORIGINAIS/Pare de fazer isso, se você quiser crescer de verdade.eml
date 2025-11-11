@@ -1,0 +1,683 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6674:118:b0:670:f42f:46e5 with SMTP id qk24csp1639819pxc;
+        Mon, 3 Nov 2025 10:09:29 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IFG5SOUf+yQiuu9Lew1yVtJhmjKWIQOAAbZfxoRgMZFOwcggaQyFtIuSrCoatXAxUdj6n7C
+X-Received: by 2002:a05:620a:170d:b0:8a9:b072:b0b7 with SMTP id af79cd13be357-8ab9acee349mr1599522485a.54.1762193369071;
+        Mon, 03 Nov 2025 10:09:29 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762193369; cv=none;
+        d=google.com; s=arc-20240605;
+        b=AfKQroz1zcmWYIhCrEcVFmb4NdXcOzLPgBismJys0egejwepJxMF015q8NSMI9AnZB
+         QKGn/Xf5G3Z2N7p1HwI0+9xhzgxmYTESbpEfH2dh/vvdxP1LZgcarBoSKIfMAG/TL1Nd
+         uegKZs5SwgQl9gG+L4xBRcYAxjlIXESXX5HdHnDanor2aLduHzUa5BQ1PQzkxIuyzPlj
+         yU8Qe4a+llgeASkUXLzP4gcD0nm1ACUAQHhEVvBOKtCbIbQlUgGyt1yInjM0Q1Y9HRYb
+         vKDK4iMN07zYe9l3c4BeCkWiG7+RtIadOcwulSJ94ZShdiMhtEsGUsb0IpXZdG8Oit/m
+         SbKw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:message-id:reply-to:mime-version:list-unsubscribe-post
+         :list-unsubscribe:date:subject:to:from:dkim-signature:dkim-signature;
+        bh=y7d+hTRcIXNzgiH39Pn9YV9naU92+y+bWBjkjOkUJDw=;
+        fh=XJhtpGg9ONOgxHwMe70ouWIU37qpumC0uH0wNIhSAJg=;
+        b=PfNRb58qVkM54RR2/ZZntSD8Em+3Y98uYnYu/9RwPhsBSPNbPrI/7IOWqPQpp/z+DX
+         uu10Ui5yQY/UUY9Bi429+d2oPKapQHD4Xcg8wzi94HGi4KSZtWSZbDm1Q4EzHHm3rNRl
+         tqXcPaT6Thuz4cHrjQ2bJXS2n5Vxh35muUeE9ZKuxwCcLVpr15y/GIOP9SQk5Stt2tz2
+         0WGQ+XVYx08mlPaYyU5Xykqug/Fk14I58npE2hrAkVpraw53P/wZ8BKr2XtDOJSJc5TJ
+         NbecstKUJq8GqOK/Z5KlFDYCC26WI+iaPaGU1VmFdUeMO6FGBgnkCCas4Olceb0aF+8U
+         67gw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@mail.oprimorico.com.br header.s=200608 header.b=xItGOF11;
+       dkim=pass header.i=@s7.y.mc.salesforce.com header.s=fbldkim7 header.b=CHMo9+2F;
+       spf=pass (google.com: domain of bounce-955_html-109644899-445517-518006236-2011@bounce.mail.oprimorico.com.br designates 128.17.192.75 as permitted sender) smtp.mailfrom=bounce-955_HTML-109644899-445517-518006236-2011@bounce.mail.oprimorico.com.br;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=mail.oprimorico.com.br
+Return-Path: <bounce-955_HTML-109644899-445517-518006236-2011@bounce.mail.oprimorico.com.br>
+Received: from mta2.mail.oprimorico.com.br (mta2.mail.oprimorico.com.br. [128.17.192.75])
+        by mx.google.com with ESMTPS id af79cd13be357-8ac0377dcb3si303832585a.422.2025.11.03.10.09.28
+        for <agenciatdx@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Mon, 03 Nov 2025 10:09:29 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce-955_html-109644899-445517-518006236-2011@bounce.mail.oprimorico.com.br designates 128.17.192.75 as permitted sender) client-ip=128.17.192.75;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@mail.oprimorico.com.br header.s=200608 header.b=xItGOF11;
+       dkim=pass header.i=@s7.y.mc.salesforce.com header.s=fbldkim7 header.b=CHMo9+2F;
+       spf=pass (google.com: domain of bounce-955_html-109644899-445517-518006236-2011@bounce.mail.oprimorico.com.br designates 128.17.192.75 as permitted sender) smtp.mailfrom=bounce-955_HTML-109644899-445517-518006236-2011@bounce.mail.oprimorico.com.br;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=mail.oprimorico.com.br
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=200608; d=mail.oprimorico.com.br;
+ h=From:To:Subject:Date:List-Unsubscribe:List-Unsubscribe-Post:MIME-Version:
+ Reply-To:Message-ID:Content-Type; i=reply@mail.oprimorico.com.br;
+ bh=y7d+hTRcIXNzgiH39Pn9YV9naU92+y+bWBjkjOkUJDw=;
+ b=xItGOF11NhiqrQ/C+6x/RO7qjqgb58QD9UyceL+kd2tgbrNGeS5sOWT8tDgGlG6WXH+ttMjdJJv1
+   w4YMKbMx/mRBJbzv4ziaygSG6rx8uzSOzpoSbbJy3w7DqumF72950UkgveQZxBu3TfoE+WertcVo
+   Pmd9iANSs+gb3PJ8GIc=
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=fbldkim7; d=s7.y.mc.salesforce.com;
+ h=From:To:Subject:Date:List-Unsubscribe:MIME-Version:Reply-To:Message-ID:
+ Content-Type;
+ bh=y7d+hTRcIXNzgiH39Pn9YV9naU92+y+bWBjkjOkUJDw=;
+ b=CHMo9+2FVfsh7wSiIps5ti/QnJHUKOdA7e0Esa8dbDMJuJEeXpBFcS2wzAA9VEtmzsJ6wzt3xYn0
+   5V+ygC4Y+rpCYy09xqajGShV4EvRFaDGsxuAW8xd4AtSk9u5LJYGOv+obvr/4XNjPa+eJkgUywB3
+   auhkWsVB67JnPaytxy75fOwzaucWSTtocG3unhEZ8cBQ5ebiqKYF6066NK3ITTAXNK+gEbf8t92T
+   bKLiy+DYELKfWs9I7Cu69dwWPNdX5R/bgCXNXM98B0nAF2j1kwsJyV1dsDnP69QeGfIuUd75bgAq
+   6kmfT2V/DF/6xWwDBvUQob8vUBqXW+QkbM8mbQ==
+Received: by mta2.mail.oprimorico.com.br id h13ntg2fmd4r for <agenciatdx@gmail.com>; Mon, 3 Nov 2025 18:01:39 +0000 (envelope-from <bounce-955_HTML-109644899-445517-518006236-2011@bounce.mail.oprimorico.com.br>)
+From: "Thiago Nigro - O Primo Rico" <reply@mail.oprimorico.com.br>
+To: <agenciatdx@gmail.com>
+Subject: =?UTF-8?Q?Pare_de_fazer_isso,_se_voc=C3=AA_quiser_crescer_de_verd?=
+ =?UTF-8?Q?ade?=
+Date: Mon, 03 Nov 2025 12:01:39 -0600
+List-Unsubscribe: <https://click.mail.oprimorico.com.br/subscription_center.aspx?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtaWQiOiI1MTgwMDYyMzYiLCJzIjoiMTA5NjQ0ODk5IiwibGlkIjoiOTU1IiwiaiI6IjQ0NTUxNyIsImpiIjoiMjAxMSIsImQiOiI3MDI1MiJ9.78orIpGvspZuhhD2tQWuusJoGaBIJQNneXzAcTBEJH0>, <mailto:leave-fd481d75700b5c392848-fe1d15707c6200797d1d79-fec510747061057a-fe3011717d64047b771776-ff3b16707465@leave.mail.oprimorico.com.br>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+MIME-Version: 1.0
+Reply-To: "Thiago Nigro" <reply-fec510747061057a-955_HTML-109644899-518006236-2011@mail.oprimorico.com.br>
+X-SFMC-Stack: 7
+x-job: 518006236_445517
+Message-ID: <e5c6827b-620e-43bf-bdf0-5b841249c77b@atl1s07mta3185.xt.local>
+Feedback-ID: 518006236:445517:128.17.192.75:sfmktgcld
+Content-Type: multipart/alternative;
+	boundary="ZPNxLdx122jU=_?:"
+
+This is a multi-part message in MIME format.
+
+--ZPNxLdx122jU=_?:
+Content-Type: text/plain;
+	charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+
+esse foi o caminho que eu trilhei e você pode copiar
+
+
+https://view.mail.oprimorico.com.br/?qs=ff96c7ba6cd2f52bca2af4e853d7bfc8fb2f7e63bd20aa57b870e487c564d4a47262f737a2365a83e455c0915066f959d8a5d2f35fba58f88c9262bab85eb198c36abbe1b93a315719101e8b56213a60 
+
+
+ Primo,  
+
+
+Se voce quer crescer financeiramente de verdade, uma hora vai precisar parar de vender so o seu tempo. 
+
+
+Porque quando voce troca hora por dinheiro, seu crescimento tem teto. 
+
+
+Imagina um funcion&aacute;rio que ganha R$ 5.000 por mes. 
+
+
+Agora vamos colocar isso numa logica de longo prazo. 
+	- R$ 5.000 por mes d&aacute; R$ 60.000 por ano. 
+	- Vamos supor que ele trabalhe assim por 30 anos. 
+	- Isso d&aacute; R$ 1.800.000 ao longo da vida toda de trabalho... bruto. Sem contar impostos, inflacao ou imprevistos. Primo, ser CLT nao e o problema. O problema e achar que CLT e o fim. 
+
+
+Voce pode comecar vendendo seu tempo. 
+
+
+Mas uma hora, voce precisa comecar a vender resultado, produto, solucao, valor. 
+
+
+Se nao, vai passar a vida batendo ponto&hellip; 
+
+&hellip;e o tempo vai bater na sua porta cobrando juros altos. 
+
+&ldquo;Quem so vende tempo, nunca constroi liberdade.&rdquo; 
+
+
+Primo, nao me entenda mal, estou falando tudo isso nao para te desmotivar, mas para te mostrar que voce precisa se mexer caso queira mudar sua vida no futuro. 
+
+
+Assim como essa pessoa fez: 
+
+Isso aconteceu com ela no seu primeiro produto digital. 
+
+
+Quando voce cria um produto digital &mdash; seja um curso, uma mentoria, um e-book, uma ferramenta &mdash; voce faz o oposto de vender suas horas: 
+
+
+Voce trabalha uma vez e entrega mil. 
+
+Voce compartilha o que sabe, uma unica vez, e impacta cem mil. 
+
+Voce constroi um ativo que vende ate quando voce est&aacute; dormindo. 
+
+
+E isso te d&aacute; mais tempo para investir naquilo que mais importa para voce, como essa aluna que disse: &ldquo;2022 foi o ano em que eu menos trabalhei na vida e mais curti meus filhos...&rdquo;. 
+
+Ser dono do seu proprio tempo te d&aacute; a liberdade de escolher o que fazer com ele. Nao o contr&aacute;rio.  
+
+
+E voce nao precisa comecar com grandes passos porque ate um curso de BORDADO NO PAPEL pode trazer a liberdade de tempo que voce merece.
+
+Foi assim que tudo comecou comigo tambem. 
+
+ 
+
+Hoje, os produtos digitais trouxeram escala para o crescimento das minhas empresas e do Grupo Primo. 
+
+Multipliquei minha renda. Ampliei meu impacto. E comecei a jogar outro jogo. 
+
+
+Produto digital e o seu clone multiplicador. 
+
+
+E a ponte entre a renda ativa (que voce domina) e a renda passiva (que voce deseja). 
+
+
+E agora, voce pode aprender a criar o seu produto digital atraves da Ultra Black Friday Infinita. 
+
+
+Todos os alunos que voce viu aqui fizeram o Venda Todo Santo Dia do Leandro Ladeira, e esse e um dos treinamentos que voce vai receber ao fazer a sua inscricao.  
+
+
+L&aacute;, voce vai aprender a: 
+	- Criar seu produto digital do zero  
+	- Vender todos os dias, com previsibilidade e escala 
+	- Construir audiencia para estar sempre em constante evolucao E tudo isso mais um pacote vitalicio com os principais cursos do Grupo Primo, Erico Rocha e Leandro Ladeira.  
+
+
+Tudo isso com um unico pagamento. Para sempre. 
+
+Tudo vitalicio. Sem renovacao. Sem surpresas. 
+
+
+https://click.mail.oprimorico.com.br/?qs=3b78d6f4727d53bd00a23d4f036c6f8600e10ee2bad78a634276cb322dd1cdc12d4110eef275c95a3485d233dba7e296f9878e0878cc973d417a40e7b6c046bd 
+QUERO PARTICIPAR DA ULTRA BLACK FRIDAY INFINITA  
+
+A liberdade que voce quer vem atraves dos investimentos. 
+
+
+Mas o crescimento exponencial do seu patrimonio pode vir do produto digital que voce ainda nao criou. 
+
+
+De o seu primeiro passo para mudar de fase. 
+
+
+Te espero do outro lado, 
+Equipe Ultra Black Friday Infinita
+
+
+ 
+ 
+
+Thiago Nigro
+ Avenida Copacabana, 325 - Dezoito do Forte Empresarial, Barueri,
+ São Paulo, 06.472-001
+ Brasil
+
+https://click.mail.oprimorico.com.br/?qs=3b78d6f4727d53bd62a00f8c053714c350221c44521e0b466b7767148a753f233996e77b0c91c96f7a543bfeab537b4c846f4fde88f38759efc8830f76882665 
+Política de
+ Privacidade
+
+https://click.mail.oprimorico.com.br/profile_center.aspx?qs=9a1df2c4550df94f891098dd7e11b5b025557dcae47224730027cf7a356d3522d24ee422259fda5ca9eb43547d4c2f500f0bf6011b4221081abfab5a91940ce1fe7155599f1850ea 
+Atualizar
+ Usuário
+
+https://click.mail.oprimorico.com.br/?qs=3b78d6f4727d53bd9c14b7d8e56c25b2c9ade4ebc439d747bb81c53d8759c7683f994fab6547d23b8089780720977318dfb0ef8631744867724a263c207c9527 
+Não quero mais
+ receber esse e-mail
+
+
+
+--ZPNxLdx122jU=_?:
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style type="text/css">
+        ReadMsgBody {
+            width: 100%;
+        }
+
+        .ExternalClass {
+            width: 100%;
+        }
+
+        .ExternalClass,
+        .ExternalClass p,
+        .ExternalClass span,
+        .ExternalClass font,
+        .ExternalClass td,
+        .ExternalClass div {
+            line-height: 100%;
+        }
+
+        body {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+            margin: 0 !important;
+        }
+
+        p {
+            margin: 1em 0;
+        }
+
+        table td {
+            border-collapse: collapse;
+        }
+
+        img {
+            outline: 0;
+        }
+
+        a img {
+            border: none;
+        }
+
+        @-ms-viewport {
+            width: device-width;
+        }
+
+        body {
+            background-color: #e0e0e0;
+
+        }
+    </style>
+    <style type="text/css">
+        @media only screen and (max-width: 480px) {
+            .container {
+                width: 100% !important;
+            }
+
+            .footer {
+                width: auto !important;
+                margin-left: 0;
+            }
+
+            .mobile-hidden {
+                display: none !important;
+            }
+
+            .logo {
+                display: block !important;
+                padding: 0 !important;
+            }
+
+            img {
+                max-width: 100% !important;
+                height: auto !important;
+                max-height: auto !important;
+            }
+
+            .header img {
+                max-width: 100% !important;
+                height: auto !important;
+                max-height: auto !important;
+            }
+
+            .photo img {
+                width: 100% !important;
+                max-width: 100% !important;
+                height: auto !important;
+            }
+
+            .drop {
+                display: block !important;
+                width: 100% !important;
+                float: left;
+                clear: both;
+            }
+
+            .footerlogo {
+                display: block !important;
+                width: 100% !important;
+                padding-top: 15px;
+                float: left;
+                clear: both;
+            }
+
+            .nav4,
+            .nav5,
+            .nav6 {
+                display: none !important;
+            }
+
+            .tableBlock {
+                width: 100% !important;
+            }
+
+            .responsive-td {
+                width: 100% !important;
+                display: block !important;
+                padding: 0 !important;
+            }
+
+            .fluid,
+            .fluid-centered {
+                width: 100% !important;
+                max-width: 100% !important;
+                height: auto !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+
+            .fluid-centered {
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+
+            /* MOBILE GLOBAL STYLES - DO NOT CHANGE */
+            body {
+                padding: 0px !important;
+                font-size: 16px !important;
+                line-height: 150% !important;
+            }
+
+            h1 {
+                font-size: 22px !important;
+                line-height: normal !important;
+            }
+
+            h2 {
+                font-size: 20px !important;
+                line-height: normal !important;
+            }
+
+            h3 {
+                font-size: 18px !important;
+                line-height: normal !important;
+            }
+
+            .buttonstyles {
+                font-family: arial, helvetica, sans-serif !important;
+                font-size: 16px !important;
+                color: #FFFFFF !important;
+                padding: 10px !important;
+            }
+
+            /* END OF MOBILE GLOBAL STYLES - DO NOT CHANGE */
+        }
+
+        @media only screen and (max-width: 640px) {
+            .container {
+                width: 100% !important;
+            }
+
+            .mobile-hidden {
+                display: none !important;
+            }
+
+            .logo {
+                display: block !important;
+                padding: 0 !important;
+            }
+
+            .photo img {
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .nav5,
+            .nav6 {
+                display: none !important;
+            }
+
+            .fluid,
+            .fluid-centered {
+                width: 100% !important;
+                max-width: 100% !important;
+                height: auto !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+
+            .fluid-centered {
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+        }
+    </style>
+    <!--[if mso]>       <style type="text/css">           /* Begin Outlook Font Fix */           body, table, td {               font-family: Arial, Helvetica, sans-serif ;               font-size:16px;               color:#000000;               line-height:1;           }           /* End Outlook Font Fix */       </style>     <![endif]-->
+</head>
+
+
+
+<body><style type="text/css">
+div.preheader 
+{ display: none !important; } 
+</style>
+<div class="preheader" style="font-size: 1px; display: none !important;">esse foi o caminho que eu trilhei e você pode copiar </div>
+
+    <table cellspacing="0" cellpadding="0" width="600px" align="center">
+        <tbody>
+          <tr>
+<td align="center" class="invisible-preheader" style="font-size:0px; width:0px; height:0px; display:none; color:#e8e8e8; line-height:0px;">
+<span class="invisible-preheader" style="font-size:0px; width:0px; height:0px; display:none; color:#e8e8e8; line-height:0px;">
+esse foi o caminho que eu trilhei e você pode copiar 
+</span>
+</td>
+</tr>
+
+            <tr>
+                <td class="responsive-td" valign="top" style="width: 100%;">
+                    <a href="https://view.mail.oprimorico.com.br/?qs=ff96c7ba6cd2f52bca2af4e853d7bfc8fb2f7e63bd20aa57b870e487c564d4a47262f737a2365a83e455c0915066f959d8a5d2f35fba58f88c9262bab85eb198c36abbe1b93a315719101e8b56213a60">
+                        <img src="https://image.email.invistaspiti.com.br/lib/fe3011717d64047b771776/m/1/d68c7f14-29a0-449d-9f43-573fdba278e3.png"                             alt="" width="100%">
+                    </a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table cellspacing="0" cellpadding="0" border="0" width="600px" class="container" align="center">
+        <tr>
+            <td>
+                <table class="tb_properties border_style" style="background-color:#FFFFFF;" cellspacing="0"                     cellpadding="0" bgcolor="#ffffff" width="100%">
+                    <tr>
+                        <td align="center" valign="top">
+                            <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <!-- added padding here -->
+                                    <td class="content_padding" style="">
+                                        <!-- end of comment -->
+                                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                            <tr>
+                                                <!-- top slot -->
+                                                <td align="center" class="header" valign="top">
+                                                    <table align="left" border="0" cellpadding="0" cellspacing="0"                                                         width="100%">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td align="left" valign="top">
+                                                                    <table cellspacing="0" cellpadding="0"                                                                         style="width:100%">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td class="responsive-td" valign="top"                                                                                     style="width: 100%;">
+                                                                                    <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="30551" src="https://image.mail.oprimorico.com.br/lib/fe3011717d64047b771776/m/1/ca6d8e5f-be68-4c38-92d6-5662d9805922.png" alt="" height="134" width="600" style="display: block; padding: 0px; text-align: center; height: 134px; width: 600px;"></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; ">
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Primo, &nbsp;<br>
+	<br>
+	Se voc&ecirc; quer crescer financeiramente de verdade, uma hora vai precisar parar de vender s&oacute; o seu tempo.&nbsp;<br>
+	<br>
+	Porque quando voc&ecirc; troca hora por dinheiro, seu crescimento tem teto.&nbsp;<br>
+	<br>
+	Imagina um funcion&aacute;rio que ganha <b>R$ 5.000 por m&ecirc;s.&nbsp;</b><br>
+	<br>
+	Agora vamos colocar isso numa l&oacute;gica de longo prazo.&nbsp;</span></span></div><ul>
+	<li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;"><b>R$ 5.000 por m&ecirc;s d&aacute; R$ 60.000 por ano.&nbsp;</b></span></span></li><li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Vamos supor que ele trabalhe assim por 30 anos.&nbsp;</span></span></li><li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Isso d&aacute; <b>R$ 1.800.000</b> ao longo da vida toda de trabalho... bruto. Sem contar impostos, infla&ccedil;&atilde;o ou imprevistos.&nbsp;</span></span></li></ul><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;"><b>Primo, ser CLT n&atilde;o &eacute; o problema. O problema &eacute; achar que CLT &eacute; o fim.&nbsp;</b><br>
+	<br>
+	Voc&ecirc; pode come&ccedil;ar vendendo seu tempo.&nbsp;<br>
+	<br>
+	Mas uma hora, <b>voc&ecirc; precisa come&ccedil;ar a vender resultado, produto, solu&ccedil;&atilde;o, valor.&nbsp;</b><br>
+	<br>
+	Se n&atilde;o, vai passar a vida batendo ponto&hellip;&nbsp;<br>
+	&hellip;e o tempo vai bater na sua porta cobrando juros altos.&nbsp;<br>
+	<br>
+	<b>&ldquo;Quem s&oacute; vende tempo, nunca constr&oacute;i liberdade.&rdquo;&nbsp;</b><br>
+	<br>
+	Primo, n&atilde;o me entenda mal, estou falando tudo isso n&atilde;o para te desmotivar, mas para te mostrar que voc&ecirc; precisa se mexer caso queira mudar sua vida no futuro.&nbsp;<br>
+	<br>
+	Assim como essa pessoa fez:&nbsp;</span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="31824" src="https://image.mail.faculdadehub.com.br/lib/fe2811717d640478721079/m/1/3b01a1d2-ffed-465c-8ea9-eebd7503880e.png" alt="" width="400" style="display: block; padding: 0px; text-align: center; height: auto; width: 100%; border: 0px;"></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; ">
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Isso aconteceu com ela no seu primeiro produto digital.&nbsp;<br>
+	<br>
+	Quando voc&ecirc; cria um produto digital &mdash; seja um curso, uma mentoria, um e-book, uma ferramenta &mdash; voc&ecirc; faz o oposto de vender suas horas:&nbsp;<br>
+	<br>
+	Voc&ecirc; trabalha uma vez e entrega mil.&nbsp;<br>
+	Voc&ecirc; compartilha o que sabe, uma &uacute;nica vez, e impacta cem mil.&nbsp;<br>
+	Voc&ecirc; constr&oacute;i um ativo que vende at&eacute; quando voc&ecirc; est&aacute; dormindo.&nbsp;<br>
+	<br>
+	E isso te d&aacute; mais tempo para investir naquilo que mais importa para voc&ecirc;, como essa aluna que disse: &ldquo;<b>2022 foi o ano em que eu menos trabalhei na vida e mais curti meus filhos...</b>&rdquo;.&nbsp;</span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="31823" src="https://image.mail.faculdadehub.com.br/lib/fe2811717d640478721079/m/1/74264fb0-6a0a-44dd-9d71-7f3809979189.png" alt="" width="400" style="display: block; padding: 0px; text-align: center; height: auto; width: 100%; border: 0px;"></td></tr></table></td></tr></table>
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; "><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Ser dono do seu pr&oacute;prio tempo te d&aacute; a liberdade de escolher o que fazer com ele. N&atilde;o o contr&aacute;rio. &nbsp;<br>
+	<br>
+	E voc&ecirc; n&atilde;o precisa come&ccedil;ar com grandes passos porque at&eacute; um curso de BORDADO NO PAPEL pode trazer a liberdade de tempo que voc&ecirc; merece.</span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><img data-assetid="31825" src="https://image.mail.faculdadehub.com.br/lib/fe2811717d640478721079/m/1/6afcde57-7278-4f88-bb0c-e8f09bec3f95.png" alt="" width="400" style="display: block; padding: 0px; text-align: center; border: 0px solid transparent; height: auto; width: 100%;"></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr>
+<td class="stylingblock-content-margin-cell" style="padding: 10px 15px; "><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Foi assim que tudo come&ccedil;ou comigo tamb&eacute;m.&nbsp;<br>
+	&nbsp;<br>
+	Hoje, os produtos digitais trouxeram escala para o crescimento das minhas empresas e do Grupo Primo.&nbsp;<br>
+	<br>
+	<b>Multipliquei minha renda. Ampliei meu impacto. E comecei a jogar outro jogo.&nbsp;</b><br>
+	<br>
+	Produto digital &eacute; o seu clone multiplicador.&nbsp;<br>
+	<br>
+	&Eacute; a ponte entre a renda ativa (que voc&ecirc; domina) e a renda passiva (que voc&ecirc; deseja).&nbsp;<br>
+	<br>
+	E agora, voc&ecirc; pode aprender a criar o seu produto digital atrav&eacute;s da <b>Ultra Black Friday Infinita.&nbsp;</b><br>
+	<br>
+	Todos os alunos que voc&ecirc; viu aqui fizeram o <b>Venda Todo Santo Dia do Leandro Ladeira</b>, e esse &eacute; um dos treinamentos que voc&ecirc; vai receber ao fazer a sua inscri&ccedil;&atilde;o. &nbsp;<br>
+	<br>
+	L&aacute;, voc&ecirc; vai aprender a:&nbsp;</span></span></div><ul>
+	<li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Criar seu produto digital do zero &nbsp;</span></span></li><li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Vender todos os dias, com previsibilidade e escala&nbsp;</span></span></li><li style="line-height: 150%;">
+		<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">Construir audi&ecirc;ncia para estar sempre em constante evolu&ccedil;&atilde;o&nbsp;</span></span></li></ul><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">E tudo isso mais um pacote vital&iacute;cio com os principais cursos do Grupo Primo, Erico Rocha e Leandro Ladeira. &nbsp;<br>
+	<br>
+	Tudo isso com um &uacute;nico pagamento. Para sempre.&nbsp;<br>
+	Tudo vital&iacute;cio. Sem renova&ccedil;&atilde;o. Sem surpresas.&nbsp;</span></span></div></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper"><tr><td class="stylingblock-content-wrapper camarker-inner"><table width="100%" border="0" cellspacing="0" cellpadding="0" role="presentation"><tr><td align="center"><table border="0" cellspacing="0" cellpadding="0" role="presentation"><tr><td class="innertd buttonblock" bgcolor="#10EE10" style=" border-radius: 10px; -moz-border-radius: 10px; -webkit-border-radius: 10px; background-color: #10EE10;">
+<a target="_blank" class="buttonstyles" style=" font-size: 17px; font-family: &quot;Arial Black&quot;, Gadget, sans-serif; color: #FFFFFF; text-align: center; text-decoration: none; display: block; background-color: #10EE10; border: 1px solid #10EE10; padding: 10px; border-radius: 10px; -moz-border-radius: 10px; -webkit-border-radius: 10px;" href="https://click.mail.oprimorico.com.br/?qs=3b78d6f4727d53bdb4f7179284c22ed9f5c3537bb1e59fd0bf8b6d1a3b5308b33a51f58015360a1dd4d195b9cfa6241a81bc8428fdf2fe94336e5515a209bf22" title="QUERO PARTICIPAR DA ULTRA BLACK FRIDAY INFINITA "   data-linkto="https://">QUERO PARTICIPAR DA ULTRA BLACK FRIDAY INFINITA </a></td></tr></table></td></tr></table></td></tr></table><table cellpadding="0" cellspacing="0" width="100%" role="presentation" class="stylingblock-content-wrapper" style="min-width: 100%; "><tr><td class="stylingblock-content-margin-cell" style="padding: 10px 15px; ">
+<table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: transparent; min-width: 100%; " class="stylingblock-content-wrapper"><tr><td style="padding: 0px; " class="stylingblock-content-wrapper camarker-inner"><div style="line-height: 150%;">
+	<span style="font-size:17px;"><span style="font-family:Arial,Helvetica,sans-serif;">A liberdade que voc&ecirc; quer vem atrav&eacute;s dos investimentos.&nbsp;<br>
+	<br>
+	Mas o crescimento exponencial do seu patrim&ocirc;nio pode vir do produto digital que voc&ecirc; ainda n&atilde;o criou.&nbsp;<br>
+	<br>
+	D&ecirc; o seu primeiro passo para mudar de fase.&nbsp;<br>
+	<br>
+	Te espero do outro lado,&nbsp;<br>
+	<b>Equipe Ultra Black Friday Infinita</b></span></span></div></td></tr></table></td></tr></table>
+                                                                                    
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+
+
+    <table class="nl-container" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation"         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: transparent;">
+        <tbody>
+            <tr>
+                <td width="100%" align="center">
+                    <table class="row row-1" align="center" width="100%" border="0" cellpadding="0" cellspacing="0"                         role="presentation" style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                        <tbody>
+                            <tr>
+                                <td  width="100%" align="center">
+                                    <table class="row-content stack" align="center" border="0" cellpadding="0"                                         cellspacing="0" role="presentation"                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #0f0f0f; color: #000000; width: 600px;"                                         width="600">
+                                        <tbody>
+                                            <tr>
+                                                <td class="column column-1" width="100%" align="center"                                                     style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align: top; border-top: 1px solid #6B6B6B; padding-top: 32px; padding-bottom: 14px; border-right: 0px; border-bottom: 0px; border-left: 0px;">
+                                                    <table class="paragraph_block" width="100%" border="0" width="100%" align="center"                                                         cellpadding="10" cellspacing="0" role="presentation"                                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; word-break: break-word;">
+                                                        <tr>
+                                                            <td width="100%" align="center">
+                                                                <img                                                                 src="https://image.email.invistaspiti.com.br/lib/fe3011717d64047b771776/m/1/17a2be6f-f624-4b8e-a3af-78501e24644a.png"                                                                 style="display: block; height: auto; border: 0; width: 120px; max-width: 100%;"                                                                 width="120">
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                    <table class="paragraph_block" width="100%" border="0" width="100%" align="center"                                                         cellpadding="10" cellspacing="0" role="presentation"                                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; word-break: break-word;">
+                                                        <tr>
+                                                            <td>
+                                                                <div                                                                     style="color:#dbdbdb;direction:ltr;font-family:DM Sans, sans-serif;font-size:11px;font-weight:700;letter-spacing:0px;line-height:150%;text-align:center;">
+                                                                    <p style="margin: 0;">Thiago Nigro
+                                                                        Avenida Copacabana, 325 - Dezoito do Forte Empresarial, Barueri,
+                                                                        São Paulo, 06.472-001
+                                                                        Brasil</p>
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table class="row row-2 mobile_hide" align="center" width="100%" border="0" cellpadding="0"                         cellspacing="0" role="presentation" style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table class="row-content stack" align="center" border="0" cellpadding="0"                                         cellspacing="0" role="presentation"                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #0f0f0f; color: #000000; width: 600px;"                                         width="600">
+                                        <tbody>
+                                            <tr>
+                                                <td class="column column-1" width="33.333333333333336%"                                                     style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align: top; border-top: 0px; border-right: 0px; border-bottom: 0px; border-left: 0px;">
+                                                    <table class="paragraph_block" width="100%" border="0"                                                         cellpadding="0" cellspacing="0" role="presentation"                                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; word-break: break-word;">
+                                                        <tr>
+                                                            <td                                                                 style="padding-bottom:42px;padding-left:10px;padding-right:10px;padding-top:10px;">
+                                                                <div                                                                     style="color:#ffffff;direction:ltr;font-family:DM Sans, sans-serif;font-size:12px;font-weight:400;letter-spacing:0px;line-height:120%;text-align:right;">
+                                                                    <p style="margin: 0;"><a                                                                             href="https://click.mail.oprimorico.com.br/?qs=3b78d6f4727d53bd62a00f8c053714c350221c44521e0b466b7767148a753f233996e77b0c91c96f7a543bfeab537b4c846f4fde88f38759efc8830f76882665"                                                                             target="_blank"                                                                             style="text-decoration: none; color: #ffffff;"                                                                             rel="noopener"><strong>Política de
+                                                                                Privacidade</strong></a></p>
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td class="column column-2" width="25%"                                                     style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align: top; border-top: 0px; border-right: 0px; border-bottom: 0px; border-left: 0px;">
+                                                    <table class="paragraph_block" width="100%" border="0"                                                         cellpadding="0" cellspacing="0" role="presentation"                                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; word-break: break-word;">
+                                                        <tr>
+                                                            <td                                                                 style="padding-bottom:15px;padding-left:10px;padding-right:10px;padding-top:10px;">
+                                                                <div                                                                     style="color:#ffffff;direction:ltr;font-family:DM Sans, sans-serif;font-size:12px;font-weight:400;letter-spacing:0px;line-height:120%;text-align:center;">
+                                                                    <p style="margin: 0;"><a                                                                             href="https://click.mail.oprimorico.com.br/profile_center.aspx?qs=9a1df2c4550df94f891098dd7e11b5b025557dcae47224730027cf7a356d3522d24ee422259fda5ca9eb43547d4c2f500f0bf6011b4221081abfab5a91940ce1fe7155599f1850ea"                                                                             target="_blank"                                                                             style="text-decoration: none; color: #ffffff;"                                                                             rel="noopener"><strong>Atualizar
+                                                                                Usuário</strong></a></p>
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td class="column column-3" width="41.666666666666664%"                                                     style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align: top; border-top: 0px; border-right: 0px; border-bottom: 0px; border-left: 0px;">
+                                                    <table class="paragraph_block" width="100%" border="0"                                                         cellpadding="0" cellspacing="0" role="presentation"                                                         style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; word-break: break-word;">
+                                                        <tr>
+                                                            <td                                                                 style="padding-bottom:15px;padding-left:10px;padding-right:10px;padding-top:10px;">
+                                                                <div                                                                     style="color:#ffffff;direction:ltr;font-family:DM Sans, sans-serif;font-size:12px;font-weight:400;letter-spacing:0px;line-height:120%;text-align:left;">
+                                                                    <p style="margin: 0;"><a                                                                             href="https://click.mail.oprimorico.com.br/?qs=3b78d6f4727d53bd9c14b7d8e56c25b2c9ade4ebc439d747bb81c53d8759c7683f994fab6547d23b8089780720977318dfb0ef8631744867724a263c207c9527"                                                                             target="_blank"                                                                             style="text-decoration: none; color: #ffffff;"                                                                             rel="noopener"><strong>Não quero mais
+                                                                                receber esse e-mail</strong></a></p>
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </td>
+            </tr>
+    </table>
+    <img src="https://click.mail.oprimorico.com.br/open.aspx?ffcb10-fec510747061057a-fe2916767067067b701d70-fe3011717d64047b771776-ff5c1d7570-fe1d15707c6200797d1d79-ff3b16707465&d=70252&bmt=0" width="1" height="1" alt="">
+</body>
+
+--ZPNxLdx122jU=_?:--
+

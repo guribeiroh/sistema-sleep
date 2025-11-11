@@ -1,0 +1,1931 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6674:138f:b0:670:f42f:46e5 with SMTP id qw15csp1579438pxc;
+        Fri, 31 Oct 2025 08:08:46 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IHd8E6fte3BHzpBKR+azLgI7ZhdipecsZU1pmnnAxcTTGDKrmxthIC0mlv6uLh1uJXbFtg3
+X-Received: by 2002:a05:6a00:3e18:b0:7a2:7e74:3a with SMTP id d2e1a72fcca58-7a777382d2cmr5340596b3a.8.1761923325649;
+        Fri, 31 Oct 2025 08:08:45 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761923325; cv=none;
+        d=google.com; s=arc-20240605;
+        b=DVJzSr76EuTAePVdBaDu21wkuEF+lJs++IgZCNBjLkpKoVwGNSFWh1CiVTtad40xFI
+         Z69SATsQUbnHFLBZxcZxlWQAlXdG155VImhtucelkFxWvov1M/dPBOAh9ZYlRBPC3oTt
+         lDHrBtucqJQutzcoLOQP/uakXa6aA0rNwD5wcLYtxdkaovrVHuN0/U6+WrjYfsHDvsGT
+         eGYxXzv9N9zQ06Km26MxWu7zgeoCVXg4Z3L0SknJ2UbLH9wLn9mqdf8+JFq+rKVbC0v7
+         z/K3w4mq2kwvgsmO37KAJyQkUElupVf7vpSnJS/HbBdXJlrA5k7A10nMQ2eyUz2KBgZJ
+         8eNQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:sid:list-unsubscribe-post:list-unsubscribe:feedback-id:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature
+         :dkim-signature;
+        bh=9Qg9o5uSJaqsaqwADiqCm6Op95Rxs2PgOnBqQYlCbnA=;
+        fh=/ytM6I3ETb9Phd4Ah7aI/AV/H3kVgRqFp9t/25LEris=;
+        b=UKk07K/au/LE6Ty3QWfStq9A4A+9ho23buH9Gyez44vB3IeHUeswgdaJvq3bhgZAap
+         VxRWBtpNK3wFAhf5AjO2lP5+JZLdEd0b+LkgyeskmLJVTu6NBSZVuBaEYBk1vyswCY36
+         QAwUJHwzwuUlYjrEX5Aej9K7K42VB6hGBkUwayx9uG5mUUKYEYCyV1wlKA9HARAT/bFk
+         BtD565VOw4F2ZxQIoaLJQN5gIlI/6Krq+Kd0CFQMpl6vQkPzPrgUX87bwcjmR97pqoj/
+         fy0TKJ89ASNwmjAIqgblF4ZV4sYWiRJDnCfMOzsm420QLWuyz3K5daGbwgdooYkCbQNZ
+         UEnQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@oalanicolas.news header.s=c1c header.b=RW1PHAhZ;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=eWsdywNj;
+       spf=pass (google.com: domain of bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news designates 159.183.140.172 as permitted sender) smtp.mailfrom="bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=oalanicolas.news
+Return-Path: <bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news>
+Received: from o170.ptr9231.mail.beehiiv.com (o170.ptr9231.mail.beehiiv.com. [159.183.140.172])
+        by mx.google.com with ESMTPS id d2e1a72fcca58-7a7dc0500fcsi1279822b3a.535.2025.10.31.08.08.45
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Fri, 31 Oct 2025 08:08:45 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news designates 159.183.140.172 as permitted sender) client-ip=159.183.140.172;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@oalanicolas.news header.s=c1c header.b=RW1PHAhZ;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=eWsdywNj;
+       spf=pass (google.com: domain of bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news designates 159.183.140.172 as permitted sender) smtp.mailfrom="bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=oalanicolas.news
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=oalanicolas.news;
+	h=content-type:date:from:mime-version:subject:reply-to:feedback-id:
+	list-unsubscribe:list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:
+	subject:to;
+	s=c1c; bh=9Qg9o5uSJaqsaqwADiqCm6Op95Rxs2PgOnBqQYlCbnA=;
+	b=RW1PHAhZXGtOQGow6ttOgLWnVH3VWddu6XjOiuuEoBWP8BCyChVsFO6cycBdM6FFjIVB
+	tGhE4JGl3h5ukZ78b4XxqoOOXKVo39CXN9q2mexk5N8KTXbeAjhxfzxeNut4fewP/c9Qeq
+	VTSnENSU8tfFYsIIlhGb+JvfKR0EV3JspKP6+17FlSMwNmiD6LjFjca3Z2cYAHnigc9VWD
+	RJMng+Zux801xd2DIJBktgoY36nmI3baOsgIT+OJBgO57J1IL+ZY9K97YfLiZ+4pEF5duo
+	x79cCDFDUmo+vDILFcr8iamaZWH2YcsYZBcJkkmGIMdlFiN8/SY5ym7FQxDhW1yQ==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-type:date:from:mime-version:subject:reply-to:feedback-id:
+	list-unsubscribe:list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:
+	subject:to;
+	s=smtpapi; bh=9Qg9o5uSJaqsaqwADiqCm6Op95Rxs2PgOnBqQYlCbnA=;
+	b=eWsdywNjmrHPjQu283X9DZ+LoWASIze/J+Lv6SqASUoRolrlg5IfNs6aZLBG/D2Xbjre
+	eTVtxWydAMmbQdyHUBJK01rgn1qOp1VPOp7RZSR0sFexKF3ypn4TkGNR7nHEoPnOEYsTqw
+	8IarefCzwYqlN0NbLLkLSkMI10tTECAUM=
+Received: by recvd-7ccb486446-6wd8j with SMTP id recvd-7ccb486446-6wd8j-1-6904D0E4-DE
+	2025-10-31 15:08:20.868865628 +0000 UTC m=+12867815.198540667
+Received: from MzU5NDg2MjM (unknown)
+	by geopod-ismtpd-25 (SG) with HTTP
+	id oenHGY1jR1uLfcjv_oKO6w
+	Fri, 31 Oct 2025 15:08:20.816 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=a57bd26c570dc1eaa1ea82916ba7e37415622d95dfc3bcd517bfd3dca7c2
+Date: Fri, 31 Oct 2025 15:08:44 +0000 (UTC)
+From: Alan Nicolas <alan@oalanicolas.news>
+Mime-Version: 1.0
+Message-ID: <oenHGY1jR1uLfcjv_oKO6w@geopod-ismtpd-25>
+Subject: O Verdadeiro Terror do Empreendedor em 2025
+Reply-To: Alan Nicolas <alan@alanicolas.com>
+Feedback-ID: 
+ =?us-ascii?Q?121fde1d-ccb6-4bd3-a343-0a10dbc5732c=3Anewsletter=3A317bab0b-6b8f-?=
+ =?us-ascii?Q?451a-9a3f-701890cb5a36=3A9f174a851e7a401?=
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3A317bab0b-6b8f-451a-9a3f-701890cb5a36+bb3619a4-b8e6-4b5?=
+ =?us-ascii?Q?4-977e-a3b50614faa3+121fde1d-ccb6-4bd3-?=
+ =?us-ascii?Q?a343-0a10dbc5732c=40unsub=2Ebeehiiv=2Ecom=3E=2C?=
+ =?us-ascii?Q?_=3Chttps=3A=2F=2Foalanicolas=2Enews=2Funsubscribe=2FeyJ0eXAiOiJKV1QiLCJhbGci?=
+ =?us-ascii?Q?OiJIUzI1NiJ9=2EeyJzdWJzY3JpYmVyX2lkIjoiYm?=
+ =?us-ascii?Q?IzNjE5YTQtYjhlNi00YjU0LTk3N2UtYTNiNTA2M?=
+ =?us-ascii?Q?TRmYWEzIiwicG9zdF9pZCI6IjEyMWZkZTFkLWNj?=
+ =?us-ascii?Q?YjYtNGJkMy1hMzQzLTBhMTBkYmM1NzMyYyIsImx?=
+ =?us-ascii?Q?hc3RfcmVzb3VyY2VfZ3VpZCI6IlBvc3Q6MTIxZm?=
+ =?us-ascii?Q?RlMWQtY2NiNi00YmQzLWEzNDMtMGExMGRiYzU3M?=
+ =?us-ascii?Q?zJjIn0=2EYEocn6bdKPPtEafb7HRajxuCUKHP9vUl?=
+ =?us-ascii?Q?JjkBvlt7OCs=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+sId: 317bab0b-6b8f-451a-9a3f-701890cb5a36
+x-beehiiv-ids: 
+ =?us-ascii?Q?{=22account=5Fname=22=3A=22https=3A=2F=2Foalanicolas=2Enews=2F=22=2C=22campaign=5Fid=22=3A=22121?=
+ =?us-ascii?Q?fde1d-ccb6-4bd3-a343-0a10dbc5732c=22=2C=22cat?=
+ =?us-ascii?Q?egory=22=3A=22newsletter=22=2C=22email=5Fgenerated=5Fat?=
+ =?us-ascii?Q?=22=3A1761923300=2C=22user=5Fid=22=3A=22317bab0b-6b8f-4?=
+ =?us-ascii?Q?51a-9a3f-701890cb5a36=22}?=
+x-beehiiv-type: newsletter
+x-list-id: 317bab0b-6b8f-451a-9a3f-701890cb5a36
+x-list-owner: <mailto:alan@alanicolas.com>
+x-newsletter: 
+ https://oalanicolas.news/p/o-verdadeiro-terror-do-empreendedor-em-2025
+x-newsletter-id: https://oalanicolas.news/
+x-newsletter-signup: https://oalanicolas.news/subscribe
+X-SG-EID: 
+ =?us-ascii?Q?u001=2Ei3VLsXMYRP8zOLqWJX3QOS2RAqEb21kwlJfx9=2FITEp7KKwFAgUNuDp8nS?=
+ =?us-ascii?Q?UTrEdsDjkzJ7SFBa5dZ6gcW79fByetw2SUZUtHI?=
+ =?us-ascii?Q?djaDX4riZqQcs11lIqngYSrFpArf3rGqgZsGTJU?=
+ =?us-ascii?Q?i5Tkchhfr24zFQjQrfBNa=2FAwi8dsIlCOOFzsKP7?=
+ =?us-ascii?Q?Q=2FKA+sD8i5QcEptM0hy3l=2FDaAhNmlue09rmir76?=
+ =?us-ascii?Q?nJujTii+VDegaCIydyx6doMq4B=2FHc42hKcqj5Qk?= =?us-ascii?Q?tP2H?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprD1ZcmFObA4po1bG?=
+ =?us-ascii?Q?aUE6gyc5iB6xQ+drAzbJKmlIMFQ4j9u2sSNXwd9?=
+ =?us-ascii?Q?9CQoFDOR+lnx=2Fs9E4Pdxuq8mEgve+eRnCZu3oYC?=
+ =?us-ascii?Q?Euu8e80lUONU5kByE1wy0nRc+fqK8mynFXhlwqU?=
+ =?us-ascii?Q?ggPb10U91gB0sGAQSYYw2pXJbCOb6m7BWM9AfJT?=
+ =?us-ascii?Q?kSqqIA8A9jJk4kFhEp6JWlPhOX6VmMiD0jfO05E?=
+ =?us-ascii?Q?+ldZW9u+6u1ZXcGkEX6dJRkX9ZoV3eLsES=2FYesd?=
+ =?us-ascii?Q?thTyOT64S3A0G4hLmDsgbzJtOiLEEW49L8DAqRx?=
+ =?us-ascii?Q?Tt2Fl5JV4SnoQ79IFrGi2jmeAddZ9lsTE=3D?=
+To: "agenciatdx@gmail.com" <agenciatdx@gmail.com>
+X-Entity-ID: u001.ZA5148aPnarjAYD/tGQS8Q==
+
+--a57bd26c570dc1eaa1ea82916ba7e37415622d95dfc3bcd517bfd3dca7c2
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Ver imagem: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/d6abea52-eeaa-4=
+5db-8371-af68d214bf8b/News__1_.png?t=3D1761920560)
+Caption:=20
+
+# =F0=9F=8E=83
+
+Hoje =C3=A9 **Halloween**, e quero falar sobre o verdadeiro terror que asso=
+mbra criadores e empreendedores em 2025.
+
+N=C3=A3o =C3=A9 sobre hackers, n=C3=A3o =C3=A9 sobre IA terminar seu trabal=
+ho, n=C3=A3o =C3=A9 sobre a bolha especulativa.
+
+O terror real =C3=A9 bem mais pr=C3=B3ximo. =C3=89 invis=C3=ADvel. =C3=89 m=
+icrosc=C3=B3pico.
+
+E voc=C3=AA provavelmente j=C3=A1 est=C3=A1 vivendo isso agora.
+
+## **Voc=C3=AA Est=C3=A1 Fazendo Exatamente Isso Agora**
+
+Em 2025, IA est=C3=A1 gritando em todos os lugares. **"Use-me, use-me, use-=
+me."** Slack, Excel, Chrome, Word, seu telefone. IA em todo canto prometend=
+o resolver tudo.
+
+Ent=C3=A3o voc=C3=AA faz o que a maioria faz. Abre uma ferramenta, joga uma=
+ **instru=C3=A7=C3=A3o vaga**, espera que funcione.
+
+"IA, me faz um site." "IA, me cria um neg=C3=B3cio." "IA, resolve meus prob=
+lemas."
+
+E sabe o que acontece? **Nada funciona como voc=C3=AA esperava.** Ou pior: =
+funciona, mas **quebra tr=C3=AAs meses depois**.
+
+Voc=C3=AA construiu algo r=C3=A1pido, sem clareza, e esse "algo" virou um *=
+*Frankenstein de c=C3=B3digo** que voc=C3=AA vai ter que consertar pelo res=
+to da vida.
+
+Isso =C3=A9 =3D=3Dd=C3=ADvida t=C3=A9cnica=3D=3D. E aqui est=C3=A1 o pior: =
+voc=C3=AA pensa que o problema =C3=A9 a IA.
+
+"IA est=C3=A1 burra demais." "IA =C3=A9 limitada demais." "IA n=C3=A3o ente=
+ndeu bem."
+
+Mas **o problema n=C3=A3o =C3=A9 a IA. O problema =C3=A9 voc=C3=AA ter agid=
+o sem qualquer dire=C3=A7=C3=A3o antes.**
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## **O Ru=C3=ADdo Vs O Sinal**
+
+Agora deixa eu te contar duas hist=C3=B3rias que est=C3=A3o acontecendo em =
+2025 simultaneamente. N=C3=A3o s=C3=A3o especula=C3=A7=C3=A3o. S=C3=A3o fat=
+os que sa=C3=ADram essa semana.
+
+Ver imagem: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/66daa4f2-023f-4=
+f3b-858e-9154c6912daa/ChatGPT_Image_31_de_out._de_2025__11_50_50.png?t=3D17=
+61922300)
+Caption:=20
+
+### **A Hist=C3=B3ria do Ru=C3=ADdo**
+
+Bill Gates chamou IA de **"a maior coisa t=C3=A9cnica de toda a sua vida".*=
+* Ele n=C3=A3o exagera. Viu o impacto da internet, dos computadores pessoai=
+s, de tudo. E ainda assim, IA est=C3=A1 acima de tudo.
+
+Mas sabe o que ele fez em seguida? **Alertou.**
+
+Empresas est=C3=A3o =3D=3Dderramando bilh=C3=B5es de d=C3=B3lares em chips =
+e data centers=3D=3D sem nenhum plano de lucro que justifique o investiment=
+o.
+
+Gates espera **"falhas dispendiosas".** Ele est=C3=A1 esperando que um mont=
+e de empresa quebre, que VCs percam tudo, que gente que apostou tudo em IA =
+sem dire=C3=A7=C3=A3o acorde em 2026 com zero.
+
+Este =C3=A9 o ru=C3=ADdo do mercado em 2025. Este =C3=A9 o monstro invis=C3=
+=ADvel que voc=C3=AA n=C3=A3o v=C3=AA vindo.
+
+### **A Hist=C3=B3ria do Sinal**
+
+Enquanto Bill Gates alerta sobre falhas dispendiosas, **NVIDIA projeta US$5=
+00 bilh=C3=B5es em vendas.** N=C3=A3o =C3=A9 possibilidade, n=C3=A3o =C3=A9=
+ esperan=C3=A7a. =C3=89 proje=C3=A7=C3=A3o concreta.
+
+NVIDIA n=C3=A3o est=C3=A1 com medo da bolha. NVIDIA est=C3=A1 faturando mas=
+sivamente. =3D=3DGoverno americano investe em 7 supercomputadores com 100 m=
+il GPUs cada=3D=3D. Eli Lilly, Palantir, Hyundai, Samsung, Uber fazem **par=
+cerias massivas**.
+
+**NVIDIA investiu US$1 bilh=C3=A3o na Nokia** para redesenhar toda a rede d=
+e telecomunica=C3=A7=C3=B5es em torno de IA.
+
+Isso n=C3=A3o =C3=A9 especula=C3=A7=C3=A3o. Isso =C3=A9 **infraestrutura re=
+al sendo constru=C3=ADda.** Demanda real, crescente, violenta.
+
+E sabe qual =C3=A9 a diferen=C3=A7a brutal entre a hist=C3=B3ria do ru=C3=
+=ADdo e a hist=C3=B3ria do sinal? **Planejamento.**
+
+As empresas que est=C3=A3o quebrando apostaram tudo sem mapa. **As empresas=
+ que est=C3=A3o faturando sabem exatamente o que est=C3=A3o fazendo com IA.=
+**
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## **Por Que Voc=C3=AA Est=C3=A1 Perdendo Em 2025**
+
+Voc=C3=AA est=C3=A1 perdendo porque voc=C3=AA segue na **pressa**.
+
+Voc=C3=AA quer resultado r=C3=A1pido. Quer solu=C3=A7=C3=A3o instant=C3=A2n=
+ea. Quer apertar um bot=C3=A3o e que tudo apare=C3=A7a pronto.
+
+Mas a realidade =C3=A9 brutal: quando voc=C3=AA n=C3=A3o mapeia, quando voc=
+=C3=AA n=C3=A3o estrutura, **voc=C3=AA cria d=C3=ADvida.**
+
+E essa d=C3=ADvida n=C3=A3o =C3=A9 uma escolha. =C3=89 consequ=C3=AAncia ob=
+rigat=C3=B3ria.
+
+Voc=C3=AA pode ter milh=C3=B5es na conta e estar **extremamente perdido em =
+2025.** Perdido, nesse caso, significa inefici=C3=AAncia. Significa falta d=
+e tempo. Significa estar sempre correndo atr=C3=A1s do preju=C3=ADzo.
+
+Por qu=C3=AA? Porque **voc=C3=AA toma decis=C3=B5es hoje que roubam suas ho=
+ras de amanh=C3=A3.**
+
+Voc=C3=AA age sem clareza. Cria caos. E depois passa **meses consertando o =
+caos** que voc=C3=AA criou.
+
+Seu "eu do futuro" est=C3=A1 pagando a conta do seu "eu do agora". E o pior=
+ =C3=A9 que seu "eu do futuro" vai estar t=C3=A3o ocupado consertando que n=
+=C3=A3o vai ter energia para criar coisas novas.
+
+=3D=3DVoc=C3=AA fica preso em um loop infinito: consertando, sempre consert=
+ando, nunca criando.=3D=3D
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## **A Habilidade Principal**
+
+A principal habilidade que voc=C3=AA tem que adquirir em 2025 =C3=A9 uma s=
+=C3=B3.
+
+Fique preparado. Porque isso vai mudar literalmente como voc=C3=AA faz tudo=
+.
+
+Preparado?
+
+A=C3=AD vai.
+
+Ver imagem: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/0ce8f31f-a524-4=
+b2e-a199-0fb4409a9fd4/image.png?t=3D1761922727)
+Caption:=20
+
+**Pense. E seja paciente.**
+
+Mas deixa eu ser bem claro sobre o que "paci=C3=AAncia" significa aqui.
+
+N=C3=A3o =C3=A9 esperar. N=C3=A3o =C3=A9 ficar parado. N=C3=A3o =C3=A9 proc=
+rastinar.
+
+**Paci=C3=AAncia =C3=A9 dedicar tempo e energia ao planejamento antes de qu=
+alquer coisa come=C3=A7ar.**
+
+=C3=89 **afiar o machado.**
+
+Voc=C3=AA pode gastar 3 horas, 4 horas mapeando tudo que precisa. Documenta=
+ndo cada detalhe. Estruturando antes de come=C3=A7ar.
+
+Ou voc=C3=AA pode come=C3=A7ar direto, correndo, sem saber aonde vai, despe=
+rdi=C3=A7ando semanas consertando o caos que voc=C3=AA criou.
+
+Qual =C3=A9 a escolha inteligente?
+
+Com o machado afiado =E2=80=94 com o mapa pronto, com a estrutura clara =E2=
+=80=94 **a IA tem contexto.** Tem clareza. Sabe exatamente o que fazer.
+
+A=C3=AD voc=C3=AA toca ela, e **ela trabalha para voc=C3=AA. De verdade.** =
+16 horas seguidas sem alucinar, sem confundir, sem quebrar.
+
+Isso =C3=A9 imposs=C3=ADvel sem o planejamento inicial. Imposs=C3=ADvel.
+
+**A =C3=BAnica coisa que existe de verdade em 2025 =C3=A9 a paci=C3=AAncia.=
+** Porque voc=C3=AA vai ter que afiar o machado durante um tempo.
+
+Mas depois que est=C3=A1 afiado? =3D=3DA=C3=AD tudo muda.=3D=3D
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## **Por Que Isso =C3=89 T=C3=A3o Dif=C3=ADcil**
+
+O trabalho mais dif=C3=ADcil que existe n=C3=A3o =C3=A9 f=C3=ADsico. =C3=89=
+ **mental.**
+
+Seu c=C3=A9rebro consome entre 20% a 30% de toda a energia do seu corpo. N=
+=C3=A3o =C3=A9 pouco. =C3=89 praticamente um ter=C3=A7o.
+
+E seu corpo est=C3=A1 biologicamente programado para **economizar essa ener=
+gia.**
+
+Seu corpo =C3=A9 uma m=C3=A1quina que tenta constantemente fazer menos, usa=
+r menos, repetir o que j=C3=A1 conhece. Quer que voc=C3=AA coloque o piloto=
+ autom=C3=A1tico.
+
+Porque **pensar profundamente, mapear, estruturar** =E2=80=94 tudo exige en=
+ergia. Exige paci=C3=AAncia. Exige que voc=C3=AA gaste essa energia que seu=
+ corpo tenta desesperadamente economizar.
+
+Voc=C3=AA est=C3=A1 lutando contra **bilh=C3=B5es de anos de evolu=C3=A7=C3=
+=A3o.** Seu corpo quer que voc=C3=AA seja eficiente no autom=C3=A1tico. N=
+=C3=A3o quer que voc=C3=AA crie. N=C3=A3o quer que voc=C3=AA questione.
+
+=C3=89 muito mais f=C3=A1cil repetir. =C3=89 muito mais f=C3=A1cil correr s=
+em dire=C3=A7=C3=A3o. =C3=89 muito mais f=C3=A1cil deixar o caos acontecer =
+e depois consertar.
+
+**=C3=89 por isso que se 10% das pessoas que est=C3=A3o lendo isso aplicare=
+m essas ideias? =C3=89 muito.**
+
+Porque a maioria n=C3=A3o vai. A maioria continua agindo da mesma forma, cr=
+iando o mesmo caos, perdendo.
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## **O Paradoxo Das Ferramentas**
+
+Agora deixa eu te mostrar como o planejamento funciona na pr=C3=A1tica com =
+ferramentas que lan=C3=A7aram essa semana.
+
+Ferramentas avan=C3=A7adas existem agora. **Cursor permite rodar m=C3=BAlti=
+plos agentes simultaneamente.** Claude est=C3=A1 integrado em Excel, democr=
+atizando an=C3=A1lise financeira que antes levava horas.
+
+Voc=C3=AA tem acesso a **tecnologia que bilion=C3=A1rios n=C3=A3o tinham 5 =
+anos atr=C3=A1s.** Democratizado, barato, acess=C3=ADvel.
+
+Mas sabe o que acontece quando voc=C3=AA n=C3=A3o estrutura? Voc=C3=AA joga=
+ uma instru=C3=A7=C3=A3o vaga. A ferramenta fica confusa. Voc=C3=AA fica co=
+nfuso. Gera algo que n=C3=A3o presta.
+
+Voc=C3=AA tenta de novo. Gera algo pior. Continua tentando. Agora =3D=3Ddes=
+perdi=C3=A7ou 2 horas=3D=3D e n=C3=A3o avan=C3=A7ou nada.
+
+
+
+Voc=C3=AA poderia ter **gastado 15 minutos mapeando.** Escrevendo exatament=
+e o que quer. Detalhando cada etapa. Deixando claro.
+
+E a=C3=AD a ferramenta trabalha para voc=C3=AA. De verdade. Sem confus=C3=
+=A3o, sem retrabalho, sem consequ=C3=AAncias depois.
+
+Quando voc=C3=AA d=C3=A1 apenas uma **frase vaga,** a IA come=C3=A7a a cria=
+r um banco de dados inteiro e um sistema completo baseado nessa frase vaga.
+
+E isso vai quebrar. Porque ela n=C3=A3o sabe a ess=C3=AAncia do que voc=C3=
+=AA quer. N=C3=A3o sabe os contextos. N=C3=A3o sabe o que realmente importa=
+.
+
+A=C3=AD voc=C3=AA lembra: "pera, faltou alguma coisa importante aqui". Tem =
+que refazer tudo. Refatorar a estrutura. Perde a continuidade. **Exige hora=
+s extras.**
+
+=3D=3DSe voc=C3=AA tivesse sido cuidadoso antes, teria economizado v=C3=A1r=
+ias horas futuras.=3D=3D
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## **Voc=C3=AA =C3=A9 um Maluco que Pensa?**
+
+Deixa eu fazer uma pergunta bem direta: **voc=C3=AA =C3=A9 um maluco que re=
+almente estrutura as coisas antes de agir?**
+
+S=C3=A9rio. Responde para voc=C3=AA mesmo agora.
+
+Voc=C3=AA gasta energia planejando? Ou voc=C3=AA gasta energia consertando =
+depois?
+
+**Essas s=C3=A3o as duas op=C3=A7=C3=B5es em 2025.** N=C3=A3o tem terceira =
+via.
+
+Voc=C3=AA ou **estrutura agora e economiza horas futuras**, ou age r=C3=A1p=
+ido agora e paga com tempo infinito depois.
+
+N=C3=A3o tem meio termo. N=C3=A3o tem "um pouco de planejamento".
+
+Agora, se a resposta =C3=A9 sim, se voc=C3=AA =C3=A9 um maluco que realment=
+e faz isso, deixa eu te contar algo.
+
+Existe um local onde pessoas se re=C3=BAnem para fazer exatamente isso.
+
+Um lugar onde **a estrutura=C3=A7=C3=A3o n=C3=A3o =C3=A9 opcional.** Onde a=
+ paci=C3=AAncia =C3=A9 moeda. Onde voc=C3=AA aprende o que realmente import=
+a antes de come=C3=A7ar.
+
+=C3=89 um ecossistema onde **o sistema, a responsabilidade e a comunidade F=
+OR=C3=87AM execu=C3=A7=C3=A3o.**
+
+Onde voc=C3=AA fica rodeado de maluco que pensa antes de agir. Que afiam o =
+machado. Que mapeiam obsessivamente.
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## **Voc=C3=AA est=C3=A1 em um desses dois lugares agora.**
+
+Ou voc=C3=AA est=C3=A1 **h=C3=A1 6, 8 meses no mesmo limbo:**
+
+M=C3=BAltiplos projetos come=C3=A7ados. Nenhum fechado.
+
+Trabalha **12-14h por dia** e n=C3=A3o escala.
+
+Consumiu **5, 10, 15 cursos** esperando que "esse fosse o certo".
+
+Mas todo curso =C3=A9 a mesma hist=C3=B3ria: informa=C3=A7=C3=A3o abundante=
+, execu=C3=A7=C3=A3o zero.
+
+Ou voc=C3=AA viu **pessoas menos qualificadas** que voc=C3=AA faturando mai=
+s:
+
+Gente que estava exatamente no seu lugar h=C3=A1 alguns meses.
+
+Agora **cobrando R$5k por cliente.**
+
+**Lan=C3=A7ando MVP em dias.**
+
+Tendo **previsibilidade de receita.**
+
+Enquanto voc=C3=AA continua em picos e vales. Um m=C3=AAs R$30k, pr=C3=B3xi=
+mo m=C3=AAs R$8k. Sem saber de onde vem pr=C3=B3xima venda.
+
+A fam=C3=ADlia come=C3=A7ando a duvidar. Aquele olhar quando voc=C3=AA fala=
+ "estou construindo algo novo". J=C3=A1 ouviram isso 3, 4 vezes.
+
+Se voc=C3=AA est=C3=A1 em qualquer um desses lugares, existe algo que come=
+=C3=A7a **quarta-feira.**
+
+N=C3=A3o =C3=A9 outro curso. N=C3=A3o =C3=A9 mais informa=C3=A7=C3=A3o.
+
+=C3=89 um ecossistema onde **o sistema, a responsabilidade e a comunidade F=
+OR=C3=87AM execu=C3=A7=C3=A3o.**
+
+Onde voc=C3=AA fica rodeado de maluco que pensa antes de agir. Que afiam o =
+machado. Que mapeiam obsessivamente.
+
+=3D=3D**A Black Lend=C3=A1ria abre quarta-feira 05/11.**=3D=3D
+
+Como entra, detalhes, tudo ao vivo.
+
+=E2=80=9CTudo se revela quarta.=E2=80=9C =E2=80=94=20
+
+**GARANTIR MINHA VAGA** (https://go.academialendaria.ai/black-friday?utm_so=
+urce=3Dbeehiiv&utm_medium=3Dnewsletter&utm_campaign=3Dblack-friday&utm_cont=
+ent=3Dorganico&utm_term=3Dbotao-final-31-10)
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## Sobre os Hackatons
+
+Hoje come=C3=A7a o **Hackathon Lend=C3=A1rio** =E2=80=94 =3D=3D3 dias prese=
+nciais em Florian=C3=B3polis.=3D=3D
+
+**Desafios REAIS de empresas.** N=C3=A3o =C3=A9 simula=C3=A7=C3=A3o. =C3=89=
+ execu=C3=A7=C3=A3o pura.
+
+**S=C3=93 alunos participam.**
+
+Quer dentro? Clica acima, confirma seu interesse, e na quarta a gente te ma=
+nda tudo.
+
+N=C3=A3o quer? Fica de fora. Ponto.
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## FELIZ HALLOWEEN
+
+Escolha n=C3=A3o ser o monstro que voc=C3=AA cria.
+
+**Escolha estruturar.** Escolha ser cuidadoso. Escolha ser paciente.
+
+Escolha estar rodeado de gente que realmente prepara as coisas em vez de ge=
+nte que corre atr=C3=A1s do preju=C3=ADzo infinito.
+
+Feliz Halloween.
+
+Vou me divertir demais neste Hackaton. Pr=C3=B3xima semana conto como foi.
+
+=E2=80=9CQuer saber o segredo? =3D=3DEst=C3=A1 tudo na estrutura=C3=A7=C3=
+=A3o que fizemos antes de qualquer coisa come=C3=A7ar.=3D=3D=E2=80=9C =E2=
+=80=94=20
+
+Um abra=C3=A7o,
+
+**Alan Nicolas **=E2=99=BE=EF=B8=8F
+CEO, Academia Lend=C3=A1r[IA]
+
+
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## =F0=9F=93=9A=EF=B8=8F **Livros Recomendados: **
+
+* [A meta - Eliyahu M. Goldratt ](https://amzn.to/4ohLX7T)
+
+* [A startup enxuta - Eric Ries](https://amzn.to/47wv1TZ)=20
+
+* [Trabalho Focado - Cal Newport ](https://amzn.to/4hBL9YQ)
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## **=F0=9F=92=BB V=C3=ADdeo Recomendado**
+
+Assista a minha ultima live:
+
+Youtube: Claude Code: Pare de ser ref=C3=A9m dos seus funcion=C3=A1rios e d=
+e programadores! (https://www.youtube.com/watch?v=3DW9QDJUYlAwo)
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## =F0=9F=97=9E=EF=B8=8F **Sobre a Newsletter: **
+
+* **Descubra como sobreviver e prosperar na Era da IA =E2=99=BE=EF=B8=8F**
+
+* **Escrita por: **_**[Alan Nicolas](https://www.instagram.com/oalanicolas/=
+)**_ utilizando Obsidian potencializado com IA
+
+* **Mantenha-se atualizado:** =C3=9Altimas tend=C3=AAncias e desenvolviment=
+os em IA
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## =F0=9F=93=B2 **Redes Sociais **
+
+Para mais **conte=C3=BAdos lend=C3=A1rios** sobre **Intelig=C3=AAncia Artif=
+icial** e **Business**, aproveite para me seguir nas redes sociais:=20
+
+_**[Instagram](https://www.instagram.com/oalanicolas/)**_**  |  **_**[YouTu=
+be](https://www.youtube.com/@oalanicolas)**_**  |  **_**[X (Twitter)](https=
+://x.com/oalanicolas)**_**  |  **_**[Podcast (Spotify)](https://open.spotif=
+y.com/show/0dq33rWuzeCvw8Ht5CQfoV?si=3Dab805f3daa684636)**_
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+
+
+
+
+
+
+
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+
+
+
+=E2=80=94=E2=80=94=E2=80=94
+
+Voc=C3=AA est=C3=A1 lendo uma vers=C3=A3o de texto simples deste post. Para=
+ uma melhor experi=C3=AAncia, copie e cole este link em seu navegador para =
+ver o post online:
+https://oalanicolas.news/p/o-verdadeiro-terror-do-empreendedor-em-2025
+
+--a57bd26c570dc1eaa1ea82916ba7e37415622d95dfc3bcd517bfd3dca7c2
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"pt" xmlns=3D"http://www.w3.org/1999/xhtml" xml=
+ns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com=
+:office:office" style=3D"font-size:16px;"><head></head><head><meta charset=
+=3D"utf-8"/><!--[if !mso]><!--><meta http-equiv=3D"X-UA-Compatible" content=
+=3D"IE=3Dedge"/><!--<![endif]--><meta name=3D"viewport" content=3D"width=3D=
+device-width,initial-scale=3D1"/><meta name=3D"x-apple-disable-message-refo=
+rmatting"/><meta name=3D"format-detection" content=3D"telephone=3Dno,addres=
+s=3Dno,email=3Dno,date=3Dno,url=3Dno"/><meta name=3D"color-scheme" content=
+=3D"light"/><meta name=3D"supported-color-schemes" content=3D"light"/><titl=
+e>O Verdadeiro Terror do Empreendedor em 2025</title><!--[if mso]><xml><o:O=
+fficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o=
+:OfficeDocumentSettings></xml><![endif]--><style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; min-width: 100%!important; -ms-text-size-ad=
+just: 100% !important; -webkit-transform: scale(1) !important; -webkit-text=
+-size-adjust: 100% !important; -webkit-font-smoothing: antialiased !importa=
+nt; }
+  .body { word-wrap: normal; word-spacing:normal; }
+  table.mso { width: 100%; border-collapse: collapse; padding: 0; table-lay=
+out: fixed; }
+  img { border: 0; outline: none; }
+  table {  mso-table-lspace: 0px; mso-table-rspace: 0px; }
+  td, a, span {  mso-line-height-rule: exactly; }
+  #root [x-apple-data-detectors=3Dtrue],
+  a[x-apple-data-detectors=3Dtrue],
+  #MessageViewBody a { color: inherit !important; text-decoration: inherit =
+!important; font-size: inherit !important; font-family: inherit !important;=
+ font-weight: inherit !important; line-height: inherit !important; }
+  span.MsoHyperlink { color: inherit !important; mso-style-priority: 99 !im=
+portant; }
+  span.MsoHyperlinkFollowed { color: inherit !important; mso-style-priority=
+: 99 !important; }
+  .a { background-color:#FFFFFF; }
+  .b { background-color:#030712; }
+  .c  { background-color:#FFFFFF; }
+  .d { background-color:#EAEBEC; }
+  .d2 { background-color:#FFFFFF; }
+  .d3 { background-color:#FFFFFF; }
+  h1 a { text-decoration:underline;color:#0C4A6E;font-style:italic; }
+  h2 a { text-decoration:underline;color:#0C4A6E;font-style:italic; }
+  h3 a { text-decoration:underline;color:#0C4A6E;font-style:italic; }
+  h4 a { text-decoration:underline;color:#0C4A6E;font-style:italic; }
+  h5 a { text-decoration:underline;color:#0C4A6E;font-style:italic; }
+  h6 a { text-decoration:underline;color:#0C4A6E;font-style:italic; }
+  h1, h1 a, h2, h2 a, h3, h3 a, h4, h4 a, h5, h5 a, h6, h6 a, ul, li, ol, p=
+, p a { margin: 0;padding: 0; }
+  h1 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:28px;color:#2A2A2A;line-height:42px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h2 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:24px;color:#2A2A2A;line-height:36px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h3 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:20px;color:#2A2A2A;line-height:30px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h4 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:18px;color:#2A2A2A;line-height:27px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h5 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:16px;color:#2A2A2A;line-height:24px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h6 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:14px;color:#2A2A2A;line-height:21px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  p { font-family:'Helvetica',Arial,sans-serif;font-weight:400;color:#2D2D2=
+D;font-size:16px;line-height:24px;padding-bottom:12px;padding-top:12px;mso-=
+margin-top-alt:12px;mso-margin-bottom-alt:12px; }
+  p a, .e a, ul a, li a, .h a, .h2 a, .h3 a { word-break:break-word;color:#=
+0C4A6E !important;text-decoration:underline;text-decoration-color:#0C4A6E;f=
+ont-style:italic; }
+  p a span, .e a span, ul a span, li a span { color: inherit }
+  p .bold { font-weight:bold;color:#2D2D2D; }
+  p span[style*=3D"font-size"] { line-height: 1.6; }
+  .f p { font-size:12px;line-height:15px;color:#2D2D2D;padding:0; }
+  .f p a { color:#2D2D2D !important; }
+  .g p { font-family:'Helvetica',Arial,sans-serif;font-size:14px;line-heigh=
+t:20px;font-weight:normal;margin:0; }
+  .g p a  { text-decoration: underline; }
+  .i p { font-family:'Helvetica',Arial,sans-serif;line-height:23px;font-siz=
+e:15px;color:#2D2D2D; }
+  .i p a { color:#2D2D2D !important; }
+  .i2 p { font-family:'Helvetica',Arial,sans-serif;line-height:23px;font-si=
+ze:15px;color:#2D2D2D; }
+  .i2 p a { color:#2D2D2D !important; }
+  .i3 p { font-family:'Helvetica',Arial,sans-serif;line-height:43px;font-si=
+ze:24px;color:#2D2D2D; }
+  .i3 p a { color:#2D2D2D !important; }
+  .h p a { color:#0C4A6E !important; }
+  .h2 p a { color:#0C4A6E !important; }
+  .h3 p a { color:#0C4A6E !important; }
+  .f p a, .i p a, .i2 p a, .i3 p a, .h p a, .h2 p a, .h3 p a { text-decorat=
+ion:underline; }
+  .j { border-top:3px solid #030712; }
+  .k p { padding-left:15px;padding-bottom:0px;padding-top:6px;mso-margin-to=
+p-alt:6px;mso-margin-bottom-alt:0px;mso-margin-left-alt:15px; }
+  .o { background-color:#FFFFFF;border:1px solid #F1F1F1;border-radius:5px;=
+ }
+  .o p { font-family:'Helvetica',Arial,sans-serif;padding:0px;margin:0px; }
+  .l p,
+  .l p a, .l a { font-size:14px;line-height:20px;font-weight: bold;color:#2=
+D2D2D;padding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .m p,
+  .m p a { font-size:13px;line-height:18px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .n p,
+  .n p a { font-size:12px;line-height:17px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .p { background-color:#FFFFFF;max-width:520px;border:1px solid #E1E8ED;bo=
+rder:1px solid rgba(80, 80, 80, 0.3);border-radius:5px; }
+  .q { font-size:16px;font-family:Helvetica,Roboto,Calibri,sans-serif !impo=
+rtant;border:1px solid #e1e8ed;border:1px solid rgba(80, 80, 80, 0.3);borde=
+r-radius:10px;background-color:#FFFFFF; }
+  .q p { font-size:16px;font-family:system-ui,Helvetica,Roboto,Calibri,sans=
+-serif !important;color:#222222;padding:4px 0; }
+  .r { border:1px solid #E1E8ED !important;border-radius:5px; }
+  .s p { font-size: 14px; line-height: 17px; font-weight: 400; color: #6978=
+82; text-decoration: none; }
+  .t p { font-family:'Helvetica',Arial,sans-serif;font-size:12px;line-heigh=
+t:18px;font-weight:400;color:#000000;font-style:italic;padding:4px 0px 0px;=
+ }
+  .v { border-radius:8px;border:solid 0px #030712;background-color:#030712;=
+font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF; }
+  .v a { text-decoration:none;display:block;color:#FFFFFF; }
+  .w p { font-size:12px;line-height:15px;font-weight:400;color:#FFFFFF; }
+  .w p a { text-decoration: underline !important;color:#FFFFFF !important; =
+}
+  ul { font-family:'Helvetica',Arial,sans-serif;margin:0px 0px 0px 25px !im=
+portant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:di=
+sc;font-size:16px; }
+  ul > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; list-styl=
+e:disc; }
+  ol { font-family:'Helvetica',Arial,sans-serif;margin: 0px 0px 0px 25px !i=
+mportant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:d=
+ecimal;font-size:16px; }
+  ol > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  .e h3,
+  .e p,
+  .e span { padding-bottom:0px;padding-top:0px;mso-margin-top-alt:0px;mso-m=
+argin-bottom-alt:0px; }
+  .e span,
+  .e li { font-family:'Helvetica',Arial,sans-serif;font-size:16px;color:#2D=
+2D2D;line-height:24px; }
+  .rec { font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; }
+  .rec__button:hover { background-color: #f9fafb !important; }
+  .copyright a {color: inherit !important; text-decoration: none !important=
+; font-size: inherit !important; font-family: inherit !important; font-weig=
+ht: inherit !important; line-height: inherit !important;}
+  .txt_social p { padding: 0; word-break: break-all; }
+  .table, .table-c, .table-h { border: 1px solid #C0C0C0; }
+  .table-c { padding:5px; background-color:#FFFFFF; }
+  .table-c p { color: #2D2D2D; font-family:'Helvetica',Arial,sans-serif !im=
+portant;overflow-wrap: break-word; }
+  .table-h { padding:5px; background-color:#F1F1F1; }
+  .table-h p { color: #2A2A2A; font-family:'Trebuchet MS','Lucida Grande',T=
+ahoma,sans-serif !important;overflow-wrap: break-word; }
+  @media only screen and (max-width:667px) {
+    .aa, .w100pc { width: 100% !important; }
+    .bb img { width: 100% !important; height: auto !important; max-width: n=
+one !important; }
+    .cc { padding: 0px 8px !important; }
+    .ee { padding-top:10px !important;padding-bottom:10px !important; }
+    .ff ul, .ff ol { margin: 0px 0px 0px 10px !important;padding: 0px !impo=
+rtant; }
+    .ff li { margin:10px 0px 0px 10px !important; }
+    .r {height:140px !important;}
+    .s p { font-size:13px !important;line-height:15px !important; }
+    .mob-hide {display:none !important;}
+    .mob-show {display: block !important; width: auto !important; overflow:=
+ visible !important; float: none !important; max-height: inherit !important=
+; line-height: inherit !important;}
+    .mob-stack {width:100% !important;display:block !important;}
+    .mob-w-full {width:100% !important;}
+    .mob-block {display:block !important;}
+    .embed-img {padding:0px 0px 12px 0px !important;}
+    .socialShare {padding-top:15px !important;}
+    .rec { padding-left:15px!important;padding-right:15px!important; }
+    .bodyWrapper { padding:10px 4px 10px 4px !important; }
+    .social-mobile {float:left !important;margin-top:10px !important;}
+  }
+  @media screen and (max-width: 480px) {
+    u + .a .gg { width: 100% !important; width: 100vw !important; }
+    .tok-heart { padding-top:75% !important; }
+    .tok-play { padding-top: 250px !important; }
+  }
+  @media screen and (max-width: 320px) {
+    .tok-heart { padding-top:65% !important; }
+  }
+  .u { border: 1px solid #CACACA !important; border-radius: 2px !important;=
+ background-color: #ffffff !important; padding: 0px 13px 0px 13px !importan=
+t; font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Se=
+goe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif !important;fon=
+t-size: 12px !important; color: #767676 !important; }
+  .u a { text-decoration: none; display: block !important; color: #767676 !=
+important; margin: 0px !important; }
+  .u span, .u img { color: #767676 !important;margin:0px !important; max-he=
+ight:32px !important;background-color:#ffffff !important; }
+</style><!--[if mso]><style type=3D"text/css">
+    h1, h2, h3, h4, h5, h6 {font-family: Arial, sans-serif !important;}
+    body, table, td, p, a, span {font-family: Arial, sans-serif !important;=
+}
+    sup { font-size: 100% !important;vertical-align: .5em !important;mso-te=
+xt-raise: -1.5% !important;line-height: 0 !important; }
+    ul { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ul li { margin-left: 0px !important; mso-special-format: decimal; }
+    ol { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ol li { margin-left: 0px !important; mso-special-format: decimal; }
+    li.listItem { margin-left:15px !important; margin-top:0px !important; }
+    .paddingDesktop { padding: 10px 0 !important; }
+    .edm_outlooklist { margin-left: -20px !important; }
+    .embedImage { display:none !important; }
+</style><![endif]--><!-- __merge_tags_in_links__ --><style></style></head><=
+body class=3D"a" style=3D"margin:0px auto;padding:0px;word-wrap:normal;word=
+-spacing:normal;background-color:#FFFFFF;"><div role=3D"article" aria-roled=
+escription=3D"email" aria-label=3D"email_name" lang=3D"pt" style=3D"font-si=
+ze:1rem"><div style=3D"display:none;max-height:0px;overflow:hidden;"> Voce=
+=CC=82 esta=CC=81 criando um Frankenstein digital que vai te perseguir pelo=
+ resto da vida. Veja como parar &#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204; </div><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=
+=3D"0" align=3D"center" cellpadding=3D"0" class=3D"gg"><tr><td align=3D"cen=
+ter" valign=3D"top"><table role=3D"none" width=3D"670" border=3D"0" cellspa=
+cing=3D"0" cellpadding=3D"0" class=3D"aa" style=3D"width:670px;table-layout=
+:fixed;"><tr><td class=3D"bodyWrapper" align=3D"center" valign=3D"top" styl=
+e=3D"padding:10px 5px 10px 5px;"><table role=3D"none" width=3D"100%" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td align=
+=3D"center" valign=3D"top" style=3D"border-width:0px 0px 0px 0px;border-sty=
+le: solid; border-color: #FFFFFF;border-radius:10px 10px 0px 0px;background=
+-color:#FFFFFF;" class=3D"c"><table role=3D"none" width=3D"100%" border=3D"=
+0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr id=3D"header"><=
+td style=3D"padding:15px 15px 0px 15px;"><div style=3D"padding-top:0px;padd=
+ing-right:0px;padding-bottom:20px;padding-left:0px;"><table role=3D"none" w=
+idth=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"cen=
+ter"><tr><td class=3D"f" align=3D"right" valign=3D"top"><p> 31 de outubro d=
+e 2025 &nbsp; | &nbsp; <a href=3D"https://elinkf2a.oalanicolas.news/ss/c/u0=
+01.CWIpBERF2dKoCDpHEUiqKTNh3mXQlu9dblTvoKe5_EA0VAV7hc_LEPcqbuA3TlZc4F7b7nSY=
+Xgd4i_vHfjQDkcRgOvbsOjNBFVTzxPZ066k48Nd4wwiDyVhP-YshN-Q1Xj0q4vEeG6Y9V64PaQt=
+fCmBrXPBvmUPgDzPTjpWa-BjpIeU1XpsggsEUYruizQbh1HKZMKKQVDSzK4yrjexxG4nLNBIpmj=
+WHRZ6gDN3Urbp8HqxhYhcspyTb5ba8mDy2m-8v_czXTt8jxhpv5raQL7d5AgTUokLaJWF4JmuUl=
+qaVsBz9PIvjF2qUOp5ZWVP7iV1hI1_0YW-9HJYyu3k4KjA7MDvaOK-FMP8gJiJH8mumt4cGTNzM=
+lKZvRHPb9krrw8FppUW_kYkN6TXlwztGr_oiNlEbVsWUIH92yTD-L0KTjrY5CH-YGxhkEwJpnNO=
+cJMcrk3RLBBoMf6VLlLQbI94b-_OZcxGRBP_WUI8QC7g2yuWBe2pjuuUWlMDNaU0fYgZHxXWiNj=
+SU-DUIZuFBAW8aZBIP3EPgzfqjXXaNm2ZHUqaQIxkWhM3wEreGlhUX5FShelnYcUUsAbg3flJEa=
+R3IjKkpoeoMgLJW5kjrvEtn5AzV2K_sJRYbvgnvvXCUK15R2YMkNIHUH8sOvATQlf5_kBbA5uwQ=
+dD-iidzrEX3meZrEmuDB7TnhA9eUvNp8ps5EQbmug95ASKzPMZLz5KelTewN9U1ePT1bduuqQJz=
+vAwtL-jrHGMfHBsyn2QAX_eo8reWsTEEqSAf3rQi8ZRGC_Y6DC4c6WzxkYZmBfoyw4ikl326ldj=
+S0_aS3Y3ju3MHKNh-f1nNEZIYPPZ9TeLKM8tRjVWL590sTGjLLRWB10gPffz-P6Q36ClfeVh1_/=
+4l7/nGxwavMFR1OgWWF455qpRg/h0/h001.jre75Gz5wT7MEBNaieTZ8HT3-XdNKJEZT6EcHQAN=
+nBQ"><span class=3D"translation_missing" title=3D"translation missing: pt.t=
+emplates.posts.email.header.read_online">Read Online</span></a></p></td></t=
+r><tr><td class=3D"dd" align=3D"center" valign=3D"top" style=3D"padding:15p=
+x 0;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0" align=3D"center"><tr><td align=3D"center" valign=3D"top"><h=
+1 style=3D"text-align:left;font-family:'Trebuchet MS','Lucida Grande',Tahom=
+a,sans-serif;font-weight:Bold;font-size:32px;color:#2A2A2A;padding:2px 0;li=
+ne-height:38px;"> O Verdadeiro Terror do Empreendedor em 2025 </h1><p style=
+=3D"text-align:left;font-family:'Helvetica',Arial,sans-serif;font-weight:no=
+rmal;font-size:20px;color:#3E3E3E;padding:5px 0;line-height:24px;"> Voce=CC=
+=82 esta=CC=81 criando um Frankenstein digital que vai te perseguir pelo re=
+sto da vida. Veja como parar </p></td></tr></table></td></tr><tr><td align=
+=3D"center" valign=3D"top" class=3D"dd"><table role=3D"none" width=3D"100%"=
+ border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td =
+align=3D"left" valign=3D"middle" class=3D"mob-stack"><table role=3D"none" b=
+order=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"right" class=3D"so=
+cial-mobile"><tr><td align=3D"left" valign=3D"middle"><table role=3D"none" =
+border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"left" style=3D"wi=
+dth:100%"><tr><td align=3D"center" valign=3D"middle"><a href=3D"https://eli=
+nkf2a.oalanicolas.news/ss/c/u001.22b64TcFe5yJE2WmrU5tuzSD4DRyYJmCQE352_IJpv=
+8bshNP9m1oO2pWpHg0x3H-h95L-1z4SbrhUgV6R9tP_YK74aqNEPYm0m5S-rYNPsZjfw0-bRz2N=
+l7oc-VAFqZbVD2fImyRYEiPBps6AwgLJr51dkHObUWUZdYsFMsa6VQ5DkVhI95jTeoLOIDXgR6u=
+bNn0H0uIOnlhyIGChYh0O0IFL3Tvbn1nWBjHBoCHHu0kZdNat6k7uyLvlX-trzUAS2bP7qghDF5=
+ltbk0uQi0mGP7g2hj-Bt6Bq2iGB-VFPFNGKqH3-lg96urvHXGGC2Sw4Z_criOFNqoF8NSWUu1Vw=
+ww7bW56upkXRh9hYqj1TDF95muhqtrN1DYtm9cCpgl/4l7/nGxwavMFR1OgWWF455qpRg/h1/h0=
+01.GC79RlJLGYY_s5VhRM1_NuVaSmM35DpLI_l7AQGxveo" style=3D"text-decoration:no=
+ne; display:block;"><table role=3D"none" border=3D"0" cellspacing=3D"0" cel=
+lpadding=3D"0" align=3D"center"><tr><td align=3D"center" valign=3D"middle" =
+style=3D"border: 1px solid #E5E7EB; border-radius: 100%; width: 18px; heigh=
+t: 18px; padding: 8px;"><img style=3D"display:block; width:100%; height:100=
+%; max-width:18px; max-height:18px; object-fit: contain;" alt=3D"share on f=
+acebook" width=3D"18" border=3D"0" src=3D"https://media.beehiiv.com/cdn-cgi=
+/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80/stati=
+c_assets/header/facebook.png"/></td></tr></table></a></td><td width=3D"8" s=
+tyle=3D"width:8px;">&nbsp;</td><td align=3D"center" valign=3D"middle"><a hr=
+ef=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.wKDZsRSI2wHAYTD7GEXBHjsRW=
+-_kmdbeRj0-2nEDuiazaeNnbJEOXDPGzGhj3rjo9GsjnRxFNWrz3lnbed845K6Kn_8d2TjRp-ax=
+qipOMRdJCkuYVZA79-SU86ydOIDvvVqDJFB-tfB5Xm7HOaNFxuc1k4ltWLxOKsxTO5veaqT37Qr=
+i_Pq_vV89mJPH8xR-4ux0l_24kHducAIl_8Ijip7FcT8vsYZaXXzXECKVwXQ4w9h62653LhH7lb=
+BeGuRVjKF-g9I9GjkzvGK3VqQqkG92SVIcbIjgIB2MLDCqoceYm2shR3l4RgYEhFd19mtM6UHMI=
+Yaii0BQ9iKjW_Vc9Cife-Qf7W5HOTCIJ8w-WcswizyZRq3a3brqRnLh6-eRxQQgwRKvaz8133zj=
+0eAzQcATkm45aGtqcua__oIwkwVFhGEANQu3N13OCK4KtPJO1FQfiCqzxAkMix82JkLXMa90rGA=
+Zn-Ux2FUG5OsHwCPxlxqaYYGjnc36snk_rUxLXBMbXEeTqxihWp9DAlRglUT736rWi2EcH6aUEq=
+Z1_5Q/4l7/nGxwavMFR1OgWWF455qpRg/h2/h001.OTSpyeoYcYWksqvxNp9gj4UY1Xffvu77CH=
+8m-3LtqK4" style=3D"text-decoration:none; display:block;"><table role=3D"no=
+ne" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><=
+td align=3D"center" valign=3D"middle" style=3D"border: 1px solid #E5E7EB; b=
+order-radius: 100%; width: 18px; height: 18px; padding: 8px;"><img style=3D=
+"display:block; width:100%; height:100%; max-width:18px; max-height:18px; o=
+bject-fit: contain;" alt=3D"share on twitter" width=3D"18" height=3D"18" bo=
+rder=3D"0" src=3D"https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,=
+format=3Dauto,onerror=3Dredirect,quality=3D80/static_assets/header/x.png"/>=
+</td></tr></table></a></td><td width=3D"8" style=3D"width:8px;">&nbsp;</td>=
+<td align=3D"center" valign=3D"middle"><a href=3D"https://elinkf2a.oalanico=
+las.news/ss/c/u001.22b64TcFe5yJE2WmrU5tu0MRTZyXT6FF83vcWjRafjTq6EabL38_lRll=
+fHPtxbtTLUDYPqt27HjHH7DwPblznaevbbehiu9xWfp-gWzUGUuw_RAmCNmzmk1jo33i-6bAZk7=
+HUZD3zwsH7vGjfp89un3EOdcfUrSUsHkVnawNkRX_gxr4XspBh1-uu5TeBCc_o4vIS6iNx0MGNa=
+DD5ZuhV-LpUJDoeVcgNGTIVpBYLgFfXsuDuSw0iCld8sZFqbKJTdGfezHsuy46rUteY5t8OWO7F=
+3gahtROUwGuRpq2-rhNca3PgPImO22Ya5IAfvknkkLGsej5eOP8y3NzV2F0cvdON0Vjg51LiXId=
+pCW6CJaStecam-nkOkJUs-S1fQYE6bMrp1Ma6cB2Y1lQ0ol-TGLhLNdFgsrsrCc-17NFtH8acve=
+t3lRSvOivim37vKjw6e9e_jx3rydamFaALGJ0IJtPZbq02DCX3U2VirMavE7VLQbmTyj6DQ0w-z=
+Q3GXAVYLp87v75CjcyuEJ5-hxJLA/4l7/nGxwavMFR1OgWWF455qpRg/h3/h001.Gos25V8d_Bg=
+nSIrjtw0fQsdHOKaTddDf8SJInJrW_2E" style=3D"text-decoration:none; display:bl=
+ock;"><table role=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"=
+ align=3D"center"><tr><td align=3D"center" valign=3D"middle" style=3D"borde=
+r: 1px solid #E5E7EB; border-radius: 100%; width: 18px; height: 18px; paddi=
+ng: 8px;"><img style=3D"display:block; width:100%; height:100%; max-width:1=
+8px; max-height:18px; object-fit: contain;" alt=3D"share on threads" width=
+=3D"18" height=3D"18" border=3D"0" src=3D"https://media.beehiiv.com/cdn-cgi=
+/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80/stati=
+c_assets/header/threads.png"/></td></tr></table></a></td><td width=3D"8" st=
+yle=3D"width:8px;">&nbsp;</td><td align=3D"center" valign=3D"middle"><a hre=
+f=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.22b64TcFe5yJE2WmrU5tu8q_Mc=
+AVwxADSMVCEZifk2PbMZbsTTGT3ETgxylpYcriOP6fof6OMxUEovealbdzBr9HPI0k3qj3QAwSh=
+ZmdqP7nFVs7RsBWgRRhQz40Kxl42v3JsouWhqszkwgvvhGMEhhox_Sm9a8_b94tn3l7jX8TxQiv=
+B944BHO51cUWEfDjGIJYOez87EHFVMHVqWFmNevjgZYTvvkX6N6uW25iSbtsEKmFr1djzCjYn91=
+SmrkHUTH6zDainR5y31R-Sl7FouL4RqPwq9ZrtKNYsWA9Svv12GnH8KT-5-TYdBfj4J4BxsJncW=
+awO3uzEBdts_Ott4VwQWOgYeFUZMBRFlJqAVeawqkmngDsJSk8HxNIeLAQvLnancAnXPGTuG343=
+LTwnw/4l7/nGxwavMFR1OgWWF455qpRg/h4/h001.JyXFyot0ObPivlbxjjpLPd2EC9RD5XXQiX=
+F8aafa4WM" style=3D"text-decoration:none; display:block;"><table role=3D"no=
+ne" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><=
+td align=3D"center" valign=3D"middle" style=3D"border: 1px solid #E5E7EB; b=
+order-radius: 100%; width: 18px; height: 18px; padding: 8px;"><img style=3D=
+"display:block; width:100%; height:100%; max-width:18px; max-height:18px; o=
+bject-fit: contain;" alt=3D"share on linkedin" width=3D"18" height=3D"18" b=
+order=3D"0" src=3D"https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down=
+,format=3Dauto,onerror=3Dredirect,quality=3D80/static_assets/header/linkedi=
+n.png"/></td></tr></table></a></td></tr></table></td></tr></table></td></tr=
+></table></td></tr><tr><td style=3D"line-height:0;"><div data-open-tracking=
+=3D"true"> <img src=3D"https://elinkf2a.oalanicolas.news/ss/o/u001.Gtl3RJVA=
+QDHXJRI_WITgEw/4l7/nGxwavMFR1OgWWF455qpRg/ho.gif" alt=3D"" width=3D"1" heig=
+ht=3D"1" border=3D"0" style=3D"height:1px !important;width:1px !important;b=
+order-width:0 !important;margin-top:0 !important;margin-bottom:0 !important=
+;margin-right:0 !important;margin-left:0 !important;padding-top:0 !importan=
+t;padding-bottom:0 !important;padding-right:0 !important;padding-left:0 !im=
+portant;"/> </div></td></tr></table></div></td></tr><tr id=3D"content-block=
+s"><td class=3D"email-card-body" align=3D"center" valign=3D"top" style=3D"p=
+adding-bottom:15px;"><table role=3D"none" width=3D"100%" border=3D"0" cells=
+pacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td align=3D"center" va=
+lign=3D"top" style=3D"padding-bottom:20px;padding-left:15px;padding-right:1=
+5px;padding-top:20px; " class=3D"dd"><table role=3D"none" border=3D"0" cell=
+spacing=3D"0" cellpadding=3D"0" style=3D"margin:0 auto 0 auto;"><tr><td ali=
+gn=3D"center" valign=3D"top" style=3D"width:630px;"><img src=3D"https://med=
+ia.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredir=
+ect,quality=3D80/uploads/asset/file/d6abea52-eeaa-45db-8371-af68d214bf8b/Ne=
+ws__1_.png?t=3D1761920560" alt=3D"" height=3D"auto" width=3D"630" style=3D"=
+display:block;width:100%;" border=3D"0"/></td></tr></table></td></tr><tr><t=
+d id=3D"heading-1" class=3D"dd" align=3D"left" valign=3D"top" style=3D"colo=
+r:#2A2A2A;font-weight:normal;padding:0px 15px;text-align:left;"><h1 style=
+=3D"color:#2A2A2A;font-weight:normal;mso-line-height-alt:175.0%;">=F0=9F=8E=
+=83</h1></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px =
+15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-al=
+t:150.0%;"> Hoje =C3=A9 <b>Halloween</b>, e quero falar sobre o verdadeiro =
+terror que assombra criadores e empreendedores em 2025. </p></td></tr><tr><=
+td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;wo=
+rd-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> N=C3=A3o =
+=C3=A9 sobre hackers, n=C3=A3o =C3=A9 sobre IA terminar seu trabalho, n=C3=
+=A3o =C3=A9 sobre a bolha especulativa. </p></td></tr><tr><td class=3D"dd" =
+align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-w=
+ord;"><p style=3D"mso-line-height-alt:150.0%;"> O terror real =C3=A9 bem ma=
+is pr=C3=B3ximo. =C3=89 invis=C3=ADvel. =C3=89 microsc=C3=B3pico. </p></td>=
+</tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-ali=
+gn:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> E=
+ voc=C3=AA provavelmente j=C3=A1 est=C3=A1 vivendo isso agora. </p></td></t=
+r><tr><td id=3D"voc-est-fazendo-exatamente-isso-ago" class=3D"dd" align=3D"=
+left" valign=3D"top" style=3D"color:#2A2A2A;font-weight:normal;padding:0px =
+15px;text-align:left;"><h2 style=3D"color:#2A2A2A;font-weight:normal;mso-li=
+ne-height-alt:150.0%;"><b>Voc=C3=AA Est=C3=A1 Fazendo Exatamente Isso Agora=
+</b></h2></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px=
+ 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-a=
+lt:150.0%;"> Em 2025, IA est=C3=A1 gritando em todos os lugares. <b>&quot;U=
+se-me, use-me, use-me.&quot;</b> Slack, Excel, Chrome, Word, seu telefone. =
+IA em todo canto prometendo resolver tudo. </p></td></tr><tr><td class=3D"d=
+d" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:brea=
+k-word;"><p style=3D"mso-line-height-alt:150.0%;"> Ent=C3=A3o voc=C3=AA faz=
+ o que a maioria faz. Abre uma ferramenta, joga uma <b>instru=C3=A7=C3=A3o =
+vaga</b>, espera que funcione. </p></td></tr><tr><td class=3D"dd" align=3D"=
+left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p =
+style=3D"mso-line-height-alt:150.0%;"> &quot;IA, me faz um site.&quot; &quo=
+t;IA, me cria um neg=C3=B3cio.&quot; &quot;IA, resolve meus problemas.&quot=
+; </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15=
+px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:=
+150.0%;"> E sabe o que acontece? <b>Nada funciona como voc=C3=AA esperava.<=
+/b> Ou pior: funciona, mas <b>quebra tr=C3=AAs meses depois</b>. </p></td><=
+/tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-alig=
+n:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Vo=
+c=C3=AA construiu algo r=C3=A1pido, sem clareza, e esse &quot;algo&quot; vi=
+rou um <b>Frankenstein de c=C3=B3digo</b> que voc=C3=AA vai ter que consert=
+ar pelo resto da vida. </p></td></tr><tr><td class=3D"dd" align=3D"left" st=
+yle=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D=
+"mso-line-height-alt:150.0%;"> Isso =C3=A9 <span style=3D"background-color:=
+#cabd95;">d=C3=ADvida t=C3=A9cnica</span>. E aqui est=C3=A1 o pior: voc=C3=
+=AA pensa que o problema =C3=A9 a IA. </p></td></tr><tr><td class=3D"dd" al=
+ign=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-wor=
+d;"><p style=3D"mso-line-height-alt:150.0%;"> &quot;IA est=C3=A1 burra dema=
+is.&quot; &quot;IA =C3=A9 limitada demais.&quot; &quot;IA n=C3=A3o entendeu=
+ bem.&quot; </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padd=
+ing:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-h=
+eight-alt:150.0%;"> Mas <b>o problema n=C3=A3o =C3=A9 a IA. O problema =C3=
+=A9 voc=C3=AA ter agido sem qualquer dire=C3=A7=C3=A3o antes.</b></p></td><=
+/tr><tr><td align=3D"center" valign=3D"top" style=3D"font-size:0px;line-hei=
+ght:0px;padding:30px 0px 30px;" class=3D"dd"><table class=3D"j" role=3D"non=
+e" width=3D"50%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"=
+center"><tr><td> &nbsp; </td></tr></table></td></tr><tr><td id=3D"o-rudo-vs=
+-o-sinal" class=3D"dd" align=3D"left" valign=3D"top" style=3D"color:#2A2A2A=
+;font-weight:normal;padding:0px 15px;text-align:left;"><h2 style=3D"color:#=
+2A2A2A;font-weight:normal;mso-line-height-alt:150.0%;"><b>O Ru=C3=ADdo Vs O=
+ Sinal</b></h2></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"paddi=
+ng:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-he=
+ight-alt:150.0%;"> Agora deixa eu te contar duas hist=C3=B3rias que est=C3=
+=A3o acontecendo em 2025 simultaneamente. N=C3=A3o s=C3=A3o especula=C3=A7=
+=C3=A3o. S=C3=A3o fatos que sa=C3=ADram essa semana. </p></td></tr><tr><td =
+align=3D"center" valign=3D"top" style=3D"padding-bottom:20px;padding-left:1=
+5px;padding-right:15px;padding-top:20px; " class=3D"dd"><table role=3D"none=
+" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"margin:0 auto 0=
+ auto;"><tr><td align=3D"center" valign=3D"top" style=3D"width:630px;"><img=
+ src=3D"https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=3Da=
+uto,onerror=3Dredirect,quality=3D80/uploads/asset/file/66daa4f2-023f-4f3b-8=
+58e-9154c6912daa/ChatGPT_Image_31_de_out._de_2025__11_50_50.png?t=3D1761922=
+300" alt=3D"" height=3D"auto" width=3D"630" style=3D"display:block;width:10=
+0%;" border=3D"0"/></td></tr></table></td></tr><tr><td id=3D"a-histria-do-r=
+udo" class=3D"dd" align=3D"left" valign=3D"top" style=3D"color:#2A2A2A;font=
+-weight:normal;padding:0px 15px;text-align:left;"><h3 style=3D"color:#2A2A2=
+A;font-weight:normal;mso-line-height-alt:125.0%;"><b>A Hist=C3=B3ria do Ru=
+=C3=ADdo</b></h3></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"pad=
+ding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-=
+height-alt:150.0%;"> Bill Gates chamou IA de <b>&quot;a maior coisa t=C3=A9=
+cnica de toda a sua vida&quot;.</b> Ele n=C3=A3o exagera. Viu o impacto da =
+internet, dos computadores pessoais, de tudo. E ainda assim, IA est=C3=A1 a=
+cima de tudo. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"pa=
+dding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line=
+-height-alt:150.0%;"> Mas sabe o que ele fez em seguida? <b>Alertou.</b></p=
+></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;te=
+xt-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0=
+%;"> Empresas est=C3=A3o <span style=3D"background-color:#cabd95;">derraman=
+do bilh=C3=B5es de d=C3=B3lares em chips e data centers</span> sem nenhum p=
+lano de lucro que justifique o investimento. </p></td></tr><tr><td class=3D=
+"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:br=
+eak-word;"><p style=3D"mso-line-height-alt:150.0%;"> Gates espera <b>&quot;=
+falhas dispendiosas&quot;.</b> Ele est=C3=A1 esperando que um monte de empr=
+esa quebre, que VCs percam tudo, que gente que apostou tudo em IA sem dire=
+=C3=A7=C3=A3o acorde em 2026 com zero. </p></td></tr><tr><td class=3D"dd" a=
+lign=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-wo=
+rd;"><p style=3D"mso-line-height-alt:150.0%;"> Este =C3=A9 o ru=C3=ADdo do =
+mercado em 2025. Este =C3=A9 o monstro invis=C3=ADvel que voc=C3=AA n=C3=A3=
+o v=C3=AA vindo. </p></td></tr><tr><td id=3D"a-histria-do-sinal" class=3D"d=
+d" align=3D"left" valign=3D"top" style=3D"color:#2A2A2A;font-weight:normal;=
+padding:0px 15px;text-align:left;"><h3 style=3D"color:#2A2A2A;font-weight:n=
+ormal;mso-line-height-alt:125.0%;"><b>A Hist=C3=B3ria do Sinal</b></h3></td=
+></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-al=
+ign:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> =
+Enquanto Bill Gates alerta sobre falhas dispendiosas, <b>NVIDIA projeta US$=
+500 bilh=C3=B5es em vendas.</b> N=C3=A3o =C3=A9 possibilidade, n=C3=A3o =C3=
+=A9 esperan=C3=A7a. =C3=89 proje=C3=A7=C3=A3o concreta. </p></td></tr><tr><=
+td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;wo=
+rd-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> NVIDIA n=C3=
+=A3o est=C3=A1 com medo da bolha. NVIDIA est=C3=A1 faturando massivamente. =
+<span style=3D"background-color:#cabd95;">Governo americano investe em 7 su=
+percomputadores com 100 mil GPUs cada</span>. Eli Lilly, Palantir, Hyundai,=
+ Samsung, Uber fazem <b>parcerias massivas</b>. </p></td></tr><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break=
+:break-word;"><p style=3D"mso-line-height-alt:150.0%;"><b>NVIDIA investiu U=
+S$1 bilh=C3=A3o na Nokia</b> para redesenhar toda a rede de telecomunica=C3=
+=A7=C3=B5es em torno de IA. </p></td></tr><tr><td class=3D"dd" align=3D"lef=
+t" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p sty=
+le=3D"mso-line-height-alt:150.0%;"> Isso n=C3=A3o =C3=A9 especula=C3=A7=C3=
+=A3o. Isso =C3=A9 <b>infraestrutura real sendo constru=C3=ADda.</b> Demanda=
+ real, crescente, violenta. </p></td></tr><tr><td class=3D"dd" align=3D"lef=
+t" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p sty=
+le=3D"mso-line-height-alt:150.0%;"> E sabe qual =C3=A9 a diferen=C3=A7a bru=
+tal entre a hist=C3=B3ria do ru=C3=ADdo e a hist=C3=B3ria do sinal? <b>Plan=
+ejamento.</b></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"pad=
+ding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-=
+height-alt:150.0%;"> As empresas que est=C3=A3o quebrando apostaram tudo se=
+m mapa. <b>As empresas que est=C3=A3o faturando sabem exatamente o que est=
+=C3=A3o fazendo com IA.</b></p></td></tr><tr><td align=3D"center" valign=3D=
+"top" style=3D"font-size:0px;line-height:0px;padding:30px 0px 30px;" class=
+=3D"dd"><table class=3D"j" role=3D"none" width=3D"50%" border=3D"0" cellspa=
+cing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </td></tr></t=
+able></td></tr><tr><td id=3D"por-que-voc-est-perdendo-em-2025" class=3D"dd"=
+ align=3D"left" valign=3D"top" style=3D"color:#2A2A2A;font-weight:normal;pa=
+dding:0px 15px;text-align:left;"><h2 style=3D"color:#2A2A2A;font-weight:nor=
+mal;mso-line-height-alt:150.0%;"><b>Por Que Voc=C3=AA Est=C3=A1 Perdendo Em=
+ 2025</b></h2></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"paddin=
+g:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-hei=
+ght-alt:150.0%;"> Voc=C3=AA est=C3=A1 perdendo porque voc=C3=AA segue na <b=
+>pressa</b>. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"pad=
+ding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-=
+height-alt:150.0%;"> Voc=C3=AA quer resultado r=C3=A1pido. Quer solu=C3=A7=
+=C3=A3o instant=C3=A2nea. Quer apertar um bot=C3=A3o e que tudo apare=C3=A7=
+a pronto. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"paddin=
+g:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-hei=
+ght-alt:150.0%;"> Mas a realidade =C3=A9 brutal: quando voc=C3=AA n=C3=A3o =
+mapeia, quando voc=C3=AA n=C3=A3o estrutura, <b>voc=C3=AA cria d=C3=ADvida.=
+</b></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px =
+15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-al=
+t:150.0%;"> E essa d=C3=ADvida n=C3=A3o =C3=A9 uma escolha. =C3=89 consequ=
+=C3=AAncia obrigat=C3=B3ria. </p></td></tr><tr><td class=3D"dd" align=3D"le=
+ft" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p st=
+yle=3D"mso-line-height-alt:150.0%;"> Voc=C3=AA pode ter milh=C3=B5es na con=
+ta e estar <b>extremamente perdido em 2025.</b> Perdido, nesse caso, signif=
+ica inefici=C3=AAncia. Significa falta de tempo. Significa estar sempre cor=
+rendo atr=C3=A1s do preju=C3=ADzo. </p></td></tr><tr><td class=3D"dd" align=
+=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"=
+><p style=3D"mso-line-height-alt:150.0%;"> Por qu=C3=AA? Porque <b>voc=C3=
+=AA toma decis=C3=B5es hoje que roubam suas horas de amanh=C3=A3.</b></p></=
+td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-=
+align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"=
+> Voc=C3=AA age sem clareza. Cria caos. E depois passa <b>meses consertando=
+ o caos</b> que voc=C3=AA criou. </p></td></tr><tr><td class=3D"dd" align=
+=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"=
+><p style=3D"mso-line-height-alt:150.0%;"> Seu &quot;eu do futuro&quot; est=
+=C3=A1 pagando a conta do seu &quot;eu do agora&quot;. E o pior =C3=A9 que =
+seu &quot;eu do futuro&quot; vai estar t=C3=A3o ocupado consertando que n=
+=C3=A3o vai ter energia para criar coisas novas. </p></td></tr><tr><td clas=
+s=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-brea=
+k:break-word;"><p style=3D"mso-line-height-alt:150.0%;"><span style=3D"back=
+ground-color:#cabd95;">Voc=C3=AA fica preso em um loop infinito: consertand=
+o, sempre consertando, nunca criando.</span></p></td></tr><tr><td align=3D"=
+center" valign=3D"top" style=3D"font-size:0px;line-height:0px;padding:30px =
+0px 30px;" class=3D"dd"><table class=3D"j" role=3D"none" width=3D"50%" bord=
+er=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nbs=
+p; </td></tr></table></td></tr><tr><td id=3D"a-habilidade-principal" class=
+=3D"dd" align=3D"left" valign=3D"top" style=3D"color:#2A2A2A;font-weight:no=
+rmal;padding:0px 15px;text-align:left;"><h2 style=3D"color:#2A2A2A;font-wei=
+ght:normal;mso-line-height-alt:150.0%;"><b>A Habilidade Principal</b></h2><=
+/td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text=
+-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;=
+"> A principal habilidade que voc=C3=AA tem que adquirir em 2025 =C3=A9 uma=
+ s=C3=B3. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"paddin=
+g:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-hei=
+ght-alt:150.0%;"> Fique preparado. Porque isso vai mudar literalmente como =
+voc=C3=AA faz tudo. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=
+=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"ms=
+o-line-height-alt:150.0%;"> Preparado? </p></td></tr><tr><td class=3D"dd" a=
+lign=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-wo=
+rd;"><p style=3D"mso-line-height-alt:150.0%;"> A=C3=AD vai. </p></td></tr><=
+tr><td align=3D"center" valign=3D"top" style=3D"padding-bottom:20px;padding=
+-left:15px;padding-right:15px;padding-top:20px; " class=3D"dd"><table role=
+=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"margin:=
+0 auto 0 auto;"><tr><td align=3D"center" valign=3D"top" style=3D"width:630p=
+x;"><img src=3D"https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,fo=
+rmat=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/0ce8f31f-a52=
+4-4b2e-a199-0fb4409a9fd4/image.png?t=3D1761922727" alt=3D"" height=3D"auto"=
+ width=3D"630" style=3D"display:block;width:100%;" border=3D"0"/></td></tr>=
+</table></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px =
+15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-al=
+t:150.0%;"><b>Pense. E seja paciente.</b></p></td></tr><tr><td class=3D"dd"=
+ align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-=
+word;"><p style=3D"mso-line-height-alt:150.0%;"> Mas deixa eu ser bem claro=
+ sobre o que &quot;paci=C3=AAncia&quot; significa aqui. </p></td></tr><tr><=
+td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;wo=
+rd-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> N=C3=A3o =
+=C3=A9 esperar. N=C3=A3o =C3=A9 ficar parado. N=C3=A3o =C3=A9 procrastinar.=
+ </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15p=
+x;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:1=
+50.0%;"><b>Paci=C3=AAncia =C3=A9 dedicar tempo e energia ao planejamento an=
+tes de qualquer coisa come=C3=A7ar.</b></p></td></tr><tr><td class=3D"dd" a=
+lign=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-wo=
+rd;"><p style=3D"mso-line-height-alt:150.0%;"> =C3=89 <b>afiar o machado.</=
+b></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15=
+px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:=
+150.0%;"> Voc=C3=AA pode gastar 3 horas, 4 horas mapeando tudo que precisa.=
+ Documentando cada detalhe. Estruturando antes de come=C3=A7ar. </p></td></=
+tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align=
+:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Ou =
+voc=C3=AA pode come=C3=A7ar direto, correndo, sem saber aonde vai, desperdi=
+=C3=A7ando semanas consertando o caos que voc=C3=AA criou. </p></td></tr><t=
+r><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left=
+;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Qual =C3=
+=A9 a escolha inteligente? </p></td></tr><tr><td class=3D"dd" align=3D"left=
+" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p styl=
+e=3D"mso-line-height-alt:150.0%;"> Com o machado afiado =E2=80=94 com o map=
+a pronto, com a estrutura clara =E2=80=94 <b>a IA tem contexto.</b> Tem cla=
+reza. Sabe exatamente o que fazer. </p></td></tr><tr><td class=3D"dd" align=
+=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"=
+><p style=3D"mso-line-height-alt:150.0%;"> A=C3=AD voc=C3=AA toca ela, e <b=
+>ela trabalha para voc=C3=AA. De verdade.</b> 16 horas seguidas sem alucina=
+r, sem confundir, sem quebrar. </p></td></tr><tr><td class=3D"dd" align=3D"=
+left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p =
+style=3D"mso-line-height-alt:150.0%;"> Isso =C3=A9 imposs=C3=ADvel sem o pl=
+anejamento inicial. Imposs=C3=ADvel. </p></td></tr><tr><td class=3D"dd" ali=
+gn=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word=
+;"><p style=3D"mso-line-height-alt:150.0%;"><b>A =C3=BAnica coisa que exist=
+e de verdade em 2025 =C3=A9 a paci=C3=AAncia.</b> Porque voc=C3=AA vai ter =
+que afiar o machado durante um tempo. </p></td></tr><tr><td class=3D"dd" al=
+ign=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-wor=
+d;"><p style=3D"mso-line-height-alt:150.0%;"> Mas depois que est=C3=A1 afia=
+do? <span style=3D"background-color:#cabd95;">A=C3=AD tudo muda.</span></p>=
+</td></tr><tr><td align=3D"center" valign=3D"top" style=3D"font-size:0px;li=
+ne-height:0px;padding:30px 0px 30px;" class=3D"dd"><table class=3D"j" role=
+=3D"none" width=3D"50%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" al=
+ign=3D"center"><tr><td> &nbsp; </td></tr></table></td></tr><tr><td id=3D"po=
+r-que-isso-to-difcil" class=3D"dd" align=3D"left" valign=3D"top" style=3D"c=
+olor:#2A2A2A;font-weight:normal;padding:0px 15px;text-align:left;"><h2 styl=
+e=3D"color:#2A2A2A;font-weight:normal;mso-line-height-alt:150.0%;"><b>Por Q=
+ue Isso =C3=89 T=C3=A3o Dif=C3=ADcil</b></h2></td></tr><tr><td class=3D"dd"=
+ align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-=
+word;"><p style=3D"mso-line-height-alt:150.0%;"> O trabalho mais dif=C3=ADc=
+il que existe n=C3=A3o =C3=A9 f=C3=ADsico. =C3=89 <b>mental.</b></p></td></=
+tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align=
+:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Seu=
+ c=C3=A9rebro consome entre 20% a 30% de toda a energia do seu corpo. N=C3=
+=A3o =C3=A9 pouco. =C3=89 praticamente um ter=C3=A7o. </p></td></tr><tr><td=
+ class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word=
+-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> E seu corpo e=
+st=C3=A1 biologicamente programado para <b>economizar essa energia.</b></p>=
+</td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;tex=
+t-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%=
+;"> Seu corpo =C3=A9 uma m=C3=A1quina que tenta constantemente fazer menos,=
+ usar menos, repetir o que j=C3=A1 conhece. Quer que voc=C3=AA coloque o pi=
+loto autom=C3=A1tico. </p></td></tr><tr><td class=3D"dd" align=3D"left" sty=
+le=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"=
+mso-line-height-alt:150.0%;"> Porque <b>pensar profundamente, mapear, estru=
+turar</b> =E2=80=94 tudo exige energia. Exige paci=C3=AAncia. Exige que voc=
+=C3=AA gaste essa energia que seu corpo tenta desesperadamente economizar. =
+</p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px=
+;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:15=
+0.0%;"> Voc=C3=AA est=C3=A1 lutando contra <b>bilh=C3=B5es de anos de evolu=
+=C3=A7=C3=A3o.</b> Seu corpo quer que voc=C3=AA seja eficiente no autom=C3=
+=A1tico. N=C3=A3o quer que voc=C3=AA crie. N=C3=A3o quer que voc=C3=AA ques=
+tione. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0=
+px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height=
+-alt:150.0%;"> =C3=89 muito mais f=C3=A1cil repetir. =C3=89 muito mais f=C3=
+=A1cil correr sem dire=C3=A7=C3=A3o. =C3=89 muito mais f=C3=A1cil deixar o =
+caos acontecer e depois consertar. </p></td></tr><tr><td class=3D"dd" align=
+=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"=
+><p style=3D"mso-line-height-alt:150.0%;"><b>=C3=89 por isso que se 10% das=
+ pessoas que est=C3=A3o lendo isso aplicarem essas ideias? =C3=89 muito.</b=
+></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15p=
+x;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:1=
+50.0%;"> Porque a maioria n=C3=A3o vai. A maioria continua agindo da mesma =
+forma, criando o mesmo caos, perdendo. </p></td></tr><tr><td align=3D"cente=
+r" valign=3D"top" style=3D"font-size:0px;line-height:0px;padding:30px 0px 3=
+0px;" class=3D"dd"><table class=3D"j" role=3D"none" width=3D"50%" border=3D=
+"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </=
+td></tr></table></td></tr><tr><td id=3D"o-paradoxo-das-ferramentas" class=
+=3D"dd" align=3D"left" valign=3D"top" style=3D"color:#2A2A2A;font-weight:no=
+rmal;padding:0px 15px;text-align:left;"><h2 style=3D"color:#2A2A2A;font-wei=
+ght:normal;mso-line-height-alt:150.0%;"><b>O Paradoxo Das Ferramentas</b></=
+h2></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;=
+text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150=
+.0%;"> Agora deixa eu te mostrar como o planejamento funciona na pr=C3=A1ti=
+ca com ferramentas que lan=C3=A7aram essa semana. </p></td></tr><tr><td cla=
+ss=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-bre=
+ak:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Ferramentas avan=
+=C3=A7adas existem agora. <b>Cursor permite rodar m=C3=BAltiplos agentes si=
+multaneamente.</b> Claude est=C3=A1 integrado em Excel, democratizando an=
+=C3=A1lise financeira que antes levava horas. </p></td></tr><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break=
+:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Voc=C3=AA tem acess=
+o a <b>tecnologia que bilion=C3=A1rios n=C3=A3o tinham 5 anos atr=C3=A1s.</=
+b> Democratizado, barato, acess=C3=ADvel. </p></td></tr><tr><td class=3D"dd=
+" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break=
+-word;"><p style=3D"mso-line-height-alt:150.0%;"> Mas sabe o que acontece q=
+uando voc=C3=AA n=C3=A3o estrutura? Voc=C3=AA joga uma instru=C3=A7=C3=A3o =
+vaga. A ferramenta fica confusa. Voc=C3=AA fica confuso. Gera algo que n=C3=
+=A3o presta. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"pad=
+ding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-=
+height-alt:150.0%;"> Voc=C3=AA tenta de novo. Gera algo pior. Continua tent=
+ando. Agora <span style=3D"background-color:#cabd95;">desperdi=C3=A7ou 2 ho=
+ras</span> e n=C3=A3o avan=C3=A7ou nada. </p></td></tr><tr><td class=3D"dd"=
+ align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-=
+word;"><p style=3D"mso-line-height-alt:150.0%;"></p></td></tr><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break=
+:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Voc=C3=AA poderia t=
+er <b>gastado 15 minutos mapeando.</b> Escrevendo exatamente o que quer. De=
+talhando cada etapa. Deixando claro. </p></td></tr><tr><td class=3D"dd" ali=
+gn=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word=
+;"><p style=3D"mso-line-height-alt:150.0%;"> E a=C3=AD a ferramenta trabalh=
+a para voc=C3=AA. De verdade. Sem confus=C3=A3o, sem retrabalho, sem conseq=
+u=C3=AAncias depois. </p></td></tr><tr><td class=3D"dd" align=3D"left" styl=
+e=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"m=
+so-line-height-alt:150.0%;"> Quando voc=C3=AA d=C3=A1 apenas uma <b>frase v=
+aga,</b> a IA come=C3=A7a a criar um banco de dados inteiro e um sistema co=
+mpleto baseado nessa frase vaga. </p></td></tr><tr><td class=3D"dd" align=
+=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"=
+><p style=3D"mso-line-height-alt:150.0%;"> E isso vai quebrar. Porque ela n=
+=C3=A3o sabe a ess=C3=AAncia do que voc=C3=AA quer. N=C3=A3o sabe os contex=
+tos. N=C3=A3o sabe o que realmente importa. </p></td></tr><tr><td class=3D"=
+dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:bre=
+ak-word;"><p style=3D"mso-line-height-alt:150.0%;"> A=C3=AD voc=C3=AA lembr=
+a: &quot;pera, faltou alguma coisa importante aqui&quot;. Tem que refazer t=
+udo. Refatorar a estrutura. Perde a continuidade. <b>Exige horas extras.</b=
+></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15p=
+x;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:1=
+50.0%;"><span style=3D"background-color:#cabd95;">Se voc=C3=AA tivesse sido=
+ cuidadoso antes, teria economizado v=C3=A1rias horas futuras.</span></p></=
+td></tr><tr><td align=3D"center" valign=3D"top" style=3D"font-size:0px;line=
+-height:0px;padding:30px 0px 30px;" class=3D"dd"><table class=3D"j" role=3D=
+"none" width=3D"50%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center"><tr><td> &nbsp; </td></tr></table></td></tr><tr><td id=3D"voc-u=
+m-maluco-que-pensa" class=3D"dd" align=3D"left" valign=3D"top" style=3D"col=
+or:#2A2A2A;font-weight:normal;padding:0px 15px;text-align:left;"><h2 style=
+=3D"color:#2A2A2A;font-weight:normal;mso-line-height-alt:150.0%;"><b>Voc=C3=
+=AA =C3=A9 um Maluco que Pensa?</b></h2></td></tr><tr><td class=3D"dd" alig=
+n=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;=
+"><p style=3D"mso-line-height-alt:150.0%;"> Deixa eu fazer uma pergunta bem=
+ direta: <b>voc=C3=AA =C3=A9 um maluco que realmente estrutura as coisas an=
+tes de agir?</b></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"=
+padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-li=
+ne-height-alt:150.0%;"> S=C3=A9rio. Responde para voc=C3=AA mesmo agora. </=
+p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;t=
+ext-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.=
+0%;"> Voc=C3=AA gasta energia planejando? Ou voc=C3=AA gasta energia conser=
+tando depois? </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"pa=
+dding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line=
+-height-alt:150.0%;"><b>Essas s=C3=A3o as duas op=C3=A7=C3=B5es em 2025.</b=
+> N=C3=A3o tem terceira via. </p></td></tr><tr><td class=3D"dd" align=3D"le=
+ft" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p st=
+yle=3D"mso-line-height-alt:150.0%;"> Voc=C3=AA ou <b>estrutura agora e econ=
+omiza horas futuras</b>, ou age r=C3=A1pido agora e paga com tempo infinito=
+ depois. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding=
+:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-heig=
+ht-alt:150.0%;"> N=C3=A3o tem meio termo. N=C3=A3o tem &quot;um pouco de pl=
+anejamento&quot;. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=
+=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"ms=
+o-line-height-alt:150.0%;"> Agora, se a resposta =C3=A9 sim, se voc=C3=AA =
+=C3=A9 um maluco que realmente faz isso, deixa eu te contar algo. </p></td>=
+</tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-ali=
+gn:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> E=
+xiste um local onde pessoas se re=C3=BAnem para fazer exatamente isso. </p>=
+</td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;tex=
+t-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%=
+;"> Um lugar onde <b>a estrutura=C3=A7=C3=A3o n=C3=A3o =C3=A9 opcional.</b>=
+ Onde a paci=C3=AAncia =C3=A9 moeda. Onde voc=C3=AA aprende o que realmente=
+ importa antes de come=C3=A7ar. </p></td></tr><tr><td class=3D"dd" align=3D=
+"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p=
+ style=3D"mso-line-height-alt:150.0%;"> =C3=89 um ecossistema onde <b>o sis=
+tema, a responsabilidade e a comunidade FOR=C3=87AM execu=C3=A7=C3=A3o.</b>=
+</p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px=
+;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:15=
+0.0%;"> Onde voc=C3=AA fica rodeado de maluco que pensa antes de agir. Que =
+afiam o machado. Que mapeiam obsessivamente. </p></td></tr><tr><td align=3D=
+"center" valign=3D"top" style=3D"font-size:0px;line-height:0px;padding:30px=
+ 0px 30px;" class=3D"dd"><table class=3D"j" role=3D"none" width=3D"50%" bor=
+der=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nb=
+sp; </td></tr></table></td></tr><tr><td id=3D"voc-est-em-um-desses-dois-lug=
+ares-a" class=3D"dd" align=3D"left" valign=3D"top" style=3D"color:#2A2A2A;f=
+ont-weight:normal;padding:0px 15px;text-align:left;"><h2 style=3D"color:#2A=
+2A2A;font-weight:normal;mso-line-height-alt:150.0%;"><b>Voc=C3=AA est=C3=A1=
+ em um desses dois lugares agora.</b></h2></td></tr><tr><td class=3D"dd" al=
+ign=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-wor=
+d;"><p style=3D"mso-line-height-alt:150.0%;"> Ou voc=C3=AA est=C3=A1 <b>h=
+=C3=A1 6, 8 meses no mesmo limbo:</b></p></td></tr><tr><td class=3D"dd" ali=
+gn=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word=
+;"><p style=3D"mso-line-height-alt:150.0%;"> M=C3=BAltiplos projetos come=
+=C3=A7ados. Nenhum fechado. </p></td></tr><tr><td class=3D"dd" align=3D"lef=
+t" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p sty=
+le=3D"mso-line-height-alt:150.0%;"> Trabalha <b>12-14h por dia</b> e n=C3=
+=A3o escala. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"pad=
+ding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-=
+height-alt:150.0%;"> Consumiu <b>5, 10, 15 cursos</b> esperando que &quot;e=
+sse fosse o certo&quot;. </p></td></tr><tr><td class=3D"dd" align=3D"left" =
+style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=
+=3D"mso-line-height-alt:150.0%;"> Mas todo curso =C3=A9 a mesma hist=C3=B3r=
+ia: informa=C3=A7=C3=A3o abundante, execu=C3=A7=C3=A3o zero. </p></td></tr>=
+<tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:le=
+ft;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Ou voc=
+=C3=AA viu <b>pessoas menos qualificadas</b> que voc=C3=AA faturando mais: =
+</p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px=
+;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:15=
+0.0%;"> Gente que estava exatamente no seu lugar h=C3=A1 alguns meses. </p>=
+</td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;tex=
+t-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%=
+;"> Agora <b>cobrando R$5k por cliente.</b></p></td></tr><tr><td class=3D"d=
+d" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:brea=
+k-word;"><p style=3D"mso-line-height-alt:150.0%;"><b>Lan=C3=A7ando MVP em d=
+ias.</b></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:=
+0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-heigh=
+t-alt:150.0%;"> Tendo <b>previsibilidade de receita.</b></p></td></tr><tr><=
+td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;wo=
+rd-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Enquanto vo=
+c=C3=AA continua em picos e vales. Um m=C3=AAs R$30k, pr=C3=B3ximo m=C3=AAs=
+ R$8k. Sem saber de onde vem pr=C3=B3xima venda. </p></td></tr><tr><td clas=
+s=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-brea=
+k:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> A fam=C3=ADlia com=
+e=C3=A7ando a duvidar. Aquele olhar quando voc=C3=AA fala &quot;estou const=
+ruindo algo novo&quot;. J=C3=A1 ouviram isso 3, 4 vezes. </p></td></tr><tr>=
+<td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;w=
+ord-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Se voc=C3=
+=AA est=C3=A1 em qualquer um desses lugares, existe algo que come=C3=A7a <b=
+>quarta-feira.</b></p></td></tr><tr><td class=3D"dd" align=3D"left" style=
+=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"ms=
+o-line-height-alt:150.0%;"> N=C3=A3o =C3=A9 outro curso. N=C3=A3o =C3=A9 ma=
+is informa=C3=A7=C3=A3o. </p></td></tr><tr><td class=3D"dd" align=3D"left" =
+style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=
+=3D"mso-line-height-alt:150.0%;"> =C3=89 um ecossistema onde <b>o sistema, =
+a responsabilidade e a comunidade FOR=C3=87AM execu=C3=A7=C3=A3o.</b></p></=
+td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-=
+align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"=
+> Onde voc=C3=AA fica rodeado de maluco que pensa antes de agir. Que afiam =
+o machado. Que mapeiam obsessivamente. </p></td></tr><tr><td class=3D"dd" a=
+lign=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-wo=
+rd;"><p style=3D"mso-line-height-alt:150.0%;"><span style=3D"background-col=
+or:#cabd95;"><b>A Black Lend=C3=A1ria abre quarta-feira 05/11.</b></span></=
+p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;t=
+ext-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.=
+0%;"> Como entra, detalhes, tudo ao vivo. </p></td></tr><tr><td align=3D"ce=
+nter" valign=3D"top" style=3D"padding:12px 19px 12px 19px;" class=3D"dd"><t=
+able role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddin=
+g=3D"0" align=3D"center" class=3D"d" style=3D"background-color:#EAEBEC;bord=
+er-color:#030712;border-radius:10px 10px 10px 10px;border-style:solid;borde=
+r-width:1px 1px 1px 1px;"><tr><td align=3D"center" valign=3D"top" style=3D"=
+padding:19px 19px 19px 19px;" class=3D"dd"><table role=3D"none" width=3D"10=
+0%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><=
+td align=3D"left" valign=3D"top" class=3D"i"><p style=3D"color:#2D2D2D;font=
+-weight:normal;margin:0px;text-align:left;">Tudo se revela quarta.</p></td>=
+</tr></table></td></tr></table></td></tr><tr class=3D"btn_row"><td valign=
+=3D"top" style=3D"padding-bottom:12px;padding-left:15px;padding-right:15px;=
+padding-top:12px;text-align:center;width:100%;word-break:break-word;" class=
+=3D"dd"><table width=3D"100%" role=3D"none" border=3D"0" cellspacing=3D"0" =
+cellpadding=3D"0" style=3D"margin:14px auto 14px auto;"><tr><td align=3D"ce=
+nter" valign=3D"middle"><table role=3D"none" border=3D"0" cellspacing=3D"0"=
+ cellpadding=3D"0"><tr><td style=3D"background-color:#cabd95;border-radius:=
+8px;mso-padding-alt:12px 20px;" class=3D"btn"><a href=3D"https://elinkf2a.o=
+alanicolas.news/ss/c/u001.SOimhTbyiCrDh6fRxyDUfC9Uwr__qRU_I4OMlG04qCrDuGkqn=
+LYq5lQJ7KleH_85qxjNunFVQ_rSgPN3DS2bgKimIca1PMJus1QyZ7IdvRrUAVhUcI4ulMZ0uFFP=
+uzZWaS1sDKBUCnMWkCDkwL0RqlycsnpNxKm2OuKlvt4Oo3TIpiCPNB6CppT4BPJ_LzoRjizvwWO=
+31amZkeDfIGx4AriUwkeoWjOC9yHSAQcoXfFB8V6-g-z7BRVzUzM4ObqqqGz97qoLCmty8luaVR=
+AEuCTfEmJ9beKZKAm2jUx4fDg/4l7/nGxwavMFR1OgWWF455qpRg/h5/h001.v1xOn3UB8AOYJW=
+bouMkNNLI_h3vfMJFnjhxVfBJ0-FQ" target=3D"_blank" rel=3D"noopener noreferrer=
+ nofollow" style=3D"background-color:#cabd95;border-radius:8px;color:#08080=
+8;display:inline-block;font-family:'Verdana',Geneva,sans-serif;font-size:16=
+px;font-weight:normal;line-height:18px;padding:12px 20px;text-decoration:no=
+ne;"><b>GARANTIR MINHA VAGA</b></a></td></tr></table></td></tr></table></td=
+></tr><tr><td align=3D"center" valign=3D"top" style=3D"font-size:0px;line-h=
+eight:0px;padding:30px 0px 30px;" class=3D"dd"><table class=3D"j" role=3D"n=
+one" width=3D"50%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center"><tr><td> &nbsp; </td></tr></table></td></tr><tr><td id=3D"sobre=
+-os-hackatons" class=3D"dd" align=3D"left" valign=3D"top" style=3D"color:#2=
+A2A2A;font-weight:normal;padding:0px 15px;text-align:left;"><h2 style=3D"co=
+lor:#2A2A2A;font-weight:normal;mso-line-height-alt:150.0%;">Sobre os Hackat=
+ons</h2></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px =
+15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-al=
+t:150.0%;"> Hoje come=C3=A7a o <b>Hackathon Lend=C3=A1rio</b> =E2=80=94 <sp=
+an style=3D"background-color:#cabd95;">3 dias presenciais em Florian=C3=B3p=
+olis.</span></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padd=
+ing:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-h=
+eight-alt:150.0%;"><b>Desafios REAIS de empresas.</b> N=C3=A3o =C3=A9 simul=
+a=C3=A7=C3=A3o. =C3=89 execu=C3=A7=C3=A3o pura. </p></td></tr><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break=
+:break-word;"><p style=3D"mso-line-height-alt:150.0%;"><b>S=C3=93 alunos pa=
+rticipam.</b></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"pad=
+ding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-=
+height-alt:150.0%;"> Quer dentro? Clica acima, confirma seu interesse, e na=
+ quarta a gente te manda tudo. </p></td></tr><tr><td class=3D"dd" align=3D"=
+left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p =
+style=3D"mso-line-height-alt:150.0%;"> N=C3=A3o quer? Fica de fora. Ponto. =
+</p></td></tr><tr><td align=3D"center" valign=3D"top" style=3D"font-size:0p=
+x;line-height:0px;padding:30px 0px 30px;" class=3D"dd"><table class=3D"j" r=
+ole=3D"none" width=3D"50%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"=
+ align=3D"center"><tr><td> &nbsp; </td></tr></table></td></tr><tr><td id=3D=
+"feliz-halloween" class=3D"dd" align=3D"left" valign=3D"top" style=3D"color=
+:#2A2A2A;font-weight:normal;padding:0px 15px;text-align:left;"><h2 style=3D=
+"color:#2A2A2A;font-weight:normal;mso-line-height-alt:150.0%;">FELIZ HALLOW=
+EEN</h2></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px =
+15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-al=
+t:150.0%;"> Escolha n=C3=A3o ser o monstro que voc=C3=AA cria. </p></td></t=
+r><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:=
+left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"><b>Es=
+colha estruturar.</b> Escolha ser cuidadoso. Escolha ser paciente. </p></td=
+></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-al=
+ign:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> =
+Escolha estar rodeado de gente que realmente prepara as coisas em vez de ge=
+nte que corre atr=C3=A1s do preju=C3=ADzo infinito. </p></td></tr><tr><td c=
+lass=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-b=
+reak:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Feliz Halloween=
+. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15=
+px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:=
+150.0%;"> Vou me divertir demais neste Hackaton. Pr=C3=B3xima semana conto =
+como foi. </p></td></tr><tr><td align=3D"center" valign=3D"top" style=3D"pa=
+dding:12px 19px 12px 19px;" class=3D"dd"><table role=3D"none" width=3D"100%=
+" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center" class=
+=3D"d" style=3D"background-color:#EAEBEC;border-color:#030712;border-radius=
+:10px 10px 10px 10px;border-style:solid;border-width:1px 1px 1px 1px;"><tr>=
+<td align=3D"center" valign=3D"top" style=3D"padding:19px 19px 19px 19px;" =
+class=3D"dd"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" align=3D"center"><tr><td align=3D"left" valign=3D"=
+top" class=3D"i"><p style=3D"color:#2D2D2D;font-weight:normal;margin:0px;te=
+xt-align:left;">Quer saber o segredo? <span style=3D"background-color:#cabd=
+95;">Est=C3=A1 tudo na estrutura=C3=A7=C3=A3o que fizemos antes de qualquer=
+ coisa come=C3=A7ar.</span></p></td></tr></table></td></tr></table></td></t=
+r><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:=
+left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Um a=
+bra=C3=A7o, </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padd=
+ing:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-h=
+eight-alt:150.0%;"><b>Alan Nicolas </b>=E2=99=BE=EF=B8=8F<br>CEO, Academia =
+Lend=C3=A1r[IA] </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"=
+padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-li=
+ne-height-alt:150.0%;"></p></td></tr><tr><td align=3D"center" valign=3D"top=
+" style=3D"font-size:0px;line-height:0px;padding:30px 0px 30px;" class=3D"d=
+d"><table class=3D"j" role=3D"none" width=3D"50%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </td></tr></table=
+></td></tr><tr><td id=3D"livros-recomendados" class=3D"dd" align=3D"left" v=
+align=3D"top" style=3D"color:#2A2A2A;font-weight:normal;padding:0px 15px;te=
+xt-align:left;"><h2 style=3D"color:#2A2A2A;font-weight:normal;mso-line-heig=
+ht-alt:150.0%;">=F0=9F=93=9A=EF=B8=8F=C2=A0<b>Livros Recomendados: </b></h2=
+></td></tr><tr><td style=3D"padding-bottom:12px;padding-left:37px;padding-r=
+ight:27px;padding-top:12px;" class=3D"ee"><div style=3D"margin-left:0px;" c=
+lass=3D"edm_outlooklist"><ul style=3D"font-weight:normal;list-style-type:di=
+sc;margin-bottom:12px !important;margin-top:12px !important;padding:0px 0px=
+ 0px 0px;"><li class=3D"listItem ultext"><p style=3D"mso-line-height-alt:15=
+0.0%;padding:0px;text-align:left;word-break:break-word;"><a class=3D"link" =
+href=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.7SzVzgvmuIBPMLm0c3csH6Y=
+MZEAsKPBIzb31FXCb_5pDxWYuiNv1kWeNnJ5dvAa6QkHwXMrz1I4fZka7YigaoYPjd9mYgCJi9R=
+bbnTvUTR6rXzUqQDGObInru3D_SUeFuXT2suksRg2GWFrFlvWDedViY2WGS41bi8zh5FhjmNUjD=
+G1m_K-q3VkPNBOvhApTzNc0st1X9axeWQSMVdZ_kdGc4np_yvOJGYcugGD4tfSKaxzkh6QWgCE_=
+_UVopLc3/4l7/nGxwavMFR1OgWWF455qpRg/h6/h001.wi7A-hsbVvxZMvk0IXYSKlVj1WxyCch=
+btuHIep21Av8" target=3D"_blank" rel=3D"noopener noreferrer nofollow"><span>=
+A meta - Eliyahu M. Goldratt </span></a></p></li><li class=3D"listItem ulte=
+xt"><p style=3D"mso-line-height-alt:150.0%;padding:0px;text-align:left;word=
+-break:break-word;"><a class=3D"link" href=3D"https://elinkf2a.oalanicolas.=
+news/ss/c/u001.7SzVzgvmuIBPMLm0c3csH0pbg0LMNyOhhdIzw5TPB1G5tXrZHYqUdSdWA2_J=
+NMnInH9GmcZnq9GvE3k9kKRHTP5cgrpdIIvHiFVmPJR0N5YYXRd2JNcOGw4RECijfTGclspTOJQ=
+JPZRk-BU1ksYNJUW9qOOpVjMBgEK1RC2tqkRwop0ZzBZk4czJzEYMFaZygAjtDjo-L8DTSU0CZ4=
+ZvOcgfANuVd9K0YbfBNDxKvebe9iyvZzCFeEjVs1aRrNgw/4l7/nGxwavMFR1OgWWF455qpRg/h=
+7/h001.kyz6NufyxglThpdeqNAH2_l8RJnu-NI3Gw73kPQGEBw" target=3D"_blank" rel=
+=3D"noopener noreferrer nofollow"><span>A startup enxuta - Eric Ries</span>=
+</a>=C2=A0 </p></li><li class=3D"listItem ultext"><p style=3D"mso-line-heig=
+ht-alt:150.0%;padding:0px;text-align:left;word-break:break-word;"><a class=
+=3D"link" href=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.7SzVzgvmuIBPM=
+Lm0c3csH_A4TajgMtogE3_TSz9_JrU9WQDmCyy2dmwrAk1C8KxdEGJXQBF6AkhnC_1quRm-9UP9=
+PS1JKK5vrViLu1qdetH-9c15ZisFaXdI-EWP4nGmeKs4KLJWKxIkvsFYoG6H3MPuFHnInoKV6JU=
+K9bjucMlCKwZJ9L9dMoZrN8HJTp2g3aC5BiTQGs0V-DhPpxwU1d-IX5sUOeyzmopgluxBnee-qB=
+uF8yeGVj8X2SEHYZFH/4l7/nGxwavMFR1OgWWF455qpRg/h8/h001.hxkGTgouHYsiP2SopzCTt=
+O7icfon-zEDQ9niQwaOzq0" target=3D"_blank" rel=3D"noopener noreferrer nofoll=
+ow"><span>Trabalho Focado - Cal Newport </span></a></p></li></ul></div></td=
+></tr><tr><td align=3D"center" valign=3D"top" style=3D"font-size:0px;line-h=
+eight:0px;padding:30px 0px 30px;" class=3D"dd"><table class=3D"j" role=3D"n=
+one" width=3D"50%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center"><tr><td> &nbsp; </td></tr></table></td></tr><tr><td id=3D"vdeo-=
+recomendado" class=3D"dd" align=3D"left" valign=3D"top" style=3D"color:#2A2=
+A2A;font-weight:normal;padding:0px 15px;text-align:left;"><h2 style=3D"colo=
+r:#2A2A2A;font-weight:normal;mso-line-height-alt:150.0%;"><b>=F0=9F=92=BB V=
+=C3=ADdeo Recomendado</b></h2></td></tr><tr><td class=3D"dd" align=3D"left"=
+ style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=
+=3D"mso-line-height-alt:150.0%;"><span style=3D"color:rgb(34, 34, 34);">Ass=
+ista a minha ultima live:</span></p></td></tr><tr><td class=3D"dd" align=3D=
+"center" valign=3D"top" style=3D"padding:20px;"><a href=3D"https://elinkf2a=
+.oalanicolas.news/ss/c/u001.22b64TcFe5yJE2WmrU5tu8P8D4CLF03-DGLWBEfFYEql6B-=
+2CQ_T9UZ7VjYAZAn7QTcfS79pcuK1wP-xO9P6UwO6vhu103w9VKxC756VpRNSmXZUSJmZUxuw6d=
+16oCHiCSvIaXn9D7p4jIVHk1YnkATd1s3wkAuQG0TR25_6ToMixBGgs2RzvBk-tuZ8MULim6nIp=
+2FDi2MH3V_fn_AiUPpHFx1YDfYU97IYCANo7cZ6X5SATZlXPrThJOhoncf1pEUvcQ6k8KHGwe_x=
+DFFWeQ/4l7/nGxwavMFR1OgWWF455qpRg/h9/h001.pTXzFxBJMDcGqh6Vx7bZM6UfyTpXuqOSC=
+o7vJQp7v74" style=3D"text-decoration:none;"><table align=3D"center" width=
+=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" role=3D"none" st=
+yle=3D"max-width:520px;margin:0 auto;"><tr><td class=3D"p" width=3D"100%" s=
+tyle=3D"padding:2px;border:none;"><table width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" role=3D"none"><tr><td align=3D"center" valign=
+=3D"top" style=3D"width:100%;"><div style=3D"max-height:0;position:relative=
+;opacity:0.999;width:100%;mso-hide:all;"><div style=3D"display:inline-block=
+;width:100%;padding-top:25%;"><img width=3D"20%" height=3D"auto" loading=3D=
+"lazy" alt=3D"" style=3D"border:0;" src=3D"https://media.beehiiv.com/cdn-cg=
+i/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80/stat=
+ic_assets/youtube_play_icon.png"/></div></div><a href=3D"https://elinkf2a.o=
+alanicolas.news/ss/c/u001.22b64TcFe5yJE2WmrU5tu8P8D4CLF03-DGLWBEfFYEql6B-2C=
+Q_T9UZ7VjYAZAn7QTcfS79pcuK1wP-xO9P6UwO6vhu103w9VKxC756VpRNSmXZUSJmZUxuw6d16=
+oCHiCSvIaXn9D7p4jIVHk1YnkATd1s3wkAuQG0TR25_6ToMixBGgs2RzvBk-tuZ8MULim6nIp2F=
+Di2MH3V_fn_AiUDLwmQIq9zwlgDt3PuJ2_263jnUMdLAslKZKS1ssPVhQDY6uWuJL0T9vJA4eTQ=
+Bz7w/4l7/nGxwavMFR1OgWWF455qpRg/h10/h001.IdF50CQIe4yi4Syv1yGy3nCYI0fk2-J8qQ=
+JCQ-z7gKg" style=3D"text-decoration:none;"><img src=3D"https://i.ytimg.com/=
+vi/W9QDJUYlAwo/maxresdefault.jpg" width=3D"480" height=3D"auto" loading=3D"=
+lazy" alt=3D"YouTube video by Alan Nicolas" style=3D"display:block;height:a=
+uto;border:0;outline:none;text-decoration:none;background-color:#000000;wid=
+th:100%;"/></a></td></tr><tr><td><p style=3D"font-size:12px;font-weight:500=
+;font-style:italic;font-family:Helvetica, Calibri, sans-serif;color: #686a6=
+d; padding-top:0 !important;padding-bottom:6px !important; padding-left:4px=
+ !important;"> Claude Code: Pare de ser ref=C3=A9m dos seus funcion=C3=A1ri=
+os e de programadores! </p></td></tr></table></td></tr></table></a></td></t=
+r><tr><td align=3D"center" valign=3D"top" style=3D"font-size:0px;line-heigh=
+t:0px;padding:30px 0px 30px;" class=3D"dd"><table class=3D"j" role=3D"none"=
+ width=3D"50%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"ce=
+nter"><tr><td> &nbsp; </td></tr></table></td></tr><tr><td id=3D"sobre-a-new=
+sletter" class=3D"dd" align=3D"left" valign=3D"top" style=3D"color:#2A2A2A;=
+font-weight:normal;padding:0px 15px;text-align:left;"><h2 style=3D"color:#2=
+A2A2A;font-weight:normal;mso-line-height-alt:150.0%;">=F0=9F=97=9E=EF=B8=8F=
+=C2=A0<b>Sobre a Newsletter: </b></h2></td></tr><tr><td style=3D"padding-bo=
+ttom:12px;padding-left:37px;padding-right:27px;padding-top:12px;" class=3D"=
+ee"><div style=3D"margin-left:0px;" class=3D"edm_outlooklist"><ul style=3D"=
+font-weight:normal;list-style-type:disc;margin-bottom:12px !important;margi=
+n-top:12px !important;padding:0px 0px 0px 0px;"><li class=3D"listItem ultex=
+t"><p style=3D"mso-line-height-alt:150.0%;padding:0px;text-align:left;word-=
+break:break-word;"><b>Descubra como sobreviver e prosperar na Era da IA =E2=
+=99=BE=EF=B8=8F</b></p></li><li class=3D"listItem ultext"><p style=3D"mso-l=
+ine-height-alt:150.0%;padding:0px;text-align:left;word-break:break-word;"><=
+b>Escrita por: </b><span style=3D"text-decoration:underline;"><b><a class=
+=3D"link" href=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.22b64TcFe5yJE=
+2WmrU5tu9Wqdf6St4sZTcGsvY_G-YTuHv0Z8rv7G3oweKzdudzyEDgH2uivrKcLqaBNRdmAArih=
+N5jCParG-QnAF8vcpT9H2eUKY7oHZco9QscakFrh9L7FOwstoFTecSfxXtSLKt7CHJk4F1uWf7_=
+dRdgZqR-F0azknhyW31zsvOgkMpXiuzkH_PS9p1gZlkfAm28oBlfrV46MGD3IIJpW5Bis4xEVEF=
+rvNnd55uH6BN_RqT5Ll6_S1YJv1aP9vGkWWm9ohg/4l7/nGxwavMFR1OgWWF455qpRg/h11/h00=
+1.dU1sM7vZ-MVvrIeXqLfr8kJfK0M0OAoTsXrm5Sm3wvY" target=3D"_blank" rel=3D"noo=
+pener noreferrer nofollow"><span>Alan Nicolas</span></a></b></span> utiliza=
+ndo Obsidian potencializado com IA </p></li><li class=3D"listItem ultext"><=
+p style=3D"mso-line-height-alt:150.0%;padding:0px;text-align:left;word-brea=
+k:break-word;"><b>Mantenha-se atualizado:</b> =C3=9Altimas tend=C3=AAncias =
+e desenvolvimentos em IA </p></li></ul></div></td></tr><tr><td align=3D"cen=
+ter" valign=3D"top" style=3D"font-size:0px;line-height:0px;padding:30px 0px=
+ 30px;" class=3D"dd"><table class=3D"j" role=3D"none" width=3D"50%" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp;=
+ </td></tr></table></td></tr><tr><td id=3D"redes-sociais" class=3D"dd" alig=
+n=3D"left" valign=3D"top" style=3D"color:#2A2A2A;font-weight:normal;padding=
+:0px 15px;text-align:left;"><h2 style=3D"color:#2A2A2A;font-weight:normal;m=
+so-line-height-alt:150.0%;">=F0=9F=93=B2=C2=A0<b>Redes Sociais </b></h2></t=
+d></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-a=
+lign:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;">=
+ Para mais <b>conte=C3=BAdos lend=C3=A1rios</b> sobre <b>Intelig=C3=AAncia =
+Artificial</b> e <b>Business</b>, aproveite para me seguir nas redes sociai=
+s: </p></td></tr><tr><td class=3D"dd" align=3D"center" style=3D"padding:0px=
+ 15px;text-align:center;word-break:break-word;"><p style=3D"mso-line-height=
+-alt:150.0%;"><span style=3D"text-decoration:underline;"><b><a class=3D"lin=
+k" href=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.22b64TcFe5yJE2WmrU5t=
+u9Wqdf6St4sZTcGsvY_G-YTuHv0Z8rv7G3oweKzdudzyEDgH2uivrKcLqaBNRdmAArihN5jCPar=
+G-QnAF8vcpT9H2eUKY7oHZco9QscakFrh9L7FOwstoFTecSfxXtSLKt7CHJk4F1uWf7_dRdgZqR=
+-F0azknhyW31zsvOgkMpXiuzkH_PS9p1gZlkfAm28oBgGzuopurVKi8_kVKJ4Qn8e5NmpWSIVSI=
+cRWZ5WgzcNJCfU8BMFWUUsHTgEWhFNbtA/4l7/nGxwavMFR1OgWWF455qpRg/h12/h001.p5xza=
+vjX3Nwoxq0VLawHQN6Brq8iYdy_BT0pGQqhd7M" target=3D"_blank" rel=3D"noopener n=
+oreferrer nofollow"><span>Instagram</span></a></b></span><b> | </b><span st=
+yle=3D"text-decoration:underline;"><b><a class=3D"link" href=3D"https://eli=
+nkf2a.oalanicolas.news/ss/c/u001.22b64TcFe5yJE2WmrU5tu5_608VaGZ9xT7KHzYUmno=
+pLfDNOnmhmmV90MGwitKdvwcJ-3J7FUOokzQOA3pZV7Lz8JcMgsoNfVzORtF9U3RHuOHxLXK1d3=
+AKBwPG3NeA7O9Hq8uf7epxEfhaliYNci4AYNB8cL9o8dg8ltawVrFi8EeB4WXXcEHgDwN-bAksW=
+cyYHWbCWjQ1mfiOH958GASIAJzQrzWyjFqRgqCAz4jiooBbjGF_yfOZWfsM0uf9HeGZ_w5KcFAG=
+eito_jrFRxA/4l7/nGxwavMFR1OgWWF455qpRg/h13/h001.XSXXQFcIThj7REQncxnQeAqmHpU=
+kN_kx_CmUnWFDGYk" target=3D"_blank" rel=3D"noopener noreferrer nofollow"><s=
+pan>YouTube</span></a></b></span><b> | </b><span style=3D"text-decoration:u=
+nderline;"><b><a class=3D"link" href=3D"https://elinkf2a.oalanicolas.news/s=
+s/c/u001.t_1idM5Nwiid_nZ6fecF-E2OJA2YbX0eIDKxwxqNwl2Zdg5mPd9WstS4LeNZPBCuu2=
+buC6zu7czZL7wRoRiXT5GJuT9O3DfcYHZYQKJ0jKzAGDfo_bqhMnwvIpPnFrEkfJgawVqrQMUxB=
+zU_AhRxofE8J7KkOYs1kdiujKPnyihyAXGyEcjt_V7f-26jAuv3JkXYFoPzpm1l0hXKp2Nlinwb=
+4GPqNUXvDXeTqcvu0e8nzi4ZJjExH7KUlGDsw_aE/4l7/nGxwavMFR1OgWWF455qpRg/h14/h00=
+1.fwQ9LKrf4DFFxuL2G-zJmxTWPjy-rCA84MGNkUrxPwo" target=3D"_blank" rel=3D"noo=
+pener noreferrer nofollow"><span>X (Twitter)</span></a></b></span><b> | </b=
+><span style=3D"text-decoration:underline;"><b><a class=3D"link" href=3D"ht=
+tps://elinkf2a.oalanicolas.news/ss/c/u001.CWIpBERF2dKoCDpHEUiqKTwOcebAGqGZd=
+kXDwy9lQ0kZU-jSqgm2srKc_I1iLRXtx35fk85R9R6UOn67QTJLM-dUtZZMZFcvh3deR5ExWyv8=
+5BH6eHtPiZTnUw337zDeohUf3slZiQFGv7KkqxiTRDRWiztF7M__OmoffsUOK9ujVYoTnnE_rob=
+fmGW72cGsofaeCi6_SsTsEljTvIr5GgPbuW4Z3xUAUjNNRo6V2Cej7UaxiOu838eHt9bzEZgDrs=
+Gw-k9AmU0KpbOC34FQdalvPfmN5asza1ITPoEF5eATd6CKodTr0Fz6Kj8uXWGc/4l7/nGxwavMF=
+R1OgWWF455qpRg/h15/h001.HO6bAp-8WD30wUHqudzXDCarnnMc2v2CpT06CR2c9nY" target=
+=3D"_blank" rel=3D"noopener noreferrer nofollow"><span>Podcast (Spotify)</s=
+pan></a></b></span></p></td></tr><tr><td align=3D"center" valign=3D"top" st=
+yle=3D"font-size:0px;line-height:0px;padding:30px 0px 30px;" class=3D"dd"><=
+table class=3D"j" role=3D"none" width=3D"50%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </td></tr></table></td=
+></tr><tr><td class=3D"e" align=3D"left" valign=3D"top" style=3D"padding:15=
+px 15px 12px;"><h3 style=3D"">Como voc=C3=AA avalia a edi=C3=A7=C3=A3o de h=
+oje?</h3></td></tr><tr><td class=3D"ee e " style=3D"padding:0px 15px 15px;"=
+><div style=3D"margin-left:0px;" class=3D"edm_outlooklist"><table role=3D"n=
+one" border=3D"0" cellspacing=3D"4" cellpadding=3D"0" align=3D"left" style=
+=3D"min-width:300px;"><tr><td style=3D"width:100%;border:1px solid rgba(50,=
+ 50, 50, 0.17);padding:6px 12px; border-radius:4px;"><a style=3D"font-style=
+:normal;text-decoration:none;" href=3D"https://elinkf2a.oalanicolas.news/ss=
+/c/u001.CWIpBERF2dKoCDpHEUiqKTNh3mXQlu9dblTvoKe5_EAOtSelS9CaZ1CiBVce8F8pOmQ=
+sbucRXDafwOETK7N2cABot9PZoQ-iE-g3wONM4l0qWPJm3rjS4xjTbQ9vsUjA63RvczOzaOfAP3=
+2HzC4b9Y138u1R5zkN6CB7R-qWxNlrYOpnvrkGt2b2OYbOBzxDfZOpDYrgBPl66S8Ey7PFjS1Jd=
+uEx0LmZY19sST3CUUEAbKiQYsmerY41skrF1fg3tn4EX4Ca9yhWbFzWGBEHHUIIV7FUSM4BAVBm=
+2TynL-Qqhu2xmulUrWdg4DAUQ8A8mHbfjefJcGnhh8hgxWORvDaa8GIvrCJL0-uiwV8worSY7LF=
+DCuqe-mUPNj-7bXERFN3tc_WcabuEi8-OIY9WzGB6BQJ2kF8QgAh6DplDaEjf1rI6rmAxwsQX1x=
+Gyw0yr2N8GRRWP37Ua7IuenJLhnEOfEPWVwi8Amgxl6YgpzwbxAWrpYgB3VD-tsSgust_vbctT8=
+FHyIMi0l6jMMaI1L50pCPSfFepHtPVGGBTIe4VH8vquxLZu0VF45xW-3wpK-wW2D8yqDUnU_8o0=
+patEzjAfgl22iUDTbcFoSgjz73WHiqfu26WEENt1bo5Ck8QVbCuXASVXGHZx5v_abqj_1qxVxF5=
+cKGXjF1JGjW8F6ZUw9RCQhYUvEMIpr7cVUNN-HbK86Owc_IoRy66cE1fS8SpJJ1BmgqmGe6lAI8=
+-ikmeH11TozJMV5uUydCE4o7jobQFBpGboqsetjnWSuot9FvUK2Y161-CfB7DtmnSDfR6kZ1ASp=
+RyXA9co0Ahf4b9GDIMfwLth0in2zspSMC3uwkRf7O2vojEwP7K-z0t8H9wM-1c-RRQsYsW9kViJ=
+0uv_QwpnnmvlCHh45bKwhFIbIb55Fhq9OKqT01AnfTfkYQmtmF2Th1zjA9yaTYTzgHh-a2cKvia=
+vK4j4p5UTv7Iq1t6Iy6ubCt0zJ9VciMM_v2DvzbFhvvtcCoPCuYMBUWK39ievvD_FzvwvCk_PhU=
+uvknB_Pj-sF8Roo5wm4KI9vCg/4l7/nGxwavMFR1OgWWF455qpRg/h16/h001.OmNLPYIfumdna=
+qCEgaVNe-V-Yjv36_d8TwyR2nF4IGo"><p style=3D"font-size:14px;color:inherit;">=
+ =E2=99=BE=EF=B8=8F (lend=C3=A1rio) </p></a></td></tr><tr><td style=3D"widt=
+h:100%;border:1px solid rgba(50, 50, 50, 0.17);padding:6px 12px; border-rad=
+ius:4px;"><a style=3D"font-style:normal;text-decoration:none;" href=3D"http=
+s://elinkf2a.oalanicolas.news/ss/c/u001.CWIpBERF2dKoCDpHEUiqKTNh3mXQlu9dblT=
+voKe5_EAOtSelS9CaZ1CiBVce8F8pOmQsbucRXDafwOETK7N2cABot9PZoQ-iE-g3wONM4l0BQD=
+tptf_oeGPuvdPq1wg7RZ3LL1xLvH0HS3IfNe3_1nv11f2e7rlodcMJgR_BdkD-3NxQiTdbWrGAq=
+_mQOtKSY0WG1_rVWClwib5DLkCArRlBnOF8MzWE_Zcv7n0jFid1OCZCmWjW3FNy_nElKP1u0IfI=
+OR1wFmoSCvh3nUd1ScloFQ6qgv2Ze8rnvcbV08X9--MhcX4VoCCuyILoMUlYg9JbS-RmrVnPyUi=
+8p5FabbU8-mqjcIlg9iUVAehpKzE-GQi8Uz4y5S3Ju_dofkr76xryWx4yX3m5IT0OL1nsKlzDzA=
+8CE2RxRseA03MVvqp1eqM8-7vmAOZ59CkddmDt7j6QYUIhbNq0nWmCGmVG6ezk3xEl2PFRpmIkS=
+nSJZaV3_62csiDCCsesDJNC9s1BVcwVoqhhHLts9GI4IWQqPBoizzr0-TywOrQtV1X5xZisRPMH=
+D1DBJHl2o10Th48FBeGndq8IA8pY05MYiKoBISVEIV-LwEB3B9b4by67V8h2CdQ7wg7ImJAxu1Q=
+NWoe7znd0znf0iPrUYlYYFlnkAsH_IsQIHyVwwwbSufsD4BTdfYrLfCxxY9KIoX1zBiEQMa8nF_=
+7-uEWBQZP6kRCyJFShuTgCIbrk4SdVuc9odk2BvlfG0QKCDDAoT71CopS3Hmt2an1NXPvD_55tq=
+aDyP_5uxMOlspUBq9LPoHKkabIvVY2U20tYNxrGcO36x7MvUNr5QS-X2EWMyF9TZYFB59GwCwwm=
+8W9o8BGGTSFobBqMuU1bfJ9rHcw3fnU-9FJRQODFbv1cGXwOayijqDTW4XD_RYd8FDv8aF8eY7e=
+oU5ZqCpeQse2Lal9M8FQ5TnY_qEHE6dBOBJi72OUs3nJ7CGEcem9FghEXYbH-43oHjgVazdQ3Bi=
+9r2X2Z4Iv3_Ez7ziylH1C187enUbCH1K0mD08aBjakiJL7-KkHejIzM0M/4l7/nGxwavMFR1OgW=
+WF455qpRg/h17/h001.NoNKLcqv3NjvPHgIf9t5jrwWiCeU8C2xf6ofDXxhzSc"><p style=3D=
+"font-size:14px;color:inherit;"> =F0=9F=A4=96 (bom) </p></a></td></tr><tr><=
+td style=3D"width:100%;border:1px solid rgba(50, 50, 50, 0.17);padding:6px =
+12px; border-radius:4px;"><a style=3D"font-style:normal;text-decoration:non=
+e;" href=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.CWIpBERF2dKoCDpHEUi=
+qKTNh3mXQlu9dblTvoKe5_EAOtSelS9CaZ1CiBVce8F8pOmQsbucRXDafwOETK7N2cABot9PZoQ=
+-iE-g3wONM4l1s-gu3ys0Ul7Fyii4xj17pT-G7SkUgZIqSpgBD8qF4Nfvupt3RcE6d-ZHZgB59l=
+5pwBcFVcB1XN9qGoPeQmqv12aud-MTFfmRoC6aEuqkD4XXPpGcg6j4JHk93vxWXzCXVhngSWx6X=
+-H4LWFdOpDU6TmasHlcCCrsTAsusXM9SFGo92IdRVphkGb8Dn0fZG6AN1CO9Bz9vOhr7xIz4HBJ=
+W6asAn96abvtim6Yo2unACLpS9JE-ZrckEjgmI_5jttwDo9kbZP-xYhRPGI3HsxqKWanoqfV5Wd=
+eCbvdFCotAoxXXmwSNUz_x6SDNiSz5Vh8FVBAFK9lZuH3WcjeU01-3z9cjBivybXwp-E4q3hdLz=
+XvZ69GYp_dlIe_iPnZ-MoeEhvK1et09wi8vKcktenpEUXcHJLsMbtmcuO8HSB2eWko5vKU_QxBq=
+sAOD0r5mdaQSl0C0iV9qpw8rfnKZNbQ7Zgv9FjHywWox3_lyjTpql0K2x-p3b7k4W-fPuty5B4e=
+uf5ubUGjvxHBsoJNoSzT1VnLQagnNbsQ7sfifA1RiMDWLeJitybHIg2cFOG3iF-UxA80WmxFzb8=
+mUQqzqRIDunriWNtZkS1alIpWzi1yRxYt1bouRsaeIgdLrJtbstyOSkC_gKqyQsE8941n3t-JuX=
+drWm8F0yS5tcMFofza-ZO_J6wcqLcA3AFCaz0_t559NU_EJ62zgF5k7I0cO-YvGFaGkSNYB2rzB=
+iQnOTQ708HmHWYlEX2g_ULslpH2DHuygq-4yZJ-PZCJGwE7XcBGXnMN0nm4hICsFIooKocC4XAO=
+nywFjoTiPbknOvkdJnUqYcnfBeRdlhN1Nwai7E6MbA05Mxqsx_D2a7D3cm70y6HrDL3N9dAlnIZ=
+veQrTUO2xgtsRbJ9Fzb4QehamRb0cZycVwR4M67NajUC67160QlmSazZr1zl1ZB_nSZXpjRFM/4=
+l7/nGxwavMFR1OgWWF455qpRg/h18/h001.Otk5ifMv2qBJrVDOm4XNzH0AUCREDkHeplnSUlEN=
+_yw"><p style=3D"font-size:14px;color:inherit;"> =F0=9F=91=8E (meh) </p></a=
+></td></tr></table></div></td></tr><tr><td class=3D"dd" align=3D"left" styl=
+e=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"m=
+so-line-height-alt:150.0%;"></p></td></tr><tr><td class=3D"dd" align=3D"lef=
+t" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p sty=
+le=3D"mso-line-height-alt:150.0%;"></p></td></tr><tr><td class=3D"dd" align=
+=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"=
+><p style=3D"mso-line-height-alt:150.0%;"></p></td></tr><tr><td class=3D"dd=
+" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break=
+-word;"><p style=3D"mso-line-height-alt:150.0%;"></p></td></tr><tr><td alig=
+n=3D"center" valign=3D"top" style=3D"font-size:0px;line-height:0px;padding:=
+30px 0px 30px;" class=3D"dd"><table class=3D"j" role=3D"none" width=3D"50%"=
+ border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td>=
+ &nbsp; </td></tr></table></td></tr><tr><td class=3D"dd" align=3D"left" sty=
+le=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"=
+mso-line-height-alt:150.0%;"></p></td></tr></table></td></tr></table></td><=
+/tr><tr><td align=3D"center" valign=3D"top"><table role=3D"none" width=3D"1=
+00%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr>=
+<td><tr><td class=3D"b" align=3D"center" valign=3D"top" bgcolor=3D"#030712"=
+ style=3D"padding:0px 0px 0px 0px;border-style:solid;border-width: 0px 0px =
+0px 0px;border-color: #FFFFFF;border-bottom-left-radius:10px;border-bottom-=
+right-radius:10px;"><table role=3D"none" width=3D"100%" border=3D"0" cellsp=
+acing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td align=3D"center" val=
+ign=3D"top" bgcolor=3D"#030712" style=3D"padding:12px"><table role=3D"none"=
+ width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"c=
+enter"><tr><td><span style=3D"padding-left:1px;"></span></td><td align=3D"c=
+enter" valign=3D"middle" width=3D"75" style=3D"width:75px;"><a href=3D"http=
+s://elinkf2a.oalanicolas.news/ss/c/u001.t_1idM5Nwiid_nZ6fecF-E2OJA2YbX0eIDK=
+xwxqNwl2Zdg5mPd9WstS4LeNZPBCuu2buC6zu7czZL7wRoRiXT5GJuT9O3DfcYHZYQKJ0jKzAGD=
+fo_bqhMnwvIpPnFrEkfJgawVqrQMUxBzU_AhRxofE8J7KkOYs1kdiujKPnyihyAXGyEcjt_V7f-=
+26jAuv3Y4jfQRU4GUP43JsxSFiBJDBrO7KpEY5Mw_wC9FS0uGiTmT6Rw7Hy9jOi4lmFV1DI/4l7=
+/nGxwavMFR1OgWWF455qpRg/h19/h001.nsuY6axPV4holG_c2jaPK2bnmd7fmSGzk6xZhvUYvq=
+g" style=3D"text-decoration:none;"><img width=3D"22" height=3D"22" alt=3D"t=
+w" border=3D"0" style=3D"display:block;max-width:22px;color:light" src=3D"h=
+ttps://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=3Dauto,onerr=
+or=3Dredirect,quality=3D80/static_assets/x_light.png"/></a></td><td align=
+=3D"center" valign=3D"middle" width=3D"75" style=3D"width:75px;"><a href=3D=
+"https://elinkf2a.oalanicolas.news/ss/c/u001.RpnJ8RAQjmFq6eHg7y87g9JvfLX0Gd=
+hHxeZJSUuT9-4EG5FTsLTB1k04Qh1QqspJFm3WM3sb1puCOlXEu4dRmv1roLEkChkSxLce_iK2f=
+CefyTBiwiTg6qNe0BYBV_ht_cI7IsNfnwDCEgI6EWm_Aikh9VsZvXzWLpd2xpeAH8ZEHP1TiLzj=
+P2uVzbErxa6eRc_RTuxubx7aycIvxJzymQ9ZkYzMlgCS6zEL-ad7yerC6-CrtFFJQxfsWiJygcW=
+lU_8_mXGzeG0i2pM7f3IRKg/4l7/nGxwavMFR1OgWWF455qpRg/h20/h001.abZptrRb_BfN96D=
+OpDcE360ygjssXxxB8U5S2Ie27_A" style=3D"text-decoration:none;"><img width=3D=
+"22" height=3D"22" alt=3D"ig" border=3D"0" style=3D"display:block;max-width=
+:22px;color:light" src=3D"https://media.beehiiv.com/cdn-cgi/image/fit=3Dsca=
+le-down,format=3Dauto,onerror=3Dredirect,quality=3D80/static_assets/instagr=
+am_light.png"/></a></td><td align=3D"center" valign=3D"middle" width=3D"75"=
+ style=3D"width:75px;"><a href=3D"https://elinkf2a.oalanicolas.news/ss/c/u0=
+01.22b64TcFe5yJE2WmrU5tu5_608VaGZ9xT7KHzYUmnopLfDNOnmhmmV90MGwitKdvwcJ-3J7F=
+UOokzQOA3pZV7Lz8JcMgsoNfVzORtF9U3RHuOHxLXK1d3AKBwPG3NeA7O9Hq8uf7epxEfhaliYN=
+ci4AYNB8cL9o8dg8ltawVrFi8EeB4WXXcEHgDwN-bAksWoUBSByVjUTWApTK-pu9IHdVfE9ZVKw=
+AnWINAuVaVbApRKvoPJ2NrjhB3VzxEkWiPPSSV8bKol15eYILywJKqnA/4l7/nGxwavMFR1OgWW=
+F455qpRg/h21/h001.4JN5qZDlLEBZ4YczHNJpcZt6pgDsKv-qUiNTk71pqyw" style=3D"tex=
+t-decoration:none;"><img width=3D"22" height=3D"16" alt=3D"yt" border=3D"0"=
+ style=3D"display:block;max-width:22px;color:light" src=3D"https://media.be=
+ehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,q=
+uality=3D80/static_assets/youtube_light.png"/></a></td><td align=3D"center"=
+ valign=3D"middle" width=3D"75" style=3D"width:75px;"><a href=3D"https://el=
+inkf2a.oalanicolas.news/ss/c/u001.22b64TcFe5yJE2WmrU5tu17brZQC_tzQxy3IzYd70=
+-K5Vf7ztWSjWELxHh6_EGy8NUak52ixoOxEYaFrHf2F-s05eC-BDDHHcuddghhcqMcPc38WEEb-=
+YqKqu0u4jAk9enqVCX0iVku7ky1S97ovVrDM5P3Wkl06s6364jAptAmYb9f4L_VKS-WA7jasWji=
+jBHVwF1oU8tu-hqiAizdaiae7-42BBoNNmO4tzlm2gg9bix8G3LHjEr9jKM7stiC-NlZ97VqKwy=
+eYAYOWQaAsWw/4l7/nGxwavMFR1OgWWF455qpRg/h22/h001.NWwsYMDvGQPucnPW-hT5FaLcR1=
+RjC-jOROqaJDlXr2o" style=3D"text-decoration:none;"><img width=3D"22" height=
+=3D"22" alt=3D"tk" border=3D"0" style=3D"display:block;max-width:22px;color=
+:light" src=3D"https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,for=
+mat=3Dauto,onerror=3Dredirect,quality=3D80/static_assets/tiktok_light.png"/=
+></a></td><td align=3D"center" valign=3D"middle" width=3D"75" style=3D"widt=
+h:75px;"><a href=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.22b64TcFe5y=
+JE2WmrU5tu8q_McAVwxADSMVCEZifk2Pv5e-CCueZm0uSYXaPKTidLtXZN4X6HC66Q-GxFS9RLB=
+jcW-ImO8SG01X8g-H9uWKr6kQi-8OmLE5UzEC_UNR7RR57pROs1lJ1Ar4YoLg1VLR7ppDKNO_G8=
+FJUwlg6CzWeRxpD_i7gDWjE9_wigJpkYcyadpe0FVdBx5YnQzNotYpfk5TXZO_mtNrELCKzHcSC=
+7cBozJyrRQ9hotBCz0L66ydCmVS7HQ6L_w8m1VZGbg/4l7/nGxwavMFR1OgWWF455qpRg/h23/h=
+001.VvVv1yIp8PwhXh80BWxbkCj6MBraOcLTjlpHJ_Q1RSM" style=3D"text-decoration:n=
+one;"><img width=3D"22" height=3D"22" alt=3D"in" border=3D"0" style=3D"disp=
+lay:block;max-width:22px;color:light" src=3D"https://media.beehiiv.com/cdn-=
+cgi/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80/st=
+atic_assets/linkedin_light.png"/></a></td><td><span style=3D"padding-left:1=
+px;"></span></td></tr></table></td></tr><tr><td height=3D"10" style=3D"line=
+-height:1px;font-size:1px;height:10px;"> &nbsp; </td></tr><tr><td class=3D"=
+w" align=3D"center" valign=3D"top" style=3D"padding:15px 15px 15px 15px;"><=
+table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" align=3D"center"><tr><td align=3D"center" valign=3D"top"><p style=
+=3D"font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;"> Atua=
+lize suas prefer=C3=AAncias de e-mail ou cancele a assinatura <a class=3D"l=
+ink" href=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.CWIpBERF2dKoCDpHEU=
+iqKTNh3mXQlu9dblTvoKe5_EDjmgpePk2-CUhFbgBkX3OM3Pf4Y5nI539CAF4slbmmeTQgNB-r-=
+Nomlk4BXT2sY54_66-e7G1gFjkOvI4K47PibpiD4e0WkIxppWhDW4WaU9YnIk8Z1WsTTWksXOCC=
+31ytGPpdXMmxvXQCYOtfvIF6-1MWhWDW-WUKI9d6_AP1R2GqTxpM5MHF68JnMiyVEbeoAnxyVjr=
+i90jkzGq_JNo3Mo7fk9qTWXHTLXrJVLRirHVoc75FqbemXaM6ApvLyZDwMCL9gC1hgQUA3_w7iC=
+JXSOYqNGTc4VZEwv8T9nQyCo9hRRVKcd5Dxo3DYfnCF1n9_mvqDMdOm5US1KXrEgc9J5hPq4NdM=
+sEqaqDaRabTdR99qyI-eTQ_Svnjh_17xnTPeh9nK7s7VUkLJeXbUvXjmPo3kazgNY0w3J-KciTo=
+FNYTH-FBpmevLon3N66ha4YcI90Q0r0iVkepAded73NoqmclIJcZYgGzuHAQ0LFQVEBPqnA7oYT=
+4wV7w01giZdiGr8GO9_5ndxpJgsxifKz_n_UJICsi1y_ilqBtUM4SCUsfMIMYkoIor5wussBnh3=
+gtYIdpu7ELHZelYq-LU2WdBXYXucFzo9ZUO2hgSWwhj_rzs_uw2bhNKuVlQSy9YiihnkAezP94G=
+BFRW-FF2w9NKlM9GEGu36h33G8qgMBX0Yz23wkCB3hVYiAvmvo9upOHRDJ1-mf7tkH8TBuOdJio=
+wzKJw-j0LbFbSwZ6mSkCQRTqUWgjmdZtt1Sw62Gmk8YC9lQvWlVZdegbK1ON3bYf7aLXqtJSf-3=
+XIhc3Q3-NYRnJqET6yOtraGDb-FhDQ4nZnXBKWrcqCbLcnk0F1envjtGhKOO3CGp0usI0iENBIN=
+1mRHHosGF04vKrGHOh4ZEedowkykqmeInQImid0uw8TzpdYtmBNfOOnO9BV5dey_VrBgPlF48YE=
+B7iWSYbdX5kGkP2lcFoxRU9Hf1VkifbR8d-KmkjP1vvBk3X3XyibQ/4l7/nGxwavMFR1OgWWF45=
+5qpRg/h24/h001.f8F4D6AgdOy8yKMEduUH3hJEVVtRc1lLoxIsIKEXl3M" style=3D"text-d=
+ecoration:underline;text-decoration-color:#FFFFFF!important;color:#FFFFFF!i=
+mportant;"> aqui</a></p><p class=3D"copyright" style=3D"font-family:'Verdan=
+a',Geneva,sans-serif;color:#FFFFFF!important;"> &copy; 2025 Alan Nicolas =
+=E2=99=BE=EF=B8=8F </p><p style=3D"font-family:'Verdana',Geneva,sans-serif;=
+color:#FFFFFF!important;"> Square Corporate Lagoa B<br>Florian=C3=B3polis, =
+SC 88032-005, Brazil </p></td></tr><tr style=3D"display: table-row !importa=
+nt;"><td align=3D"center" valign=3D"top" style=3D"padding-top:20px;" style=
+=3D"display:table-cell !important;"><table role=3D"none" border=3D"0" cells=
+pacing=3D"0" cellpadding=3D"0" align=3D"center" style=3D"display:table !imp=
+ortant;"><tr style=3D"display:table-row !important;"><td class=3D"u" align=
+=3D"center" valign=3D"middle" height=3D"32" style=3D"height:32px;display:ta=
+ble-cell !important; max-height: 32px !important;margin:0px !important; bac=
+kground-color: #ffffff !important;"><a style=3D"line-height:32px !important=
+;text-decoration:none;display:block !important;" href=3D"https://elinkf2a.o=
+alanicolas.news/ss/c/u001.22b64TcFe5yJE2WmrU5tuz0U8LWpQgPxxf1XmtmAsNvC8VaAH=
+W2kBBxbfz0Qehyw0SCF17rM5Pypkrm94ysN8th8P9yv7T3KWvq4PFVXQ2HTZyJAZ7IZGrCG7ijN=
+TVy4j5j-1UHuSkQIwoj7oCav1k8Vp5AXuxeVDYdUdJEpgxfsZuZTijQbbs0nEAiainmxfXSH5wX=
+Nf5T3Onz8LE2YQDLvJeWnJQjmk5VjU00CD_Y/4l7/nGxwavMFR1OgWWF455qpRg/h25/h001.1u=
+qK5HGAK3_HNd8hhGubdfSlCVfhWogR1uBzZPojLAI"><img src=3D"https://media.beehii=
+v.com/output-onlinepngtools.png" width=3D"16" alt=3D"beehiiv logo" style=3D=
+"display:inline-block !important;max-width:16px !important; vertical-align:=
+-3px !important;width: 16px !important;" border=3D"0"/><span style=3D"paddi=
+ng-left:11px !important;display: inline-block !important;">Alimentado por b=
+eehiiv</span></a></td></tr></table></td></tr><tr><td align=3D"left" valign=
+=3D"top" height=3D"2" style=3D"height:2px;"><a href=3D'https://elinkf2a.oal=
+anicolas.news/ss/c/u001.ppz-rGlZNXwjVQ6llbfZlATopwFxONYD-wcBOao5zLWAcWfFT-u=
+LWa2vyfPdaY2RYb1zYA1JxD9f-MLXPPEUbM6EkHG86xJmeFRMWflRyek/4l7/nGxwavMFR1OgWW=
+F455qpRg/h26/h001.lV8DJDepYhmnBhY5W24R6EYfrREfbDKpz-nof023gss' style=3D"col=
+or: #030712 !important; cursor: default; font-size: 1px; text-decoration: n=
+one;"> Terms of Service </a></td></tr></table></td></tr></table></td></tr><=
+/td></tr></table></td></tr></table></td></tr></table></td></tr></table></di=
+v></body></html>
+--a57bd26c570dc1eaa1ea82916ba7e37415622d95dfc3bcd517bfd3dca7c2--

@@ -1,0 +1,1870 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6674:118:b0:670:f42f:46e5 with SMTP id qk24csp285898pxc;
+        Fri, 31 Oct 2025 19:02:40 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IEjiLwrI43QCb2tdhnmnwXPQiiG7468KR/SKiHMSvNQBEu0BcsDSjauqwEz82jps6uBTCOA
+X-Received: by 2002:a05:6214:3f8a:b0:880:4219:62c0 with SMTP id 6a1803df08f44-88042196ae6mr36551136d6.34.1761962560623;
+        Fri, 31 Oct 2025 19:02:40 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761962560; cv=none;
+        d=google.com; s=arc-20240605;
+        b=SDA1ZlVX0giwFl3MxopOyJBpsFwEfff7ZbNmy23h39FNsDA1ZrPUzHSrpZaI1h5cyH
+         wsK/qi8ZwTkh7sahrtqkhZmyDlYM+PNyyxN+maMQ2QByzyL5xR0M5EpbobwzV96NFzwv
+         kBLK4SLpVWY8Nwwe/D4qEIAPt7813uWFsa2LgIqeehWZRwwPMfiWZZLPWaNgvvc9HER0
+         mB3E8AifxuzRRpqzwuBPV6OI+52dmbWtZGVbdc6JAV2rGjQb1P+E0FhPH0vQOEJRfbbE
+         ySGdW2V3OeAVirEnOZ3iEdG6GJ+OnIZhiyh6gz72yTJGwoOtW7iOcy5FoJXfwL0jzqXF
+         TUHg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=mime-version:feedback-id:to:reply-to:message-id:subject:date:from
+         :dkim-signature:dkim-signature;
+        bh=KSfdgfRxAKjelnMQM5i6XyzsnDD3KHh0kgf0QXk0jGU=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=NlIDm3tOtxrEaRgz/5b02ylKWpy9666rXEaaDOtufBd0hvdLAZ+anHpFIgzZuSwc86
+         OKI7g9jt3bEvdClCLUZq0BNarq48ilpoOvjc25+bvPCDgds4NpeKNj3zBnXrs4pMa71N
+         DnvGn3iZBr2ESBvBl2MYDz9k5qKD9QOGwL+vO1Zqx+bZrEJpxxzTfKqyUFgvQAzY1v5j
+         0pXUZ6HOnW6El3RNrD5wG8HCRFhhRlPel5v8qiAmBGqFC2ICVmn4a0byHHCUiqT9sQ1Q
+         BX5WRzBigoe9QJhbat+bxMd4YUQy97fVnQVVvK1DF4JVMutEGp8e5KNbfeN1aWXJry4A
+         4jjA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@ab.mtasv.net header.s=ab20250324 header.b=URKilqbz;
+       dkim=pass header.i=@rize.io header.s=20200204185714pm header.b=PoiH2pMo;
+       spf=pass (google.com: domain of pm_bounces@pm-bounces.rize.io designates 50.31.205.204 as permitted sender) smtp.mailfrom=pm_bounces@pm-bounces.rize.io;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=rize.io
+Return-Path: <pm_bounces@pm-bounces.rize.io>
+Received: from mta204-ab1.mtasv.net (mta204-ab1.mtasv.net. [50.31.205.204])
+        by mx.google.com with ESMTPS id 6a1803df08f44-88035fd071bsi12400686d6.194.2025.10.31.19.02.40
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Fri, 31 Oct 2025 19:02:40 -0700 (PDT)
+Received-SPF: pass (google.com: domain of pm_bounces@pm-bounces.rize.io designates 50.31.205.204 as permitted sender) client-ip=50.31.205.204;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@ab.mtasv.net header.s=ab20250324 header.b=URKilqbz;
+       dkim=pass header.i=@rize.io header.s=20200204185714pm header.b=PoiH2pMo;
+       spf=pass (google.com: domain of pm_bounces@pm-bounces.rize.io designates 50.31.205.204 as permitted sender) smtp.mailfrom=pm_bounces@pm-bounces.rize.io;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=rize.io
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=ab20250324; d=ab.mtasv.net;
+ h=From:Date:Subject:Message-Id:Reply-To:To:Feedback-ID:MIME-Version:
+ Content-Type:Date:From:Message-ID:Reply-To:Sender:Subject:To:CC; t=1761962560;
+ x=1762048960;
+ bh=KSfdgfRxAKjelnMQM5i6XyzsnDD3KHh0kgf0QXk0jGU=;
+ b=URKilqbz+IlQOdV1Ya+MYHlaoS5Z39UjtSeEUqvkp7FngVH1K1N6hon5/dA8w3lwh/L14JKcDUG1
+   BjD5NuObshvKWhZ1SD/Qbcgx8rZsWp3e9EHdwWB8BMI7Zdx0o41NUmbh+lVSs7FwZxohvWSjmIMN
+   KrBjYSEP4fjgIRTNmF9OXvN8CbT7sKwAcFeaXzcxSKkqjU+kduUMvaGMzBRaO8BrC+S820BAdFKn
+   jGJt6PIxQywHwLouF40G5FtDXUKYVtAF2qEKszofpbmcANmEZ5Uh392Mvx++eGB4/T8pUmU3hEyp
+   VDweIrRLOYRpXEvtrQHshcw+53RtTouguBpw+Q==
+Received: by mta204-ab1.mtasv.net id h0ll403b84k5 for <agenciatdx@gmail.com>; Fri, 31 Oct 2025 22:02:40 -0400 (envelope-from <pm_bounces@pm-bounces.rize.io>)
+X-PM-IP: 50.31.205.204
+X-IADB-IP: 50.31.205.204
+X-IADB-IP-REVERSE: 204.205.31.50
+DKIM-Signature: v=1; a=rsa-sha256; d=rize.io; s=20200204185714pm;
+	c=relaxed/relaxed; i=notification@rize.io; t=1761962560; x=1762135360;
+	h=date:date:from:from:message-id:reply-to:reply-to:sender:subject:subject:to:
+	to:cc:feedback-id:mime-version:content-type;
+	bh=KSfdgfRxAKjelnMQM5i6XyzsnDD3KHh0kgf0QXk0jGU=;
+	b=PoiH2pMoS+MJ2HmAOHghfA3GPACe8RAcnZfpRVH52zbQLwlynt13lyqrffxIT8Qqe5BPPJvHjdp
+	jFbkKanX3v8vPrDm+uL0JnxyWhsfzIGPHkhRgilKVPWY4ZUdUCoRI6/1BOnqpT2DcFv4NnteafwuJ
+	eoVEpjfb+B5K5dL9SJU=
+From: Rize <notification@rize.io>
+Date: Sat, 01 Nov 2025 02:02:39 +0000
+Subject: Your Daily Report for Friday, October 31
+Message-Id: <09669eff-6c1b-4051-958d-7e325a36e19c@mtasv.net>
+Reply-To: support@rize.io
+To: agenciatdx@gmail.com
+Feedback-ID: s5250829-_:s5250829:a182237:postmark
+X-Complaints-To: abuse@postmarkapp.com
+X-PM-Message-Id: 09669eff-6c1b-4051-958d-7e325a36e19c
+X-PM-RCPT: |bTB8MTgyMjM3fDUyNTA4Mjl8YWdlbmNpYXRkeEBnbWFpbC5jb20=|
+X-PM-Message-Options: v1;1.EEHjBv651jutIVQWjXtckg.4FtQV4o5d8j8JRITmYI58qmPQlQRGKA7KiD9VlphASCvoEqNkJG6N1XDIXVfX16H1Nn6YcAkQ-9fX6JAJvH3J8pSogYAikPCKeWCnpAKBtv1PxH52q4KRsRSKpLZhwh1_mxWGb-L-RjX_Jm0nulzBa80TTXQivzIl76Gl7lU8uPc5GSPzSvQVUCyywcn131r
+MIME-Version: 1.0
+X-PM-MTA-Pool: transactional-3
+Content-Type: multipart/alternative;
+	boundary=mk3-127cccc06f3e4cff9ab1e5f29fbb2961; charset=UTF-8
+
+--mk3-127cccc06f3e4cff9ab1e5f29fbb2961
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+******************
+Friday, October 31
+******************
+
+=E2=9A=A1
+
+-------------
+Daily Summary
+-------------
+
+=E2=98=80=EF=B8=8F Morning
+----------
+
+You worked on developing and creating multiple email marketing
+campaigns while also following up on Black Friday leads and
+analyzing patient results for the clinic, participating in a
+brief team meeting along the way.
+
+=F0=9F=8C=A4=EF=B8=8F Afternoon
+------------
+
+You automated email marketing workflows, managed campaigns, and
+analyzed their data, followed by a thorough review of Google
+Sheets for client results, which included coordinating an
+advertising strategy meeting and reviewing leads and sales data.
+
+=F0=9F=8C=99 Evening
+---------
+
+You didn't have any tracked work in the evening.
+
+----------
+Work Hours
+----------
+
+-----------
+7 hr 34 min
+-----------
+
+--------------------
+Productivity Metrics
+--------------------
+
+Percent
+Total Time
+
+Focus
+62%
+4 hr 43 min
+
+Meetings
+0%
+0 min
+
+Breaks
+11%
+52 min
+
+Other
+27%
+1 hr 59 min
+
+----------
+Categories
+----------
+
+Percent
+Total Time
+
+Infra
+60%
+4 hr 4 min
+
+Messaging
+23%
+1 hr 31 min
+
+Code
+6%
+25 min
+
+Utility
+5%
+21 min
+
+Documenting
+4%
+15 min
+
+-------------------
+Apps & Websites
+-------------------
+
+Total Time
+
+Opera Internet Browser
+4 hr 4 min
+
+Whats App
+1 hr 31 min
+
+Cursor
+25 min
+
+Calculator
+21 min
+
+Notepad
+15 min
+
+You have pending time to review
+-------------------------------
+
+You have 6 hr 39 min of time to review. The time entries with
+dotted lines below need to be approved. Review here to complete
+your day.
+
+Review Time=20
+( https://track.pstmrk.it/3ts/app.rize.io%2Fredirect%3Furl%3Drize%253A%252F=
+%252Fredirect%253Fpath%253D%25252Fdashboard%25253Fdate%25253D2025-10-31/DR9=
+Q/OxTBAQ/AQ/09669eff-6c1b-4051-958d-7e325a36e19c/2/nwQrLdGQA8 )
+
+
+------------
+Time Entries
+------------
+
+7:00 - 7:22Pending
+
+22 min
+
+Developed Email Marketing Campaign
+
+9:11 - 9:20Pending
+
+9 min
+
+Created Email Marketing Campaign
+
+9:20 - 9:32Pending
+
+11 min
+
+Developed Email Marketing Campaign
+
+9:32 - 10:00Pending
+
+27 min
+
+Followed Up on Black Friday Leads
+
+10:00 - 10:08Pending
+
+8 min
+
+Participated in Team Meeting
+
+10:14 - 11:17Pending
+
+1 hr 3 min
+
+Analyzed Patient Results for Clinic
+
+11:33 - 11:37Pending
+
+4 min
+
+Created Videos with AI Text Generator
+
+12:45 - 13:19Pending
+
+33 min
+
+Automated Email Marketing Workflows
+
+13:25 - 13:36Pending
+
+10 min
+
+Managed Email Marketing Campaign
+
+13:36 - 14:17Pending
+
+41 min
+
+Analyzed Email Marketing Campaign Data
+
+14:39 - 15:23Pending
+
+43 min
+
+Analyzed Google Sheets for Client Results
+
+15:23 - 15:31Pending
+
+8 min
+
+Edited Ad Campaign in Google Ads
+
+15:31 - 16:16Pending
+
+44 min
+
+Coordinated Advertising Strategy Meeting
+
+16:26 - 17:00Pending
+
+33 min
+
+Reviewed Leads and Sales Data
+
+17:00 - 17:15Pending
+
+15 min
+
+Reviewed Sales Data Sheets
+
+17:15 - 17:31Pending
+
+15 min
+
+Collaborated on Commercial Project Notes
+
+17:31 - 17:36Pending
+
+4 min
+
+Documented Notes for P=C3=93S CCANN
+
+Did you know that you can share your referral link below to give
+your friends one free month of Rize?
+
+https://track.pstmrk.it/3ts/rize.io%3Futm_source%3Drefer%26code%3DF45DD3%26=
+name%3DGustavo/DR9Q/OxTBAQ/AQ/09669eff-6c1b-4051-958d-7e325a36e19c/3/H8q9P-=
+zTOe
+You will also receive one free month of Rize for each friend that
+becomes a paid subscriber.
+
+Review Your Day=20
+( https://track.pstmrk.it/3ts/app.rize.io%2Fredirect%3Furl%3Drize%253A%252F=
+%252Fredirect%253Fpath%253D%25252Fdashboard%25253Fdate%25253D2025-10-31/DR9=
+Q/OxTBAQ/AQ/09669eff-6c1b-4051-958d-7e325a36e19c/2/nwQrLdGQA8 )
+
+Please feel free to email us ( support@rize.io ) directly if you
+have any questions or comments. Any feedback is greatly
+appreciated.
+
+Regards,
+Will Goto
+Cofounder & CEO
+
+=C2=A9 2024 Rize Labs, Inc. All rights reserved.
+548 Market Street, San Francisco, CA
+
+--mk3-127cccc06f3e4cff9ab1e5f29fbb2961
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns=3D"http://www.w3.org/199=
+9/xhtml" style=3D"background-color: #F2F4F6; color: #51545E;">
+  <head>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0" />
+    <meta name=3D"x-apple-disable-message-reformatting" />
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8=
+" />
+    <title></title>
+    <style>@font-face {
+font-family: 'Lato'; font-style: normal; font-weight: 300; font-display: fa=
+llback; src: local('Lato Light'), local('Lato-Light'), url(https://fonts.gs=
+tatic.com/s/lato/v17/S6u9w4BMUTPHh7USSwaPGQ3q5d0N7w.woff2) format('woff2');=
+ unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20=
+AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+font-family: 'Lato'; font-style: normal; font-weight: 300; font-display: fa=
+llback; src: local('Lato Light'), local('Lato-Light'), url(https://fonts.gs=
+tatic.com/s/lato/v17/S6u9w4BMUTPHh7USSwiPGQ3q5d0.woff2) format('woff2'); un=
+icode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,=
+ U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+221=
+5, U+FEFF, U+FFFD;
+}
+@font-face {
+font-family: 'Lato'; font-style: normal; font-weight: 400; font-display: fa=
+llback; src: local('Lato Regular'), local('Lato-Regular'), url(https://font=
+s.gstatic.com/s/lato/v16/S6uyw4BMUTPHjxAwXiWtFCfQ7A.woff2) format('woff2');=
+ unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20=
+AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+font-family: 'Lato'; font-style: normal; font-weight: 400; font-display: fa=
+llback; src: local('Lato Regular'), local('Lato-Regular'), url(https://font=
+s.gstatic.com/s/lato/v16/S6uyw4BMUTPHjx4wXiWtFCc.woff2) format('woff2'); un=
+icode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,=
+ U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+221=
+5, U+FEFF, U+FFFD;
+}
+@font-face {
+font-family: 'Lato'; font-style: normal; font-weight: 700; font-display: fa=
+llback; src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gsta=
+tic.com/s/lato/v16/S6u9w4BMUTPHh6UVSwaPGQ3q5d0N7w.woff2) format('woff2'); u=
+nicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD=
+-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+font-family: 'Lato'; font-style: normal; font-weight: 700; font-display: fa=
+llback; src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gsta=
+tic.com/s/lato/v16/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format('woff2'); unic=
+ode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U=
++02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,=
+ U+FEFF, U+FFFD;
+}
+body {
+height: 100%; margin: 0; width: 100% !important; -webkit-text-size-adjust: =
+none;
+}
+body {
+font-family: "Lato", sans-serif;
+}
+body {
+background-color: #F2F4F6; color: #51545E;
+}
+@media only screen and (max-width: 500px) {
+  .button {
+    width: 100% !important; text-align: center !important;
+  }
+}
+@media (max-width: 600px) {
+  .email-body_inner {
+    width: 100% !important;
+  }
+  .email-footer {
+    width: 100% !important;
+  }
+  .content-cell {
+    padding: 45px 30px;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  html {
+    background-color: #121117 !important; color: #D0D0D0 !important;
+  }
+  body {
+    background-color: #121117 !important; color: #D0D0D0 !important;
+  }
+  .email-wrapper {
+    background-color: #121117 !important; color: #D0D0D0 !important;
+  }
+  .email-content {
+    background-color: #121117 !important; color: #D0D0D0 !important;
+  }
+  .email-body {
+    background-color: #121117 !important; color: #D0D0D0 !important;
+  }
+  .email-masthead {
+    background-color: #121117 !important; color: #D0D0D0 !important;
+  }
+  .email-footer {
+    background-color: #121117 !important; color: #D0D0D0 !important;
+  }
+  .email-footer p {
+    color: #B7B7B9 !important;
+  }
+  .email-body_inner {
+    background-color: #1C1B23 !important; color: #D0D0D0 !important;
+  }
+  p {
+    color: #D0D0D0 !important;
+  }
+  ul {
+    color: #D0D0D0 !important;
+  }
+  ol {
+    color: #D0D0D0 !important;
+  }
+  blockquote {
+    color: #D0D0D0 !important;
+  }
+  b {
+    color: #E0E0E0 !important;
+  }
+  strong {
+    color: #E0E0E0 !important;
+  }
+  h1 {
+    color: #E0E0E0 !important;
+  }
+  h2 {
+    color: #E0E0E0 !important;
+  }
+  h3 {
+    color: #E0E0E0 !important;
+  }
+  a {
+    color: #5982DB;
+  }
+  .text-quiet {
+    color: #B7B7B9 !important;
+  }
+  .text-success {
+    color: #4DCC00 !important;
+  }
+  .attributes_content {
+    background-color: #2B2A30 !important;
+  }
+  .email-masthead_name {
+    text-shadow: none !important;
+  }
+  .button {
+    background-color: #373350 !important; border-color: #373350 !important;=
+ color: #E0E0E0 !important;
+  }
+  .table--bordered {
+    border-color: #3D3B46 !important;
+  }
+  .table-subtitle {
+    color: #B7B7B9 !important;
+  }
+  .body-sub {
+    border-top-color: #3D3B46 !important;
+  }
+  .signature {
+    color: #B7B7B9 !important;
+  }
+  .productivity-card-border {
+    background: linear-gradient(to right, #08AFC1, #EFB3FF, #EFB3FF, #08AFC=
+1);
+  }
+  .productivity-card {
+    background-color: #1C1B23 !important;
+  }
+  .productivity-header {
+    border-bottom: 1px solid #3D3B46 !important;
+  }
+  .button {
+    background-color: #3D3B46 !important; border-color: #3D3B46 !important;
+  }
+  .productivity-secondary-button {
+    background-color: #3D3B46 !important; border-color: #3D3B46 !important;
+  }
+}
+</style>
+  </head>
+  <body style=3D"height: 100%; width: 100% !important; -webkit-text-size-ad=
+just: none; font-family: &quot;Lato&quot;, sans-serif; color: #51545E; marg=
+in: 0;" bgcolor=3D"#F2F4F6">
+    <table class=3D"email-wrapper" width=3D"100%" cellpadding=3D"0" cellspa=
+cing=3D"0" role=3D"presentation" style=3D"color: #51545E; width: 100%; marg=
+in: 0; padding: 0;" bgcolor=3D"#F2F4F6">
+      <tbody>
+        <tr>
+          <td align=3D"center" style=3D"word-break: break-word; font-family=
+: &quot;Lato&quot;, sans-serif; font-size: 16px;">
+            <table class=3D"email-content" width=3D"100%" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" style=3D"color: #51545E; width: 10=
+0%; margin: 0; padding: 0;" bgcolor=3D"#F2F4F6">
+              <tbody>
+                <tr>
+                  <td class=3D"email-masthead" style=3D"word-break: break-w=
+ord; font-family: &quot;Lato&quot;, sans-serif; font-size: 16px; color: #51=
+545E; padding: 45px 0;" align=3D"center" bgcolor=3D"#F2F4F6">
+                    <a href=3D"https://track.pstmrk.it/3s/rize.io/DR9Q/OxTB=
+AQ/AQ/09669eff-6c1b-4051-958d-7e325a36e19c/1/2cTZjjl9wN" class=3D"f-fallbac=
+k email-masthead_name" style=3D"color: #5982DB; text-decoration: none; disp=
+lay: inline-block;">
+                      <img class=3D"email-masthead_img" alt=3D"" src=3D"htt=
+ps://rize-io.s3-us-west-1.amazonaws.com/assets/vanity/v2/email_logo.png" st=
+yle=3D"display: inline-block; border-style: none;" />
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <td class=3D"email-body" width=3D"570" cellpadding=3D"0" =
+cellspacing=3D"0" style=3D"word-break: break-word; font-family: &quot;Lato&=
+quot;, sans-serif; font-size: 16px; color: #51545E; width: 100%; -premailer=
+-cellpadding: 0; -premailer-cellspacing: 0; margin: 0; padding: 0;" bgcolor=
+=3D"#F2F4F6">
+                    <table class=3D"email-body_inner" align=3D"center" widt=
+h=3D"570" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D=
+"width: 570px; margin: 0 auto; padding: 0;" bgcolor=3D"#FFFFFF">
+                      <tbody>
+                        <tr>
+                          <td class=3D"content-cell" style=3D"word-break: b=
+reak-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 16px; padd=
+ing: 45px 7.894737%;">
+                            <div class=3D"f-fallback">
+                              <h1 class=3D"score-date" style=3D"margin-top:=
+ 0; color: #444444; font-size: 18px; font-weight: 700;" align=3D"left">Frid=
+ay, October 31</h1>
+                              <div class=3D"productivity-card-border" style=
+=3D"border-radius: 6px; background-image: linear-gradient(to right, #08AFC1=
+, #EFB3FF, #EFB3FF, #08AFC1); margin-bottom: 25px; margin-top: 25px; paddin=
+g: 3px;">
+                                <div class=3D"productivity-card" style=3D"b=
+order-radius: 6px; background-color: #FFFFFF;">
+                                  <table width=3D"100%" class=3D"productivi=
+ty-header" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"border=
+-bottom-width: 1px; border-bottom-color: #E6E8EA; border-bottom-style: soli=
+d; padding: 10px;">
+                                    <tbody>
+                                      <tr>
+                                        <td width=3D"22px" style=3D"word-br=
+eak: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 16px=
+;">
+                                          <span class=3D"productivity-bolt"=
+ style=3D"margin-right: 10px;">=E2=9A=A1</span>
+                                        </td>
+                                        <td style=3D"word-break: break-word=
+; font-family: &quot;Lato&quot;, sans-serif; font-size: 16px;">
+                                          <h2 class=3D"productivity-title" =
+style=3D"color: #444444; font-size: 18px; font-weight: 700; margin: 0;" ali=
+gn=3D"left">Daily Summary</h2>
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                  <div class=3D"productivity-section" style=
+=3D"border-bottom-right-radius: 6px; border-bottom-left-radius: 6px; paddin=
+g: 10px 20px;">
+                                    <div>
+                                      <div style=3D"margin-bottom: 15px;">
+                                        <h3 style=3D"font-size: 14px; font-=
+weight: 600; color: #333; margin: 0 0 8px;" align=3D"left">=E2=98=80=EF=B8=8F=
+ Morning</h3>
+                                        <p class=3D"productivity-descriptio=
+n" style=3D"font-size: 14px; line-height: 1.625; color: #51545E; margin: 0;=
+">You worked on developing and creating multiple email marketing campaigns =
+while also following up on Black Friday leads and analyzing patient results=
+ for the clinic, participating in a brief team meeting along the way.</p>
+                                      </div>
+                                      <div style=3D"margin-bottom: 15px;">
+                                        <h3 style=3D"font-size: 14px; font-=
+weight: 600; color: #333; margin: 0 0 8px;" align=3D"left">=F0=9F=8C=A4=EF=B8=
+=8F Afternoon</h3>
+                                        <p class=3D"productivity-descriptio=
+n" style=3D"font-size: 14px; line-height: 1.625; color: #51545E; margin: 0;=
+">You automated email marketing workflows, managed campaigns, and analyzed =
+their data, followed by a thorough review of Google Sheets for client resul=
+ts, which included coordinating an advertising strategy meeting and reviewi=
+ng leads and sales data.</p>
+                                      </div>
+                                      <div style=3D"margin-bottom: 15px;">
+                                        <h3 style=3D"font-size: 14px; font-=
+weight: 600; color: #333; margin: 0 0 8px;" align=3D"left">=F0=9F=8C=99 Eve=
+ning</h3>
+                                        <p class=3D"productivity-descriptio=
+n" style=3D"font-size: 14px; line-height: 1.625; color: #51545E; margin: 0;=
+">You didn't have any tracked work in the evening.</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <table class=3D"table table-score table--bord=
+ered" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D"width: 10=
+0%; border-radius: 10px; margin: 36px 0 1.1875em; padding: 28px 8px; border=
+: 3px solid #E6E8EA;">
+                                <tbody>
+                                  <tr>
+                                    <td style=3D"word-break: break-word; fo=
+nt-family: &quot;Lato&quot;, sans-serif; font-size: 16px;">
+                                      <h2 class=3D"score-label" style=3D"co=
+lor: #444444; font-size: 21px; font-weight: 700; margin: 0;" align=3D"cente=
+r">Work Hours</h2>
+                                      <h2 class=3D"score-header" style=3D"c=
+olor: #444444; font-size: 36px; font-weight: 700; margin: 4px 0 0;" align=3D=
+"center">7 hr 34 min</h2>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <table class=3D"table" width=3D"100%" cellpad=
+ding=3D"0" cellspacing=3D"0" style=3D"width: 100%; margin: 36px 0;">
+                                <thead>
+                                  <tr>
+                                    <th style=3D"font-family: &quot;Lato&qu=
+ot;, sans-serif; font-size: 16px;">
+                                      <h2 class=3D"table-title" style=3D"co=
+lor: #444444; font-size: 16px; font-weight: 700; margin: 0 0 4px;" align=3D=
+"left">Productivity Metrics</h2>
+                                    </th>
+                                    <th class=3D"table-subtitle align-right=
+" style=3D"font-family: &quot;Lato&quot;, sans-serif; font-size: 10px; colo=
+r: #A8AAAF; font-weight: normal; text-transform: uppercase;" align=3D"right=
+">Percent</th>
+                                    <th class=3D"table-subtitle align-right=
+" style=3D"font-family: &quot;Lato&quot;, sans-serif; font-size: 10px; colo=
+r: #A8AAAF; font-weight: normal; text-transform: uppercase;" align=3D"right=
+">Total Time</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td class=3D"table-data" style=3D"word-=
+break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 14=
+px; padding: 4px 0;">Focus</td>
+                                    <td class=3D"table-data align-right" st=
+yle=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-serif; f=
+ont-size: 14px; padding: 4px 0;" align=3D"right">62%</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">4 hr 43 min</td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"table-data" style=3D"word-=
+break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 14=
+px; padding: 4px 0;">Meetings</td>
+                                    <td class=3D"table-data align-right" st=
+yle=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-serif; f=
+ont-size: 14px; padding: 4px 0;" align=3D"right">0%</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">0 min</td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"table-data" style=3D"word-=
+break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 14=
+px; padding: 4px 0;">Breaks</td>
+                                    <td class=3D"table-data align-right" st=
+yle=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-serif; f=
+ont-size: 14px; padding: 4px 0;" align=3D"right">11%</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">52 min</td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"table-data" style=3D"word-=
+break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 14=
+px; padding: 4px 0;">Other</td>
+                                    <td class=3D"table-data align-right" st=
+yle=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-serif; f=
+ont-size: 14px; padding: 4px 0;" align=3D"right">27%</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">1 hr 59 min</td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <table class=3D"table" width=3D"100%" cellpad=
+ding=3D"0" cellspacing=3D"0" style=3D"width: 100%; margin: 36px 0;">
+                                <thead>
+                                  <tr>
+                                    <th style=3D"font-family: &quot;Lato&qu=
+ot;, sans-serif; font-size: 16px;">
+                                      <h2 class=3D"table-title" style=3D"co=
+lor: #444444; font-size: 16px; font-weight: 700; margin: 0 0 4px;" align=3D=
+"left">Categories</h2>
+                                    </th>
+                                    <th class=3D"table-subtitle align-right=
+" style=3D"font-family: &quot;Lato&quot;, sans-serif; font-size: 10px; colo=
+r: #A8AAAF; font-weight: normal; text-transform: uppercase;" align=3D"right=
+">Percent</th>
+                                    <th class=3D"table-subtitle align-right=
+" style=3D"font-family: &quot;Lato&quot;, sans-serif; font-size: 10px; colo=
+r: #A8AAAF; font-weight: normal; text-transform: uppercase;" align=3D"right=
+">Total Time</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td class=3D"table-data table-data-titl=
+e" style=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-ser=
+if; font-size: 14px; max-width: 0; overflow: hidden; text-overflow: ellipsi=
+s; white-space: nowrap; padding: 4px 0;">Infra</td>
+                                    <td class=3D"table-data table-data-perc=
+ent align-right" style=3D"word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; width: 60px; padding: 4px 0;" align=3D"r=
+ight">60%</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">4 hr 4 min</td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"table-data table-data-titl=
+e" style=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-ser=
+if; font-size: 14px; max-width: 0; overflow: hidden; text-overflow: ellipsi=
+s; white-space: nowrap; padding: 4px 0;">Messaging</td>
+                                    <td class=3D"table-data table-data-perc=
+ent align-right" style=3D"word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; width: 60px; padding: 4px 0;" align=3D"r=
+ight">23%</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">1 hr 31 min</td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"table-data table-data-titl=
+e" style=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-ser=
+if; font-size: 14px; max-width: 0; overflow: hidden; text-overflow: ellipsi=
+s; white-space: nowrap; padding: 4px 0;">Code</td>
+                                    <td class=3D"table-data table-data-perc=
+ent align-right" style=3D"word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; width: 60px; padding: 4px 0;" align=3D"r=
+ight">6%</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">25 min</td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"table-data table-data-titl=
+e" style=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-ser=
+if; font-size: 14px; max-width: 0; overflow: hidden; text-overflow: ellipsi=
+s; white-space: nowrap; padding: 4px 0;">Utility</td>
+                                    <td class=3D"table-data table-data-perc=
+ent align-right" style=3D"word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; width: 60px; padding: 4px 0;" align=3D"r=
+ight">5%</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">21 min</td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"table-data table-data-titl=
+e" style=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-ser=
+if; font-size: 14px; max-width: 0; overflow: hidden; text-overflow: ellipsi=
+s; white-space: nowrap; padding: 4px 0;">Documenting</td>
+                                    <td class=3D"table-data table-data-perc=
+ent align-right" style=3D"word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; width: 60px; padding: 4px 0;" align=3D"r=
+ight">4%</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">15 min</td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <table class=3D"table" width=3D"100%" cellpad=
+ding=3D"0" cellspacing=3D"0" style=3D"width: 100%; margin: 36px 0;">
+                                <thead>
+                                  <tr>
+                                    <th style=3D"font-family: &quot;Lato&qu=
+ot;, sans-serif; font-size: 16px;">
+                                      <h2 class=3D"table-title" style=3D"co=
+lor: #444444; font-size: 16px; font-weight: 700; margin: 0 0 4px;" align=3D=
+"left">Apps &amp; Websites</h2>
+                                    </th>
+                                    <th class=3D"table-subtitle align-right=
+" style=3D"font-family: &quot;Lato&quot;, sans-serif; font-size: 10px; colo=
+r: #A8AAAF; font-weight: normal; text-transform: uppercase;" align=3D"right=
+">Total Time</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td class=3D"table-data table-data-titl=
+e" style=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-ser=
+if; font-size: 14px; max-width: 0; overflow: hidden; text-overflow: ellipsi=
+s; white-space: nowrap; padding: 4px 0;">Opera Internet Browser</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">4 hr 4 min</td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"table-data table-data-titl=
+e" style=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-ser=
+if; font-size: 14px; max-width: 0; overflow: hidden; text-overflow: ellipsi=
+s; white-space: nowrap; padding: 4px 0;">Whats App</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">1 hr 31 min</td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"table-data table-data-titl=
+e" style=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-ser=
+if; font-size: 14px; max-width: 0; overflow: hidden; text-overflow: ellipsi=
+s; white-space: nowrap; padding: 4px 0;">Cursor</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">25 min</td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"table-data table-data-titl=
+e" style=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-ser=
+if; font-size: 14px; max-width: 0; overflow: hidden; text-overflow: ellipsi=
+s; white-space: nowrap; padding: 4px 0;">Calculator</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">21 min</td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"table-data table-data-titl=
+e" style=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-ser=
+if; font-size: 14px; max-width: 0; overflow: hidden; text-overflow: ellipsi=
+s; white-space: nowrap; padding: 4px 0;">Notepad</td>
+                                    <td class=3D"table-data table-total-tim=
+e align-right" style=3D"word-break: break-word; font-family: &quot;Lato&quo=
+t;, sans-serif; font-size: 14px; width: 96px; padding: 4px 0;" align=3D"rig=
+ht">15 min</td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <table class=3D"table table-score table--bord=
+ered" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" align=3D"center" s=
+tyle=3D"width: 100%; border-radius: 10px; margin: 36px 0 1.1875em; padding:=
+ 28px 8px; border: 3px solid #E6E8EA;">
+                                <tbody>
+                                  <tr>
+                                    <td style=3D"word-break: break-word; fo=
+nt-family: &quot;Lato&quot;, sans-serif; font-size: 16px;" align=3D"center"=
+>
+                                      <h4 style=3D"margin: 0 0 8px;" align=3D=
+"center">You have pending time to review</h4>
+                                      <p style=3D"font-size: 14px; color: #=
+555; line-height: 1.5; margin: 0 0 16px;">You have <strong style=3D"color: =
+#444444;">6 hr 39 min</strong> of time to review. The time entries with dot=
+ted lines below need to be approved. Review here to complete your day.</p>
+                                      <a href=3D"https://track.pstmrk.it/3s=
+/app.rize.io%2Fredirect%3Furl%3Drize%253A%252F%252Fredirect%253Fpath%253D%2=
+5252Fdashboard%25253Fdate%25253D2025-10-31/DR9Q/OxTBAQ/AQ/09669eff-6c1b-405=
+1-958d-7e325a36e19c/2/nwQrLdGQA8" class=3D"button" style=3D"color: #FFFFFF;=
+ text-decoration: none; background-color: #1A4A84; display: inline-block; b=
+order-radius: 999px; -webkit-text-size-adjust: none; box-sizing: border-box=
+; border-color: #1A4A84; border-style: solid; border-width: 16px 36px;">Rev=
+iew Time</a>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <table class=3D"table" width=3D"100%" cellpad=
+ding=3D"0" cellspacing=3D"0" style=3D"width: 100%; margin: 36px 0;">
+                                <thead>
+                                  <tr>
+                                    <th style=3D"font-family: &quot;Lato&qu=
+ot;, sans-serif; font-size: 16px;">
+                                      <h2 class=3D"table-title table-time-e=
+ntry-title" style=3D"color: #444444; font-size: 16px; font-weight: 700; pad=
+ding-right: 1rem; margin: 0 0 4px;" align=3D"left">Time Entries</h2>
+                                    </th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>7:00<!-- --> - <!-- -=
+->7:22</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">22 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Developed Email Marketing Campaign<=
+/td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>9:11<!-- --> - <!-- -=
+->9:20</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">9 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Created Email Marketing Campaign</t=
+d>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>9:20<!-- --> - <!-- -=
+->9:32</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">11 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Developed Email Marketing Campaign<=
+/td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>9:32<!-- --> - <!-- -=
+->10:00</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">27 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Followed Up on Black Friday Leads</=
+td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>10:00<!-- --> - <!-- =
+-->10:08</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">8 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Participated in Team Meeting</td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>10:14<!-- --> - <!-- =
+-->11:17</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">1 hr 3 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Analyzed Patient Results for Clinic=
+</td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>11:33<!-- --> - <!-- =
+-->11:37</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">4 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Created Videos with AI Text Generat=
+or</td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>12:45<!-- --> - <!-- =
+-->13:19</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">33 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Automated Email Marketing Workflows=
+</td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>13:25<!-- --> - <!-- =
+-->13:36</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">10 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Managed Email Marketing Campaign</t=
+d>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>13:36<!-- --> - <!-- =
+-->14:17</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">41 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Analyzed Email Marketing Campaign D=
+ata</td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>14:39<!-- --> - <!-- =
+-->15:23</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">43 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Analyzed Google Sheets for Client R=
+esults</td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>15:23<!-- --> - <!-- =
+-->15:31</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">8 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Edited Ad Campaign in Google Ads</t=
+d>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>15:31<!-- --> - <!-- =
+-->16:16</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">44 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Coordinated Advertising Strategy Me=
+eting</td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>16:26<!-- --> - <!-- =
+-->17:00</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">33 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Reviewed Leads and Sales Data</td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>17:00<!-- --> - <!-- =
+-->17:15</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">15 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Reviewed Sales Data Sheets</td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>17:15<!-- --> - <!-- =
+-->17:31</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">15 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Collaborated on Commercial Project =
+Notes</td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr style=3D"margin-top: 12px;">
+                                    <td colspan=3D"2 " style=3D"margin-bott=
+om: 12px; word-break: break-word; font-family: &quot;Lato&quot;, sans-serif=
+; font-size: 16px; padding: 0;">
+                                      <table width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"table--bordered" style=3D"border-radius: 8px;=
+ margin-bottom: 12px; padding: 10px 8px; border: 3px dotted #E6E8EA;">
+                                        <tbody>
+                                          <tr>
+                                            <td class=3D"table-data table-s=
+ession-time" style=3D"font-size: 12px; border-right-style: none; word-break=
+: break-word; font-family: &quot;Lato&quot;, sans-serif; margin-right: 1rem=
+; width: 0.1%; white-space: nowrap; padding: 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; align-items: center;">
+                                                <span>17:31<!-- --> - <!-- =
+-->17:36</span>
+                                                <span style=3D"display: inl=
+ine-block; background-color: #FEE2E2; color: #DC2626; font-size: 11px; bord=
+er-radius: 4px; font-weight: 500; white-space: nowrap; padding: 4px 8px;">P=
+ending</span>
+                                              </div>
+                                            </td>
+                                            <td class=3D"table-data table-t=
+otal-time align-right" style=3D"word-break: break-word; font-family: &quot;=
+Lato&quot;, sans-serif; font-size: 14px; width: 96px; padding: 12px 12px 12=
+px 0; border-style: none;" align=3D"right">4 min</td>
+                                          </tr>
+                                          <tr>
+                                            <td class=3D"table-data table-d=
+ata-title table-time-entry-title" colspan=3D"2" style=3D"word-wrap: break-w=
+ord; white-space: normal; word-break: break-word; font-family: &quot;Lato&q=
+uot;, sans-serif; font-size: 14px; max-width: 0; overflow: hidden; text-ove=
+rflow: ellipsis; padding: 0 12px 12px;">Documented Notes for P=C3=93S CCANN=
+</td>
+                                          </tr>
+                                          <tr>
+                                            <td colspan=3D"2" style=3D"word=
+-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 1=
+6px; padding: 8px 12px 12px;">
+                                              <div style=3D"display: flex; =
+gap: 8px; flex-wrap: wrap; align-items: center;"></div>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <table class=3D"table table-referral table--b=
+ordered" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D"width:=
+ 100%; border-radius: 10px; margin: 36px 0; padding: 21px 28px; border: 3px=
+ solid #E6E8EA;">
+                                <tbody>
+                                  <tr>
+                                    <td style=3D"word-break: break-word; fo=
+nt-family: &quot;Lato&quot;, sans-serif; font-size: 16px;">
+                                      <p class=3D"referral-copy" style=3D"f=
+ont-size: 14px; line-height: 1.625; color: #51545E; margin: 0;">Did you kno=
+w that you can share your referral link below to<!-- --> <strong style=3D"c=
+olor: #444444;">give your friends one free month</strong> of Rize?</p>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td class=3D"referral-code" style=3D"wo=
+rd-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size:=
+ 14px; line-height: 1.625em; max-width: 0; overflow: hidden; text-overflow:=
+ ellipsis; white-space: nowrap; padding: 1.1875em 0;">
+                                      <a href=3D"https://track.pstmrk.it/3s=
+/rize.io%3Futm_source%3Drefer%26code%3DF45DD3%26name%3DGustavo/DR9Q/OxTBAQ/=
+AQ/09669eff-6c1b-4051-958d-7e325a36e19c/3/H8q9P-zTOe" style=3D"color: #5982=
+DB; text-decoration: none;">https://rize.io?utm_source=3Drefer&amp;code=3DF=
+45DD3&amp;name=3DGustavo</a>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td style=3D"word-break: break-word; fo=
+nt-family: &quot;Lato&quot;, sans-serif; font-size: 16px;">
+                                      <p class=3D"referral-copy" style=3D"f=
+ont-size: 14px; line-height: 1.625; color: #51545E; margin: 0;">You will al=
+so <strong style=3D"color: #444444;">receive one free month</strong> of Riz=
+e for each friend that becomes a paid subscriber.</p>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <table class=3D"body-action" align=3D"center"=
+ width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D"width: 100%; t=
+ext-align: center; margin: 36px auto; padding: 0;">
+                                <tbody>
+                                  <tr>
+                                    <td align=3D"center" style=3D"word-brea=
+k: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size: 16px;"=
+>
+                                      <table width=3D"100%" border=3D"0" ce=
+llspacing=3D"0" cellpadding=3D"0">
+                                        <tbody>
+                                          <tr>
+                                            <td align=3D"center" style=3D"w=
+ord-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font-size=
+: 16px;">
+                                              <a href=3D"https://track.pstm=
+rk.it/3s/app.rize.io%2Fredirect%3Furl%3Drize%253A%252F%252Fredirect%253Fpat=
+h%253D%25252Fdashboard%25253Fdate%25253D2025-10-31/DR9Q/OxTBAQ/AQ/09669eff-=
+6c1b-4051-958d-7e325a36e19c/2/nwQrLdGQA8" class=3D"button" style=3D"color: =
+#FFFFFF; text-decoration: none; background-color: #1A4A84; display: inline-=
+block; border-radius: 999px; -webkit-text-size-adjust: none; box-sizing: bo=
+rder-box; border-color: #1A4A84; border-style: solid; border-width: 16px 36=
+px;">Review Your Day</a>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <p style=3D"font-size: 16px; line-height: 1.6=
+25; color: #51545E; margin: .4em 0 1.1875em;">Please feel free to <a href=3D=
+"mailto:support@rize.io" style=3D"color: #5982DB; text-decoration: none;">e=
+mail us</a> <!-- -->directly if you have any questions or comments. Any fee=
+dback is greatly appreciated.</p>
+                              <p style=3D"font-size: 16px; line-height: 1.6=
+25; color: #51545E; margin: .4em 0 1.1875em;">Regards,<br /><span class=3D"=
+signature" style=3D"color: #51545E; display: inline-block; font-size: 14px;=
+ line-height: 1.5em;">Will Goto<br />Cofounder &amp; CEO</span></p>
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"word-break: break-word; font-family: &quot;L=
+ato&quot;, sans-serif; font-size: 16px;">
+                    <table class=3D"email-footer" align=3D"center" width=3D=
+"570" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"co=
+lor: #51545E; width: 570px; text-align: center; margin: 0 auto; padding: 0;=
+" bgcolor=3D"#F2F4F6">
+                      <tbody>
+                        <tr>
+                          <td class=3D"content-cell" align=3D"center" style=
+=3D"word-break: break-word; font-family: &quot;Lato&quot;, sans-serif; font=
+-size: 16px; padding: 45px 7.894737%;">
+                            <p class=3D"f-fallback sub align-center" style=3D=
+"font-size: 13px; line-height: 1.625; color: #A8AAAF; margin: .4em 0 1.1875=
+em;" align=3D"center">=C2=A9 2024 Rize Labs, Inc. All rights reserved.<br /=
+>548 Market Street, San Francisco, CA</p>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  <img src=3D"https://ea.pstmrk.it/open?m=3Dv3_1.vN7pF25wi-7-Xfc6zwzWiA.AKX=
+IRAMiSWnvfyduPxYrgGMvCIW7vm5S3l5C4Mmxmdexvk_ybeDlaEGXKtlh1bdrrFpeCOfLkQY87y=
+bSg4mHcxBHcbl1TDApgr92KHSloSCLNoo41g5uqeVfX9xTziJqyF6iWFuN0qAcIc37FYfsf1G39=
+kAom0MtmtwHqVGTC6DwR2PPR3srTPEGVcOP7BR2NlOuQICw9_795yz9aKi9ZxMyl2hR3BxDCR5q=
+7Sq6YShpeZsbrmvoXpc3B_oYvV4vSbMDdt5cLjPNaP-Yqxi0I9hpYV5O96oMjZJsrjaNqFvHJeP=
+I-x8z0BvCtEFs7AquGbaOiJ_-y09I9Yxyd5vNem8GDQmhcYMlCquJWsN4rU56ppFDC5UlYA631l=
+aTcZMR1Tfas2VuJP6qcw1IKdbwB3ZU581ilsev1ryQHX_w7fqWVeUkDQYjdDabfaEGdcSx4Zgkk=
+GDrawGCp0ELsG4WtOCtlUhHZYtvJlN0sze2EOHrWZ9jjfapZuGWc3WNVNbD" width=3D"1" he=
+ight=3D"1" border=3D"0" alt=3D"" /></body>
+</html>
+
+--mk3-127cccc06f3e4cff9ab1e5f29fbb2961--

@@ -1,0 +1,675 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:a207:b0:670:f42f:46e5 with SMTP id fp7csp1256761pxc;
+        Mon, 27 Oct 2025 05:46:16 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IFKhw9gVcAhDBWZ/hQ/eO9sM9buEySIxojvFjqamHd7JmTwX0JieRmRmsosceTbeLvVahgt
+X-Received: by 2002:a05:622a:5515:b0:4ec:f030:fe46 with SMTP id d75a77b69052e-4ecf0310286mr64797961cf.83.1761569175749;
+        Mon, 27 Oct 2025 05:46:15 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761569175; cv=none;
+        d=google.com; s=arc-20240605;
+        b=PAttdYF2rrRv9fzvetGWT2eX6SxEJ+7hr4RQ4U4X2dxPZ0dZD4Tirh2HgL5VRyLNwZ
+         r9Ot+eu+x+zMxHd11zSWYF+tpH8nFsikXXTLkfrzi7p4yzcNFVx8X8dRTwXkGpr881Fx
+         z/DCiwYaDmbPhSDGMFq26jiLoepXf17YCUhm5GeAjDTTnxoRuuPj6PabV/XUOBF/emNm
+         TA5ccKpP6XzBcD6QvcLHn/e3COb6cFEVojj51AVgS5Hg81s42HMv6ecR6gxeXmyt29UY
+         GGGXuEc7wGqQnpRKMqFLnk1HSZ0ErOlWdEQWqRl5oFSnV2vK90l6oxN+kEXfmZrhQfb5
+         VSNw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature
+         :dkim-signature;
+        bh=J81kYmenioqS1oJj/3mrN2Ta0e0bLuH4xcUN0J9VZ+0=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=KoeMHDDmXImjvJmM/4WOG5tbsVWwqayPzsdsrVetv3by4OMzjoQZb5ZpWVdmt95qza
+         Us1+kGoM4usGhfmUegrhyTTc9J+E2CVCfOF1yNImaAyofkz5n0JpoZS4+92x2by4tKnc
+         kSGW2GpYhfDEe9TqjYkpSQuEzKQ/Rrbev2AtiGbZoC+LbhMRxNkSCsSDpmISgoLgEHGI
+         ZrcZudxx3amA0g/zlFgUc7AOPBIUpQ1jZE18/hktEVzh1pAxFYp9ryqBMJT4EKyprehk
+         w35VfJbQnPZ+tMFS/xrUMJHkqCiL7B3Hssy/K7VW85ZM7vo6e1K4/BEl/mIMOpOIU3Tl
+         mf/A==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@diegosantana.me header.s=s1 header.b=ipl2okYS;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=HDObd0Z3;
+       spf=pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 149.72.81.86 as permitted sender) smtp.mailfrom="bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=diegosantana.me
+Return-Path: <bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me>
+Received: from wrqvrkrs.outbound-mail.sendgrid.net (wrqvrkrs.outbound-mail.sendgrid.net. [149.72.81.86])
+        by mx.google.com with ESMTPS id af79cd13be357-89f4344aa78si209850185a.249.2025.10.27.05.46.15
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Mon, 27 Oct 2025 05:46:15 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 149.72.81.86 as permitted sender) client-ip=149.72.81.86;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@diegosantana.me header.s=s1 header.b=ipl2okYS;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=HDObd0Z3;
+       spf=pass (google.com: domain of bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me designates 149.72.81.86 as permitted sender) smtp.mailfrom="bounces+15405109-dfd6-agenciatdx=gmail.com@emailmkt.diegosantana.me";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=diegosantana.me
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=diegosantana.me;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=s1; bh=J81kYmenioqS1oJj/3mrN2Ta0e0bLuH4xcUN0J9VZ+0=;
+	b=ipl2okYSKWZYaTV7wZltuzSeclYNIymMu2PNrYi44lZV4+EmnTWf7dqXOGCtlHmUW4m9
+	63mRXEtXgUV9sIW/THPeOC4wx6ccu1SMDATKuyqKOLcX6xBIv6gnKXoCFDJMGfn2/DKwJ6
+	d6/xf2LM+943QZV5l0tuG3bcYz3jdaRdWKHAGqtNpX2trCT225P/pMaphrHMBfONPhUR7F
+	XPsqRfSHbbYA636lpF/UUmg8Yu3hGygKFtj4ght3EDe3bUZE5HHy96kkc4ZJ/ivoGLT3LD
+	TU2TbbkwrBRYo3+OyLg7pBsK5kNwDPCdMdSn4LtU/fl0w2aOOuJE6V7qtmEOe3WQ==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:subject:to;
+	s=smtpapi; bh=J81kYmenioqS1oJj/3mrN2Ta0e0bLuH4xcUN0J9VZ+0=;
+	b=HDObd0Z3t4hEYPV4q71pEqw8o4Kt3LdZa0KX8jDaqzHbIKDnSbmDlZ578+OKVSZyM7nz
+	jTO0dlPn5sR+7Tfwf8rSSI9ntmFGAEOK5OTMrNrqnI4BUsSPSwdS3jyGiHxlF7EMUSuLBW
+	Ia08ar8rg+/NdisWbZgPp6jBbJU7jmTVI=
+Received: by recvd-canary-688f56dc44-q77lx with SMTP id recvd-canary-688f56dc44-q77lx-1-68FF698F-1A
+	2025-10-27 12:46:07.262829939 +0000 UTC m=+4714859.022384479
+Received: from MTU0MDUxMDk (unknown)
+	by geopod-ismtpd-15 (SG) with HTTP
+	id RwNakECrRoSI-v8ye_sO_A
+	Mon, 27 Oct 2025 12:46:07.211 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=7a5a0895b240edcd7946cb04bce3ab8991c5e08977b74e28f2d1cc2138fa
+Date: Mon, 27 Oct 2025 12:46:15 +0000 (UTC)
+From: Diego Santana <contato@diegosantana.me>
+Mime-Version: 1.0
+Message-ID: <RwNakECrRoSI-v8ye_sO_A@geopod-ismtpd-15>
+Subject: O que os E-Commerces pequenos fazem na Black Friday?
+Reply-To: contato@diegosantana.me
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Chttps=3A=2F=2Fapp=2Erdstation=2Ecom=2Ebr=2Funsubscribe=2Fone=5Fclick=2Ff8a93b4d-e?=
+ =?us-ascii?Q?9d0-4500-b81a-b6946583107f=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EF12CZe+b0FcKZG14e4IahyD3MKV8VALd0IIH3zlV9Z6KSX+l62NNDWTby?=
+ =?us-ascii?Q?SyxV1mfsAoiUk3Bx=2FQDqO3mrmnIiIT4kTCz0=2FlE?=
+ =?us-ascii?Q?VMDCgrg7rULD5W3Dd5Wg4eIynXYbuxbB7FswQ2P?=
+ =?us-ascii?Q?3oEYaCZSJmno9ZhlMY11Xfcu0kJjRmUrxF3nepe?=
+ =?us-ascii?Q?lLLWCAFrgUffwRukPLJouQJC+gmG9vLBAY73MYQ?=
+ =?us-ascii?Q?mbaTLsi9UHAVpnjU7YtCEn6jz0y4Q1xz5ClEOQr?=
+ =?us-ascii?Q?OB8KM5CnF1NORQnXWAlr3eZAhw=3D=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprCM2rNJ2WFf=2FtkKL?=
+ =?us-ascii?Q?iFgCDV=2F08Xs=2Fmuzk+c2dT3V=2FeD4gQoGnYI+7Nik?=
+ =?us-ascii?Q?Nq7DvJr0=2Fp3qkVqFNKGEj0jfV9ttpq5rBxZXquO?=
+ =?us-ascii?Q?KnQslS+AGa0bC9MFIwVy8mGRYTcPA=2F+aiYUJs8g?=
+ =?us-ascii?Q?fhm01D1PTGjy5FlhlpISwyUo270KsYFvKXbSBSy?=
+ =?us-ascii?Q?RDP+I=2FjzelBK=2Ft87FkU0E6K91=2Fk4K3Ig4XmHUbo?=
+ =?us-ascii?Q?izGhhXbNrpEoJRRRO=2Fn1d27+zOpdIKsmflRXNmp?=
+ =?us-ascii?Q?ApAFj4ubg2gT33bezNaYIrXboWqkj=2F7=2FitywnGV?=
+ =?us-ascii?Q?8r3ozroPursB1mU4riIYA0l996jGH4UOXktTdhE?=
+ =?us-ascii?Q?mS37MVsj5ckdCH2KY2zs4AtAOHI1SSU+F5cVQsn?=
+ =?us-ascii?Q?t0k0IDAAzLEbv6h=2FcbpLKV4ivZfTFOiwGjoRbIL?=
+ =?us-ascii?Q?G+ItX9RG5T2Q0gcW9m69Zmg=3D=3D?=
+To: agenciatdx@gmail.com
+X-Entity-ID: u001.FumtixojUQ38ZAtKnfBYtw==
+
+--7a5a0895b240edcd7946cb04bce3ab8991c5e08977b74e28f2d1cc2138fa
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Visualizar este e-mail como=C2=A0p=C3=A1gina web [ https://t.rdsv2.net/ls/c=
+lick?upn=3Du001.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9LCJmMKIe3ESwjPq=
+0aiutQ-2F6No72ADatkGd9lxtf-2BqsQxWrTK8KtnL3lf-2B4zz9-2Fg-2FD-2FtN1UFkpiRrqz=
+M5SSbLpVhTzOFIz7pwm2WGBPGKgqelVQjXFnag29K1bst-2FJFECBABiefW0TnOTXnCA34EeA2Z=
+KqC_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahh=
+BPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9C13tXj8GYx=
+tklb-2FRyM-2FDhr-2FSvG4grvVPEcJdKlDpTR8O7LaGBLSATq3aOGe9ffusYjC01JuZKk1NFvZ=
+2zENM1OwXNrVy-2FHRxHYDRwUNtg-2B0kUEa-2BJx-2FHSnMoCuItvqlgwZKF-2FVyLloFCF6-2=
+Bk1wxPSdaiiumaKriyOho9qGk53gGchE6FBqm-2BuuhT4IQ8VbdzyT4628Jt9ns9rMwwCwLSADg=
+83CMSEPChRKSHFR7kRTOa1mYRfP2bFX1TuMw-2FYBbBWvAr-2FGO4ngCZg4DleRsH1g9GR879ZM=
+-2FUOi0rrW8amQi5YzvnEhiewoghQbq8gmTzI7l6NK0i-2BfTeqh7AIifxGz74eec4DCc58R2fJ=
+LxYII7oZzbV6jJuh-2FFaExszmJ5h-2Fqd8bPH0WG7SF3H6IHSIOIiC6DJRHpogKrYPcq-2Br7q=
+XpXICBzjMNP60g6dRq4AUMlcM8B6ovsuKlWGB4S4Pd85QZwUZl6e9BqVVQMllZH6uIGJTzOF8wi=
+PTFhjp7M1NN ]
+
+
+=E2=80=8A
+Ol=C3=A1, Gustavo=E2=80=8A
+   PNEWS =E2=80=A2 O que os pequenos e-commerces deveriam fazer na Black Fr=
+iday       Tema da Semana O que os pequenos e-commerces deveriam fazer na B=
+lack Friday Enquanto grandes marcas investem milh=C3=B5es em m=C3=ADdia, os=
+ pequenos e-commerces t=C3=AAm a oportunidade de vencer no campo da estrat=
+=C3=A9gia, da criatividade e da proximidade com o cliente. Este =C3=A9 um g=
+uia completo sobre como competir de forma inteligente, previs=C3=ADvel e lu=
+crativa na Black Friday =E2=80=94 mesmo com or=C3=A7amento limitado.
+=20
+     A for=C3=A7a do pequeno =C3=A9 o foco A Black Friday =C3=A9 um evento =
+que exp=C3=B5e desigualdades. De um lado, gigantes com verbas infinitas e e=
+strutura robusta. Do outro, milhares de pequenos e m=C3=A9dios e-commerces =
+tentando chamar aten=C3=A7=C3=A3o com menos recursos. Mas o que poucos perc=
+ebem =C3=A9 que o jogo nunca foi de volume. =C3=89 de estrat=C3=A9gia.
+ Enquanto grandes empresas precisam lidar com lentid=C3=A3o, burocracia e a=
+lta depend=C3=AAncia de m=C3=ADdia, os pequenos t=C3=AAm algo que os gigant=
+es perderam: agilidade, conex=C3=A3o e poder de personaliza=C3=A7=C3=A3o. E=
+ =C3=A9 exatamente isso que precisa ser explorado na Black Friday.
+ 1) Seja o especialista no seu nicho Grandes lojas falam com o p=C3=BAblico=
+ em massa. Voc=C3=AA n=C3=A3o precisa. Foque em dominar um nicho espec=C3=
+=ADfico =E2=80=94 entender dores, linguagem e necessidades com profundidade=
+. Seu diferencial =C3=A9 a especializa=C3=A7=C3=A3o, n=C3=A3o a escala. O c=
+liente precisa sentir que voc=C3=AA entende o que ele quer antes mesmo que =
+ele pergunte.
+ 2) Construa relacionamento antes de vender A Black Friday =C3=A9 o =C3=A1p=
+ice da competi=C3=A7=C3=A3o, mas quem colhe resultado =C3=A9 quem plantou a=
+ntes. Use outubro para aquecer sua base de leads, criar grupos VIP no Whats=
+App, fazer lives mostrando bastidores e abrir lista de espera. Quando chega=
+r novembro, voc=C3=AA n=C3=A3o estar=C3=A1 competindo por aten=C3=A7=C3=A3o=
+ =E2=80=94 estar=C3=A1 apenas convertendo quem j=C3=A1 confia em voc=C3=AA.
+ 3) Crie ofertas exclusivas (n=C3=A3o s=C3=B3 descontos) Pequenos e-commerc=
+es erram ao tentar competir em pre=C3=A7o. O cliente sabe que o frete da gr=
+ande rede vai ser mais barato =E2=80=94 mas ele n=C3=A3o quer s=C3=B3 pre=
+=C3=A7o, quer experi=C3=AAncia e diferencia=C3=A7=C3=A3o. Crie kits limitad=
+os, embalagens exclusivas, brindes personalizados e condi=C3=A7=C3=B5es de =
+entrega especiais. Venda algo que o grande n=C3=A3o pode copiar.
+ 4) Use o WhatsApp como canal principal O WhatsApp =C3=A9 o maior ativo de =
+vendas para pequenos neg=C3=B3cios. Crie clusters da sua base: novos leads,=
+ clientes ativos, inativos e VIPs. Envie campanhas personalizadas com lingu=
+agem pr=C3=B3xima, CTA direto e benef=C3=ADcios reais. =C3=89 muito mais f=
+=C3=A1cil vender para quem j=C3=A1 est=C3=A1 ouvindo voc=C3=AA do que dispu=
+tar aten=C3=A7=C3=A3o em um feed saturado.
+ 5) A PDP =C3=A9 sua vitrine mais poderosa Revise cada detalhe da sua p=C3=
+=A1gina de produto. Nome claro, imagens reais, v=C3=ADdeos curtos, benef=C3=
+=ADcios visuais e frete fixo destacado. Adicione um cupom de primeira compr=
+a, cashback e prazo estimado de entrega. Sua p=C3=A1gina de produto precisa=
+ responder todas as perguntas que o cliente teria se estivesse frente a fre=
+nte com voc=C3=AA.
+ 6) Fa=C3=A7a parcerias locais Em vez de gastar com m=C3=ADdia, conecte-se =
+a outros pequenos neg=C3=B3cios do mesmo p=C3=BAblico. Troque divulga=C3=A7=
+=C3=B5es, crie kits colaborativos, compartilhe bases com autoriza=C3=A7=C3=
+=A3o. A colabora=C3=A7=C3=A3o =C3=A9 o novo tr=C3=A1fego pago. Uma parceria=
+ bem feita vale mais que 10 mil impress=C3=B5es.
+ 7) P=C3=B3s-venda =C3=A9 onde os pequenos vencem Enquanto os grandes demor=
+am 10 dias para responder um e-mail, voc=C3=AA pode mandar uma mensagem de =
+agradecimento personalizada no WhatsApp. O cliente que se sente valorizado =
+volta a comprar =E2=80=94 e indica. E =C3=A9 aqui que nasce o verdadeiro cr=
+escimento: no relacionamento.
+ A Black Friday =C3=A9 um evento de massa. Mas o que define o resultado n=
+=C3=A3o =C3=A9 o tamanho do or=C3=A7amento =E2=80=94 =C3=A9 o tamanho da cl=
+areza estrat=C3=A9gica.
+=20
+     KPI do Dia Taxa de Recompra O que =C3=A9: percentual de clientes que v=
+oltam a comprar dentro de um per=C3=ADodo espec=C3=ADfico.
+ Como medir: n=C3=BAmero de clientes com mais de uma compra =C3=B7 total de=
+ clientes =C3=BAnicos.
+ Por que importa: para pequenos e-commerces, o crescimento n=C3=A3o est=C3=
+=A1 em vender mais =E2=80=94 est=C3=A1 em vender novamente. A recompra =C3=
+=A9 o verdadeiro indicador de valor entregue e fideliza=C3=A7=C3=A3o constr=
+u=C3=ADda.
+=20
+     Checklist r=C3=A1pido IA 7 a=C3=A7=C3=B5es pr=C3=A1ticas para pequenos=
+ e-commerces na Black Friday  Escolha um nicho e comunique-se de forma espe=
+cializada
+ Crie grupos e listas VIP no WhatsApp para aquecimento
+ Monte kits e combos exclusivos com estoque limitado
+ Otimize PDPs com v=C3=ADdeos, benef=C3=ADcios e frete fixo
+ Conecte-se com parceiros locais para a=C3=A7=C3=B5es colaborativas
+ Priorize atendimento r=C3=A1pido e humano via WhatsApp
+ Monitore recompra e LTV como indicadores principais
+ =20
+     Indica=C3=A7=C3=A3o do Dih EDP EAD =E2=80=A2 O m=C3=A9todo completo de=
+ performance para e-commerce O EDP EAD =C3=A9 o curso completo para quem qu=
+er transformar o e-commerce em uma opera=C3=A7=C3=A3o previs=C3=ADvel e luc=
+rativa. Aprenda o m=C3=A9todo que j=C3=A1 ajudou centenas de marcas a estru=
+turarem funis, campanhas e planos de crescimento baseados em dados reais.
+ Durante a Black Friday, o EDP est=C3=A1 com condi=C3=A7=C3=A3o exclusiva: =
+50% de desconto com o cupom BLACK50. Aproveite e tenha acesso vital=C3=ADci=
+o ao m=C3=A9todo que mais forma profissionais de performance no Brasil.
+ Garantir meu acesso com 50% OFF [ https://t.rdsv2.net/ls/click?upn=3Du001.=
+Lufvio-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffAaWw4gbTaPff8CqneNXg-2B-2FbrE=
+qrVs3tJ7NT7IW1s0cduJNQmQmUIoJXFVBCL-2FUDFu40wfET2MG9WFdkKU8JbcRQ35-2FCnNHqf=
+-2BLRYZUT66rRA-3D-3D5qtb_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNC=
+gItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv=
+3TNc4yy0cU9C13tXj8GYxtklb-2FRyM-2FDhr-2FSvG4grvVPEcJdKlDpTR8O7LaGBLSATq3aOG=
+e9ffusYjC01JuZKk1NFvZ2zENM1OwXNrVy-2FHRxHYDRwUNtg-2B0kUEa-2BJx-2FHSnMoCuItv=
+qlgwZKF-2FVyLloFCF6-2Bk1wxPSdaiiumaKriyOho9qGk53gGchE6FBqm-2BuuhT4IQ8VbdzyT=
+4628Jt9ns9rMwwCwLSADg83CMSEPChRKSHFR7kRTOa1mYRfP2bFX1TuMw-2FYBbBWvAr-2FGO4n=
+gCZg4DleRsH1g9GR879ZM-2FUOi0rrW8amQi5YzvnEhiewoghQbq8gmTzI7l6NK0i-2BfTeqh7A=
+IifxGz74eec4DCc58R2fJLxYII49pBRFL7y1RpoYkgRJyIBRlw5DOgNfWkDeugv0B5XsQUL9Wri=
+p-2FzFDKXumhU3lqeA2R3ygh58RtNcd48X-2FSYS4nrgDZeZJlSOV1D11XYvPvrf2tLNtwgzW7-=
+2BAtwIbEFlfVrXTewzzWWW2ReH5eiOiu ]=20
+     Comunidade Entre no canal do WhatsApp Receba conte=C3=BAdos di=C3=A1ri=
+os sobre performance, funis e crescimento de e-commerces direto no seu What=
+sApp.
+ Participar agora [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtu=
+V2HEbhL8Zz-2FJP-2FklTr5NY4BMM2chu8qXqZwCDltCCtpzZfrYVQAcvHIbJMCXJn-2BTo-2B4=
+8g4ot3jjS-2BR5iBVqsHNXXCnGxePe6QgoHL0drdsjnkpljR1tyq9Ht-2F5Kz4OtgYgL3AU-2BW=
+rpaN20iC90DDGSOCW9QBuc-3Dh58l_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXH=
+cvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2Bw=
+K-2Fv3TNc4yy0cU9C13tXj8GYxtklb-2FRyM-2FDhr-2FSvG4grvVPEcJdKlDpTR8O7LaGBLSAT=
+q3aOGe9ffusYjC01JuZKk1NFvZ2zENM1OwXNrVy-2FHRxHYDRwUNtg-2B0kUEa-2BJx-2FHSnMo=
+CuItvqlgwZKF-2FVyLloFCF6-2Bk1wxPSdaiiumaKriyOho9qGk53gGchE6FBqm-2BuuhT4IQ8V=
+bdzyT4628Jt9ns9rMwwCwLSADg83CMSEPChRKSHFR7kRTOa1mYRfP2bFX1TuMw-2FYBbBWvAr-2=
+FGO4ngCZg4DleRsH1g9GR879ZM-2FUOi0rrW8amQi5YzvnEhiewoghQbq8gmTzI7l6NK0i-2BfT=
+eqh7AIifxGz74eec4DCc58R2fJLxYII5-2F2nw3-2Bt3mQ-2FXRVkgaSOBDvoknrvJyjtr1Vlvq=
+EJnMQzyFgDMRBlukR7vrsdGl4z8oGOkXdh8iu5-2BJIKzr624JqrSawRBViwz30sb4p3-2BVtGG=
+8EySdryrRArwTWDercfwrrTviV8d-2BUZC4p1guZg5K ] =C2=A9 2025 PNEWS =E2=80=93 E=
+-commerce de Performance. Voc=C3=AA est=C3=A1 recebendo este e-mail porque =
+solicitou nossos conte=C3=BAdos.
+=20
+ =20
+=20
+=20
+
+Enviado por Diego Santana
+Travessa Manoel Ramos de Souza, 100 =E2=80=93 Sala 09, Florian=C3=B3polis/S=
+C, CEP 88058-180
+ Caso n=C3=A3o queira mais receber estes e-mails,=C2=A0 cancele sua inscri=
+=C3=A7=C3=A3o [ https://t.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtuV2HE=
+bhL8XNJPt3MxqzSyO1MfDk1S9KP-2FH-2Fv8QfuchwWgakiGYRl0DviJz955-2F5qSU5alcz5QK=
+5Ie4cp-2BsJuMKnQsFNZ7O6SGesNMvJVEiEjUqpOtI-2FWUVUfGNSZlQiFDrZNDpS9fFDlku7A4=
+rQSY-2BTHDDLmHtlyaKSWPG4VQcvMagos0xbvk5on_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6=
+pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppy=
+qrNN0DCQ-2BwK-2Fv3TNc4yy0cU9C13tXj8GYxtklb-2FRyM-2FDhr-2FSvG4grvVPEcJdKlDpT=
+R8O7LaGBLSATq3aOGe9ffusYjC01JuZKk1NFvZ2zENM1OwXNrVy-2FHRxHYDRwUNtg-2B0kUEa-=
+2BJx-2FHSnMoCuItvqlgwZKF-2FVyLloFCF6-2Bk1wxPSdaiiumaKriyOho9qGk53gGchE6FBqm=
+-2BuuhT4IQ8VbdzyT4628Jt9ns9rMwwCwLSADg83CMSEPChRKSHFR7kRTOa1mYRfP2bFX1TuMw-=
+2FYBbBWvAr-2FGO4ngCZg4DleRsH1g9GR879ZM-2FUOi0rrW8amQi5YzvnEhiewoghQbq8gmTzI=
+7l6NK0i-2BfTeqh7AIifxGz74eec4DCc58R2fJLxYII641pX2KdQhjdJ-2FiQqoNqQ66iCtCLkT=
+IDzf2ENryqOrMQR45Eb4kRrvigWaGJ3ZWAcbRwGqNZHsiZ0m0VJQxuP-2BoBOpTsPcsGaZ6x-2F=
+dU8uyBp-2FKKRAlwLzITWnTNP4KciTqQ2zLTf7UfKe6WZwUoWFQ ].
+--7a5a0895b240edcd7946cb04bce3ab8991c5e08977b74e28f2d1cc2138fa
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-micr=
+osoft-com:office:office" lang=3D"en">
+<head>
+<title></title>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1">
+<!--[if mso]>
+<xml><w:WordDocument xmlns:w=3D"urn:schemas-microsoft-com:office:word"><w:D=
+ontUseAdvancedTypographyReadingMail/></w:WordDocument>
+<o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch><o:AllowPNG/=
+></o:OfficeDocumentSettings></xml>
+<![endif]--><!--[if !mso]><!--><link href=3D"https://fonts.googleapis.com/c=
+ss2?family=3DOpen+Sans:wght@400;700&amp;display=3Dswap" rel=3D"stylesheet" =
+type=3D"text/css">
+<!--<![endif]--><style>
+*{box-sizing:border-box}body{margin:0;padding:0}a[x-apple-data-detectors]{c=
+olor:inherit!important;text-decoration:inherit!important}#MessageViewBody a=
+{color:inherit;text-decoration:none}p{line-height:inherit}.desktop_hide,.de=
+sktop_hide table{mso-hide:all;display:none;max-height:0;overflow:hidden}.im=
+age_block img+div{display:none}sub,sup{font-size:75%;line-height:0} @media =
+(max-width:620px){.mobile_hide{display:none}.row-content{width:100%!importa=
+nt}.stack .column{width:100%;display:block}.mobile_hide{min-height:0;max-he=
+ight:0;max-width:0;overflow:hidden;font-size:0}.desktop_hide,.desktop_hide =
+table{display:table!important;max-height:none!important}}
+</style>
+<!--[if mso ]><style>sup, sub { font-size: 100% !important; } sup { mso-tex=
+t-raise:10% } sub { mso-text-raise:-10% }</style> <![endif]-->
+</head>
+<body class=3D"body" style=3D"background-color:#fff;margin:0;padding:0;-web=
+kit-text-size-adjust:none;text-size-adjust:none"> <img src=3D"https://t.rds=
+v2.net/wf/open?upn=3Du001.KDFe8QsWax5QgjE00t6WwsEJwV651BCOuks8FSw7sFm91VvYT=
+twRoKFTpVg6SnIg2YUzK0l1qx8PebfnDVismeTE7bpaAr4heBVzb718vZ9SCMKZ4yUSdvx2wFHA=
+jxbkYxx1DytkKNp8A4cSognS-2FiRbbM4pKYBLwIVeCWKo1qVr0m-2BbR4oBbbytrdSKKKVnrZL=
+H-2BnM-2BZOVBcBALu9M1nf-2BaL7LBM-2FymNc1EblC4rlwjBE92PjPwfgqb-2FW8Hh25fS-2B=
+GWL7LmQcVIssvq-2BZMDGp4vnbNuA8rbrqut8geE2UvPbIRrHsfBA0lGl2GIHP7nQncytbGtd7q=
+escr325nbAJbgTFkQ4WCQSf4OHkVM77BQw-2FEPkBouSSHUgCvR5EFF6CyTEJWu7rP-2FDOWthL=
+7nAOuxbS1nXRGVl0gXupO5jAc5Uqq9WbLe0N0310seO2QrMuM2HWjowyzLhTQzdXGx-2FpLF9PP=
+dtXL3Cm1b6654VfJpS4VE9RE-2Fu4t-2B-2FdEhsQlGaXvu1JJX7IR940A9opSkXI7Ttx14eNTN=
+ER-2BpLm7b6yj-2BBCcT0Ylic6kXGQvVFu1XZ51Y8kLY0i0SJPQc-2BrsbrKkjoKPguaFA63r9s=
+d-2FCgheuObEhEtc1zOXmP4A1HCqKujK-2FwiPXweWi8-2BSy4Ctn4Q-3D-3D" alt=3D"" wid=
+th=3D"1" height=3D"1" border=3D"0" style=3D"height:1px !important;width:1px=
+ !important;border-width:0 !important;margin-top:0 !important;margin-bottom=
+:0 !important;margin-right:0 !important;margin-left:0 !important;padding-to=
+p:0 !important;padding-bottom:0 !important;padding-right:0 !important;paddi=
+ng-left:0 !important;"/>=20
+<table class=3D"nl-container" width=3D"100%" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;mso-ta=
+ble-rspace:0;background-color:#fff"><tbody><tr><td>
+<table class=3D"row row-1" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;border-rad=
+ius:0;color:#000;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td cl=
+ass=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-tabl=
+e-rspace:0;font-weight:400;text-align:left;padding-bottom:8px;padding-left:=
+32px;padding-right:32px;padding-top:40px;vertical-align:top">
+<table class=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=
+=3D"10" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0=
+;mso-table-rspace:0;word-break:break-word"><tr><td class=3D"pad"><div style=
+=3D"font-family:sans-serif"><div class style=3D"font-size:12px;font-family:=
+Open Sans,Helvetica Neue,Helvetica,Arial,sans-serif;mso-line-height-alt:14.=
+399999999999999px;color:#555;line-height:1.2"><p style=3D"margin:0;font-siz=
+e:12px;text-align:center;mso-line-height-alt:14.399999999999999px">Visualiz=
+ar este e-mail como=C2=A0<a href=3D"https://t.rdsv2.net/ls/click?upn=3Du001=
+.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9LCJmMKIe3ESwjPq0aiutQ-2F6No72A=
+DatkGd9lxtf-2BqsQxWrTK8KtnL3lf-2B4zz9-2Fg-2FD-2FtN1UFkpiRrqzM5SSbLpVhTzOFIz=
+7pwm2WGBPGKgqelVQjXFnag29K1bst-2FJFECBABiefW0TnOTXnCA34EeA2beTZ_99JVOUU3oFW=
+5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo=
+5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9C13tXj8GYxtklb-2FRyM-2FDh=
+r-2FSvG4grvVPEcJdKlDpTR8O7LaGBLSATq3aOGe9ffusYjC01JuZKk1NFvZ2zENM1OwXNrVy-2=
+FHRxHYDRwUNtg-2B0kUEa-2BJx-2FHSnMoCuItvqlgwZKF-2FVyLloFCF6-2Bk1wxPSdaiiumaK=
+riyOho9qGk53gGchE6FBqm-2BuuhT4IQ8VbdzyT4628Jt9ns9rMwwCwLSADg83CMSEPChRKSHFR=
+7kRTOa1mYRfP2bFX1TuMw-2FYBbBWvAr-2FGO4ngCZg4DleRsH1g9GR879ZM-2FUOi0rrW8amQi=
+5YzvnEhiewoghQbq8gmTzI7l6NK0i-2BfTeqh7AIifxGz74eec4DCc58R2fJLxYII56lXJ5h-2F=
+jG7FIdkLf1lCz-2BHQtk40IIj679GMNF9xMpb0-2Fu3gvGl1u9sy-2FQ3Wb2VuZhXAQ5ZqzzXJH=
+B3X79pmz4iNtnz-2Bo8oQQUSe4DEvrsKw5UkKD47KkglyjdDZ1IPzGNRcIdQuF4becDoW2cUhmv=
+" target=3D"_blank" style=3D"text-decoration: underline; color: #555555;" r=
+el=3D"noopener">p=C3=A1gina web</a></p></div></div></td></tr></table>
+<div class=3D"spacer_block block-2" style=3D"height:24px;line-height:24px;f=
+ont-size:1px">=E2=80=8A</div>
+<table class=3D"heading_block block-3" width=3D"100%" border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace=
+:0;mso-table-rspace:0"><tr><td class=3D"pad" style=3D"text-align:center;wid=
+th:100%"><h3 style=3D"margin:0;color:#000;direction:ltr;font-family:Open Sa=
+ns,Helvetica Neue,Helvetica,Arial,sans-serif;font-size:16px;font-weight:700=
+;letter-spacing:normal;line-height:1.2;text-align:left;margin-top:0;margin-=
+bottom:0;mso-line-height-alt:19px"><strong>Ol=C3=A1, Gustavo</strong></h3><=
+/td></tr></table>
+<div class=3D"spacer_block block-4" style=3D"height:16px;line-height:16px;f=
+ont-size:1px">=E2=80=8A</div>
+<table class=3D"html_block block-5" width=3D"100%" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;=
+mso-table-rspace:0"><tr><td class=3D"pad"><div style=3D"font-family:Open Sa=
+ns,Helvetica Neue,Helvetica,Arial,sans-serif;text-align:center" align=3D"ce=
+nter">
+
+
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width">
+<title>PNEWS =E2=80=A2 O que os pequenos e-commerces deveriam fazer na Blac=
+k Friday</title>
+<style>
+  :root{
+    --ink:#0f1220; --text:#2a2f45; --muted:#657091;
+    --brand:#5b8cff; --brand-ink:#15306b; --ok:#09b27a;
+    --bg:#0f1220; --card:#ffffff;
+    --blue-50:#eef3ff; --blue-100:#dfe8ff; --gray-50:#f6f7fb;
+    --shadow:0 12px 28px rgba(15,18,32,.12); --radius:16px;
+  }
+  html,body{margin:0;background:var(--bg);font-family:Inter,Segoe UI,Helvet=
+ica,Arial,sans-serif;color:var(--text)}
+  .wrap{max-width:880px;margin:0 auto;padding:28px 16px}
+  .stack{display:grid;gap:18px}
+  .box{border-radius:16px;box-shadow:var(--shadow);overflow:hidden;border:1=
+px solid #e9ecf3}
+  .box .in{padding:28px}
+  .box--blue{background:var(--blue-50);border-color:var(--blue-100)}
+  .box--gray{background:var(--gray-50)}
+  .box--white{background:#fff}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spaci=
+ng:.5px;text-transform:uppercase;border-radius:999px;padding:6px 12px;backg=
+round:#e9edff;color:var(--brand-ink)}
+  h1{margin:12px 0 8px;font-size:28px;line-height:1.25;color:var(--ink);fon=
+t-weight:900}
+  h2{margin:0 0 10px;font-size:18px;color:var(--ink);text-transform:upperca=
+se;letter-spacing:.4px}
+  h3{margin:16px 0 8px;font-size:16px;color:var(--ink)}
+  p{margin:0 0 12px;font-size:16px;line-height:1.75}
+  ul,ol{margin:0 0 12px 18px}
+  li{margin:6px 0}
+  .muted{color:var(--muted);font-size:14px}
+  .btn{display:inline-block;padding:12px 18px;border-radius:12px;background=
+:var(--brand);color:#fff!important;text-decoration:none;font-weight:800}
+  .btn-dark{background:var(--ink);color:#fff!important}
+  .check{list-style:none;padding-left:0}
+  .check li{margin:8px 0;padding-left:22px;position:relative}
+  .check li:before{content:"";position:absolute;left:0;top:8px;width:10px;h=
+eight:10px;border-radius:3px;background:var(--ok)}
+</style>
+
+
+  <div class=3D"wrap">
+    <div class=3D"stack">
+
+      <!-- HERO -->
+      <section class=3D"box box--blue">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Tema da Semana</span>
+          <h1>O que os pequenos e-commerces deveriam fazer na Black Friday<=
+/h1>
+          <p>Enquanto grandes marcas investem milh=C3=B5es em m=C3=ADdia, o=
+s pequenos e-commerces t=C3=AAm a oportunidade de vencer no campo da estrat=
+=C3=A9gia, da criatividade e da proximidade com o cliente. Este =C3=A9 um g=
+uia completo sobre como competir de forma inteligente, previs=C3=ADvel e lu=
+crativa na Black Friday =E2=80=94 mesmo com or=C3=A7amento limitado.</p>
+        </div>
+      </section>
+
+      <!-- EDITORIAL + CONTE=C3=9ADO PROFUNDO -->
+      <section class=3D"box box--white">
+        <div class=3D"in">
+          <span class=3D"eyebrow">A for=C3=A7a do pequeno =C3=A9 o foco</sp=
+an>
+          <p>A Black Friday =C3=A9 um evento que exp=C3=B5e desigualdades. =
+De um lado, gigantes com verbas infinitas e estrutura robusta. Do outro, mi=
+lhares de pequenos e m=C3=A9dios e-commerces tentando chamar aten=C3=A7=C3=
+=A3o com menos recursos. Mas o que poucos percebem =C3=A9 que o jogo nunca =
+foi de volume. =C3=89 de estrat=C3=A9gia.</p>
+
+          <p>Enquanto grandes empresas precisam lidar com lentid=C3=A3o, bu=
+rocracia e alta depend=C3=AAncia de m=C3=ADdia, os pequenos t=C3=AAm algo q=
+ue os gigantes perderam: <b>agilidade, conex=C3=A3o e poder de personaliza=
+=C3=A7=C3=A3o</b>. =20
+          E =C3=A9 exatamente isso que precisa ser explorado na Black Frida=
+y.</p>
+
+          <h3>1) Seja o especialista no seu nicho</h3>
+          <p>Grandes lojas falam com o p=C3=BAblico em massa. Voc=C3=AA n=
+=C3=A3o precisa. =20
+          Foque em dominar um nicho espec=C3=ADfico =E2=80=94 entender dore=
+s, linguagem e necessidades com profundidade. =20
+          Seu diferencial =C3=A9 a <b>especializa=C3=A7=C3=A3o</b>, n=C3=A3=
+o a escala. =20
+          O cliente precisa sentir que voc=C3=AA entende o que ele quer ant=
+es mesmo que ele pergunte.</p>
+
+          <h3>2) Construa relacionamento antes de vender</h3>
+          <p>A Black Friday =C3=A9 o =C3=A1pice da competi=C3=A7=C3=A3o, ma=
+s quem colhe resultado =C3=A9 quem plantou antes. =20
+          Use outubro para aquecer sua base de leads, criar grupos VIP no W=
+hatsApp, fazer lives mostrando bastidores e abrir lista de espera. =20
+          Quando chegar novembro, voc=C3=AA n=C3=A3o estar=C3=A1 competindo=
+ por aten=C3=A7=C3=A3o =E2=80=94 estar=C3=A1 apenas convertendo quem j=C3=
+=A1 confia em voc=C3=AA.</p>
+
+          <h3>3) Crie ofertas exclusivas (n=C3=A3o s=C3=B3 descontos)</h3>
+          <p>Pequenos e-commerces erram ao tentar competir em pre=C3=A7o. =20
+          O cliente sabe que o frete da grande rede vai ser mais barato =E2=
+=80=94 mas ele n=C3=A3o quer s=C3=B3 pre=C3=A7o, quer <b>experi=C3=AAncia e=
+ diferencia=C3=A7=C3=A3o</b>. =20
+          Crie kits limitados, embalagens exclusivas, brindes personalizado=
+s e condi=C3=A7=C3=B5es de entrega especiais. =20
+          Venda algo que o grande n=C3=A3o pode copiar.</p>
+
+          <h3>4) Use o WhatsApp como canal principal</h3>
+          <p>O WhatsApp =C3=A9 o maior ativo de vendas para pequenos neg=C3=
+=B3cios. =20
+          Crie clusters da sua base: novos leads, clientes ativos, inativos=
+ e VIPs. =20
+          Envie campanhas personalizadas com linguagem pr=C3=B3xima, CTA di=
+reto e benef=C3=ADcios reais. =20
+          =C3=89 muito mais f=C3=A1cil vender para quem j=C3=A1 est=C3=A1 o=
+uvindo voc=C3=AA do que disputar aten=C3=A7=C3=A3o em um feed saturado.</p>
+
+          <h3>5) A PDP =C3=A9 sua vitrine mais poderosa</h3>
+          <p>Revise cada detalhe da sua p=C3=A1gina de produto. =20
+          Nome claro, imagens reais, v=C3=ADdeos curtos, benef=C3=ADcios vi=
+suais e frete fixo destacado. =20
+          Adicione um cupom de primeira compra, cashback e prazo estimado d=
+e entrega. =20
+          Sua p=C3=A1gina de produto precisa responder todas as perguntas q=
+ue o cliente teria se estivesse frente a frente com voc=C3=AA.</p>
+
+          <h3>6) Fa=C3=A7a parcerias locais</h3>
+          <p>Em vez de gastar com m=C3=ADdia, conecte-se a outros pequenos =
+neg=C3=B3cios do mesmo p=C3=BAblico. =20
+          Troque divulga=C3=A7=C3=B5es, crie kits colaborativos, compartilh=
+e bases com autoriza=C3=A7=C3=A3o. =20
+          A colabora=C3=A7=C3=A3o =C3=A9 o novo tr=C3=A1fego pago. =20
+          Uma parceria bem feita vale mais que 10 mil impress=C3=B5es.</p>
+
+          <h3>7) P=C3=B3s-venda =C3=A9 onde os pequenos vencem</h3>
+          <p>Enquanto os grandes demoram 10 dias para responder um e-mail, =
+voc=C3=AA pode mandar uma mensagem de agradecimento personalizada no WhatsA=
+pp. =20
+          O cliente que se sente valorizado volta a comprar =E2=80=94 e ind=
+ica. =20
+          E =C3=A9 aqui que nasce o verdadeiro crescimento: no relacionamen=
+to.</p>
+
+          <p>A Black Friday =C3=A9 um evento de massa. Mas o que define o r=
+esultado n=C3=A3o =C3=A9 o tamanho do or=C3=A7amento =E2=80=94 =C3=A9 o tam=
+anho da <b>clareza estrat=C3=A9gica</b>.</p>
+        </div>
+      </section>
+
+      <!-- KPI DO DIA -->
+      <section class=3D"box box--gray">
+        <div class=3D"in">
+          <span class=3D"eyebrow">KPI do Dia</span>
+          <h2>Taxa de Recompra</h2>
+          <p><b>O que =C3=A9:</b> percentual de clientes que voltam a compr=
+ar dentro de um per=C3=ADodo espec=C3=ADfico.</p>
+          <p><b>Como medir:</b> n=C3=BAmero de clientes com mais de uma com=
+pra =C3=B7 total de clientes =C3=BAnicos.</p>
+          <p><b>Por que importa:</b> para pequenos e-commerces, o crescimen=
+to n=C3=A3o est=C3=A1 em vender mais =E2=80=94 est=C3=A1 em vender novament=
+e. =20
+          A recompra =C3=A9 o verdadeiro indicador de valor entregue e fide=
+liza=C3=A7=C3=A3o constru=C3=ADda.</p>
+        </div>
+      </section>
+
+      <!-- CHECKLIST R=C3=81PIDO -->
+      <section class=3D"box box--blue">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Checklist r=C3=A1pido IA</span>
+          <h2>7 a=C3=A7=C3=B5es pr=C3=A1ticas para pequenos e-commerces na =
+Black Friday</h2>
+          <ul class=3D"check">
+            <li>Escolha um nicho e comunique-se de forma especializada</li>
+            <li>Crie grupos e listas VIP no WhatsApp para aquecimento</li>
+            <li>Monte kits e combos exclusivos com estoque limitado</li>
+            <li>Otimize PDPs com v=C3=ADdeos, benef=C3=ADcios e frete fixo<=
+/li>
+            <li>Conecte-se com parceiros locais para a=C3=A7=C3=B5es colabo=
+rativas</li>
+            <li>Priorize atendimento r=C3=A1pido e humano via WhatsApp</li>
+            <li>Monitore recompra e LTV como indicadores principais</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- INDICA=C3=87=C3=83O DO DIH -->
+      <section class=3D"box box--white">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Indica=C3=A7=C3=A3o do Dih</span>
+          <h2>EDP EAD =E2=80=A2 O m=C3=A9todo completo de performance para =
+e-commerce</h2>
+          <p>O <b>EDP EAD</b> =C3=A9 o curso completo para quem quer transf=
+ormar o e-commerce em uma opera=C3=A7=C3=A3o previs=C3=ADvel e lucrativa. =20
+          Aprenda o m=C3=A9todo que j=C3=A1 ajudou centenas de marcas a est=
+ruturarem funis, campanhas e planos de crescimento baseados em dados reais.=
+</p>
+          <p>Durante a <b>Black Friday</b>, o EDP est=C3=A1 com <b>condi=C3=
+=A7=C3=A3o exclusiva</b>: =20
+          <b>50% de desconto</b> com o cupom <b>BLACK50</b>. =20
+          Aproveite e tenha acesso vital=C3=ADcio ao m=C3=A9todo que mais f=
+orma profissionais de performance no Brasil.</p>
+          <a class=3D"btn-dark btn" href=3D"https://t.rdsv2.net/ls/click?up=
+n=3Du001.Lufvio-2FPjpNtuV2HEbhL8Y-2BQvYP3OZ9bUzHB2vCHffAaWw4gbTaPff8CqneNXg=
+-2B-2FbrEqrVs3tJ7NT7IW1s0cduJNQmQmUIoJXFVBCL-2FUDFu40wfET2MG9WFdkKU8JbcRQ35=
+-2FCnNHqf-2BLRYZUT66rRA-3D-3DZ5ku_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2=
+FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ=
+-2BwK-2Fv3TNc4yy0cU9C13tXj8GYxtklb-2FRyM-2FDhr-2FSvG4grvVPEcJdKlDpTR8O7LaGB=
+LSATq3aOGe9ffusYjC01JuZKk1NFvZ2zENM1OwXNrVy-2FHRxHYDRwUNtg-2B0kUEa-2BJx-2FH=
+SnMoCuItvqlgwZKF-2FVyLloFCF6-2Bk1wxPSdaiiumaKriyOho9qGk53gGchE6FBqm-2BuuhT4=
+IQ8VbdzyT4628Jt9ns9rMwwCwLSADg83CMSEPChRKSHFR7kRTOa1mYRfP2bFX1TuMw-2FYBbBWv=
+Ar-2FGO4ngCZg4DleRsH1g9GR879ZM-2FUOi0rrW8amQi5YzvnEhiewoghQbq8gmTzI7l6NK0i-=
+2BfTeqh7AIifxGz74eec4DCc58R2fJLxYII57BwexeUUYcAWwe880d-2FYmsoIj-2Ftu4-2FIf3=
+we3vWDaeHsIMGkG8nzrdjKxH7c71xHwSnwVErOnothxzhSzVXQzzCmrXDxREXTBGYONb-2BdHZ-=
+2FlmAETNxeNV-2BKHwnKz3ckw14DBM4QsM4igc3wrFp5GpY" target=3D"_blank" rel=3D"n=
+oopener">Garantir meu acesso com 50% OFF</a>
+        </div>
+      </section>
+
+      <!-- COMUNIDADE -->
+      <section class=3D"box box--gray">
+        <div class=3D"in">
+          <span class=3D"eyebrow">Comunidade</span>
+          <h2>Entre no canal do WhatsApp</h2>
+          <p>Receba conte=C3=BAdos di=C3=A1rios sobre performance, funis e =
+crescimento de e-commerces direto no seu WhatsApp.</p>
+          <a class=3D"btn" href=3D"https://t.rdsv2.net/ls/click?upn=3Du001.=
+Lufvio-2FPjpNtuV2HEbhL8Zz-2FJP-2FklTr5NY4BMM2chu8qXqZwCDltCCtpzZfrYVQAcvHIb=
+JMCXJn-2BTo-2B48g4ot3jjS-2BR5iBVqsHNXXCnGxePe6QgoHL0drdsjnkpljR1tyq9Ht-2F5K=
+z4OtgYgL3AU-2BWrpaN20iC90DDGSOCW9QBuc-3DFM-H_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B=
+1U6pJIUMD-2FMXHcvFNCgItszPSbfVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQd=
+ppyqrNN0DCQ-2BwK-2Fv3TNc4yy0cU9C13tXj8GYxtklb-2FRyM-2FDhr-2FSvG4grvVPEcJdKl=
+DpTR8O7LaGBLSATq3aOGe9ffusYjC01JuZKk1NFvZ2zENM1OwXNrVy-2FHRxHYDRwUNtg-2B0kU=
+Ea-2BJx-2FHSnMoCuItvqlgwZKF-2FVyLloFCF6-2Bk1wxPSdaiiumaKriyOho9qGk53gGchE6F=
+Bqm-2BuuhT4IQ8VbdzyT4628Jt9ns9rMwwCwLSADg83CMSEPChRKSHFR7kRTOa1mYRfP2bFX1Tu=
+Mw-2FYBbBWvAr-2FGO4ngCZg4DleRsH1g9GR879ZM-2FUOi0rrW8amQi5YzvnEhiewoghQbq8gm=
+TzI7l6NK0i-2BfTeqh7AIifxGz74eec4DCc58R2fJLxYII5uW7WzHsRHWI0jrSkgympnp93FIb8=
+qJCvNITLNbFZgBrhB5jl6JmWYaIu56O-2Bv63bkfBFQSm3vpWOLaFhoBbf0tgFqPXcbO0Dj4Q3H=
+-2BkEUaxQYEbVK5vGdm93R7vTRcbm89cDU4-2F8GpAEMJdmtxMuC" target=3D"_blank" rel=
+=3D"noopener">Participar agora</a>
+          <p class=3D"muted">=C2=A9 2025 PNEWS =E2=80=93 E-commerce de Perf=
+ormance. Voc=C3=AA est=C3=A1 recebendo este e-mail porque solicitou nossos =
+conte=C3=BAdos.</p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+</div></td></tr></table>
+</td></tr></tbody></table></td></tr></tbody></table>
+<table class=3D"row row-2" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;border-rad=
+ius:0;color:#000;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td cl=
+ass=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-tabl=
+e-rspace:0;font-weight:400;text-align:left;padding-bottom:5px;padding-top:5=
+px;vertical-align:top"><table class=3D"empty_block block-1" width=3D"100%" =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" styl=
+e=3D"mso-table-lspace:0;mso-table-rspace:0"><tr><td class=3D"pad"><div></di=
+v></td></tr></table></td></tr></tbody></table></td></tr></tbody></table>
+<table class=3D"row row-3" align=3D"center" width=3D"100%" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space:0;mso-table-rspace:0"><tbody><tr><td><table class=3D"row-content stac=
+k" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace:0;mso-table-rspace:0;color:#000=
+;width:600px;margin:0 auto" width=3D"600"><tbody><tr><td class=3D"column co=
+lumn-1" width=3D"100%" style=3D"mso-table-lspace:0;mso-table-rspace:0;font-=
+weight:400;text-align:left;border-bottom:0 solid transparent;border-left:0 =
+solid transparent;border-right:0 solid transparent;border-top:0 solid trans=
+parent;padding-bottom:5px;padding-top:5px;vertical-align:top"><table class=
+=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=3D"10" cell=
+spacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace:0;mso-table-r=
+space:0;word-break:break-word"><tr><td class=3D"pad"><div style=3D"font-fam=
+ily:sans-serif"><div class style=3D"font-size:12px;font-family:Open Sans,He=
+lvetica Neue,Helvetica,Arial,sans-serif;mso-line-height-alt:14.399999999999=
+999px;color:#555;line-height:1.2"><p style=3D"margin:0;text-align:center;ms=
+o-line-height-alt:14.399999999999999px">Enviado por Diego Santana<br>Traves=
+sa Manoel Ramos de Souza, 100 =E2=80=93 Sala 09, Florian=C3=B3polis/SC, CEP=
+ 88058-180<br>
+Caso n=C3=A3o queira mais receber estes e-mails,=C2=A0 <a href=3D"https://t=
+.rdsv2.net/ls/click?upn=3Du001.Lufvio-2FPjpNtuV2HEbhL8XNJPt3MxqzSyO1MfDk1S9=
+KP-2FH-2Fv8QfuchwWgakiGYRl0DviJz955-2F5qSU5alcz5QK5Ie4cp-2BsJuMKnQsFNZ7O6SG=
+esNMvJVEiEjUqpOtI-2FWUVUfGNSZlQiFDrZNDpS9fFDlku7A4rQSY-2BTHDDLmHtlyaKSWPG4V=
+QcvMagos0xbvKjlF_99JVOUU3oFW5t6cgMCxYL1CZeV1-2B1U6pJIUMD-2FMXHcvFNCgItszPSb=
+fVIzSuoPbAahhBPoizkJw9WQIwOo5xmmo8b63bwNbm8ZfQdppyqrNN0DCQ-2BwK-2Fv3TNc4yy0=
+cU9C13tXj8GYxtklb-2FRyM-2FDhr-2FSvG4grvVPEcJdKlDpTR8O7LaGBLSATq3aOGe9ffusYj=
+C01JuZKk1NFvZ2zENM1OwXNrVy-2FHRxHYDRwUNtg-2B0kUEa-2BJx-2FHSnMoCuItvqlgwZKF-=
+2FVyLloFCF6-2Bk1wxPSdaiiumaKriyOho9qGk53gGchE6FBqm-2BuuhT4IQ8VbdzyT4628Jt9n=
+s9rMwwCwLSADg83CMSEPChRKSHFR7kRTOa1mYRfP2bFX1TuMw-2FYBbBWvAr-2FGO4ngCZg4Dle=
+RsH1g9GR879ZM-2FUOi0rrW8amQi5YzvnEhiewoghQbq8gmTzI7l6NK0i-2BfTeqh7AIifxGz74=
+eec4DCc58R2fJLxYII6ww0zQdy8E53Ux6sf-2FiZGNdjxKDKiz3RKKgKARB3X55dqD1XbTabAST=
+A4CJaT5XKQzcuWJnBoHUs6Wen-2F-2BAX18IMFJ1K7GEezNDyfcKKQdKxVxfSJ1o-2FPcTL6TN2=
+pnmp5mVghxipIAv2J9YoDvzJnW" target=3D"_blank" rel=3D"noopener" style=3D"tex=
+t-decoration: underline; color: #555555;">cancele sua inscri=C3=A7=C3=A3o</=
+a>.</p></div></div></td></tr></table></td></tr></tbody></table></td></tr></=
+tbody></table>
+</td></tr></tbody></table>
+<!-- End -->
+</body>
+</html>
+
+--7a5a0895b240edcd7946cb04bce3ab8991c5e08977b74e28f2d1cc2138fa--

@@ -1,0 +1,1037 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:a207:b0:670:f42f:46e5 with SMTP id fp7csp1986625pxc;
+        Tue, 28 Oct 2025 08:15:49 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IEMc+pPefgJ/pK9WOlZfV5Z3kmPsDZZB8yITJp1Ha0cTpWjApBax42gyJjvPvPDIpsZIFh1
+X-Received: by 2002:ad4:5de6:0:b0:78e:f6cd:4704 with SMTP id 6a1803df08f44-87ffb3b4576mr41921286d6.5.1761664549488;
+        Tue, 28 Oct 2025 08:15:49 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761664549; cv=none;
+        d=google.com; s=arc-20240605;
+        b=HUAx0yKdbD1N8uL/lbl9n/KzIFgzb0X4PHj34KPg85/cpZRq8c1C7tF+P808Ydhf07
+         ZWPlquimvG0dfhnWeMRxhQ9KYT+XM7O4iDamW43DOx5aHsa+tLbr7KJNt+lO6lj210SO
+         TItdBJtd4Yz6r91iM3I8K5RT2Xd5QfjMW3Rv/9i5/ZwilzVXz+QdaS2ovFVX9ZsY9TNE
+         Wdea4cWvduASMnIv5Ux4GN1RdrNsLaTHzkunrDzpqVZ4JWa7qk+ZqFOoZYHkmaW4DDuu
+         Kvgmxx7ycv0QVdSJmWIdbIMLxsTCRkhT4QMm8RXfbs8NBCbXiKj2zH0e5XoTFlKLCweo
+         srIg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:sid:list-unsubscribe-post:list-unsubscribe:feedback-id:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature
+         :dkim-signature;
+        bh=XhHNDsfhdIV0EilKM2ku5/xkGcpY8zSBAO9VWAOK2Hs=;
+        fh=/ytM6I3ETb9Phd4Ah7aI/AV/H3kVgRqFp9t/25LEris=;
+        b=Xr13neFcTY3bgd4WMT3a5N6Z0jh85IXMTksb9P5Pl0qDhpFnLtmowps6kSX7HMESsx
+         RG2NPctNA6LhEk3qUC+LmuJqRnr3OK7x/lYxmMEHC0a/NJp6O4kHeidHK1DIUSyZlTCF
+         vFiGRPOfry0t3sLJ4QNu8eGa9NZIW+bTQowqnPX31bQZ/WfSCy97bCLpy5tz8svIIZVq
+         hwUe9UVjIvZ1JgWI3kl9p8DVtxqRlmb5qGeCFdat6zonvw7xxUqC6z+C7W32q7Gpr4d7
+         ntoHO6KeDXqpTvG4Aduwun7PKN1pqcpqGLfNw9MxDWPFLLPQ2UbDPJE5gdKtujJuly6V
+         v0lQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@oalanicolas.news header.s=c1c header.b=2SDfRtMN;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=xOYIm5Pl;
+       spf=pass (google.com: domain of bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news designates 159.183.140.27 as permitted sender) smtp.mailfrom="bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=oalanicolas.news
+Return-Path: <bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news>
+Received: from o167.ptr4513.mail.beehiiv.com (o167.ptr4513.mail.beehiiv.com. [159.183.140.27])
+        by mx.google.com with ESMTPS id 6a1803df08f44-87fc6bdcddesi30347636d6.1634.2025.10.28.08.15.49
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Tue, 28 Oct 2025 08:15:49 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news designates 159.183.140.27 as permitted sender) client-ip=159.183.140.27;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@oalanicolas.news header.s=c1c header.b=2SDfRtMN;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=xOYIm5Pl;
+       spf=pass (google.com: domain of bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news designates 159.183.140.27 as permitted sender) smtp.mailfrom="bounces+35948623-f7d3-agenciatdx=gmail.com@em3339.oalanicolas.news";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=oalanicolas.news
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=oalanicolas.news;
+	h=content-type:date:from:mime-version:subject:reply-to:feedback-id:
+	list-unsubscribe:list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:
+	subject:to;
+	s=c1c; bh=XhHNDsfhdIV0EilKM2ku5/xkGcpY8zSBAO9VWAOK2Hs=;
+	b=2SDfRtMNjdYc5XzKE3BxJz/hfSalHvzj8qKpmOggeDybX67MzFpD9kXa6vS7Te4jv9iA
+	inbgIa0vn56WcP9JXwzIBNVQC9P8n/z0ilQqX1PqTfwT3qr5y0Q0rPWuxJ3MX7O8paSjp5
+	TkVcieWcrAoY5I55IcaTBIPLcf2DKCpfysNDB7M1LonL4SVUOg9RE0LDMAfgyRzgDsazYb
+	8seXVmfzZodzpmT8bb3gny3Wj4Fr9VnEE/F6sBxM83TEJmYiV34N0wO2vkthyLTIwKbi6r
+	g8ojCAnvJNvK7/BBuv9YXl/EGPxfbd5Cq94JljeIP9dwfKHMw4T9/OnRflRicM/w==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-type:date:from:mime-version:subject:reply-to:feedback-id:
+	list-unsubscribe:list-unsubscribe-post:to:cc:content-type:date:feedback-id:from:
+	subject:to;
+	s=smtpapi; bh=XhHNDsfhdIV0EilKM2ku5/xkGcpY8zSBAO9VWAOK2Hs=;
+	b=xOYIm5PlmCIoD9AWR2ea4Dj0M+H/D7qSaRjGmzecW2iuYhlQRjSP7XIByQ3vITyRXyqJ
+	gzewknBeupZXlMj9yrZMnpybqgUKHZTexqX2bJvqt+mr71lXXwc7sXUHBsyqJ5OHBcu2lW
+	jK0OwKWgpwrVPRuozCtphIgVPpZUcJ8wk=
+Received: by recvd-59c5cbbc7-qlb7q with SMTP id recvd-59c5cbbc7-qlb7q-1-6900DE24-FE
+	2025-10-28 15:15:48.745603493 +0000 UTC m=+4739460.652421680
+Received: from MzU5NDg2MjM (unknown)
+	by geopod-ismtpd-16 (SG) with HTTP
+	id C22Haxs_S_e2b_9Vbfg3Ug
+	Tue, 28 Oct 2025 15:15:48.735 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=ea612a0301b40050dad12be5b3869b5f695d886d578dd639f6ffc34a8074
+Date: Tue, 28 Oct 2025 15:15:48 +0000 (UTC)
+From: Alan Nicolas <alan@oalanicolas.news>
+Mime-Version: 1.0
+Message-ID: <C22Haxs_S_e2b_9Vbfg3Ug@geopod-ismtpd-16>
+Subject: A maior oferta da minha vida!
+Reply-To: Alan Nicolas <alan@alanicolas.com>
+Feedback-ID: 
+ automation_step:317bab0b-6b8f-451a-9a3f-701890cb5a36:9f174a851e7a401
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3A317bab0b-6b8f-451a-9a3f-701890cb5a36+bb3619a4-b8e6-4b5?=
+ =?us-ascii?Q?4-977e-a3b50614faa3=40unsub=2Ebeehiiv=2Ecom=3E=2C?=
+ =?us-ascii?Q?_=3Chttps=3A=2F=2Foalanicolas=2Enews=2Funsubscribe=2FeyJ0eXAiOiJKV1QiLCJhbGci?=
+ =?us-ascii?Q?OiJIUzI1NiJ9=2EeyJzdWJzY3JpYmVyX2lkIjoiYm?=
+ =?us-ascii?Q?IzNjE5YTQtYjhlNi00YjU0LTk3N2UtYTNiNTA2M?=
+ =?us-ascii?Q?TRmYWEzIiwibGFzdF9yZXNvdXJjZV9ndWlkIjoi?=
+ =?us-ascii?Q?RW1haWxNZXNzYWdlOjI4ZDg0NDE2LWRjMGQtNDY?=
+ =?us-ascii?Q?1My1iMGIxLWI3Y2RmMjNkZGNjMCJ9=2EWotp5x13o?=
+ =?us-ascii?Q?wW=5F1XeT1dwpuUiAKMxuqbSDmGQIEfadNQ4=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+sId: 317bab0b-6b8f-451a-9a3f-701890cb5a36
+x-beehiiv-ids: 
+ =?us-ascii?Q?{=22account=5Fname=22=3A=22https=3A=2F=2Foalanicolas=2Enews=2F=22=2C=22category=22=3A=22automa?=
+ =?us-ascii?Q?tion=5Fstep=22=2C=22email=5Fgenerated=5Fat=22=3A1761664?=
+ =?us-ascii?Q?548=2C=22user=5Fid=22=3A=22317bab0b-6b8f-451a-9a3f-?=
+ =?us-ascii?Q?701890cb5a36=22}?=
+x-beehiiv-type: automation_step
+x-list-id: 317bab0b-6b8f-451a-9a3f-701890cb5a36
+x-list-owner: <mailto:alan@alanicolas.com>
+x-newsletter-id: https://oalanicolas.news/
+x-newsletter-signup: https://oalanicolas.news/subscribe
+X-SG-EID: 
+ =?us-ascii?Q?u001=2Ei3VLsXMYRP8zOLqWJX3QOS2RAqEb21kwlJfx9=2FITEp7KKwFAgUNuDp8nS?=
+ =?us-ascii?Q?UTrEdsDjkzJ7SFBa5dZ6gcW79fByboFZfwz0TH5?=
+ =?us-ascii?Q?824hZBU1rkJvChMEwsdlwMenkLI2xylSpV52Jkj?=
+ =?us-ascii?Q?YIleEpB67C6V0C+Qtp758=2FK5JQLLjvPgEpk+IWd?=
+ =?us-ascii?Q?bheTJlclcLfsR+nIlG77Sf2k5lYGiXd38d8rM7r?=
+ =?us-ascii?Q?UHUmAIMAflmu2h6Ndz1iQs=2FTxTExWDLJ8Em3M4M?= =?us-ascii?Q?dfYY?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprD1ZcmFObA4po1bG?=
+ =?us-ascii?Q?aUE6gyc5iB6xQ+drAzbJKmlIMFQ4v1owlaid7SC?=
+ =?us-ascii?Q?rv1H5VgZXF7ODXEg6BIjJhcc2B5YvzbKRAmhOdu?=
+ =?us-ascii?Q?PNNdlCA7ebLxFBrFT=2FSnxBcZlHo8BV0e53inng5?=
+ =?us-ascii?Q?X1yTgIwmAndsCsWN2q8vZJ9j6ehdxFPkNeYEsHv?=
+ =?us-ascii?Q?DPfbSImTYx9bxIdjLg7U7z27Zp0kZ5NTvqzHnNz?=
+ =?us-ascii?Q?ie15+CM3d0LSV5SQ8k=2FyAc1M6yKz20EC4Py5uye?=
+ =?us-ascii?Q?uF=2FW28t=2F2iXBhWa=2F1EyEEFYZA8cVo=2F+MkptJUZk?=
+ =?us-ascii?Q?auunx3w0iR0Eq=2F02CjvXuFgMtKq=2Fftlw+7FP200?=
+ =?us-ascii?Q?53goMED2bYgIbWPTH=2FX=2F0VSDpK2xYf6oElhDswO?=
+ =?us-ascii?Q?=2FjrK7GaKN=2F0YqD87S1O5maWrFMa0MXAT1VcVLw=2F?=
+ =?us-ascii?Q?IW42OCp2EfwnD07xBGp3f2MCxE1DRAAZxkDV07q?=
+ =?us-ascii?Q?PNXHQLTw0pWCSueMcZd55gCvMBifCJp8PGX2+bf?=
+ =?us-ascii?Q?=2F0cRpBM6g=3D=3D?=
+To: "agenciatdx@gmail.com" <agenciatdx@gmail.com>
+X-Entity-ID: u001.ZA5148aPnarjAYD/tGQS8Q==
+
+--ea612a0301b40050dad12be5b3869b5f695d886d578dd639f6ffc34a8074
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+# Deixa eu ser brutalmente honesto com voc=C3=AA
+
+Deixa eu ser brutalmente honesto com voc=C3=AA.
+
+Em 2023, enquanto todo mundo **corria atr=C3=A1s da IA da semana**, n=C3=B3=
+s fizemos algo diferente.
+
+**Constru=C3=ADmos uma tribo.**
+
+Um grupo de pessoas que entendeu que **ferramentas mudam, fundamentos n=C3=
+=A3o.**
+
+ChatGPT hoje, Claude amanh=C3=A3, outra IA na semana que vem.
+
+Mas como voc=C3=AA pensa, como voc=C3=AA constr=C3=B3i sistemas, como voc=
+=C3=AA cria um neg=C3=B3cio aut=C3=B4nomo - isso =C3=A9 eterno.
+
+E a comunidade que te empurra para frente quando voc=C3=AA quer desistir?
+
+Isso n=C3=A3o tem pre=C3=A7o. Literalmente.
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## O que MUDA toda semana
+
+=3D=3DNovas IAs, novos prompts, novas ferramentas, novas t=C3=A9cnicas.=3D=
+=3D
+
+## O que =C3=A9 ETERNO
+
+**Como voc=C3=AA estrutura seu pensamento.** **Como voc=C3=AA constr=C3=B3i=
+ sistemas escal=C3=A1veis.** **Como voc=C3=AA cria um neg=C3=B3cio que te l=
+iberta.**
+
+E principalmente: **as pessoas que caminham com voc=C3=AA.**
+
+Enquanto outros cursos envelhecem em 3 meses, estes s=C3=A3o a **FUNDA=C3=
+=87=C3=83O que voc=C3=AA usa para sempre.**
+
+Porque o que constru=C3=ADmos aqui **n=C3=A3o depende de plataforma, de tec=
+nologia, de tend=C3=AAncia.**
+
+Depende de **pessoas reais construindo neg=C3=B3cios reais.**
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## O gostinho come=C3=A7a agora
+
+Voc=C3=AA j=C3=A1 consegue ver algumas das aulas que fazem parte dessa fund=
+a=C3=A7=C3=A3o. =3D=3DNeg=C3=B3cios com IA, Prospec=C3=A7=C3=A3o de Cliente=
+s, Copy com IA, Engenharia de Prompt, Mente Lend=C3=A1ria e muito mais.=3D=
+=3D
+
+Cada uma mostra exatamente o que voc=C3=AA vai aprender e o valor real que =
+vai gerar.
+
+Mas isso =C3=A9 s=C3=B3 o come=C3=A7o.
+
+Tem muito mais que voc=C3=AA vai descobrir **quando abre oficialmente no di=
+a 05.**
+
+=F0=9F=8E=81 **EXPLORE AS AULAS AGORA** (https://elinkf2a.oalanicolas.news/=
+ss/c/u001.SOimhTbyiCrDh6fRxyDUfC9Uwr__qRU_I4OMlG04qCrDuGkqnLYq5lQJ7KleH_85a=
+8nCl1jcEqtIZ-dkPH4KvtgJp9zwNwvLO_QK93N-sifFOd6DVoefUvEvqr4RD8Sduv4efoqlwgFX=
+VrAgPosh_8xLJ23HId6d_CFUcNCgUWVieICcwHAUQ-2GaIDDu1Rqg8pZlnLs7S3gudCBqsixIQ/=
+4l4/nkipVZkoSGm4DUHjNNO6Bg/t0/h001.Qhuwf1FxUSGpWRnNNjGfb6g8e7Kr0xxDw2Dx8sT3=
+wKY
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+## Um aviso r=C3=A1pido
+
+Tem gente **se passando por n=C3=B3s no WhatsApp** pra vender ofertas que n=
+=C3=A3o s=C3=A3o as nossas.
+
+Se algu=C3=A9m t=C3=A1 te chamando com =3D=3Ddesconto antecipado ou "acesso=
+ VIP"?=3D=3D **Golpe.**
+
+Se receber n=C3=BAmero estranho, **cola no validador oficial** e confirma. =
+Pronto.
+
+O link oficial:
+
+=F0=9F=8E=81 **EXPLORE AS AULAS AGORA** (https://elinkf2a.oalanicolas.news/=
+ss/c/u001.SOimhTbyiCrDh6fRxyDUfC9Uwr__qRU_I4OMlG04qCrDuGkqnLYq5lQJ7KleH_85a=
+8nCl1jcEqtIZ-dkPH4KvtgJp9zwNwvLO_QK93N-sifFOd6DVoefUvEvqr4RD8Sduv4efoqlwgFX=
+VrAgPosh_8xLJ23HId6d_CFUcNCgUWVieICcwHAUQ-2GaIDDu1Rqg8pZlnLs7S3gudCBqsixIQ/=
+4l4/nkipVZkoSGm4DUHjNNO6Bg/t1/h001.HzdOwFy8ltOErVHMeEaogipZ48F6icVIBoYclE2k=
+ZLY
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+Abra=C3=A7o,
+
+**Alan Nicolas** =E2=99=BE=EF=B8=8F
+CEO, Academia Lend=C3=A1ria
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+**P.S.:** Recomenda esse email pra gente. Tem bastante gente recebendo essa=
+s mensagens fake. Quanto mais gente souber como validar, menos gente cai.
+
+
+
+
+
+
+
+
+
+
+
+=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=
+=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=
+=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=E2=80=94=
+=E2=80=94=E2=80=94
+
+
+
+--ea612a0301b40050dad12be5b3869b5f695d886d578dd639f6ffc34a8074
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"pt" xmlns=3D"http://www.w3.org/1999/xhtml" xml=
+ns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com=
+:office:office" style=3D"font-size:16px;"><head><meta charset=3D"utf-8"/><!=
+--[if !mso]><!--><meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"=
+/><!--<![endif]--><meta name=3D"viewport" content=3D"width=3Ddevice-width,i=
+nitial-scale=3D1"/><meta name=3D"x-apple-disable-message-reformatting"/><me=
+ta name=3D"format-detection" content=3D"telephone=3Dno,address=3Dno,email=
+=3Dno,date=3Dno,url=3Dno"/><meta name=3D"color-scheme" content=3D"light"/><=
+meta name=3D"supported-color-schemes" content=3D"light"/><title>A maior ofe=
+rta da minha vida!</title><!--[if mso]><xml><o:OfficeDocumentSettings><o:Al=
+lowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></x=
+ml><![endif]--><style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; min-width: 100%!important; -ms-text-size-ad=
+just: 100% !important; -webkit-transform: scale(1) !important; -webkit-text=
+-size-adjust: 100% !important; -webkit-font-smoothing: antialiased !importa=
+nt; }
+  .body { word-wrap: normal; word-spacing:normal; }
+  table.mso { width: 100%; border-collapse: collapse; padding: 0; table-lay=
+out: fixed; }
+  img { border: 0; outline: none; }
+  table {  mso-table-lspace: 0px; mso-table-rspace: 0px; }
+  td, a, span {  mso-line-height-rule: exactly; }
+  #root [x-apple-data-detectors=3Dtrue],
+  a[x-apple-data-detectors=3Dtrue],
+  #MessageViewBody a { color: inherit !important; text-decoration: inherit =
+!important; font-size: inherit !important; font-family: inherit !important;=
+ font-weight: inherit !important; line-height: inherit !important; }
+  span.MsoHyperlink { color: inherit !important; mso-style-priority: 99 !im=
+portant; }
+  span.MsoHyperlinkFollowed { color: inherit !important; mso-style-priority=
+: 99 !important; }
+  .a { background-color:#FFFFFF; }
+  .b { background-color:#000000; }
+  .c  { background-color:#FFFFFF; }
+  .d { background-color:#FFFCDD; }
+  .d2 { background-color:#FFFFFF; }
+  .d3 { background-color:#FFFFFF; }
+  h1 a { text-decoration:underline;color:#2C81E5; }
+  h2 a { text-decoration:underline;color:#2C81E5; }
+  h3 a { text-decoration:underline;color:#2C81E5; }
+  h4 a { text-decoration:underline;color:#2C81E5; }
+  h5 a { text-decoration:underline;color:#2C81E5; }
+  h6 a { text-decoration:underline;color:#2C81E5; }
+  h1, h1 a, h2, h2 a, h3, h3 a, h4, h4 a, h5, h5 a, h6, h6 a, ul, li, ol, p=
+, p a { margin: 0;padding: 0; }
+  h1 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:28px;color:#2A2A2A;line-height:42px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h2 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:24px;color:#2A2A2A;line-height:36px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h3 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:20px;color:#2A2A2A;line-height:30px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h4 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:18px;color:#2A2A2A;line-height:27px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h5 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:16px;color:#2A2A2A;line-height:24px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h6 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:14px;color:#2A2A2A;line-height:21px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  p { font-family:'Helvetica',Arial,sans-serif;font-weight:400;color:#2D2D2=
+D;font-size:17px;line-height:26px;padding-bottom:12px;padding-top:12px;mso-=
+margin-top-alt:12px;mso-margin-bottom-alt:12px; }
+  p a, .e a, ul a, li a, .h a, .h2 a, .h3 a { word-break:break-word;color:#=
+2C81E5 !important;text-decoration:underline;text-decoration-color:#2C81E5; =
+}
+  p a span, .e a span, ul a span, li a span { color: inherit }
+  p .bold { font-weight:bold;color:#2D2D2D; }
+  p span[style*=3D"font-size"] { line-height: 1.6; }
+  .f p { font-size:12px;line-height:15px;color:#2D2D2D;padding:0; }
+  .f p a { color:#2D2D2D !important; }
+  .g p { font-family:'Helvetica',Arial,sans-serif;font-size:14px;line-heigh=
+t:20px;font-weight:normal;margin:0; }
+  .g p a  { text-decoration: underline; }
+  .i p { font-family:'Helvetica',Arial,sans-serif;line-height:23px;font-siz=
+e:15px;color:#2D2D2D; }
+  .i p a { color:#2D2D2D !important; }
+  .i2 p { font-family:'Helvetica',Arial,sans-serif;line-height:23px;font-si=
+ze:15px;color:#2D2D2D; }
+  .i2 p a { color:#2D2D2D !important; }
+  .i3 p { font-family:'Helvetica',Arial,sans-serif;line-height:36px;font-si=
+ze:20px;color:#2D2D2D; }
+  .i3 p a { color:#2D2D2D !important; }
+  .h p a { color:#595959 !important; }
+  .h2 p a { color:#595959 !important; }
+  .h3 p a { color:#595959 !important; }
+  .f p a, .i p a, .i2 p a, .i3 p a, .h p a, .h2 p a, .h3 p a { text-decorat=
+ion:underline; }
+  .j { border-top:3px solid #f0f0f0; }
+  .k p { padding-left:15px;padding-bottom:0px;padding-top:6px;mso-margin-to=
+p-alt:6px;mso-margin-bottom-alt:0px;mso-margin-left-alt:15px; }
+  .o { background-color:#FFFFFF;border:1px solid #F1F1F1;border-radius:5px;=
+ }
+  .o p { font-family:'Helvetica',Arial,sans-serif;padding:0px;margin:0px; }
+  .l p,
+  .l p a, .l a { font-size:14px;line-height:20px;font-weight: bold;color:#2=
+D2D2D;padding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .m p,
+  .m p a { font-size:13px;line-height:18px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .n p,
+  .n p a { font-size:12px;line-height:17px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .p { background-color:#FFFFFF;max-width:520px;border:1px solid #E1E8ED;bo=
+rder:1px solid rgba(80, 80, 80, 0.3);border-radius:5px; }
+  .q { font-size:16px;font-family:Helvetica,Roboto,Calibri,sans-serif !impo=
+rtant;border:1px solid #e1e8ed;border:1px solid rgba(80, 80, 80, 0.3);borde=
+r-radius:10px;background-color:#FFFFFF; }
+  .q p { font-size:16px;font-family:system-ui,Helvetica,Roboto,Calibri,sans=
+-serif !important;color:#222222;padding:4px 0; }
+  .r { border:1px solid #E1E8ED !important;border-radius:5px; }
+  .s p { font-size: 14px; line-height: 17px; font-weight: 400; color: #6978=
+82; text-decoration: none; }
+  .t p { font-family:'Helvetica',Arial,sans-serif;font-size:12px;line-heigh=
+t:18px;font-weight:400;color:#000000;font-style:italic;padding:4px 0px 0px;=
+ }
+  .v { border-radius:10px;border:solid 0px #DFD150;background-color:#2C81E5=
+;font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF; }
+  .v a { text-decoration:none;display:block;color:#FFFFFF; }
+  .w p { font-size:12px;line-height:15px;font-weight:400;color:#FFFFFF; }
+  .w p a { text-decoration: underline !important;color:#FFFFFF !important; =
+}
+  ul { font-family:'Helvetica',Arial,sans-serif;margin:0px 0px 0px 25px !im=
+portant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:di=
+sc;font-size:16px; }
+  ul > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; list-styl=
+e:disc; }
+  ol { font-family:'Helvetica',Arial,sans-serif;margin: 0px 0px 0px 25px !i=
+mportant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:d=
+ecimal;font-size:16px; }
+  ol > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  .e h3,
+  .e p,
+  .e span { padding-bottom:0px;padding-top:0px;mso-margin-top-alt:0px;mso-m=
+argin-bottom-alt:0px; }
+  .e span,
+  .e li { font-family:'Helvetica',Arial,sans-serif;font-size:16px;color:#2D=
+2D2D;line-height:24px; }
+  .rec { font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; }
+  .rec__button:hover { background-color: #f9fafb !important; }
+  .copyright a {color: inherit !important; text-decoration: none !important=
+; font-size: inherit !important; font-family: inherit !important; font-weig=
+ht: inherit !important; line-height: inherit !important;}
+  .txt_social p { padding: 0; word-break: break-all; }
+  .table, .table-c, .table-h { border: 1px solid #C0C0C0; }
+  .table-c { padding:5px; background-color:#FFFFFF; }
+  .table-c p { color: #2D2D2D; font-family:'Helvetica',Arial,sans-serif !im=
+portant;overflow-wrap: break-word; }
+  .table-h { padding:5px; background-color:#F1F1F1; }
+  .table-h p { color: #2A2A2A; font-family:'Trebuchet MS','Lucida Grande',T=
+ahoma,sans-serif !important;overflow-wrap: break-word; }
+  @media only screen and (max-width:667px) {
+    .aa, .w100pc { width: 100% !important; }
+    .bb img { width: 100% !important; height: auto !important; max-width: n=
+one !important; }
+    .cc { padding: 0px 8px !important; }
+    .ee { padding-top:10px !important;padding-bottom:10px !important; }
+    .ff ul, .ff ol { margin: 0px 0px 0px 10px !important;padding: 0px !impo=
+rtant; }
+    .ff li { margin:10px 0px 0px 10px !important; }
+    .r {height:140px !important;}
+    .s p { font-size:13px !important;line-height:15px !important; }
+    .mob-hide {display:none !important;}
+    .mob-show {display: block !important; width: auto !important; overflow:=
+ visible !important; float: none !important; max-height: inherit !important=
+; line-height: inherit !important;}
+    .mob-stack {width:100% !important;display:block !important;}
+    .mob-w-full {width:100% !important;}
+    .mob-block {display:block !important;}
+    .embed-img {padding:0px 0px 12px 0px !important;}
+    .socialShare {padding-top:15px !important;}
+    .rec { padding-left:15px!important;padding-right:15px!important; }
+    .bodyWrapper { padding:10px 4px 10px 4px !important; }
+    .social-mobile {float:left !important;margin-top:10px !important;}
+  }
+  @media screen and (max-width: 480px) {
+    u + .a .gg { width: 100% !important; width: 100vw !important; }
+    .tok-heart { padding-top:75% !important; }
+    .tok-play { padding-top: 250px !important; }
+  }
+  @media screen and (max-width: 320px) {
+    .tok-heart { padding-top:65% !important; }
+  }
+  .u { border: 1px solid #CACACA !important; border-radius: 2px !important;=
+ background-color: #ffffff !important; padding: 0px 13px 0px 13px !importan=
+t; font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Se=
+goe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif !important;fon=
+t-size: 12px !important; color: #767676 !important; }
+  .u a { text-decoration: none; display: block !important; color: #767676 !=
+important; margin: 0px !important; }
+  .u span, .u img { color: #767676 !important;margin:0px !important; max-he=
+ight:32px !important;background-color:#ffffff !important; }
+</style><!--[if mso]><style type=3D"text/css">
+    h1, h2, h3, h4, h5, h6 {font-family: Arial, sans-serif !important;}
+    body, table, td, p, a, span {font-family: Arial, sans-serif !important;=
+}
+    sup { font-size: 100% !important;vertical-align: .5em !important;mso-te=
+xt-raise: -1.5% !important;line-height: 0 !important; }
+    ul { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ul li { margin-left: 0px !important; mso-special-format: decimal; }
+    ol { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ol li { margin-left: 0px !important; mso-special-format: decimal; }
+    li.listItem { margin-left:15px !important; margin-top:0px !important; }
+    .paddingDesktop { padding: 10px 0 !important; }
+    .edm_outlooklist { margin-left: -20px !important; }
+    .embedImage { display:none !important; }
+</style><![endif]--><!-- __merge_tags_in_links__ --><style></style></head><=
+head><meta charset=3D"utf-8"/><!--[if !mso]><!--><meta http-equiv=3D"X-UA-C=
+ompatible" content=3D"IE=3Dedge"/><!--<![endif]--><meta name=3D"viewport" c=
+ontent=3D"width=3Ddevice-width,initial-scale=3D1"/><meta name=3D"x-apple-di=
+sable-message-reformatting"/><meta name=3D"format-detection" content=3D"tel=
+ephone=3Dno,address=3Dno,email=3Dno,date=3Dno,url=3Dno"/><meta name=3D"colo=
+r-scheme" content=3D"light"/><meta name=3D"supported-color-schemes" content=
+=3D"light"/><title>A maior oferta da minha vida!</title><!--[if mso]><xml><=
+o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch>=
+</o:OfficeDocumentSettings></xml><![endif]--><style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; min-width: 100%!important; -ms-text-size-ad=
+just: 100% !important; -webkit-transform: scale(1) !important; -webkit-text=
+-size-adjust: 100% !important; -webkit-font-smoothing: antialiased !importa=
+nt; }
+  .body { word-wrap: normal; word-spacing:normal; }
+  table.mso { width: 100%; border-collapse: collapse; padding: 0; table-lay=
+out: fixed; }
+  img { border: 0; outline: none; }
+  table {  mso-table-lspace: 0px; mso-table-rspace: 0px; }
+  td, a, span {  mso-line-height-rule: exactly; }
+  #root [x-apple-data-detectors=3Dtrue],
+  a[x-apple-data-detectors=3Dtrue],
+  #MessageViewBody a { color: inherit !important; text-decoration: inherit =
+!important; font-size: inherit !important; font-family: inherit !important;=
+ font-weight: inherit !important; line-height: inherit !important; }
+  span.MsoHyperlink { color: inherit !important; mso-style-priority: 99 !im=
+portant; }
+  span.MsoHyperlinkFollowed { color: inherit !important; mso-style-priority=
+: 99 !important; }
+  .a { background-color:#FFFFFF; }
+  .b { background-color:#000000; }
+  .c  { background-color:#FFFFFF; }
+  .d { background-color:#FFFCDD; }
+  .d2 { background-color:#FFFFFF; }
+  .d3 { background-color:#FFFFFF; }
+  h1 a { text-decoration:underline;color:#2C81E5; }
+  h2 a { text-decoration:underline;color:#2C81E5; }
+  h3 a { text-decoration:underline;color:#2C81E5; }
+  h4 a { text-decoration:underline;color:#2C81E5; }
+  h5 a { text-decoration:underline;color:#2C81E5; }
+  h6 a { text-decoration:underline;color:#2C81E5; }
+  h1, h1 a, h2, h2 a, h3, h3 a, h4, h4 a, h5, h5 a, h6, h6 a, ul, li, ol, p=
+, p a { margin: 0;padding: 0; }
+  h1 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:28px;color:#2A2A2A;line-height:42px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h2 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:24px;color:#2A2A2A;line-height:36px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h3 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:20px;color:#2A2A2A;line-height:30px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h4 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:18px;color:#2A2A2A;line-height:27px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h5 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:16px;color:#2A2A2A;line-height:24px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h6 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:14px;color:#2A2A2A;line-height:21px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  p { font-family:'Helvetica',Arial,sans-serif;font-weight:400;color:#2D2D2=
+D;font-size:17px;line-height:26px;padding-bottom:12px;padding-top:12px;mso-=
+margin-top-alt:12px;mso-margin-bottom-alt:12px; }
+  p a, .e a, ul a, li a, .h a, .h2 a, .h3 a { word-break:break-word;color:#=
+2C81E5 !important;text-decoration:underline;text-decoration-color:#2C81E5; =
+}
+  p a span, .e a span, ul a span, li a span { color: inherit }
+  p .bold { font-weight:bold;color:#2D2D2D; }
+  p span[style*=3D"font-size"] { line-height: 1.6; }
+  .f p { font-size:12px;line-height:15px;color:#2D2D2D;padding:0; }
+  .f p a { color:#2D2D2D !important; }
+  .g p { font-family:'Helvetica',Arial,sans-serif;font-size:14px;line-heigh=
+t:20px;font-weight:normal;margin:0; }
+  .g p a  { text-decoration: underline; }
+  .i p { font-family:'Helvetica',Arial,sans-serif;line-height:23px;font-siz=
+e:15px;color:#2D2D2D; }
+  .i p a { color:#2D2D2D !important; }
+  .i2 p { font-family:'Helvetica',Arial,sans-serif;line-height:23px;font-si=
+ze:15px;color:#2D2D2D; }
+  .i2 p a { color:#2D2D2D !important; }
+  .i3 p { font-family:'Helvetica',Arial,sans-serif;line-height:36px;font-si=
+ze:20px;color:#2D2D2D; }
+  .i3 p a { color:#2D2D2D !important; }
+  .h p a { color:#595959 !important; }
+  .h2 p a { color:#595959 !important; }
+  .h3 p a { color:#595959 !important; }
+  .f p a, .i p a, .i2 p a, .i3 p a, .h p a, .h2 p a, .h3 p a { text-decorat=
+ion:underline; }
+  .j { border-top:3px solid #f0f0f0; }
+  .k p { padding-left:15px;padding-bottom:0px;padding-top:6px;mso-margin-to=
+p-alt:6px;mso-margin-bottom-alt:0px;mso-margin-left-alt:15px; }
+  .o { background-color:#FFFFFF;border:1px solid #F1F1F1;border-radius:5px;=
+ }
+  .o p { font-family:'Helvetica',Arial,sans-serif;padding:0px;margin:0px; }
+  .l p,
+  .l p a, .l a { font-size:14px;line-height:20px;font-weight: bold;color:#2=
+D2D2D;padding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .m p,
+  .m p a { font-size:13px;line-height:18px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .n p,
+  .n p a { font-size:12px;line-height:17px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .p { background-color:#FFFFFF;max-width:520px;border:1px solid #E1E8ED;bo=
+rder:1px solid rgba(80, 80, 80, 0.3);border-radius:5px; }
+  .q { font-size:16px;font-family:Helvetica,Roboto,Calibri,sans-serif !impo=
+rtant;border:1px solid #e1e8ed;border:1px solid rgba(80, 80, 80, 0.3);borde=
+r-radius:10px;background-color:#FFFFFF; }
+  .q p { font-size:16px;font-family:system-ui,Helvetica,Roboto,Calibri,sans=
+-serif !important;color:#222222;padding:4px 0; }
+  .r { border:1px solid #E1E8ED !important;border-radius:5px; }
+  .s p { font-size: 14px; line-height: 17px; font-weight: 400; color: #6978=
+82; text-decoration: none; }
+  .t p { font-family:'Helvetica',Arial,sans-serif;font-size:12px;line-heigh=
+t:18px;font-weight:400;color:#000000;font-style:italic;padding:4px 0px 0px;=
+ }
+  .v { border-radius:10px;border:solid 0px #DFD150;background-color:#2C81E5=
+;font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF; }
+  .v a { text-decoration:none;display:block;color:#FFFFFF; }
+  .w p { font-size:12px;line-height:15px;font-weight:400;color:#FFFFFF; }
+  .w p a { text-decoration: underline !important;color:#FFFFFF !important; =
+}
+  ul { font-family:'Helvetica',Arial,sans-serif;margin:0px 0px 0px 25px !im=
+portant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:di=
+sc;font-size:16px; }
+  ul > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; list-styl=
+e:disc; }
+  ol { font-family:'Helvetica',Arial,sans-serif;margin: 0px 0px 0px 25px !i=
+mportant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:d=
+ecimal;font-size:16px; }
+  ol > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  .e h3,
+  .e p,
+  .e span { padding-bottom:0px;padding-top:0px;mso-margin-top-alt:0px;mso-m=
+argin-bottom-alt:0px; }
+  .e span,
+  .e li { font-family:'Helvetica',Arial,sans-serif;font-size:16px;color:#2D=
+2D2D;line-height:24px; }
+  .rec { font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; }
+  .rec__button:hover { background-color: #f9fafb !important; }
+  .copyright a {color: inherit !important; text-decoration: none !important=
+; font-size: inherit !important; font-family: inherit !important; font-weig=
+ht: inherit !important; line-height: inherit !important;}
+  .txt_social p { padding: 0; word-break: break-all; }
+  .table, .table-c, .table-h { border: 1px solid #C0C0C0; }
+  .table-c { padding:5px; background-color:#FFFFFF; }
+  .table-c p { color: #2D2D2D; font-family:'Helvetica',Arial,sans-serif !im=
+portant;overflow-wrap: break-word; }
+  .table-h { padding:5px; background-color:#F1F1F1; }
+  .table-h p { color: #2A2A2A; font-family:'Trebuchet MS','Lucida Grande',T=
+ahoma,sans-serif !important;overflow-wrap: break-word; }
+  @media only screen and (max-width:667px) {
+    .aa, .w100pc { width: 100% !important; }
+    .bb img { width: 100% !important; height: auto !important; max-width: n=
+one !important; }
+    .cc { padding: 0px 8px !important; }
+    .ee { padding-top:10px !important;padding-bottom:10px !important; }
+    .ff ul, .ff ol { margin: 0px 0px 0px 10px !important;padding: 0px !impo=
+rtant; }
+    .ff li { margin:10px 0px 0px 10px !important; }
+    .r {height:140px !important;}
+    .s p { font-size:13px !important;line-height:15px !important; }
+    .mob-hide {display:none !important;}
+    .mob-show {display: block !important; width: auto !important; overflow:=
+ visible !important; float: none !important; max-height: inherit !important=
+; line-height: inherit !important;}
+    .mob-stack {width:100% !important;display:block !important;}
+    .mob-w-full {width:100% !important;}
+    .mob-block {display:block !important;}
+    .embed-img {padding:0px 0px 12px 0px !important;}
+    .socialShare {padding-top:15px !important;}
+    .rec { padding-left:15px!important;padding-right:15px!important; }
+    .bodyWrapper { padding:10px 4px 10px 4px !important; }
+    .social-mobile {float:left !important;margin-top:10px !important;}
+  }
+  @media screen and (max-width: 480px) {
+    u + .a .gg { width: 100% !important; width: 100vw !important; }
+    .tok-heart { padding-top:75% !important; }
+    .tok-play { padding-top: 250px !important; }
+  }
+  @media screen and (max-width: 320px) {
+    .tok-heart { padding-top:65% !important; }
+  }
+  .u { border: 1px solid #CACACA !important; border-radius: 2px !important;=
+ background-color: #ffffff !important; padding: 0px 13px 0px 13px !importan=
+t; font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Se=
+goe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif !important;fon=
+t-size: 12px !important; color: #767676 !important; }
+  .u a { text-decoration: none; display: block !important; color: #767676 !=
+important; margin: 0px !important; }
+  .u span, .u img { color: #767676 !important;margin:0px !important; max-he=
+ight:32px !important;background-color:#ffffff !important; }
+</style><!--[if mso]><style type=3D"text/css">
+    h1, h2, h3, h4, h5, h6 {font-family: Arial, sans-serif !important;}
+    body, table, td, p, a, span {font-family: Arial, sans-serif !important;=
+}
+    sup { font-size: 100% !important;vertical-align: .5em !important;mso-te=
+xt-raise: -1.5% !important;line-height: 0 !important; }
+    ul { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ul li { margin-left: 0px !important; mso-special-format: decimal; }
+    ol { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ol li { margin-left: 0px !important; mso-special-format: decimal; }
+    li.listItem { margin-left:15px !important; margin-top:0px !important; }
+    .paddingDesktop { padding: 10px 0 !important; }
+    .edm_outlooklist { margin-left: -20px !important; }
+    .embedImage { display:none !important; }
+</style><![endif]--><!-- __merge_tags_in_links__ --><style></style></head><=
+body class=3D"a" style=3D"margin:0px auto;padding:0px;word-wrap:normal;word=
+-spacing:normal;background-color:#FFFFFF;"><div role=3D"article" aria-roled=
+escription=3D"email" aria-label=3D"email_name" lang=3Dpt style=3D"font-size=
+:1rem"><div style=3D"display:none"> Explore um gostinho. Mas o que vem no d=
+ia 05 muda tudo &#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204; </div><t=
+able role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" align=3D"c=
+enter" cellpadding=3D"0" class=3D"gg"><tr><td align=3D"center" valign=3D"to=
+p"><table role=3D"none" width=3D"670" border=3D"0" cellspacing=3D"0" cellpa=
+dding=3D"0" class=3D"aa" style=3D"width:670px;table-layout:fixed;"><tr><td =
+align=3D"center" valign=3D"top" style=3D"padding:10px 5px 10px 5px;"><table=
+ role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center"><tr><td align=3D"center" valign=3D"top" style=3D"borde=
+r-width:0px 0px 0px 0px;border-style: solid; border-color: #FFFFFF;border-r=
+adius:10px 10px 0px 0px;background-color:#FFFFFF;" class=3D"c"><table role=
+=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" a=
+lign=3D"center"><tr><td style=3D"line-height:0;"><div data-open-tracking=3D=
+"true"> <img src=3D"https://elinkf2a.oalanicolas.news/ss/o/u001.Gtl3RJVAQDH=
+XJRI_WITgEw/4l4/nkipVZkoSGm4DUHjNNO6Bg/ho.gif" alt=3D"" width=3D"1" height=
+=3D"1" border=3D"0" style=3D"height:1px !important;width:1px !important;bor=
+der-width:0 !important;margin-top:0 !important;margin-bottom:0 !important;m=
+argin-right:0 !important;margin-left:0 !important;padding-top:0 !important;=
+padding-bottom:0 !important;padding-right:0 !important;padding-left:0 !impo=
+rtant;"/> </div></td></tr><tr id=3D"content-blocks"><td align=3D"center" va=
+lign=3D"top" style=3D"padding:15px 0px;"><table role=3D"none" width=3D"100%=
+" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td=
+ id=3D"deixa-eu-ser-brutalmente-honesto-co" class=3D"dd" align=3D"left" val=
+ign=3D"top" style=3D"color:#2A2A2A;font-weight:normal;padding:0px 15px;text=
+-align:left;"><h1 style=3D"color:#2A2A2A;font-weight:normal;mso-line-height=
+-alt:175.0%;">Deixa eu ser brutalmente honesto com voc=C3=AA</h1></td></tr>=
+<tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:le=
+ft;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Deixa =
+eu ser brutalmente honesto com voc=C3=AA. </p></td></tr><tr><td class=3D"dd=
+" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break=
+-word;"><p style=3D"mso-line-height-alt:150.0%;"> Em 2023, enquanto todo mu=
+ndo <b>corria atr=C3=A1s da IA da semana</b>, n=C3=B3s fizemos algo diferen=
+te. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px =
+15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-al=
+t:150.0%;"><b>Constru=C3=ADmos uma tribo.</b></p></td></tr><tr><td class=3D=
+"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:br=
+eak-word;"><p style=3D"mso-line-height-alt:150.0%;"> Um grupo de pessoas qu=
+e entendeu que <b>ferramentas mudam, fundamentos n=C3=A3o.</b></p></td></tr=
+><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:l=
+eft;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> ChatG=
+PT hoje, Claude amanh=C3=A3, outra IA na semana que vem. </p></td></tr><tr>=
+<td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;w=
+ord-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Mas como v=
+oc=C3=AA pensa, como voc=C3=AA constr=C3=B3i sistemas, como voc=C3=AA cria =
+um neg=C3=B3cio aut=C3=B4nomo - isso =C3=A9 eterno. </p></td></tr><tr><td c=
+lass=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-b=
+reak:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> E a comunidade =
+que te empurra para frente quando voc=C3=AA quer desistir? </p></td></tr><t=
+r><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left=
+;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Isso n=
+=C3=A3o tem pre=C3=A7o. Literalmente. </p></td></tr><tr><td align=3D"center=
+" valign=3D"top" style=3D"font-size:0px;line-height:0px;padding:30px 0px 30=
+px;" class=3D"dd"><table class=3D"j" role=3D"none" width=3D"50%" border=3D"=
+0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </t=
+d></tr></table></td></tr><tr><td id=3D"o-que-muda-toda-semana" class=3D"dd"=
+ align=3D"left" valign=3D"top" style=3D"color:#2A2A2A;font-weight:normal;pa=
+dding:0px 15px;text-align:left;"><h2 style=3D"color:#2A2A2A;font-weight:nor=
+mal;mso-line-height-alt:150.0%;">O que MUDA toda semana</h2></td></tr><tr><=
+td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;wo=
+rd-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"><span style=
+=3D"background-color:#cabd95;">Novas IAs, novos prompts, novas ferramentas,=
+ novas t=C3=A9cnicas.</span></p></td></tr><tr><td id=3D"o-que-eterno" class=
+=3D"dd" align=3D"left" valign=3D"top" style=3D"color:#2A2A2A;font-weight:no=
+rmal;padding:0px 15px;text-align:left;"><h2 style=3D"color:#2A2A2A;font-wei=
+ght:normal;mso-line-height-alt:150.0%;">O que =C3=A9 ETERNO</h2></td></tr><=
+tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:lef=
+t;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"><b>Como =
+voc=C3=AA estrutura seu pensamento.</b>=C2=A0<b>Como voc=C3=AA constr=C3=B3=
+i sistemas escal=C3=A1veis.</b>=C2=A0<b>Como voc=C3=AA cria um neg=C3=B3cio=
+ que te liberta.</b></p></td></tr><tr><td class=3D"dd" align=3D"left" style=
+=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"ms=
+o-line-height-alt:150.0%;"> E principalmente: <b>as pessoas que caminham co=
+m voc=C3=AA.</b></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"=
+padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-li=
+ne-height-alt:150.0%;"> Enquanto outros cursos envelhecem em 3 meses, estes=
+ s=C3=A3o a <b>FUNDA=C3=87=C3=83O que voc=C3=AA usa para sempre.</b></p></t=
+d></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-a=
+lign:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;">=
+ Porque o que constru=C3=ADmos aqui <b>n=C3=A3o depende de plataforma, de t=
+ecnologia, de tend=C3=AAncia.</b></p></td></tr><tr><td class=3D"dd" align=
+=3D"left" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"=
+><p style=3D"mso-line-height-alt:150.0%;"> Depende de <b>pessoas reais cons=
+truindo neg=C3=B3cios reais.</b></p></td></tr><tr><td align=3D"center" vali=
+gn=3D"top" style=3D"font-size:0px;line-height:0px;padding:30px 0px 30px;" c=
+lass=3D"dd"><table class=3D"j" role=3D"none" width=3D"50%" border=3D"0" cel=
+lspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </td></tr=
+></table></td></tr><tr><td id=3D"o-gostinho-comea-agora" class=3D"dd" align=
+=3D"left" valign=3D"top" style=3D"color:#2A2A2A;font-weight:normal;padding:=
+0px 15px;text-align:left;"><h2 style=3D"color:#2A2A2A;font-weight:normal;ms=
+o-line-height-alt:150.0%;">O gostinho come=C3=A7a agora</h2></td></tr><tr><=
+td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;wo=
+rd-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Voc=C3=AA j=
+=C3=A1 consegue ver algumas das aulas que fazem parte dessa funda=C3=A7=C3=
+=A3o. <span style=3D"background-color:#cabd95;">Neg=C3=B3cios com IA, Prosp=
+ec=C3=A7=C3=A3o de Clientes, Copy com IA, Engenharia de Prompt, Mente Lend=
+=C3=A1ria e muito mais.</span></p></td></tr><tr><td class=3D"dd" align=3D"l=
+eft" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p s=
+tyle=3D"mso-line-height-alt:150.0%;"> Cada uma mostra exatamente o que voc=
+=C3=AA vai aprender e o valor real que vai gerar. </p></td></tr><tr><td cla=
+ss=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align:left;word-bre=
+ak:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Mas isso =C3=A9 s=
+=C3=B3 o come=C3=A7o. </p></td></tr><tr><td class=3D"dd" align=3D"left" sty=
+le=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"=
+mso-line-height-alt:150.0%;"> Tem muito mais que voc=C3=AA vai descobrir <b=
+>quando abre oficialmente no dia 05.</b></p></td></tr><tr class=3D"btn_row"=
+><td valign=3D"top" style=3D"padding-bottom:14px;padding-left:15px;padding-=
+right:15px;padding-top:14px;text-align:center;width:100%;word-break:break-w=
+ord;" class=3D"dd"><table width=3D"100%" role=3D"none" border=3D"0" cellspa=
+cing=3D"0" cellpadding=3D"0" style=3D"margin:14px auto 14px auto;"><tr><td =
+align=3D"center" valign=3D"middle"><table role=3D"none" border=3D"0" cellsp=
+acing=3D"0" cellpadding=3D"0"><tr><td style=3D"background-color:#cabd95;bor=
+der-radius:8px;mso-padding-alt:14px 20px;" class=3D"btn"><a href=3D"https:/=
+/elinkf2a.oalanicolas.news/ss/c/u001.SOimhTbyiCrDh6fRxyDUfC9Uwr__qRU_I4OMlG=
+04qCrDuGkqnLYq5lQJ7KleH_85a8nCl1jcEqtIZ-dkPH4KvtgJp9zwNwvLO_QK93N-sifFOd6DV=
+oefUvEvqr4RD8Sduv4efoqlwgFXVrAgPosh_8xLJ23HId6d_CFUcNCgUWVieICcwHAUQ-2GaIDD=
+u1Rq0hR8wVkmXrINhQz97WYu8w/4l4/nkipVZkoSGm4DUHjNNO6Bg/h2/h001.ejp5rtbO1tC-V=
+sO0o3OexEFM8rGLoK3xw6vn12SGeLk" target=3D"_blank" rel=3D"noopener noreferre=
+r nofollow" style=3D"background-color:#cabd95;border-radius:8px;color:#0808=
+08;display:inline-block;font-family:'Verdana',Geneva,sans-serif;font-size:1=
+6px;font-weight:normal;line-height:18px;padding:14px 20px;text-decoration:n=
+one;"> =F0=9F=8E=81=C2=A0<b>EXPLORE AS AULAS AGORA</b></a></td></tr></table=
+></td></tr></table></td></tr><tr><td align=3D"center" valign=3D"top" style=
+=3D"font-size:0px;line-height:0px;padding:30px 0px 30px;" class=3D"dd"><tab=
+le class=3D"j" role=3D"none" width=3D"50%" border=3D"0" cellspacing=3D"0" c=
+ellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </td></tr></table></td></=
+tr><tr><td id=3D"um-aviso-rpido" class=3D"dd" align=3D"left" valign=3D"top"=
+ style=3D"color:#2A2A2A;font-weight:normal;padding:0px 15px;text-align:left=
+;"><h2 style=3D"color:#2A2A2A;font-weight:normal;mso-line-height-alt:150.0%=
+;">Um aviso r=C3=A1pido</h2></td></tr><tr><td class=3D"dd" align=3D"left" s=
+tyle=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=
+=3D"mso-line-height-alt:150.0%;"> Tem gente <b>se passando por n=C3=B3s no =
+WhatsApp</b> pra vender ofertas que n=C3=A3o s=C3=A3o as nossas. </p></td><=
+/tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-alig=
+n:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> Se=
+ algu=C3=A9m t=C3=A1 te chamando com <span style=3D"background-color:#cabd9=
+5;">desconto antecipado ou &quot;acesso VIP&quot;?</span>=C2=A0<b>Golpe.</b=
+></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15p=
+x;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:1=
+50.0%;"> Se receber n=C3=BAmero estranho, <b>cola no validador oficial</b> =
+e confirma. Pronto. </p></td></tr><tr><td class=3D"dd" align=3D"left" style=
+=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"ms=
+o-line-height-alt:150.0%;"> O link oficial: </p></td></tr><tr class=3D"btn_=
+row"><td valign=3D"top" style=3D"padding-bottom:14px;padding-left:15px;padd=
+ing-right:15px;padding-top:14px;text-align:center;width:100%;word-break:bre=
+ak-word;" class=3D"dd"><table width=3D"100%" role=3D"none" border=3D"0" cel=
+lspacing=3D"0" cellpadding=3D"0" style=3D"margin:14px auto 14px auto;"><tr>=
+<td align=3D"center" valign=3D"middle"><table role=3D"none" border=3D"0" ce=
+llspacing=3D"0" cellpadding=3D"0"><tr><td style=3D"background-color:#cabd95=
+;border-radius:8px;mso-padding-alt:14px 20px;" class=3D"btn"><a href=3D"htt=
+ps://elinkf2a.oalanicolas.news/ss/c/u001.SOimhTbyiCrDh6fRxyDUfC9Uwr__qRU_I4=
+OMlG04qCrDuGkqnLYq5lQJ7KleH_85a8nCl1jcEqtIZ-dkPH4KvtgJp9zwNwvLO_QK93N-sifFO=
+d6DVoefUvEvqr4RD8Sduv4efoqlwgFXVrAgPosh_8xLJ23HId6d_CFUcNCgUWVieICcwHAUQ-2G=
+aIDDu1Rq0hR8wVkmXrINhQz97WYu8w/4l4/nkipVZkoSGm4DUHjNNO6Bg/h3/h001.aV5S7rkCF=
+R2M610Y79Cp13v5xGbe01ffuNf-fZ4kPUc" target=3D"_blank" rel=3D"noopener noref=
+errer nofollow" style=3D"background-color:#cabd95;border-radius:8px;color:#=
+080808;display:inline-block;font-family:'Verdana',Geneva,sans-serif;font-si=
+ze:16px;font-weight:normal;line-height:18px;padding:14px 20px;text-decorati=
+on:none;"> =F0=9F=8E=81=C2=A0<b>EXPLORE AS AULAS AGORA</b></a></td></tr></t=
+able></td></tr></table></td></tr><tr><td align=3D"center" valign=3D"top" st=
+yle=3D"font-size:0px;line-height:0px;padding:30px 0px 30px;" class=3D"dd"><=
+table class=3D"j" role=3D"none" width=3D"50%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </td></tr></table></td=
+></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-al=
+ign:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"> =
+Abra=C3=A7o, </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"pad=
+ding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-=
+height-alt:150.0%;"><b>Alan Nicolas</b> =E2=99=BE=EF=B8=8F<br>CEO, Academia=
+ Lend=C3=A1ria </p></td></tr><tr><td align=3D"center" valign=3D"top" style=
+=3D"font-size:0px;line-height:0px;padding:30px 0px 30px;" class=3D"dd"><tab=
+le class=3D"j" role=3D"none" width=3D"50%" border=3D"0" cellspacing=3D"0" c=
+ellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </td></tr></table></td></=
+tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;text-align=
+:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.0%;"><b>P=
+.S.:</b> Recomenda esse email pra gente. Tem bastante gente recebendo essas=
+ mensagens fake. Quanto mais gente souber como validar, menos gente cai. </=
+p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 15px;t=
+ext-align:left;word-break:break-word;"><p style=3D"mso-line-height-alt:150.=
+0%;"></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px=
+ 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-height-a=
+lt:150.0%;"></p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padd=
+ing:0px 15px;text-align:left;word-break:break-word;"><p style=3D"mso-line-h=
+eight-alt:150.0%;"></p></td></tr><tr><td class=3D"dd" align=3D"left" style=
+=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p style=3D"ms=
+o-line-height-alt:150.0%;"></p></td></tr><tr><td class=3D"dd" align=3D"left=
+" style=3D"padding:0px 15px;text-align:left;word-break:break-word;"><p styl=
+e=3D"mso-line-height-alt:150.0%;"></p></td></tr><tr><td align=3D"center" va=
+lign=3D"top" style=3D"font-size:0px;line-height:0px;padding:30px 0px 30px;"=
+ class=3D"dd"><table class=3D"j" role=3D"none" width=3D"50%" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td> &nbsp; </td></=
+tr></table></td></tr></table></td></tr></table></td></tr><tr><td align=3D"c=
+enter" valign=3D"top"><table role=3D"none" width=3D"100%" border=3D"0" cell=
+spacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td><tr><td class=3D"b=
+" align=3D"center" valign=3D"top" bgcolor=3D"#000000" style=3D"padding:0px =
+0px 0px 0px;border-style:solid;border-width: 0px 0px 0px 0px;border-color: =
+#FFFFFF;border-bottom-left-radius:10px;border-bottom-right-radius:10px;"><t=
+able role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddin=
+g=3D"0" align=3D"center"><tr><td align=3D"center" valign=3D"top" bgcolor=3D=
+"#DFD150" style=3D"padding:12px"><table role=3D"none" width=3D"100%" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td><span s=
+tyle=3D"padding-left:1px;"></span></td><td align=3D"center" valign=3D"middl=
+e" width=3D"75" style=3D"width:75px;"><a href=3D"https://elinkf2a.oalanicol=
+as.news/ss/c/u001.t_1idM5Nwiid_nZ6fecF-E2OJA2YbX0eIDKxwxqNwl2Zdg5mPd9WstS4L=
+eNZPBCuu2buC6zu7czZL7wRoRiXT5GJuT9O3DfcYHZYQKJ0jKzAGDfo_bqhMnwvIpPnFrEkhDtS=
+gvfC-FmFK07mMcpCPBdYVzU7vF3PlYCANfwjEao/4l4/nkipVZkoSGm4DUHjNNO6Bg/h4/h001.=
+KNCZnRb6Win2Q-6l7HmuQ6-hkNyLHDkdh5I4IzU4ahk" style=3D"text-decoration:none;=
+"><img width=3D"22" height=3D"22" alt=3D"tw" border=3D"0" style=3D"display:=
+block;max-width:22px;color:light" src=3D"https://media.beehiiv.com/cdn-cgi/=
+image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80/static=
+_assets/x_light.png"/></a></td><td align=3D"center" valign=3D"middle" width=
+=3D"75" style=3D"width:75px;"><a href=3D"https://elinkf2a.oalanicolas.news/=
+ss/c/u001.RpnJ8RAQjmFq6eHg7y87g9JvfLX0GdhHxeZJSUuT9-4EG5FTsLTB1k04Qh1QqspJF=
+m3WM3sb1puCOlXEu4dRmv1roLEkChkSxLce_iK2fCefyTBiwiTg6qNe0BYBV_htT-hSJdVJQ7qb=
+uivFoKUlarWLgBep2MJR-z3zl97DZQjun0ScXWuCnO8WSR7qIEDy/4l4/nkipVZkoSGm4DUHjNN=
+O6Bg/h5/h001.5P2sAXvhJBAVOKHJ9wICptsQDMu63cJEuvXtXBHDjlQ" style=3D"text-dec=
+oration:none;"><img width=3D"22" height=3D"22" alt=3D"ig" border=3D"0" styl=
+e=3D"display:block;max-width:22px;color:light" src=3D"https://media.beehiiv=
+.com/cdn-cgi/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,qualit=
+y=3D80/static_assets/instagram_light.png"/></a></td><td align=3D"center" va=
+lign=3D"middle" width=3D"75" style=3D"width:75px;"><a href=3D"https://elink=
+f2a.oalanicolas.news/ss/c/u001.22b64TcFe5yJE2WmrU5tu5_608VaGZ9xT7KHzYUmnopL=
+fDNOnmhmmV90MGwitKdvwcJ-3J7FUOokzQOA3pZV7Lz8JcMgsoNfVzORtF9U3RHuOHxLXK1d3AK=
+BwPG3NeA7DoinWKHFkvOrubiO81nTrNdk5Iq91XBT2EmJSwZ4X6jT3ltCdBDQpkGPMmCYZE3d/4=
+l4/nkipVZkoSGm4DUHjNNO6Bg/h6/h001.G1lWlJ_-rQBm9tRezDSuYSS80DrxCoWyrJFwGVbf0=
+Fs" style=3D"text-decoration:none;"><img width=3D"22" height=3D"16" alt=3D"=
+yt" border=3D"0" style=3D"display:block;max-width:22px;color:light" src=3D"=
+https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,format=3Dauto,oner=
+ror=3Dredirect,quality=3D80/static_assets/youtube_light.png"/></a></td><td =
+align=3D"center" valign=3D"middle" width=3D"75" style=3D"width:75px;"><a hr=
+ef=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.22b64TcFe5yJE2WmrU5tu17br=
+ZQC_tzQxy3IzYd70-K5Vf7ztWSjWELxHh6_EGy8NUak52ixoOxEYaFrHf2F-s05eC-BDDHHcudd=
+ghhcqMcPc38WEEb-YqKqu0u4jAk9u5zr1yTKhKzFCLSJAAzqnGl08T8_55SW3banjXuMkkNFqVn=
+ipYxVj3f3DGc_56Fb/4l4/nkipVZkoSGm4DUHjNNO6Bg/h7/h001._JlHrsy95UqKWf8wAx0ADh=
+A74KD-0WF-lcjWOjESVg0" style=3D"text-decoration:none;"><img width=3D"22" he=
+ight=3D"22" alt=3D"tk" border=3D"0" style=3D"display:block;max-width:22px;c=
+olor:light" src=3D"https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down=
+,format=3Dauto,onerror=3Dredirect,quality=3D80/static_assets/tiktok_light.p=
+ng"/></a></td><td align=3D"center" valign=3D"middle" width=3D"75" style=3D"=
+width:75px;"><a href=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.22b64Tc=
+Fe5yJE2WmrU5tu8q_McAVwxADSMVCEZifk2Pv5e-CCueZm0uSYXaPKTidLtXZN4X6HC66Q-GxFS=
+9RLBjcW-ImO8SG01X8g-H9uWKr6kQi-8OmLE5UzEC_UNR7bD3wqf92wU9B-uEPt8UuPXXm9dep7=
+8j2_-HU9g14RKcrqK0Q8AAIXUdF0oCp2b82/4l4/nkipVZkoSGm4DUHjNNO6Bg/h8/h001.1n7E=
+ppKC6F46jyLRo6M-6bHAB_-NQojzb4TIJX_syHU" style=3D"text-decoration:none;"><i=
+mg width=3D"22" height=3D"22" alt=3D"in" border=3D"0" style=3D"display:bloc=
+k;max-width:22px;color:light" src=3D"https://media.beehiiv.com/cdn-cgi/imag=
+e/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80/static_ass=
+ets/linkedin_light.png"/></a></td><td><span style=3D"padding-left:1px;"></s=
+pan></td></tr></table></td></tr><tr><td height=3D"10" style=3D"line-height:=
+1px;font-size:1px;height:10px;"> &nbsp; </td></tr><tr><td class=3D"w" align=
+=3D"center" valign=3D"top" style=3D"padding:15px 15px 15px 15px;"><table ro=
+le=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"=
+ align=3D"center"><tr><td align=3D"center" valign=3D"top"><p style=3D"font-=
+family:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;"> Atualize suas=
+ prefer=C3=AAncias de e-mail ou cancele a assinatura <a class=3D"link" href=
+=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.CWIpBERF2dKoCDpHEUiqKTNh3mX=
+Qlu9dblTvoKe5_EDjmgpePk2-CUhFbgBkX3OM3Pf4Y5nI539CAF4slbmmeTQgNB-r-Nomlk4BXT=
+2sY57K93H4up64q8MZ5HOJc-hIy1euDjNG0r6Jj34jYuWcuOtMLcMmwo_aBb6fslUQ5IB70V96Q=
+CQP7mX3ReqFnqPRVQ0suDIoCYxWvR8f1QbYI-NN0THvkThpvbpVvSBglB1IcTxO41MO8U8j7bWE=
+jViuHDyBnh-F0VRjB9b1Thzxy43PWVcxI4Ia9T7hyyhu5hZtn9htg6XIxfBl0h9tas5bi1o5mWi=
+XONMgVZ20pRT80A7TmEYSTWdX1FLJ798CqMVX4-arTTSMAlQTfuIPDTdAdQyRWl_tqNhSnuG3Si=
+OSNYX1XOM2FyR3tbLTIbWBTyFy1P-K8ZPLC7TQD8JCp73dSg8fhofipHei24YXNT9sDPJUZ-KiF=
+DOlaEGdPXubgIjQ3wQ1RsIqusso_G9EhYZFWVMDlt9ne6l0idjQr82fPrvulOmqTov70s78sSbB=
+8ahnNfqvU1oBVmBa7QBDmKCKdlveUnjbbOn85s9ozZkbMBcQeSz7D-rRc-eGP8HZ0iR06ce_abY=
+5UbToQmehJb9XTqUM7tZVhc9qz_YHQrntUC-vE4ixp1W5ZQH9736Ep2AoOwIt37pvEPcPCiITep=
+oVa_Uv4nFfP8pgv65-6QjmYzcVJKpkvpMra9mARN_D6_qg_-1QVhR5HATcfUkL4I1uIXQLsqyqU=
+Mkw0U1a5Y0bmOO6IlpA36caV4RNa7aOylSYUSBgY9VIQpVbf9SGy_h6hCYptukVWcKAmnRZZ3UU=
+Dki8k589RKPtb-VluGsnM8oRo8oE1bi6MESBcY0u-TXDvs7dBiqihhkD9UFh0ToVDd_Hv3QRg__=
+CU0G8SH6i2KU/4l4/nkipVZkoSGm4DUHjNNO6Bg/h9/h001.XaoKdQtanKoFnjz1uoqYzPr4gvA=
+y9NK4ffv7YCqn5oA" style=3D"text-decoration:underline;text-decoration-color:=
+#FFFFFF!important;color:#FFFFFF!important;"> aqui</a></p><p class=3D"copyri=
+ght" style=3D"font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF!importa=
+nt;"> &copy; 2025 Alan Nicolas =E2=99=BE=EF=B8=8F </p><p style=3D"font-fami=
+ly:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;"> Square Corporate =
+Lagoa B<br>Florian=C3=B3polis, SC 88032-005, Brazil </p></td></tr><tr style=
+=3D"display: table-row !important;"><td align=3D"center" valign=3D"top" sty=
+le=3D"padding-top:20px;" style=3D"display:table-cell !important;"><table ro=
+le=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"cente=
+r" style=3D"display:table !important;"><tr style=3D"display:table-row !impo=
+rtant;"><td class=3D"u" align=3D"center" valign=3D"middle" height=3D"32" st=
+yle=3D"height:32px;display:table-cell !important; max-height: 32px !importa=
+nt;margin:0px !important; background-color: #ffffff !important;"><a style=
+=3D"line-height:32px !important;text-decoration:none;display:block !importa=
+nt;" href=3D"https://elinkf2a.oalanicolas.news/ss/c/u001.22b64TcFe5yJE2WmrU=
+5tuz0U8LWpQgPxxf1XmtmAsNsrFJze71yKiZHofgkOxozHyMZvG8xgnacRKuXD4ZIHH8t-mtnep=
+hrDXhy47EvVsADTU6dnuNovIUnKyuw39dpbDQ-Nm1GveKgZe104Eb6-SYq-Ic3OJIuufZvYMDSP=
+Mes/4l4/nkipVZkoSGm4DUHjNNO6Bg/h10/h001.9W-8c83hJlQoIk3LF3TAnfSpQ3M6v3vmHDF=
+l2bXNThg"><img src=3D"https://media.beehiiv.com/output-onlinepngtools.png" =
+width=3D"16" alt=3D"beehiiv logo" style=3D"display:inline-block !important;=
+max-width:16px !important; vertical-align:-3px !important;width: 16px !impo=
+rtant;" border=3D"0"/><span style=3D"padding-left:11px !important;display: =
+inline-block !important;">Alimentado por beehiiv</span></a></td></tr></tabl=
+e></td></tr><tr><td align=3D"left" valign=3D"top" height=3D"2" style=3D"hei=
+ght:2px;"><a href=3D'https://elinkf2a.oalanicolas.news/ss/c/u001.ppz-rGlZNX=
+wjVQ6llbfZlATopwFxONYD-wcBOao5zLWAcWfFT-uLWa2vyfPdaY2RYb1zYA1JxD9f-MLXPPEUb=
+M6EkHG86xJmeFRMWflRyek/4l4/nkipVZkoSGm4DUHjNNO6Bg/h11/h001.cIEdt6TxUQrrenzB=
+M6TUuX43gCWxl1vOJhpSL39X4dM' style=3D"color: #000000 !important; cursor: de=
+fault; font-size: 1px; text-decoration: none;"> Terms of Service </a></td><=
+/tr></table></td></tr></table></td></tr></td></tr></table></td></tr></table=
+></td></tr></table></td></tr></table></div></body></html>
+--ea612a0301b40050dad12be5b3869b5f695d886d578dd639f6ffc34a8074--

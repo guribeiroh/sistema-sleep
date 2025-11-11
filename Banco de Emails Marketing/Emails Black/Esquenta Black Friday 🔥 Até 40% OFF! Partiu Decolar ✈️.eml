@@ -1,0 +1,525 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6674:118:b0:670:f42f:46e5 with SMTP id qk24csp1756960pxc;
+        Mon, 3 Nov 2025 14:02:34 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IH1NHMIZJM3jza0AZr0TKQAymBSoUmMQb2vC9W7cwAp4e51Y9I7GbMv2eLqi4k5ylGuMcqB
+X-Received: by 2002:a05:620a:40c3:b0:88f:aff9:d89d with SMTP id af79cd13be357-8ab9bd5bcf7mr1809186085a.89.1762207238954;
+        Mon, 03 Nov 2025 14:00:38 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762207238; cv=none;
+        d=google.com; s=arc-20240605;
+        b=Oes71ne2Z1eLb1uxBFyQJIhjh1dIi6LRts/ibj75/rD7wybkOwK6ZPdcwDKA8AegeB
+         7X/WKPMASk/q8R5qQQG3j6qL37r8cDhnNlGPdxbaDEuIFmSvcJ5ZnmAEyiUhk9oMAOfW
+         7eX4x2DeaTgfdJ4rJb81OIsLN19hHvUMl49e/4gkkNkSKN+OmL7dJrOjqhuavJcuxMMs
+         0x9Qw8opsg7WZvvu9mf5ZYZcyozflUlPerVo5QsqTlN4+qcjIhtxDj7MmkK2SI9txEKA
+         jFMxfnwzJnG5gFdBCOf+7lyNWO6DNEfBZJ3m0vF30Y/3IDA7IHei93nF0sb8DLZrTaJ0
+         aPqQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=list-unsubscribe:list-unsubscribe-post:precedence:content-id
+         :feedback-id:mime-version:subject:message-id:to:reply-to:from:date
+         :dkim-signature;
+        bh=eCaB5kMtoulOMfKrS5JsKWp+F9w7AsLL9WiCw0Nism8=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=X28jvvUNQJxfhvw2cYPa33g+Q/oSsBdRfEYb2varoSRqQYXFdoOaDmHn691pj8VW63
+         4stATvskdQAVH5G9LwbaxifOD81XQ6RQgiV9i/+ECiyVY1vCM4PCwL7zIrJxLAElDlb1
+         ic9hj7JJsUa9XVUlED+/oXko+WzJquaqgqLDK+JEYDlOGlrsKLWV6iMCJA2pUjYF5aTe
+         dZAMvIUYnqhVf6BaZZcxvP8EvOHMrpcbKT3ZILVd1UZ6T8r2mObl886eDMzhGBadaSZl
+         l3nqjBECY2fRj3EGy33ypcJLc4uICJtloAbcVGfbytaed2BYM0pc71JmUl5v2xFgTWJS
+         E3ZA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@emails.decolar.com header.s=emails header.b=B7xKoUsp;
+       spf=pass (google.com: domain of bounces@emails.decolar.com designates 44.210.62.221 as permitted sender) smtp.mailfrom=bounces@emails.decolar.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=emails.decolar.com
+Return-Path: <bounces@emails.decolar.com>
+Received: from smtp-comm-06.despegar.com (smtp-comm-06.despegar.com. [44.210.62.221])
+        by mx.google.com with ESMTPS id af79cd13be357-8b1478a6874si5318585a.1542.2025.11.03.14.00.38
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 03 Nov 2025 14:00:38 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces@emails.decolar.com designates 44.210.62.221 as permitted sender) client-ip=44.210.62.221;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@emails.decolar.com header.s=emails header.b=B7xKoUsp;
+       spf=pass (google.com: domain of bounces@emails.decolar.com designates 44.210.62.221 as permitted sender) smtp.mailfrom=bounces@emails.decolar.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=emails.decolar.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=emails.decolar.com;
+	s=emails; t=1762207238;
+	bh=eCaB5kMtoulOMfKrS5JsKWp+F9w7AsLL9WiCw0Nism8=;
+	h=Date:From:Reply-To:To:Subject:List-Unsubscribe:From;
+	b=B7xKoUspZBACIMz4qZ7SCx0/tHY7SFfyLH611iknX6YHfhIzZH3DOaal1ShsAiVzI
+	 raH+HG3O1le4XFhbgz1RncmE+iSIJKBNX6ehUnBId7ZRNYCV1NKQxw3Dx560yrZb0v
+	 zJf1lyG2sTc6XR2IpQ693UKEk1j/w4nbxd11LV2c=
+Received: from caronte-4187de64e1f798e8163c9aaf-5645fc99bb-96hcv (ip-10-43-22-167.ec2.internal [10.43.22.167])
+	by e-smtp-comm-06.infra.d (Postfix) with ESMTP id 9344F8AB84
+	for <agenciatdx@gmail.com>; Mon,  3 Nov 2025 22:00:38 +0000 (UTC)
+Date: Mon, 3 Nov 2025 22:00:38 +0000 (UTC)
+From: Decolar <alertas+d@emails.decolar.com>
+Reply-To: Decolar <alertas+br@emails.decolar.com>
+To: agenciatdx@gmail.com
+Message-ID: <f5d14f8a0c054c139d9cba7c0cc2ded6110325@caronte-4187de64e1f798e8163c9aaf-5645fc99bb-96hcv>
+Subject: =?UTF-8?Q?Esquenta_Black_Friday_=F0=9F=94=A5_At?=
+ =?UTF-8?Q?=C3=A9_40%_OFF!_Partiu_Decolar_=E2=9C=88=EF=B8=8F?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed; 
+	boundary="----=_Part_9332766_1571923036.1762207238578"
+x-campaign-id: 8643097
+x-operation-id: f5d14f8a0c054c139d9cba7c0cc2ded6110325
+x-address: agenciatdx@gmail.com
+x-company-id: 1
+Feedback-ID: 8643097:6911a659-c785-4597-87e5-84ef800bdf66:INDUSTRY_EVENT:e-smtp-comm-06.infra.d
+Content-ID: f5d14f8a0c054c139d9cba7c0cc2ded6110325
+Precedence: bulk
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+List-Unsubscribe: <https://www.decolar.com/me/subscriptions-ui/unsubscribe/NjkxMWE2NTktYzc4NS00NTk3LTg3ZTUtODRlZjgwMGJkZjY2IEJSIHNpdGUgTkVXU0xFVFRFUiBmYWxzZSBkZXNwZWdhcg/MC0CFQCFSOJTBZmXDCb1LniQ2PrEgr78RAIUO2V0QJ-YqlsuRqUf82uuuC3WCBA>
+
+------=_Part_9332766_1571923036.1762207238578
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_9332767_484925447.1762207238578"
+
+------=_Part_9332767_484925447.1762207238578
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Esquenta Black Friday =F0=9F=94=A5 At=C3=A9 40% OFF! Partiu Decolar =E2=9C=
+=88=EF=B8=8F
+------=_Part_9332767_484925447.1762207238578
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"u=
+rn:schemas-microsoft-com:office:office" lang=3D"en"><head><title>Voos, Paco=
+tes, Hot=C3=A9is, Passeios, e muito mais!</title><meta http-equiv=3D"Conten=
+t-Type" content=3D"text/html; charset=3Dutf-8"><meta name=3D"viewport" cont=
+ent=3D"width=3Ddevice-width, initial-scale=3D1.0"><!--[if mso]><xml><w:Word=
+Document xmlns:w=3D"urn:schemas-microsoft-com:office:word"><w:DontUseAdvanc=
+edTypographyReadingMail/></w:WordDocument><o:OfficeDocumentSettings><o:Pixe=
+lsPerInch>96</o:PixelsPerInch><o:AllowPNG/></o:OfficeDocumentSettings></xml=
+><![endif]--><style>*{box-sizing:border-box}body{margin:0;padding:0}a[x-app=
+le-data-detectors]{color:inherit !important;text-decoration:inherit !import=
+ant}#MessageViewBody a{color:inherit;text-decoration:none}p{line-height:inh=
+erit}.desktop_hide,.desktop_hide table{mso-hide:all;display:none;max-height=
+:0;overflow:hidden}.image_block img+div{display:none}sup,sub{font-size:75%;=
+line-height:0}@media(max-width:620px){.desktop_hide table.icons-outer{displ=
+ay:inline-table !important}.image_block div.fullWidth{max-width:100% !impor=
+tant}.mobile_hide{display:none}.row-content{width:100% !important}.stack .c=
+olumn{width:100%;display:block}.mobile_hide{min-height:0;max-height:0;max-w=
+idth:0;overflow:hidden;font-size:0}.desktop_hide,.desktop_hide table{displa=
+y:table !important;max-height:none !important}.row-2 .column-1 .block-1.ima=
+ge_block td.pad,.row-3 .column-1 .block-1.image_block td.pad,.row-3 .column=
+-2 .block-1.image_block td.pad,.row-4 .column-1 .block-1.image_block td.pad=
+,.row-4 .column-2 .block-1.image_block td.pad,.row-5 .column-1 .block-1.ima=
+ge_block td.pad,.row-5 .column-2 .block-1.image_block td.pad{padding:0 !imp=
+ortant}.row-6 .column-1 .block-1.button_block td.pad{padding:10px 15px 0 !i=
+mportant}.row-6 .column-1 .block-1.button_block span{line-height:30px !impo=
+rtant}.row-6 .column-1 .block-1.button_block .alignment .button{width:85% !=
+important}}</style><!--[if mso ]><style>sup,sub{font-size:100% !important}s=
+up{mso-text-raise:10%}sub{mso-text-raise:-10%}</style><![endif]--></head><b=
+ody class=3D"body" style=3D"background-color: #eeeeee; margin: 0; padding: =
+0; -webkit-text-size-adjust: none; text-size-adjust: none;"><table class=3D=
+"nl-container" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace:=
+ 0pt; background-color: #eeeeee;"><tbody><tr><td><table class=3D"row row-1"=
+ align=3D"center" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt;"><tbody><tr><td><table class=3D"row-content stack" align=3D"center=
+" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" st=
+yle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #fff=
+fff; color: #000000; width: 600px; margin: 0 auto;" width=3D"600"><tbody><t=
+r><td class=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace: 0=
+pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-ali=
+gn: top;"><table class=3D"image_block block-1" width=3D"100%" border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-tabl=
+e-lspace: 0pt; mso-table-rspace: 0pt;"><tr><td class=3D"pad" style=3D"paddi=
+ng-bottom:10px;padding-left:20px;padding-right:20px;padding-top:15px;width:=
+100%;"><div class=3D"alignment" align=3D"left"><div style=3D"max-width: 120=
+px;"><a href=3D"https://www.decolar.com/emtm/lt?u=3D%3Fsource%3Dlogo%26utm_=
+source%3Dindustry_event%26utm_medium%3Demail%26utm_campaign%3DBR_D_03_11_W4=
+5_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND%26clt_n%3De%26clt_c%3DBR_D_03_1=
+1_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&p=3Ds&cid=3D8643097&clt_com=
+tipo=3Dindustry_event&clt_n=3De&company_id=3D1&clt_emsgid=3Df5d14f8a0c054c1=
+39d9cba7c0cc2ded6110325&key=3DUT81AK9JAFEGJ4D69OVO6J673E&ltype=3Dsell&clt_c=
+=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL&cc=3DBR&cm=3DBR_D_03_=
+11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&etype=3Dmanual&pr=3DG" tar=
+get=3D"_blank"><img src=3D"https://media.staticontent.com/media/pictures/73=
+5f1193-ea91-40cb-af57-82978d409511" style=3D"display: block; height: auto; =
+border: 0; width: 100%;" width=3D"120" alt=3D"Decolar" title=3D"Decolar" he=
+ight=3D"auto"></a></div></div></td></tr></table><table class=3D"html_block =
+block-2" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt;"=
+><tr><td class=3D"pad"><div style=3D"font-family:Arial, Helvetica Neue, Hel=
+vetica, sans-serif;text-align:center;" align=3D"center"><img height=3D"1" w=
+idth=3D"1" style=3D"font-size:0; line-height:0; display:block;"  src=3D"htt=
+ps://www.decolar.com/emt-service/op?clt_emsgid=3Df5d14f8a0c054c139d9cba7c0c=
+c2ded6110325&cid=3D8643097&company_id=3D1" /><div id=3D"campaign-approval-t=
+ag"></div><div id=3D"company-despegar"></div></div></td></tr></table></td><=
+/tr></tbody></table></td></tr></tbody></table><table class=3D"row row-2" al=
+ign=3D"center" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace:=
+ 0pt;"><tbody><tr><td><table class=3D"row-content stack" align=3D"center" b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=
+=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #fa503f=
+; border-radius: 20px 20px 0 0; color: #000000; width: 600px; margin: 0 aut=
+o;" width=3D"600"><tbody><tr><td class=3D"column column-1" width=3D"100%" s=
+tyle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; tex=
+t-align: left; vertical-align: top;"><table class=3D"image_block block-1" w=
+idth=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pres=
+entation" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt;"><tr><td c=
+lass=3D"pad" style=3D"width:100%;padding-right:0px;padding-left:0px;"><div =
+class=3D"alignment" align=3D"center"><div class=3D"fullWidth" style=3D"max-=
+width: 600px;"><a href=3D"https://www.decolar.com/emtm/lt?u=3D%2Fblack-frid=
+ay%3Fsource%3Dheader%26utm_source%3Dindustry_event%26utm_medium%3Demail%26u=
+tm_campaign%3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND%26cl=
+t_n%3De%26clt_c%3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&=
+p=3Ds&cid=3D8643097&clt_comtipo=3Dindustry_event&clt_n=3De&company_id=3D1&c=
+lt_emsgid=3Df5d14f8a0c054c139d9cba7c0cc2ded6110325&key=3DUT81AK9JAFEGJ4D69O=
+VO6J673E&ltype=3Dsell&clt_c=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_=
+EMAIL&cc=3DBR&cm=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND=
+&etype=3Dmanual&pr=3DG" target=3D"_blank"><img src=3D"https://media.statico=
+ntent.com/media/pictures/16a34950-a568-49fb-a784-90c35b7bb45e" style=3D"dis=
+play: block; height: auto; border: 0; width: 100%; border-radius: 20px 20px=
+ 0px 0px;" width=3D"600" alt=3D"Esquenta Black Friday com at=C3=A9 40% OFF"=
+ title=3D"Esquenta Black Friday com at=C3=A9 40% OFF" height=3D"auto"></a><=
+/div></div></td></tr></table></td></tr></tbody></table></td></tr></tbody></=
+table><table class=3D"row row-3" align=3D"center" width=3D"100%" border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; background-color: #eeeeee;"><tbody=
+><tr><td><table class=3D"row-content" align=3D"center" border=3D"0" cellpad=
+ding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspac=
+e: 0pt; mso-table-rspace: 0pt; background-color: #18007e; border-left: 10px=
+ solid transparent; border-radius: 0; border-right: 10px solid transparent;=
+ color: #000000; width: 600px; margin: 0 auto;" width=3D"600"><tbody><tr><t=
+d class=3D"column column-1" width=3D"50%" style=3D"mso-table-lspace: 0pt; m=
+so-table-rspace: 0pt; font-weight: 400; text-align: left; border-bottom: 5p=
+x solid #18007e; border-left: 5px solid #18007e; border-right: 5px solid #1=
+8007e; border-top: 5px solid #18007e; padding-bottom: 5px; padding-top: 10p=
+x; vertical-align: top; border-radius: 20px;"><table class=3D"image_block b=
+lock-1" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt;">=
+<tr><td class=3D"pad" style=3D"width:100%;"><div class=3D"alignment" align=
+=3D"center"><div style=3D"max-width: 280px;"><a href=3D"https://www.decolar=
+.com/emtm/lt?u=3D%2Fblack-friday%3Fhighlight%3Dem-familia%26source%3Dcaixa1=
+%26utm_source%3Dindustry_event%26utm_medium%3Demail%26utm_campaign%3DBR_D_0=
+3_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND%26clt_n%3De%26clt_c%3DBR=
+_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&p=3Ds&cid=3D8643097&=
+clt_comtipo=3Dindustry_event&clt_n=3De&company_id=3D1&clt_emsgid=3Df5d14f8a=
+0c054c139d9cba7c0cc2ded6110325&key=3DUT81AK9JAFEGJ4D69OVO6J673E&ltype=3Dsel=
+l&clt_c=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL&cc=3DBR&cm=3DB=
+R_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&etype=3Dmanual&pr=
+=3DG" target=3D"_blank"><img src=3D"https://media.staticontent.com/media/pi=
+ctures/63f5c85f-2cf3-4605-a701-8e6412f78275" style=3D"display: block; heigh=
+t: auto; border: 0; width: 100%; border-radius: 15px;" width=3D"280" alt=3D=
+"Pacotes de viagem com at=C3=A9 40% OFF" title=3D"Pacotes de viagem com at=
+=C3=A9 40% OFF" height=3D"auto"></a></div></div></td></tr></table></td><td =
+class=3D"column column-2" width=3D"50%" style=3D"mso-table-lspace: 0pt; mso=
+-table-rspace: 0pt; font-weight: 400; text-align: left; border-bottom: 5px =
+solid #18007e; border-left: 5px solid #18007e; border-right: 5px solid #180=
+07e; border-top: 5px solid #18007e; padding-bottom: 5px; padding-top: 10px;=
+ vertical-align: top; border-radius: 20px;"><table class=3D"image_block blo=
+ck-1" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt;"><=
+tr><td class=3D"pad" style=3D"width:100%;"><div class=3D"alignment" align=
+=3D"center"><div style=3D"max-width: 280px;"><a href=3D"https://www.decolar=
+.com/emtm/lt?u=3D%2Fblack-friday%3Fhighlight%3DMSPO0228%26source%3Dcaixa2%2=
+6utm_source%3Dindustry_event%26utm_medium%3Demail%26utm_campaign%3DBR_D_03_=
+11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND%26clt_n%3De%26clt_c%3DBR_D=
+_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&p=3Ds&cid=3D8643097&cl=
+t_comtipo=3Dindustry_event&clt_n=3De&company_id=3D1&clt_emsgid=3Df5d14f8a0c=
+054c139d9cba7c0cc2ded6110325&key=3DUT81AK9JAFEGJ4D69OVO6J673E&ltype=3Dsell&=
+clt_c=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL&cc=3DBR&cm=3DBR_=
+D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&etype=3Dmanual&pr=3DG=
+" target=3D"_blank"><img src=3D"https://media.staticontent.com/media/pictur=
+es/a865b7c4-dee3-4ba5-a6e9-1bd3f7b3a2e6" style=3D"display: block; height: a=
+uto; border: 0; width: 100%; border-radius: 15px;" width=3D"280" alt=3D"Voo=
+s Internacionais com at=C3=A9 R$300 OFF" title=3D"Voos Internacionais com a=
+t=C3=A9 R$300 OFF" height=3D"auto"></a></div></div></td></tr></table></td><=
+/tr></tbody></table></td></tr></tbody></table><table class=3D"row row-4" al=
+ign=3D"center" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace:=
+ 0pt; background-color: #eeeeee;"><tbody><tr><td><table class=3D"row-conten=
+t" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; ba=
+ckground-color: #18007e; border-left: 10px solid transparent; border-radius=
+: 0; border-right: 10px solid transparent; color: #000000; width: 600px; ma=
+rgin: 0 auto;" width=3D"600"><tbody><tr><td class=3D"column column-1" width=
+=3D"50%" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight=
+: 400; text-align: left; border-bottom: 5px solid #18007e; border-left: 5px=
+ solid #18007e; border-right: 5px solid #18007e; border-top: 5px solid #180=
+07e; padding-top: 5px; vertical-align: top; border-radius: 20px;"><table cl=
+ass=3D"image_block block-1" width=3D"100%" border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-=
+table-rspace: 0pt;"><tr><td class=3D"pad" style=3D"width:100%;padding-right=
+:0px;padding-left:0px;"><div class=3D"alignment" align=3D"center"><div clas=
+s=3D"fullWidth" style=3D"max-width: 280px;"><a href=3D"https://www.decolar.=
+com/emtm/lt?u=3D%2Fblack-friday%3Fhighlight%3DMSMF0503%26source%3Dcaixa3%26=
+utm_source%3Dindustry_event%26utm_medium%3Demail%26utm_campaign%3DBR_D_03_1=
+1_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND%26clt_n%3De%26clt_c%3DBR_D_=
+03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&p=3Ds&cid=3D8643097&clt=
+_comtipo=3Dindustry_event&clt_n=3De&company_id=3D1&clt_emsgid=3Df5d14f8a0c0=
+54c139d9cba7c0cc2ded6110325&key=3DUT81AK9JAFEGJ4D69OVO6J673E&ltype=3Dsell&c=
+lt_c=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL&cc=3DBR&cm=3DBR_D=
+_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&etype=3Dmanual&pr=3DG"=
+ target=3D"_blank"><img src=3D"https://media.staticontent.com/media/picture=
+s/13e95a3c-f2e6-412a-9cfe-4cdadfa59e2a" style=3D"display: block; height: au=
+to; border: 0; width: 100%; border-radius: 15px;" width=3D"280" alt=3D"Ingr=
+essos Universal Orlando Resort a partir de 6x R$ 478" title=3D"Ingressos Un=
+iversal Orlando Resort a partir de 6x R$ 478" height=3D"auto"></a></div></d=
+iv></td></tr></table></td><td class=3D"column column-2" width=3D"50%" style=
+=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-al=
+ign: left; border-bottom: 5px solid #18007e; border-left: 5px solid #18007e=
+; border-right: 5px solid #18007e; border-top: 5px solid #18007e; padding-t=
+op: 5px; vertical-align: top; border-radius: 20px;"><table class=3D"image_b=
+lock block-1" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" role=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace: =
+0pt;"><tr><td class=3D"pad" style=3D"width:100%;padding-right:0px;padding-l=
+eft:0px;"><div class=3D"alignment" align=3D"center"><div class=3D"fullWidth=
+" style=3D"max-width: 280px;"><a href=3D"https://www.decolar.com/emtm/lt?u=
+=3D%2Fblack-friday%3Fhighlight%3DMSPO0123%26source%3Dcaixa4%26utm_source%3D=
+industry_event%26utm_medium%3Demail%26utm_campaign%3DBR_D_03_11_W45_PARTIU_=
+DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND%26clt_n%3De%26clt_c%3DBR_D_03_11_W45_PAR=
+TIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&p=3Ds&cid=3D8643097&clt_comtipo=3Din=
+dustry_event&clt_n=3De&company_id=3D1&clt_emsgid=3Df5d14f8a0c054c139d9cba7c=
+0cc2ded6110325&key=3DUT81AK9JAFEGJ4D69OVO6J673E&ltype=3Dsell&clt_c=3DBR_D_0=
+3_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL&cc=3DBR&cm=3DBR_D_03_11_W45_PA=
+RTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&etype=3Dmanual&pr=3DG" target=3D"_b=
+lank"><img src=3D"https://media.staticontent.com/media/pictures/1a4fa4ed-ec=
+44-4867-8a5a-0fd703af1d12" style=3D"display: block; height: auto; border: 0=
+; width: 100%; border-radius: 15px;" width=3D"280" alt=3D"Hotel Macei=C3=B3=
+ a partir de 6x R$ 46" title=3D"Hotel Macei=C3=B3 a partir de 6x R$ 46" hei=
+ght=3D"auto"></a></div></div></td></tr></table></td></tr></tbody></table></=
+td></tr></tbody></table><table class=3D"row row-5" align=3D"center" width=
+=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presenta=
+tion" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-col=
+or: #eeeeee;"><tbody><tr><td><table class=3D"row-content" align=3D"center" =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" styl=
+e=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #18007=
+e; border-left: 10px solid transparent; border-radius: 0; border-right: 10p=
+x solid transparent; color: #000000; width: 600px; margin: 0 auto;" width=
+=3D"600"><tbody><tr><td class=3D"column column-1" width=3D"50%" style=3D"ms=
+o-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: l=
+eft; border-bottom: 5px solid #18007e; border-left: 5px solid #18007e; bord=
+er-right: 5px solid #18007e; border-top: 5px solid #18007e; padding-top: 5p=
+x; vertical-align: top; border-radius: 20px;"><table class=3D"image_block b=
+lock-1" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt;">=
+<tr><td class=3D"pad" style=3D"width:100%;padding-right:0px;padding-left:0p=
+x;"><div class=3D"alignment" align=3D"center"><div class=3D"fullWidth" styl=
+e=3D"max-width: 280px;"><a href=3D"https://www.decolar.com/emtm/lt?u=3D%2Fb=
+lack-friday%3Fhighlight%3DMSPO0193%26source%3Dcaixa5%26utm_source%3Dindustr=
+y_event%26utm_medium%3Demail%26utm_campaign%3DBR_D_03_11_W45_PARTIU_DECOLAR=
+_ESQUENTA_BLACK_EMAIL_BRAND%26clt_n%3De%26clt_c%3DBR_D_03_11_W45_PARTIU_DEC=
+OLAR_ESQUENTA_BLACK_EMAIL_BRAND&p=3Ds&cid=3D8643097&clt_comtipo=3Dindustry_=
+event&clt_n=3De&company_id=3D1&clt_emsgid=3Df5d14f8a0c054c139d9cba7c0cc2ded=
+6110325&key=3DUT81AK9JAFEGJ4D69OVO6J673E&ltype=3Dsell&clt_c=3DBR_D_03_11_W4=
+5_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL&cc=3DBR&cm=3DBR_D_03_11_W45_PARTIU_DE=
+COLAR_ESQUENTA_BLACK_EMAIL_BRAND&etype=3Dmanual&pr=3DG" target=3D"_blank"><=
+img src=3D"https://media.staticontent.com/media/pictures/ae3f8138-c901-462c=
+-81e2-23e0626defff" style=3D"display: block; height: auto; border: 0; width=
+: 100%; border-radius: 15px;" width=3D"280" alt=3D"Hotel Gramado a partir d=
+e 6x R$ 46" title=3D"Hotel Gramado a partir de 6x R$ 46" height=3D"auto"></=
+a></div></div></td></tr></table></td><td class=3D"column column-2" width=3D=
+"50%" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 4=
+00; text-align: left; border-bottom: 5px solid #18007e; border-left: 5px so=
+lid #18007e; border-right: 5px solid #18007e; border-top: 5px solid #18007e=
+; padding-top: 5px; vertical-align: top; border-radius: 20px;"><table class=
+=3D"image_block block-1" width=3D"100%" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-tab=
+le-rspace: 0pt;"><tr><td class=3D"pad" style=3D"width:100%;padding-right:0p=
+x;padding-left:0px;"><div class=3D"alignment" align=3D"center"><div class=
+=3D"fullWidth" style=3D"max-width: 280px;"><a href=3D"https://www.decolar.c=
+om/emtm/lt?u=3D%2Fblack-friday%3Fhighlight%3DMSMF0666%26source%3Dcaixa6%26u=
+tm_source%3Dindustry_event%26utm_medium%3Demail%26utm_campaign%3DBR_D_03_11=
+_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND%26clt_n%3De%26clt_c%3DBR_D_0=
+3_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&p=3Ds&cid=3D8643097&clt_=
+comtipo=3Dindustry_event&clt_n=3De&company_id=3D1&clt_emsgid=3Df5d14f8a0c05=
+4c139d9cba7c0cc2ded6110325&key=3DUT81AK9JAFEGJ4D69OVO6J673E&ltype=3Dsell&cl=
+t_c=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL&cc=3DBR&cm=3DBR_D_=
+03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&etype=3Dmanual&pr=3DG" =
+target=3D"_blank"><img src=3D"https://media.staticontent.com/media/pictures=
+/b7e519dc-9e3b-4393-a232-e5d1d7bbebe5" style=3D"display: block; height: aut=
+o; border: 0; width: 100%; border-radius: 15px;" width=3D"280" alt=3D"Pacot=
+e Vit=C3=B3ria a partir de 12x de R$46" title=3D"Pacote Vit=C3=B3ria a part=
+ir de 12x de R$46" height=3D"auto"></a></div></div></td></tr></table></td><=
+/tr></tbody></table></td></tr></tbody></table><table class=3D"row row-6" al=
+ign=3D"center" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace:=
+ 0pt; background-size: auto;"><tbody><tr><td><table class=3D"row-content st=
+ack" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; ba=
+ckground-size: auto; background-color: #18007e; border-radius: 0 0 20px 20p=
+x; color: #000000; width: 600px; margin: 0 auto;" width=3D"600"><tbody><tr>=
+<td class=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align=
+: top;"><table class=3D"button_block block-1" width=3D"100%" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table=
+-lspace: 0pt; mso-table-rspace: 0pt;"><tr><td class=3D"pad" style=3D"paddin=
+g-bottom:5px;padding-left:15px;padding-right:15px;padding-top:10px;text-ali=
+gn:center;"><div class=3D"alignment" align=3D"center"><a href=3D"https://ww=
+w.decolar.com/emtm/lt?u=3D%2Fblack-friday%3Fsource%3Dvermais%26utm_source%3=
+Dindustry_event%26utm_medium%3Demail%26utm_campaign%3DBR_D_03_11_W45_PARTIU=
+_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND%26clt_n%3De%26clt_c%3DBR_D_03_11_W45_PA=
+RTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&p=3Ds&cid=3D8643097&clt_comtipo=3Di=
+ndustry_event&clt_n=3De&company_id=3D1&clt_emsgid=3Df5d14f8a0c054c139d9cba7=
+c0cc2ded6110325&key=3DUT81AK9JAFEGJ4D69OVO6J673E&ltype=3Dsell&clt_c=3DBR_D_=
+03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL&cc=3DBR&cm=3DBR_D_03_11_W45_P=
+ARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&etype=3Dmanual&pr=3DG" target=3D"_=
+blank" style=3D"color:#18007e;text-decoration:none;"><!--[if mso]><v:roundr=
+ect xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:w=3D"urn:schemas-micros=
+oft-com:office:word" href=3D"https://www.decolar.com/emtm/lt?u=3D%2Fblack-f=
+riday%3Fsource%3Dvermais%26utm_source%3Dindustry_event%26utm_medium%3Demail=
+%26utm_campaign%3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND%=
+26clt_n%3De%26clt_c%3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BR=
+AND&p=3Ds&cid=3D8643097&clt_comtipo=3Dindustry_event&clt_n=3De&company_id=
+=3D1&clt_emsgid=3Df5d14f8a0c054c139d9cba7c0cc2ded6110325&key=3DUT81AK9JAFEG=
+J4D69OVO6J673E&ltype=3Dsell&clt_c=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_=
+BLACK_EMAIL&cc=3DBR&cm=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL=
+_BRAND&etype=3Dmanual&pr=3DG" style=3D"height:43px;width:227px;v-text-ancho=
+r:middle;" arcsize=3D"94%" fillcolor=3D"#adeddd"><v:stroke dashstyle=3D"Sol=
+id" weight=3D"0px" color=3D"#8a3b8f"/><w:anchorlock/><v:textbox inset=3D"0p=
+x,0px,0px,0px"><center dir=3D"false" style=3D"color:#18007e;font-family:Ari=
+al, sans-serif;font-size:15px"><![endif]--><span class=3D"button" style=3D"=
+background-color: #adeddd; mso-shading: transparent; border-bottom: 0px sol=
+id #8a3b8f; border-left: 0px solid #8a3b8f; border-radius: 40px; border-rig=
+ht: 0px solid #8a3b8f; border-top: 0px solid #8a3b8f; color: #18007e; displ=
+ay: inline-block; font-family: Arial, 'Helvetica Neue', Helvetica, sans-ser=
+if; font-size: 15px; font-weight: 700; mso-border-alt: none; padding-bottom=
+: 7px; padding-top: 7px; padding-left: 25px; padding-right: 25px; text-alig=
+n: center; width: 40%; word-break: keep-all; letter-spacing: normal;"><span=
+ style=3D"word-break: break-word; line-height: 30px;">Ver mais ofertas</spa=
+n></span><!--[if mso]></center></v:textbox></v:roundrect><![endif]--></a></=
+div></td></tr></table><div class=3D"spacer_block block-2" style=3D"height:1=
+5px;line-height:15px;font-size:1px;">&#8202;</div></td></tr></tbody></table=
+></td></tr></tbody></table><table class=3D"row row-7" align=3D"center" widt=
+h=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"present=
+ation" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-si=
+ze: auto;"><tbody><tr><td><table class=3D"row-content stack" align=3D"cente=
+r" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" s=
+tyle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-size: auto=
+; border-radius: 0 0 10px 10px; color: #000000; width: 600px; margin: 0 aut=
+o;" width=3D"600"><tbody><tr><td class=3D"column column-1" width=3D"100%" s=
+tyle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; tex=
+t-align: left; vertical-align: top;"><div class=3D"spacer_block block-1" st=
+yle=3D"height:10px;line-height:10px;font-size:1px;">&#8202;</div></td></tr>=
+</tbody></table></td></tr></tbody></table><table class=3D"row row-8" align=
+=3D"center" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ role=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t;"><tbody><tr><td><table class=3D"row-content stack" align=3D"center" bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D=
+"mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #ffffff; b=
+order-radius: 10px; color: #000000; width: 600px; margin: 0 auto;" width=3D=
+"600"><tbody><tr><td class=3D"column column-1" width=3D"100%" style=3D"mso-=
+table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: lef=
+t; vertical-align: top;"><table class=3D"icons_block block-1" width=3D"100%=
+" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" st=
+yle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; text-align: left; line=
+-height: 0;"><tr><td class=3D"pad" style=3D"vertical-align: middle; color: =
+#000000; font-family: inherit; font-size: 14px; font-weight: 400; padding-b=
+ottom: 5px; padding-left: 20px; padding-right: 20px; padding-top: 20px; tex=
+t-align: left;"><table class=3D"icons-outer" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; display: inline-table;"><tr><td style=3D"vertical-align: middle; t=
+ext-align: center; padding-top: 2px; padding-bottom: 2px; padding-left: 2px=
+; padding-right: 2px;"><a href=3D"https://www.instagram.com/decolar/" targe=
+t=3D"_blank" style=3D"text-decoration: none;"><img class=3D"icon" src=3D"ht=
+tps://media.staticontent.com/media/pictures/5c3587e6-af6a-4747-b70e-cbbe402=
+12236" alt=3D"IG" height=3D"auto" width=3D"32" align=3D"center" style=3D"di=
+splay: block; height: auto; margin: 0 auto; border: 0;"></a></td><td style=
+=3D"vertical-align: middle; text-align: center; padding-top: 2px; padding-b=
+ottom: 2px; padding-left: 2px; padding-right: 2px;"><a href=3D"https://www.=
+decolar.com/emt-service/lt?u=3Dhttps%3A%2F%2Fwww.tiktok.com%2F%40decolar.br=
+&p=3Ds&cid=3D8643097&clt_comtipo=3Dindustry_event&clt_n=3De&company_id=3D1&=
+clt_emsgid=3Df5d14f8a0c054c139d9cba7c0cc2ded6110325&s=3DMCwCFHCMnkE28qZ8PFT=
+iSOWnirw0nFqLAhR_hgGGUjSPXDCT2FBp3i-YWWcjcw&clt_c=3DBR_D_03_11_W45_PARTIU_D=
+ECOLAR_ESQUENTA_BLACK_EMAIL&cc=3DBR&cm=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQU=
+ENTA_BLACK_EMAIL_BRAND&etype=3Dmanual&pr=3DG" target=3D"_self" style=3D"tex=
+t-decoration: none;"><img class=3D"icon" src=3D"https://media.staticontent.=
+com/media/pictures/861b531e-0505-49d1-b92d-7faa10bd6b8b" alt=3D"Tiktok" hei=
+ght=3D"auto" width=3D"32" align=3D"center" style=3D"display: block; height:=
+ auto; margin: 0 auto; border: 0;"></a></td><td style=3D"vertical-align: mi=
+ddle; text-align: center; padding-top: 2px; padding-bottom: 2px; padding-le=
+ft: 2px; padding-right: 2px;"><a href=3D"https://www.decolar.com/emt-servic=
+e/lt?u=3Dhttps%3A%2F%2Fwww.youtube.com%2F%40decolar&p=3Ds&cid=3D8643097&clt=
+_comtipo=3Dindustry_event&clt_n=3De&company_id=3D1&clt_emsgid=3Df5d14f8a0c0=
+54c139d9cba7c0cc2ded6110325&s=3DMC0CFQCKrP_UJ4fnd72sVmByQzDIvIfQVAIUXqRurCW=
+nm64Mjj5Q-p-YLnIoZMQ&clt_c=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_E=
+MAIL&cc=3DBR&cm=3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&=
+etype=3Dmanual&pr=3DG" target=3D"_self" style=3D"text-decoration: none;"><i=
+mg class=3D"icon" src=3D"https://media.staticontent.com/media/pictures/ca1e=
+adfa-d5cc-400f-ab0a-c7d5f728dec5" alt=3D"Youtube" height=3D"auto" width=3D"=
+32" align=3D"center" style=3D"display: block; height: auto; margin: 0 auto;=
+ border: 0;"></a></td><td style=3D"vertical-align: middle; text-align: cent=
+er; padding-top: 2px; padding-bottom: 2px; padding-left: 2px; padding-right=
+: 2px;"><a href=3D"https://www.facebook.com/decolar" target=3D"_blank" styl=
+e=3D"text-decoration: none;"><img class=3D"icon" src=3D"https://media.stati=
+content.com/media/pictures/3ad3ec7f-47cd-40eb-97ef-ef90724cc0f8" alt=3D"FB"=
+ height=3D"auto" width=3D"32" align=3D"center" style=3D"display: block; hei=
+ght: auto; margin: 0 auto; border: 0;"></a></td></tr></table></td></tr></ta=
+ble><table class=3D"paragraph_block block-2" width=3D"100%" border=3D"0" ce=
+llpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-=
+lspace: 0pt; mso-table-rspace: 0pt; word-break: break-word;"><tr><td class=
+=3D"pad" style=3D"padding-bottom:20px;padding-left:20px;padding-right:20px;=
+padding-top:5px;"><div style=3D"color:#aaaaaa;direction:ltr;font-family:Ari=
+al, 'Helvetica Neue', Helvetica, sans-serif;font-size:14px;font-weight:400;=
+letter-spacing:0px;line-height:1.2;text-align:left;mso-line-height-alt:17px=
+;"><p style=3D"margin: 0;">Equipe Decolar</p></div></td></tr></table></td><=
+/tr></tbody></table></td></tr></tbody></table><table class=3D"row row-9" al=
+ign=3D"center" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"mso-table-lspace: 0pt; mso-table-rspace:=
+ 0pt;"><tbody><tr><td><table class=3D"row-content stack" align=3D"center" b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=
+=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #e9eaee=
+; color: #000000; width: 600px; margin: 0 auto;" width=3D"600"><tbody><tr><=
+td class=3D"column column-1" width=3D"100%" style=3D"mso-table-lspace: 0pt;=
+ mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align:=
+ top;"><table class=3D"text_block block-1" width=3D"100%" border=3D"0" cell=
+padding=3D"20" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-l=
+space: 0pt; mso-table-rspace: 0pt; word-break: break-word;"><tr><td class=
+=3D"pad"><div style=3D"font-family: sans-serif"><div class style=3D"font-si=
+ze: 12px; font-family: Arial, Helvetica Neue, Helvetica, sans-serif; mso-li=
+ne-height-alt: 14.399999999999999px; color: #6a6a6f; line-height: 1.2;"><p =
+style=3D"margin: 0; mso-line-height-alt: 14.399999999999999px;"><a href=3D"=
+https://www.decolar.com/emt-service/lt?u=3D%2Fme%2Fsubscriptions-ui%2Funsub=
+scribe%2FNjkxMWE2NTktYzc4NS00NTk3LTg3ZTUtODRlZjgwMGJkZjY2IEJSIHNpdGUgTkVXU0=
+xFVFRFUiBmYWxzZSBkZXNwZWdhcg%3Fs%3DMC0CFQCFSOJTBZmXDCb1LniQ2PrEgr78RAIUO2V0=
+QJ-YqlsuRqUf82uuuC3WCBA%26utm_source%3Dindustry_event%26utm_medium%3Demail%=
+26utm_campaign%3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND%2=
+6clt_n%3De%26clt_c%3DBR_D_03_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRA=
+ND&p=3Ds&cid=3D8643097&clt_comtipo=3Dindustry_event&clt_n=3De&company_id=3D=
+1&clt_emsgid=3Df5d14f8a0c054c139d9cba7c0cc2ded6110325&clt_c=3DBR_D_03_11_W4=
+5_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL&cc=3DBR&cm=3DBR_D_03_11_W45_PARTIU_DE=
+COLAR_ESQUENTA_BLACK_EMAIL_BRAND&etype=3Dmanual&pr=3DG" target=3D"_blank" s=
+tyle=3D"text-decoration: underline; color: #0050d0;" rel=3D"noopener">Cance=
+lar assinatura | Voc=C3=AA deseja parar de receber nossas promo=C3=A7=C3=B5=
+es?&nbsp;</a></p></div></div></td></tr></table></td></tr></tbody></table></=
+td></tr></tbody></table><table class=3D"row row-10" align=3D"center" width=
+=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presenta=
+tion" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt;"><tbody><tr><t=
+d><table class=3D"row-content stack" align=3D"center" border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace=
+: 0pt; mso-table-rspace: 0pt; color: #000000; width: 600px; margin: 0 auto;=
+" width=3D"600"><tbody><tr><td class=3D"column column-1" width=3D"100%" sty=
+le=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-=
+align: left; padding-bottom: 5px; padding-top: 5px; vertical-align: top;"><=
+table class=3D"text_block block-1" width=3D"100%" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"mso-table-lspace: 0=
+pt; mso-table-rspace: 0pt; word-break: break-word;"><tr><td class=3D"pad" s=
+tyle=3D"padding-bottom:20px;padding-left:20px;padding-right:20px;padding-to=
+p:5px;"><div style=3D"font-family: sans-serif"><div class style=3D"font-siz=
+e: 12px; font-family: Arial, Helvetica Neue, Helvetica, sans-serif; mso-lin=
+e-height-alt: 14.399999999999999px; color: #6a6a6f; line-height: 1.2;"><p d=
+ir=3D"ltr" style=3D"margin: 0; mso-line-height-alt: 14.399999999999999px;">=
+DECOLAR.COM LTDA. Alameda Grajau, 219 - 2 andar - Alphaville Centro Industr=
+ial e Empresarial.</p><p dir=3D"ltr" style=3D"margin: 0; mso-line-height-al=
+t: 14.399999999999999px;"><br><a href=3D"https://www.decolar.com/emtm/lt?u=
+=3D%2Fofertas-de-viagens%2Fpromocoes-vigentes-campanhas-set%3Futm_source%3D=
+industry_event%26utm_medium%3Demail%26utm_campaign%3DBR_D_03_11_W45_PARTIU_=
+DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND%26clt_n%3De%26clt_c%3DBR_D_03_11_W45_PAR=
+TIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&p=3Ds&cid=3D8643097&clt_comtipo=3Din=
+dustry_event&clt_n=3De&company_id=3D1&clt_emsgid=3Df5d14f8a0c054c139d9cba7c=
+0cc2ded6110325&key=3DUT81AK9JAFEGJ4D69OVO6J673E&ltype=3Dsell&clt_c=3DBR_D_0=
+3_11_W45_PARTIU_DECOLAR_ESQUENTA_BLACK_EMAIL&cc=3DBR&cm=3DBR_D_03_11_W45_PA=
+RTIU_DECOLAR_ESQUENTA_BLACK_EMAIL_BRAND&etype=3Dmanual&pr=3DG" target=3D"_b=
+lank" style=3D"text-decoration: underline; color: #0050d0;" rel=3D"noopener=
+">Consulte os termos, condi=C3=A7=C3=B5es e regras.</a></p></div></div></td=
+></tr></table></td></tr></tbody></table></td></tr></tbody></table></td></tr=
+></tbody></table><!-- End --></body></html>
+------=_Part_9332767_484925447.1762207238578--
+
+------=_Part_9332766_1571923036.1762207238578--

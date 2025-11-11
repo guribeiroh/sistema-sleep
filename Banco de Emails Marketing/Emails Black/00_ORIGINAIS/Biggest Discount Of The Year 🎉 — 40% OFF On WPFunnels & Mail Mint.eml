@@ -1,0 +1,921 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6674:138f:b0:670:f42f:46e5 with SMTP id qw15csp1558137pxc;
+        Fri, 31 Oct 2025 07:38:47 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IEwQvWiYSfuSs7aQWcckUQDeW3IIBKA2sahtS7m/wmYN68oZHBttqtb8kTzANgaXXjd5Zyt
+X-Received: by 2002:a17:90b:3c06:b0:330:7ff5:2c58 with SMTP id 98e67ed59e1d1-34082fc413dmr5818030a91.7.1761921527476;
+        Fri, 31 Oct 2025 07:38:47 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761921527; cv=none;
+        d=google.com; s=arc-20240605;
+        b=jLplFiNf+mtkqIWAqcIMa8saqF/SNw5lR5DKzfY8EU/YUwQyCxw6mVjcRPm1qJFW3M
+         OuODzrsUkstyj8O5MipZNcCt92GUKTP41/Zxfbf7PL1LrkIFCPEQKltj8V309gI0+udN
+         UO72KXvzW2JDhhpYBrEDrWEXogTZHWKBpsEfy7m/dZQc4wbth4rOAr7UKITqskGHEtFC
+         gVvpEi/c5uMITLJxt51XSFEtHWmqLtuxR9QepTaHjxqJXXf+Ln1vk2MRyy5Ysv5uOSdW
+         44xENTPNOMOxVCsJoosJH10kOewUO3sc24WUJpk++csfjQTYC/JWrkeTtEfj65A1PlU+
+         V1hA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:subject:to:content-transfer-encoding:mime-version
+         :list-unsubscribe-post:list-unsubscribe:message-id:reply-to:from
+         :date:dkim-signature:dkim-signature;
+        bh=M/GVRulTBvPJI2ioIl6S2aGKv1KdvEOSuHeY5fzRmAM=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=kQ8Lmk+KPCzcziIklQmeh4Dn5m1+C/9TC4d1oIiM4sjXGkEugmQ+ijh9ETb00Ciw8S
+         v1gk5B4IX4o3Yl9gHC8PArT08MSaph+KQPZFqL8sN/HraR4EB4pZmCdtNhshyUaL7xYN
+         gXOKlIN4bhyRf79wRlWKbfO/hR09gpTrlVDZKiG6iQXQVpa+NwaBbhA2deCho3onyT9r
+         GpLTpbNtTVxMPdImLh3R24iY4aPhaSr11KUIJPYxc5j42p422eovtKalEq5+11N4dWWI
+         6WzAWPEp/ezwpQyTQvpz1Hkn3frIBn0nUbepMuD8Usn+ZCv7WjxQ4HIjgvCLijrHgE+b
+         kQ/w==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@getwpfunnels.com header.s=ohzampf2547rersv65wm5cndd2fl7qno header.b=7EK7lvt2;
+       dkim=pass header.i=@amazonses.com header.s=pd64dbxfdcqqbvadj6zks7h7qe3c33ao header.b=rFSh74Dg;
+       spf=none (google.com: 010e019a3ab4eabb-0ec8af00-b337-4f75-9ca2-09bdbf295189-000000@communication.getwpfunnels.com does not designate permitted sender hosts) smtp.mailfrom=010e019a3ab4eabb-0ec8af00-b337-4f75-9ca2-09bdbf295189-000000@communication.getwpfunnels.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=getwpfunnels.com
+Return-Path: <010e019a3ab4eabb-0ec8af00-b337-4f75-9ca2-09bdbf295189-000000@communication.getwpfunnels.com>
+Received: from e232-5.smtp-out.ap-southeast-1.amazonses.com (e232-5.smtp-out.ap-southeast-1.amazonses.com. [23.251.232.5])
+        by mx.google.com with ESMTPS id 98e67ed59e1d1-34092d5c756si1143936a91.79.2025.10.31.07.38.46
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Fri, 31 Oct 2025 07:38:47 -0700 (PDT)
+Received-SPF: none (google.com: 010e019a3ab4eabb-0ec8af00-b337-4f75-9ca2-09bdbf295189-000000@communication.getwpfunnels.com does not designate permitted sender hosts) client-ip=23.251.232.5;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@getwpfunnels.com header.s=ohzampf2547rersv65wm5cndd2fl7qno header.b=7EK7lvt2;
+       dkim=pass header.i=@amazonses.com header.s=pd64dbxfdcqqbvadj6zks7h7qe3c33ao header.b=rFSh74Dg;
+       spf=none (google.com: 010e019a3ab4eabb-0ec8af00-b337-4f75-9ca2-09bdbf295189-000000@communication.getwpfunnels.com does not designate permitted sender hosts) smtp.mailfrom=010e019a3ab4eabb-0ec8af00-b337-4f75-9ca2-09bdbf295189-000000@communication.getwpfunnels.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=getwpfunnels.com
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=ohzampf2547rersv65wm5cndd2fl7qno; d=getwpfunnels.com;
+	t=1761921526;
+	h=Date:From:Reply-To:Message-ID:List-Unsubscribe:List-Unsubscribe-Post:MIME-Version:Content-Type:Content-Transfer-Encoding:To:Subject;
+	bh=GtV0M2wkUamuYcJY+EPUuwGCh5UB8hUBSxD9swv3Kys=;
+	b=7EK7lvt2GHevFn5q473jPmfWjFBxUfkLJW70VsocAoF0W28eDLGrVcQyw/NzhBC7
+	1n7DVQELAs5C1smQrPBu3qXzdAav+V18k6axMQP+38cIHKWEYhb1Kfn6Wu0lNwca5BK
+	1pfEidY/7lsO1Vkqgyq1W1xfLAGxAwnTDBQzqPbrrk6uHTambCWBWu/bNvdW9mUTsW0
+	kl1jjfupGGvzJX+QdBMpIA+Gb/kN+u+t5QMOXDLpVzt0FMvV5PZYLQgb4nv0ZGjHccJ
+	3JWPEz8sKOL3vrqaD2Lr3BRv0Rtl4VKc9yXxA/wiTJ1bPCqpoeSnb7aHPMIfeBHEtOf
+	lKB6/v5K3Q==
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=pd64dbxfdcqqbvadj6zks7h7qe3c33ao; d=amazonses.com; t=1761921526;
+	h=Date:From:Reply-To:Message-ID:List-Unsubscribe:List-Unsubscribe-Post:MIME-Version:Content-Type:Content-Transfer-Encoding:To:Subject:Feedback-ID;
+	bh=GtV0M2wkUamuYcJY+EPUuwGCh5UB8hUBSxD9swv3Kys=;
+	b=rFSh74DgRT4kNMB26BNx8kWd5voBYZ5jjD13KIRbBTpQyPMcuLicfFrRinVS+oax
+	pkc/Ru4R4ZeSoXQ3rjLmcw7LoyOl7P8bNOEsGvy3UIgbHaJXsdBCfUJX8v5Eb4k/QER
+	R91lHHjI7LZvQLUCgu3dyvGv7SqvWgSrcRsUmvvo=
+Date: Fri, 31 Oct 2025 14:38:46 +0000
+From: Team WPFunnels <communication@getwpfunnels.com>
+Reply-To: WPFunnels <support@getwpfunnels.com>
+Message-ID: <010e019a3ab4eabb-0ec8af00-b337-4f75-9ca2-09bdbf295189-000000@ap-southeast-1.amazonses.com>
+X-Mailer: PHPMailer 6.9.3 (https://github.com/PHPMailer/PHPMailer)
+List-Unsubscribe: =?us-ascii?Q?<https://useraccount.getwpfunnels.com=3Fmrm=3D1?=
+ =?us-ascii?Q?&route=3Dunsubscribe&hash=3D8614cdd5e45a1348d08?=
+ =?us-ascii?Q?507b2cb418fd1>?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-PreHeader: =?us-ascii?Q?Celebrating_the_4th_anniversary_of_WPFunnels_wi?=
+ =?us-ascii?Q?th_a_huge_offer_for_you!?=
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+To: agenciatdx@gmail.com
+Subject: =?UTF-8?Q?Biggest_Discount_Of_The_Year_=F0=9F=8E=89_?=
+ =?UTF-8?Q?=E2=80=94_40%_OFF_On_WPFunnels_&_Mail_Mint?=
+Feedback-ID: ::1.ap-southeast-1.5bZwE1pFoxXHAidRJ7iFhS/6XEBZQ9/YoEpqGenIcGo=:AmazonSES
+X-SES-Outgoing: 2025.10.31-23.251.232.5
+
+<!doctype html>
+<html lang=3D"und" dir=3D"auto" xmlns=3D"http://www.w3.org/1999/xhtml" xmln=
+s:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:=
+office:office">
+
+<head>
+  <title></title>
+  <!--[if !mso]><!-->
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <!--<![endif]-->
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1">
+  <style type=3D"text/css">
+    #outlook a {
+      padding: 0;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    table,
+    td {
+      border-collapse: collapse;
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    img {
+      border: 0;
+      height: auto;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      -ms-interpolation-mode: bicubic;
+    }
+
+    p {
+      display: block;
+      margin: 13px 0;
+    }
+  </style>
+  <!--[if mso]>
+    <noscript>
+    <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    </xml>
+    </noscript>
+    <![endif]-->
+  <!--[if lte mso 11]>
+    <style type=3D"text/css">
+      .mj-outlook-group-fix { width:100% !important; }
+    </style>
+    <![endif]-->
+  <style type=3D"text/css">
+    @media only screen and (min-width:480px) {
+      .mj-column-per-100 {
+        width: 100% !important;
+        max-width: 100%;
+      }
+    }
+  </style>
+  <style media=3D"screen and (min-width:480px)">
+    .moz-text-html .mj-column-per-100 {
+      width: 100% !important;
+      max-width: 100%;
+    }
+  </style>
+  <style type=3D"text/css">
+    @media only screen and (max-width:479px) {
+      table.mj-full-width-mobile {
+        width: 100% !important;
+      }
+
+      td.mj-full-width-mobile {
+        width: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body style=3D"word-spacing:normal;background-color:#efeeea;"><div class=3D=
+"preheader" style=3D"display:none;font-size:1px;color:#ffffff;line-height:1=
+px;max-height:0;max-width:0;opacity:0;overflow:hidden;">Celebrating the 4th=
+ anniversary of WPFunnels with a huge offer for you!</div>
+  <div style=3D"background-color:#efeeea;" lang=3D"und" dir=3D"auto">
+    <!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" class=3D"" role=3D"presentation" style=3D"width:600px;"=
+ width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0px;font-s=
+ize:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div style=3D"background:#ffffff;background-color:#ffffff;margin:0px au=
+to;max-width:600px;">
+      <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"background:#ffffff;background-color:#fff=
+fff;width:100%;">
+        <tbody>
+          <tr>
+            <td style=3D"border:none;direction:ltr;font-size:0px;padding:0p=
+x 0px 10px 0px;text-align:center;">
+              <!--[if mso | IE]><table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" width=3D"600px" ><tab=
+le align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=
+=3D"" role=3D"presentation" style=3D"width:600px;" width=3D"600" bgcolor=3D=
+"#ffffff" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-height-r=
+ule:exactly;"><![endif]-->
+              <div style=3D"background:#ffffff;background-color:#ffffff;mar=
+gin:0px auto;max-width:600px;">
+                <table align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" style=3D"background:#ffffff;background-=
+color:#ffffff;width:100%;">
+                  <tbody>
+                    <tr>
+                      <td style=3D"border:none;direction:ltr;font-size:0px;=
+padding:0px 0px 0px 0px;text-align:left;">
+                        <!--[if mso | IE]><table role=3D"presentation" bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"ve=
+rtical-align:top;width:600px;" ><![endif]-->
+                        <div class=3D"mj-column-per-100 mj-outlook-group-fi=
+x" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" width=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td style=3D"background-color:#ffffff;borde=
+r:none;vertical-align:top;padding:0px 0px 0px 0px;">
+                                  <table border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" role=3D"presentation" style=3D"" width=3D"100%">
+                                    <tbody>
+                                      <tr>
+                                        <td align=3D"center" style=3D"backg=
+round:#f8f5ff;font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;"=
+>
+                                          <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:col=
+lapse;border-spacing:0px;">
+                                            <tbody>
+                                              <tr>
+                                                <td style=3D"width:600px;">
+                                                  <a href=3D"https://257rsl=
+dr.r.ap-southeast-1.awstrack.me/L0/https:%2F%2Fuseraccount.getwpfunnels.com=
+%3Faction=3Dmint_action%26target=3Dhttps:%2F%2Fgetwpfunnels.com%2Fpricing%2=
+F%3Futm_source=3Demail1%26utm_medium=3Dheader%26utm_campaign=3Dhalloween25%=
+26hash=3D8614cdd5e45a1348d08507b2cb418fd1/1/010e019a3ab4eabb-0ec8af00-b337-=
+4f75-9ca2-09bdbf295189-000000/1Q5LWNt1TLdrIiV8y498ywpxOUk=3D235" target=3D"=
+_blank" title=3D"Celebrate the 4th anniversary of WPFunnels with 40% OFF">
+                                                    <img alt=3D"Celebrate t=
+he 4th anniversary of WPFunnels with 40% OFF" src=3D"https://useraccount.ge=
+twpfunnels.com/wp-content/uploads/2025/10/Celebrate-the-4th-anniversary-of-=
+WPFunnels-with-40-OFF-e.png" style=3D"border:0;display:block;outline:none;t=
+ext-decoration:none;height:auto;width:100%;font-size:13px;" title=3D"Celebr=
+ate the 4th anniversary of WPFunnels with 40% OFF" width=3D"600" height=3D"=
+auto" />
+                                                  </a>
+                                                </td>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <!--[if mso | IE]></td></tr></table><![endif]-->
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table></td></tr><tr><td class=
+=3D"" width=3D"600px" ><table align=3D"center" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"" role=3D"presentation" style=3D"width:600px;=
+" width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0px;font-=
+size:0px;mso-line-height-rule:exactly;"><![endif]-->
+              <div style=3D"background:#ffffff;background-color:#ffffff;mar=
+gin:0px auto;max-width:600px;">
+                <table align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" style=3D"background:#ffffff;background-=
+color:#ffffff;width:100%;">
+                  <tbody>
+                    <tr>
+                      <td style=3D"border:none;direction:ltr;font-size:0px;=
+padding:0px 0px 0px 0px;text-align:left;">
+                        <!--[if mso | IE]><table role=3D"presentation" bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"ve=
+rtical-align:top;width:600px;" ><![endif]-->
+                        <div class=3D"mj-column-per-100 mj-outlook-group-fi=
+x" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" width=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td style=3D"background-color:#ffffff;borde=
+r:none;vertical-align:top;padding:0px 0px 0px 0px;">
+                                  <table border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" role=3D"presentation" style=3D"" width=3D"100%">
+                                    <tbody>
+                                      <tr>
+                                        <td align=3D"left" style=3D"font-si=
+ze:0px;padding:30px 25px 10px 25px;word-break:break-word;">
+                                          <div style=3D"font-family:Arial;f=
+ont-size:15px;font-weight:400;line-height:1.7;text-align:left;color:#000000=
+;">
+                                            <div>Hey agenciatdx@gmail.com,<=
+/div>
+                                            <div>
+                                              <div>It&#x27;s almost 4 years=
+ since we launched WPFunnels!&nbsp;=F0=9F=8E=89</div>
+                                              <div>&nbsp;&nbsp;</div>
+                                              <div>From Day 1, our mission =
+has stayed the same:</div>
+                                              <div><span style=3D"word-spac=
+ing: normal;"><b>Make funnels &amp; automation easy for everyone.</b></span=
+></div>
+                                              <div><span style=3D"word-spac=
+ing: normal;"><br></span></div>
+                                              <div>Thanks to your support, =
+today=E2=80=A6</div>
+                                              <div>&nbsp;=E2=9C=85 7,000+ u=
+sers run their funnel journeys with WPFunnels.</div>
+                                              <div>&nbsp;=E2=9C=85 6,000+ u=
+sers rely on Mail Mint for email marketing automation.</div>
+                                              <div>&nbsp;=E2=9C=85 Thousand=
+s in revenue generated using order bumps &amp; upsells.</div>
+                                              <div>&nbsp;=E2=9C=85 Hundreds=
+ of new funnels built every month.</div>
+                                              <div><br></div>
+                                              <div>And now, we=E2=80=99re g=
+iving back and celebrating with the biggest discount of the year!</div>
+                                              <div><br></div>
+                                              <div>=F0=9F=91=89 <b>40% OFF =
+on WPFunnels and Mail Mint</b> (Limited time only)</div>
+                                              <div><br></div>
+                                              <div>Whether you plan to laun=
+ch a new product, run Black Friday deals, or are planning long-term growth,=
+ this is your chance to get WPFunnels &amp; Mail Mint at a low price, and g=
+row your revenue.</div>
+                                            </div>
+                                          </div>
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <!--[if mso | IE]></td></tr></table><![endif]-->
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table></td></tr><tr><td class=
+=3D"" width=3D"600px" ><table align=3D"center" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"" role=3D"presentation" style=3D"width:600px;=
+" width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0px;font-=
+size:0px;mso-line-height-rule:exactly;"><![endif]-->
+              <div style=3D"background:#ffffff;background-color:#ffffff;mar=
+gin:0px auto;max-width:600px;">
+                <table align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" style=3D"background:#ffffff;background-=
+color:#ffffff;width:100%;">
+                  <tbody>
+                    <tr>
+                      <td style=3D"border:none;direction:ltr;font-size:0px;=
+padding:10px 0px 10px 0px;text-align:center;">
+                        <!--[if mso | IE]><table role=3D"presentation" bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"ve=
+rtical-align:top;width:600px;" ><![endif]-->
+                        <div class=3D"mj-column-per-100 mj-outlook-group-fi=
+x" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" width=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td style=3D"background-color:#ffffff;borde=
+r:none;vertical-align:top;padding:0px 0px 0px 0px;">
+                                  <table border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" role=3D"presentation" style=3D"" width=3D"100%">
+                                    <tbody>
+                                      <tr>
+                                        <td align=3D"center" style=3D"font-=
+size:0px;padding:10px 25px 10px 25px;word-break:break-word;">
+                                          <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:sep=
+arate;line-height:100%;">
+                                            <tbody>
+                                              <tr>
+                                                <td align=3D"center" bgcolo=
+r=3D"#6e42d3" role=3D"presentation" style=3D"border:none;border-radius:3px;=
+cursor:auto;font-style:normal;mso-padding-alt:10px 25px 10px 25px;text-alig=
+n:center;background:#6e42d3;" valign=3D"middle">
+                                                  <a href=3D"https://257rsl=
+dr.r.ap-southeast-1.awstrack.me/L0/https:%2F%2Fuseraccount.getwpfunnels.com=
+%3Faction=3Dmint_action%26target=3Dhttps:%2F%2Fgetwpfunnels.com%2Fpricing%2=
+F%3Futm_source=3Demail1%26utm_medium=3Dcta%26utm_campaign=3D4yearsofwpf%26h=
+ash=3D8614cdd5e45a1348d08507b2cb418fd1/1/010e019a3ab4eabb-0ec8af00-b337-4f7=
+5-9ca2-09bdbf295189-000000/zJPCpjbAFEaHo8O8JuWik2XsMRE=3D235" style=3D"disp=
+lay:inline-block;background:#6e42d3;color:#ffffff;font-family:Arial;font-si=
+ze:15px;font-style:normal;font-weight:normal;line-height:1.2;letter-spacing=
+:normal;margin:0;text-decoration:none;text-transform:none;padding:10px 25px=
+ 10px 25px;mso-padding-alt:0px;border-radius:3px;" target=3D"_blank"> =F0=
+=9F=91=89 Claim 40% OFF Now! </a>
+                                                </td>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <!--[if mso | IE]></td></tr></table><![endif]-->
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table></td></tr><tr><td class=
+=3D"" width=3D"600px" ><table align=3D"center" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" class=3D"" role=3D"presentation" style=3D"width:600px;=
+" width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0px;font-=
+size:0px;mso-line-height-rule:exactly;"><![endif]-->
+              <div style=3D"background:#ffffff;background-color:#ffffff;mar=
+gin:0px auto;max-width:600px;">
+                <table align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" style=3D"background:#ffffff;background-=
+color:#ffffff;width:100%;">
+                  <tbody>
+                    <tr>
+                      <td style=3D"border:none;direction:ltr;font-size:0px;=
+padding:0px 0px 0px 0px;text-align:left;">
+                        <!--[if mso | IE]><table role=3D"presentation" bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"ve=
+rtical-align:top;width:600px;" ><![endif]-->
+                        <div class=3D"mj-column-per-100 mj-outlook-group-fi=
+x" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;">
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" width=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td style=3D"background-color:#ffffff;borde=
+r:none;vertical-align:top;padding:0px 0px 0px 0px;">
+                                  <table border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" role=3D"presentation" style=3D"" width=3D"100%">
+                                    <tbody>
+                                      <tr>
+                                        <td align=3D"left" style=3D"font-si=
+ze:0px;padding:10px 25px 10px 25px;word-break:break-word;">
+                                          <div style=3D"font-family:Arial;f=
+ont-size:15px;font-weight:400;line-height:1.7;text-align:left;color:#000000=
+;">
+                                            <div data-page-id=3D"Mk3gd1iFeo=
+O1FyxWxTZlgchGgSd" data-lark-html-role=3D"root" data-docx-has-block-data=3D=
+"false">
+                                              <div class=3D"ace-line ace-li=
+ne old-record-id-IX7GdlV3LoGEf0xlIXhlscZNgec">
+                                                <div class=3D"ace-line ace-=
+line old-record-id-IX7GdlV3LoGEf0xlIXhlscZNgec">
+                                                  <div data-page-id=3D"Bf7A=
+dMErsoe4XWxAV4fltRx6gCd" data-lark-html-role=3D"root" data-docx-has-block-d=
+ata=3D"false">
+                                                    <div class=3D" old-reco=
+rd-id-GWeCdTkuUoGzYVx4bUXluxRkgGb">
+                                                      <div class=3D" old-re=
+cord-id-GWeCdTkuUoGzYVx4bUXluxRkgGb">
+                                                        <div style=3D"--hov=
+er-color: rgb(106,161,255); --selected-color: rgb(22,93,255);">
+                                                          <div style=3D"--h=
+over-color: rgb(106,161,255); --selected-color: rgb(22,93,255);">
+                                                            <div style=3D"-=
+-hover-color: rgb(106,161,255); --selected-color: rgb(22,93,255);">Let=E2=
+=80=99s make your next campaign your most profitable one yet. =F0=9F=9A=80<=
+/div>
+                                                            <div style=3D"-=
+-hover-color: rgb(106,161,255); --selected-color: rgb(22,93,255);"><br></di=
+v>
+                                                            <div style=3D"-=
+-hover-color: rgb(106,161,255); --selected-color: rgb(22,93,255);">Cheers t=
+o your growth,</div>
+                                                            <div style=3D"-=
+-hover-color: rgb(106,161,255); --selected-color: rgb(22,93,255);">Team WPF=
+unnels</div>
+                                                            <div style=3D"-=
+-hover-color: rgb(106,161,255); --selected-color: rgb(22,93,255);"><br></di=
+v>
+                                                            <div style=3D"-=
+-hover-color: rgb(106,161,255); --selected-color: rgb(22,93,255);"><i>P.S. =
+This is the only time of the year we offer this high discount. Don=E2=80=99=
+t miss it.</i></div>
+                                                          </div>
+                                                        </div>
+                                                      </div>
+                                                    </div>
+                                                  </div>
+                                                </div>
+                                              </div>
+                                            </div><span data-lark-record-da=
+ta=3D"{&quot;isCut&quot;:false,&quot;rootId&quot;:&quot;Mk3gd1iFeoO1FyxWxTZ=
+lgchGgSd&quot;,&quot;parentId&quot;:&quot;Mk3gd1iFeoO1FyxWxTZlgchGgSd&quot;=
+,&quot;blockIds&quot;:[20,21,22,23],&quot;recordIds&quot;:[&quot;IX7GdlV3Lo=
+GEf0xlIXhlscZNgec&quot;,&quot;DgJDdRrE3okglwxCY9sl3FmIgcc&quot;,&quot;ZfHHd=
+2hUpo7yHaxLKDRlpSX6gqf&quot;,&quot;OxbkdnwjFoovapxxXoJl8Crfgge&quot;],&quot=
+;recordMap&quot;:{&quot;IX7GdlV3LoGEf0xlIXhlscZNgec&quot;:{&quot;id&quot;:&=
+quot;IX7GdlV3LoGEf0xlIXhlscZNgec&quot;,&quot;snapshot&quot;:{&quot;type&quo=
+t;:&quot;text&quot;,&quot;parent_id&quot;:&quot;Mk3gd1iFeoO1FyxWxTZlgchGgSd=
+&quot;,&quot;comments&quot;:[],&quot;revisions&quot;:[],&quot;locked&quot;:=
+false,&quot;hidden&quot;:false,&quot;author&quot;:&quot;7345356012662128671=
+&quot;,&quot;children&quot;:[],&quot;text&quot;:{&quot;initialAttributedTex=
+ts&quot;:{&quot;text&quot;:{&quot;0&quot;:&quot;You=E2=80=99ll thank yourse=
+lf later =F0=9F=98=89&quot;},&quot;attribs&quot;:{&quot;0&quot;:&quot;*0+u&=
+quot;}},&quot;apool&quot;:{&quot;numToAttrib&quot;:{&quot;0&quot;:[&quot;au=
+thor&quot;,&quot;7345356012662128671&quot;]},&quot;nextNum&quot;:1}},&quot;=
+align&quot;:&quot;&quot;,&quot;folded&quot;:false}},&quot;DgJDdRrE3okglwxCY=
+9sl3FmIgcc&quot;:{&quot;id&quot;:&quot;DgJDdRrE3okglwxCY9sl3FmIgcc&quot;,&q=
+uot;snapshot&quot;:{&quot;type&quot;:&quot;text&quot;,&quot;parent_id&quot;=
+:&quot;Mk3gd1iFeoO1FyxWxTZlgchGgSd&quot;,&quot;comments&quot;:[],&quot;revi=
+sions&quot;:[],&quot;locked&quot;:false,&quot;hidden&quot;:false,&quot;auth=
+or&quot;:&quot;7345356012662128671&quot;,&quot;children&quot;:[],&quot;text=
+&quot;:{&quot;apool&quot;:{&quot;nextNum&quot;:0,&quot;numToAttrib&quot;:{}=
+},&quot;initialAttributedTexts&quot;:{&quot;attribs&quot;:{&quot;0&quot;:&q=
+uot;&quot;},&quot;text&quot;:{&quot;0&quot;:&quot;&quot;}}},&quot;align&quo=
+t;:&quot;&quot;,&quot;folded&quot;:false}},&quot;ZfHHd2hUpo7yHaxLKDRlpSX6gq=
+f&quot;:{&quot;id&quot;:&quot;ZfHHd2hUpo7yHaxLKDRlpSX6gqf&quot;,&quot;snaps=
+hot&quot;:{&quot;type&quot;:&quot;text&quot;,&quot;parent_id&quot;:&quot;Mk=
+3gd1iFeoO1FyxWxTZlgchGgSd&quot;,&quot;comments&quot;:[],&quot;revisions&quo=
+t;:[],&quot;locked&quot;:false,&quot;hidden&quot;:false,&quot;author&quot;:=
+&quot;7345356012662128671&quot;,&quot;children&quot;:[],&quot;text&quot;:{&=
+quot;apool&quot;:{&quot;nextNum&quot;:1,&quot;numToAttrib&quot;:{&quot;0&qu=
+ot;:[&quot;author&quot;,&quot;7345356012662128671&quot;]}},&quot;initialAtt=
+ributedTexts&quot;:{&quot;attribs&quot;:{&quot;0&quot;:&quot;*0+a&quot;},&q=
+uot;text&quot;:{&quot;0&quot;:&quot;Talk soon,&quot;}}},&quot;align&quot;:&=
+quot;&quot;,&quot;folded&quot;:false}},&quot;OxbkdnwjFoovapxxXoJl8Crfgge&qu=
+ot;:{&quot;id&quot;:&quot;OxbkdnwjFoovapxxXoJl8Crfgge&quot;,&quot;snapshot&=
+quot;:{&quot;type&quot;:&quot;text&quot;,&quot;parent_id&quot;:&quot;Mk3gd1=
+iFeoO1FyxWxTZlgchGgSd&quot;,&quot;comments&quot;:[],&quot;revisions&quot;:[=
+],&quot;locked&quot;:false,&quot;hidden&quot;:false,&quot;author&quot;:&quo=
+t;7345356012662128671&quot;,&quot;children&quot;:[],&quot;text&quot;:{&quot=
+;initialAttributedTexts&quot;:{&quot;text&quot;:{&quot;0&quot;:&quot; Team =
+Creator LMS&quot;},&quot;attribs&quot;:{&quot;0&quot;:&quot;*0+h&quot;}},&q=
+uot;apool&quot;:{&quot;numToAttrib&quot;:{&quot;0&quot;:[&quot;author&quot;=
+,&quot;7345356012662128671&quot;]},&quot;nextNum&quot;:1}},&quot;align&quot=
+;:&quot;&quot;,&quot;folded&quot;:false}},&quot;Mk3gd1iFeoO1FyxWxTZlgchGgSd=
+&quot;:{&quot;id&quot;:&quot;Mk3gd1iFeoO1FyxWxTZlgchGgSd&quot;,&quot;snapsh=
+ot&quot;:{&quot;type&quot;:&quot;page&quot;,&quot;parent_id&quot;:&quot;&qu=
+ot;,&quot;comments&quot;:null,&quot;revisions&quot;:null,&quot;locked&quot;=
+:false,&quot;hidden&quot;:false,&quot;author&quot;:&quot;734535601266212867=
+1&quot;,&quot;children&quot;:[&quot;Gwq8dcY8eox6sBxI4YVlfX0fg7u&quot;,&quot=
+;KyU4dIEQJoo2qnxYxislafwdgtd&quot;,&quot;ErV3dC4oBoMiXPxR5rAl5gyVg8d&quot;,=
+&quot;N1SWdwpMBomNuOxuLO0lM5XSgJb&quot;,&quot;Yd87dphAAoFd1JxTRDAl3Pd5gLc&q=
+uot;,&quot;JEq4dasaZo1eUfx0PoBl2dncgef&quot;,&quot;AZl0dmkn7ozcMLxQGqFldx6W=
+g3b&quot;,&quot;KbZ4dufkNo3PabxoCnflaMJxgy9&quot;,&quot;XC4PdZVf5ocTKyxjVc1=
+lLrhHgnd&quot;,&quot;S4c9d6z8YoSMwIxFoiHluMV6gMf&quot;,&quot;AIn2d9iUoonk2f=
+xc4TTlObSdgIf&quot;,&quot;VVtsdrxeVoouC0xhYXYlsFiHgYg&quot;,&quot;LARwdkbnc=
+o9hOexDALAlMCmZgGf&quot;,&quot;SURKdQrCAogOd0xmdF8lLlNog2k&quot;,&quot;LfbS=
+dUEiwoFNlYxzT8RlbGe5g9g&quot;,&quot;TyWKd1em2o0obrxL7Sfl9TghgdV&quot;,&quot=
+;ZhR3dPfQJohcWdxr38ZlmrtYgpb&quot;,&quot;F5GLdmEb7oBsDKx8QL7loS7agJd&quot;,=
+&quot;IX7GdlV3LoGEf0xlIXhlscZNgec&quot;,&quot;DgJDdRrE3okglwxCY9sl3FmIgcc&q=
+uot;,&quot;ZfHHd2hUpo7yHaxLKDRlpSX6gqf&quot;,&quot;OxbkdnwjFoovapxxXoJl8Crf=
+gge&quot;,&quot;U7vjdM57ooQ6UVx9fvKluHgygMg&quot;,&quot;QeYXdjc2dotNw3xwUaM=
+lyonHgYJ&quot;,&quot;C2MBdbCnUoyb9lx0Ch2lLJsjgXc&quot;,&quot;FYlYdwJhroxeuH=
+xW329ljU2BgNb&quot;,&quot;ZUD5dngDxoNPf8xpL1elwVOGgmb&quot;,&quot;IZe7dmwDp=
+oxJsUxdhzzlHEoygmf&quot;,&quot;NVo7dTdX6osPLhxlbVflLnmTgOb&quot;,&quot;XIu2=
+dxw3zoJeA1xMRW6lMWsBgch&quot;,&quot;Qi3YdNLifow6bdxm4pflF7VZgpc&quot;,&quot=
+;O5yddfvklo3J4nx2ebyl4HaDgUf&quot;,&quot;WsoId6yzHoIwPBx6C92loPh0gHg&quot;,=
+&quot;LIOsdWQz1ouG4YxUg5alHw9ngyc&quot;,&quot;BnTadOhIgomW81x7PRsl80aPgOf&q=
+uot;,&quot;Bln3drVD2oEiUTxNbjpltgy3gRb&quot;,&quot;KEYWd65LHowQ8txXL2clIcHQ=
+grd&quot;,&quot;AvWBdcK2UogklDxaqJslmcqIgcd&quot;,&quot;I21id3tvJoYQQ4xE2Ue=
+lRQjEgZc&quot;,&quot;DXZrdKQksoAV9KxfaH1lzRWggic&quot;,&quot;Skl6ddm9ToeAAQ=
+xK2iJlBHpwgld&quot;,&quot;Vng1d2T8PoMWJoxNbPllY1vEgxW&quot;,&quot;LDvpdHWd4=
+ovHrUxiHUol9NFogdh&quot;,&quot;Idvmd71guooRSmxx72Sl0nV6g4b&quot;,&quot;V1wP=
+dRoQUos477xk9pPlgbzLgHd&quot;,&quot;E9fqdCbZVoVySKxjalqluAs0gvc&quot;,&quot=
+;PNVvd4lMIoowVKxYL2OlOlUIgsd&quot;,&quot;Bs3SdOU1EobfhExTDUNl42jmgYd&quot;,=
+&quot;LwlYdfJ1Oo0XIxxbB8plPJd3gHW&quot;,&quot;CTL9d5hXaoyA85xbVgrl7T0UgHe&q=
+uot;,&quot;EDaJdzgoGoxTXOxPFi1l6ipIgIf&quot;,&quot;HgqtdKSdfo2ml7xNFPJlQKYB=
+gDh&quot;,&quot;FlNCdsArQopztPx2hW2lmi1kgyS&quot;,&quot;VGnIdW0yLoQeiNxbUID=
+l109ggve&quot;,&quot;He24dxa3YoqkmJxrqKnlfgU4gPb&quot;,&quot;F5rcd4NnzolEXn=
+xzVVbliz2vghg&quot;,&quot;N9jjdtkWjoDRXNxkmFvlKeBIgmh&quot;,&quot;Xji3d6IpM=
+o2LDaxpnUulPaxvgHg&quot;,&quot;FY1ZdnWY4oc3f2xdqH8lWXKagle&quot;,&quot;OZzP=
+dULM0omU4zxuwr4liOdKgFg&quot;,&quot;GUbDd69EIozUvBxohQLlICDjgHc&quot;,&quot=
+;FPlDddMV7oHZtOxrIMnlA3zkgBG&quot;,&quot;Wa4Bd1f8wo5VKcx8qMClTVSegK4&quot;,=
+&quot;ABo6dOxKAo7mOxxvaqNlGMB0gHe&quot;,&quot;BWPtdsiuHoCqlkxWRqflJVcOgRh&q=
+uot;,&quot;RsDCdy38xoyNyuxigY6lF4Tkgff&quot;,&quot;APPmdF5LnojVqcxl3Xvl1ec6=
+g3g&quot;,&quot;MMz4dgJq8o8gK7xcx04lx6ymgnW&quot;,&quot;X0add8lQSoLS5px8gXM=
+lqPRLgAb&quot;,&quot;HRwOdVTTjoeiOWxID7vlO5AAgId&quot;,&quot;AXQTdV2o4oldSR=
+xxlWllqaJugOh&quot;,&quot;Jnu2d1K9torN21xdoxOlpqw7g0e&quot;,&quot;UbNsdcj3M=
+omWmex5QLJlvdnbgTd&quot;,&quot;I8ahdC5nfoHrZfxt8Dhls9SJgic&quot;,&quot;IJJe=
+dJye9oM02VxMG9ClacAEgDe&quot;,&quot;DGjZdUUYPou6W7xxqWElaOqXgYc&quot;,&quot=
+;LUN0dqoL5oBpsMx3wHVltI4qgwf&quot;,&quot;BijDd66YToTqHwxS5ZBlOHDKgUb&quot;,=
+&quot;RC1tdANuXoMgsdxWyGwlQvhtgXe&quot;,&quot;G7EIdz2GfoJGyOxyJZslvnU2g3g&q=
+uot;,&quot;KS52d1F3eo9h0ExQWMjlGfa9gfe&quot;,&quot;Ru0adJxmtot8AQxqoMxlaQeR=
+gpf&quot;,&quot;TjJhd5QMvo9TK8xIuPqlPVYrgec&quot;,&quot;M9hBdVBWZo2PBVxBR4r=
+lUUVpg5g&quot;,&quot;IeT8dphBTocehxxiGlGlpnOjgde&quot;,&quot;TtNrdMOuWo7Lpc=
+xYsL0lQiQ8gxf&quot;,&quot;D9beds9pToGmGSxOXTAlyHZNggU&quot;,&quot;Xk0HdyPxo=
+oHoV4xmaa5lSIE8gfx&quot;,&quot;DNxldqmIkoNFeexHP7dl0adIgVh&quot;,&quot;VM2T=
+d98x6ockTWxWmy5loRfjgKf&quot;,&quot;UOA3dq01sorkIHxd0YWlt8Lbgcg&quot;,&quot=
+;HrpIdjKVhoCFcpxlrUqlaaAwgub&quot;,&quot;TR6mdzPtWosQgvxJrgvl19zBgqd&quot;,=
+&quot;EZ9rdRVFfoHAAJxfA14l9uHbgif&quot;,&quot;NonndiwbxoirWhxT1wLl6YM4gCg&q=
+uot;,&quot;OHWBdomkroTuYGxk8xmlYbUWgnf&quot;,&quot;KGijd7mWNowqQHx4nfglgrI3=
+gkg&quot;,&quot;FF5odjTvaoyJuPxALm4lT4jOgzc&quot;,&quot;WPJrdaok7oJQ0VxzF4m=
+lZvZCgte&quot;,&quot;D1vzdHtMRowYWVxs4UzlHllCgyd&quot;,&quot;KIrJdtXkhol583=
+xliyxlPMwogKf&quot;,&quot;YXojdHyh3oZqglx5G8glmZbDgxg&quot;,&quot;FcKMdtGMI=
+ot1lAxhS7cldsdtgwd&quot;,&quot;RoaNdz3hjoJTewxjt29lIIumgne&quot;],&quot;tex=
+t&quot;:{&quot;apool&quot;:{&quot;nextNum&quot;:1,&quot;numToAttrib&quot;:{=
+&quot;0&quot;:[&quot;author&quot;,&quot;7345356012662128671&quot;]}},&quot;=
+initialAttributedTexts&quot;:{&quot;attribs&quot;:{&quot;0&quot;:&quot;*0+k=
+&quot;},&quot;text&quot;:{&quot;0&quot;:&quot;Emails for Pro Users&quot;}}}=
+,&quot;align&quot;:&quot;&quot;,&quot;doc_info&quot;:{&quot;editors&quot;:[=
+&quot;7345356012662128671&quot;],&quot;options&quot;:[&quot;editors&quot;,&=
+quot;edit_time&quot;],&quot;deleted_editors&quot;:null,&quot;option_modifie=
+d&quot;:null}}}},&quot;payloadMap&quot;:{&quot;IX7GdlV3LoGEf0xlIXhlscZNgec&=
+quot;:{&quot;level&quot;:1},&quot;DgJDdRrE3okglwxCY9sl3FmIgcc&quot;:{&quot;=
+level&quot;:1},&quot;ZfHHd2hUpo7yHaxLKDRlpSX6gqf&quot;:{&quot;level&quot;:1=
+},&quot;OxbkdnwjFoovapxxXoJl8Crfgge&quot;:{&quot;level&quot;:1}},&quot;extr=
+a&quot;:{&quot;channel&quot;:&quot;saas&quot;,&quot;pasteRandomId&quot;:&qu=
+ot;508a7ec3-3b5b-47e1-807b-1c5795155087&quot;,&quot;mention_page_title&quot=
+;:{},&quot;external_mention_url&quot;:{},&quot;isEqualBlockSelection&quot;:=
+true},&quot;isKeepQuoteContainer&quot;:false,&quot;selection&quot;:[{&quot;=
+id&quot;:20,&quot;type&quot;:&quot;text&quot;,&quot;selection&quot;:{&quot;=
+start&quot;:0,&quot;end&quot;:30},&quot;recordId&quot;:&quot;IX7GdlV3LoGEf0=
+xlIXhlscZNgec&quot;},{&quot;id&quot;:21,&quot;type&quot;:&quot;text&quot;,&=
+quot;selection&quot;:{&quot;start&quot;:0,&quot;end&quot;:0},&quot;recordId=
+&quot;:&quot;DgJDdRrE3okglwxCY9sl3FmIgcc&quot;},{&quot;id&quot;:22,&quot;ty=
+pe&quot;:&quot;text&quot;,&quot;selection&quot;:{&quot;start&quot;:0,&quot;=
+end&quot;:10},&quot;recordId&quot;:&quot;ZfHHd2hUpo7yHaxLKDRlpSX6gqf&quot;}=
+,{&quot;id&quot;:23,&quot;type&quot;:&quot;text&quot;,&quot;selection&quot;=
+:{&quot;start&quot;:0,&quot;end&quot;:17},&quot;recordId&quot;:&quot;Oxbkdn=
+wjFoovapxxXoJl8Crfgge&quot;}],&quot;pasteFlag&quot;:&quot;dd0c155b-a3b7-40b=
+5-940f-87e3af51eb8f&quot;}" data-lark-record-format=3D"docx/record" class=
+=3D"lark-record-clipboard"></span>
+                                          </div>
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                        <!--[if mso | IE]></td></tr></table><![endif]-->
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table></td></tr></table><![endi=
+f]-->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width:=
+600px;" width=3D"600" ><tr><td style=3D"line-height:0;font-size:0;mso-line-=
+height-rule:exactly;"><v:image style=3D"border:0;mso-position-horizontal:ce=
+nter;position:absolute;top:0;width:600px;z-index:-3;" xmlns:v=3D"urn:schema=
+s-microsoft-com:vml" /><![endif]-->
+    <div style=3D"margin:0 auto;max-width:600px;">
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style=3D"width:100%;">
+        <tbody>
+          <tr style=3D"vertical-align:top;">
+            <td style=3D"width:0.01%;padding-bottom:NaN%;mso-padding-bottom=
+-alt:0;" />
+            <td style=3D"background:#F1F1F1;background-position:center cent=
+er;background-repeat:no-repeat;padding:10px 0px 10px 0px;vertical-align:top=
+;">
+              <!--[if mso | IE]><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"width:600px;" width=3D"600" ><tr><td style=3D""><![en=
+dif]-->
+              <div class=3D"mj-hero-content" style=3D"margin:0px auto;">
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"width:100%;margin:0px;">
+                  <tbody>
+                    <tr>
+                      <td style=3D"">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"width:100%;margin:0px;">
+                          <tbody>
+                            <tr>
+                              <td align=3D"center" style=3D"font-size:0px;p=
+adding:0px 24px 15px 24px;word-break:break-word;">
+                                <p style=3D"border-top:solid 1px #D3CFD8;fo=
+nt-size:1px;margin:0px auto;width:100%;">
+                                </p>
+                                <!--[if mso | IE]><table align=3D"center" b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-top:solid 1=
+px #D3CFD8;font-size:1px;margin:0px auto;width:552px;" role=3D"presentation=
+" width=3D"552px" ><tr><td style=3D"height:0;line-height:0;"> &nbsp;
+</td></tr></table><![endif]-->
+                              </td>
+                            </tr>
+                            <tr>
+                              <td align=3D"center" style=3D"font-size:0px;p=
+adding:10px 25px 5px 25px;word-break:break-word;">
+                                <div style=3D"font-family:Arial;font-size:1=
+6px;font-weight:500;line-height:15px;text-align:center;color:#000000;"><b>W=
+PFunnels</b></div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td align=3D"center" style=3D"font-size:0px;p=
+adding:6px 0px 12px 0px;word-break:break-word;">
+                                <div style=3D"font-family:Arial;font-size:1=
+4px;font-weight:400;line-height:20px;text-align:center;color:#908A99;">=C2=
+=A9WPFunnels Level 12B, Chandrashila Suvastu Tower, 69/1 Panthapath, Dhaka,=
+ 1215, Bangladesh</div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td align=3D"center" style=3D"font-size:0px;p=
+adding:15px 0px 15px 0px;word-break:break-word;">
+                                <!--[if mso | IE]><table align=3D"center" b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" ><tr>=
+<td><![endif]-->
+                                <table align=3D"center" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"float:none;dis=
+play:inline-table;">
+                                  <tbody>
+                                    <tr>
+                                      <td style=3D"padding:0px 5px 0px 5px;=
+vertical-align:middle;">
+                                        <table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" role=3D"presentation" style=3D"border-radius:0px;width=
+:24px;">
+                                          <tbody>
+                                            <tr>
+                                              <td style=3D"padding:0px;font=
+-size:0;height:24px;vertical-align:middle;width:24px;">
+                                                <a href=3D"https://257rsldr=
+.r.ap-southeast-1.awstrack.me/L0/https:%2F%2Fuseraccount.getwpfunnels.com%3=
+Faction=3Dmint_action%26target=3Dhttps:%2F%2Fwww.facebook.com%2Fgetwpfunnel=
+s%2F%26hash=3D8614cdd5e45a1348d08507b2cb418fd1/1/010e019a3ab4eabb-0ec8af00-=
+b337-4f75-9ca2-09bdbf295189-000000/yG_wRV7faSj45iR3KmrU9FJ7Mpw=3D235" targe=
+t=3D"_blank">
+                                                  <img alt=3D"" height=3D"2=
+4" src=3D"https://useraccount.getwpfunnels.com/wp-content/uploads/2025/10/F=
+acebook-logo-round.png" style=3D"border-radius:0px;display:block;" width=3D=
+"24" />
+                                                </a>
+                                              </td>
+                                            </tr>
+                                          </tbody>
+                                        </table>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                <!--[if mso | IE]></td><td><![endif]-->
+                                <table align=3D"center" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"float:none;dis=
+play:inline-table;">
+                                  <tbody>
+                                    <tr>
+                                      <td style=3D"padding:0px 5px 0px 5px;=
+vertical-align:middle;">
+                                        <table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" role=3D"presentation" style=3D"border-radius:0px;width=
+:24px;">
+                                          <tbody>
+                                            <tr>
+                                              <td style=3D"padding:0px;font=
+-size:0;height:24px;vertical-align:middle;width:24px;">
+                                                <a href=3D"https://257rsldr=
+.r.ap-southeast-1.awstrack.me/L0/https:%2F%2Fuseraccount.getwpfunnels.com%3=
+Faction=3Dmint_action%26target=3Dhttps:%2F%2Fwww.linkedin.com%2Fcompany%2Fg=
+etwpfunnels%2F%26hash=3D8614cdd5e45a1348d08507b2cb418fd1/1/010e019a3ab4eabb=
+-0ec8af00-b337-4f75-9ca2-09bdbf295189-000000/nTtvfHACU0BaxGPfnXDRYCGAcaU=3D=
+235" target=3D"_blank">
+                                                  <img alt=3D"" height=3D"2=
+4" src=3D"https://useraccount.getwpfunnels.com/wp-content/uploads/2025/10/L=
+inkedIn-logo-round.png" style=3D"border-radius:0px;display:block;" width=3D=
+"24" />
+                                                </a>
+                                              </td>
+                                            </tr>
+                                          </tbody>
+                                        </table>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                <!--[if mso | IE]></td><td><![endif]-->
+                                <table align=3D"center" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"float:none;dis=
+play:inline-table;">
+                                  <tbody>
+                                    <tr>
+                                      <td style=3D"padding:0px 5px 0px 5px;=
+vertical-align:middle;">
+                                        <table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" role=3D"presentation" style=3D"border-radius:0px;width=
+:24px;">
+                                          <tbody>
+                                            <tr>
+                                              <td style=3D"padding:0px;font=
+-size:0;height:24px;vertical-align:middle;width:24px;">
+                                                <a href=3D"https://257rsldr=
+.r.ap-southeast-1.awstrack.me/L0/https:%2F%2Fuseraccount.getwpfunnels.com%3=
+Faction=3Dmint_action%26target=3Dhttps:%2F%2Ftwitter.com%2Fintent%2Fuser%3F=
+screen_name=3DWpFunnels%26hash=3D8614cdd5e45a1348d08507b2cb418fd1/1/010e019=
+a3ab4eabb-0ec8af00-b337-4f75-9ca2-09bdbf295189-000000/bmUBl6Pu5izjeYCKLUQIA=
+XUzUpQ=3D235" target=3D"_blank">
+                                                  <img alt=3D"" height=3D"2=
+4" src=3D"https://useraccount.getwpfunnels.com/wp-content/uploads/2025/10/X=
+-Twitter-logo-round.png" style=3D"border-radius:0px;display:block;" width=
+=3D"24" />
+                                                </a>
+                                              </td>
+                                            </tr>
+                                          </tbody>
+                                        </table>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                <!--[if mso | IE]></td></tr></table><![endi=
+f]-->
+                              </td>
+                            </tr>
+                            <tr>
+                              <td align=3D"center" style=3D"font-size:0px;p=
+adding:10px 25px 10px 25px;word-break:break-word;">
+                                <div style=3D"font-family:Arial;font-size:1=
+0px;font-weight:400;line-height:1.7;text-align:center;color:#000000;"><a hr=
+ef=3D"https://257rsldr.r.ap-southeast-1.awstrack.me/L0/https:%2F%2Fuseracco=
+unt.getwpfunnels.com%3Faction=3Dmint_action%26target=3Dhttps:%2F%2Fuseracco=
+unt.getwpfunnels.com%2Fpreference_page%2F%3Fmrm=3D1%26route=3Dmrm-preferenc=
+e%26hash=3Df74ef7819e843b93d08507b2cb418fd1%26hash=3D8614cdd5e45a1348d08507=
+b2cb418fd1/1/010e019a3ab4eabb-0ec8af00-b337-4f75-9ca2-09bdbf295189-000000/M=
+LFKWlA4dyIrnVmJi2XpnCgoYQo=3D235" target=3D"_blank" style=3D"text-decoratio=
+n: underline;">
+                                    <font color=3D"#0064ff">Update Preferen=
+ce</font>
+                                  </a> . <a href=3D"https://257rsldr.r.ap-s=
+outheast-1.awstrack.me/L0/https:%2F%2Fuseraccount.getwpfunnels.com%3Faction=
+=3Dmint_action%26target=3Dhttps:%2F%2Fuseraccount.getwpfunnels.com%2F%3Fmrm=
+=3D1%26route=3Dunsubscribe%26hash=3Df74ef7819e843b93d08507b2cb418fd1%26hash=
+=3D8614cdd5e45a1348d08507b2cb418fd1/1/010e019a3ab4eabb-0ec8af00-b337-4f75-9=
+ca2-09bdbf295189-000000/7VOgUuo-LDESnjAgxEZaUpijGQc=3D235" target=3D"_blank=
+" style=3D"text-decoration: underline;">
+                                    <font color=3D"#0064ff">Unsubscribe</fo=
+nt>
+                                  </a></div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+            </td>
+            <td style=3D"width:0.01%;padding-bottom:NaN%;mso-padding-bottom=
+-alt:0;" />
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!--[if mso | IE]></td></tr></table><![endif]-->
+  </div>
+<img alt=3D"" src=3D"https://257rsldr.r.ap-southeast-1.awstrack.me/I0/010e0=
+19a3ab4eabb-0ec8af00-b337-4f75-9ca2-09bdbf295189-000000/sSufV36cFUVabrWpi3P=
+6IDii0nk=3D235" style=3D"display: none; width: 1px; height: 1px;">
+</body>
+
+<div style=3D"">
+                    <!--[if mso | IE]><table align=3D"center" border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0" class=3D"" style=3D"width:600px;" width=
+=3D"600" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-height-ru=
+le:exactly;"><![endif]-->
+                    <div style=3D"margin:0px auto;max-width:600px;">
+                      <table align=3D"center" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" role=3D"presentation" style=3D"width:100%;">
+                        <tbody>
+                          <tr>
+                            <td style=3D"direction:ltr;font-size:0px;paddin=
+g:0 0 5px 0;text-align:center;">
+                              <!--[if mso | IE]><table role=3D"presentation=
+" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=
+=3D"vertical-align:top;width:600px;" ><![endif]-->
+                              <div class=3D"mj-column-per-100 mj-outlook-gr=
+oup-fix" style=3D"font-size:0px;text-align:left;direction:ltr;display:inlin=
+e-block;vertical-align:top;width:100%;">
+                                <table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"vertical-align:top;" width=3D"1=
+00%">
+                                  <tbody>
+                                    <tr>
+                                      <td align=3D"center" style=3D"font-si=
+ze:0px;padding:10px 25px;word-break:break-word;">
+                                        <div style=3D"font-family:Ubuntu, H=
+elvetica, Arial, sans-serif;font-size:13px;line-height:1;text-align:center;=
+color:#000000;">Powered by <a href=3D"https://257rsldr.r.ap-southeast-1.aws=
+track.me/L0/https:%2F%2Fgetwpfunnels.com%2Femail-marketing-automation-mail-=
+mint%2F%3Futm_source=3Demailfooter%26utm_medium=3Dfreeusers%26utm_campaign=
+=3Dpoweredbymailmint/1/010e019a3ab4eabb-0ec8af00-b337-4f75-9ca2-09bdbf29518=
+9-000000/w4UyMYg_aVoNkCvYlNLPtY6uNm8=3D235" style=3D"text-decoration: under=
+line; color: black;">Mail Mint</a></div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                              </div>
+                              <!--[if mso | IE]></td></tr></table><![endif]=
+-->
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                    <!--[if mso | IE]></td></tr></table><![endif]-->
+                  </div></html><img width=3D'1' height=3D'1' src=3D https:/=
+/useraccount.getwpfunnels.com?mint=3D1&route=3Dopen&hash=3D8614cdd5e45a1348=
+d08507b2cb418fd1 />

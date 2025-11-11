@@ -1,0 +1,503 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6a11:a207:b0:670:f42f:46e5 with SMTP id fp7csp30976pxc;
+        Fri, 24 Oct 2025 14:24:52 -0700 (PDT)
+X-Received: by 2002:a05:6102:80a8:b0:5db:3e55:6815 with SMTP id ada2fe7eead31-5db3fa38ce5mr1421272137.36.1761341092520;
+        Fri, 24 Oct 2025 14:24:52 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761341092; cv=none;
+        d=google.com; s=arc-20240605;
+        b=KWVQJXVD+XSVnk9JZoMga4yFyvbgLBigfs+cmeRg3OJ8fdgxWdlUS38qVOvbR75oOd
+         Tv2sRJ3DqmWk8rv1j1fONu/MQi1iopXp4gwyaicbEBFUNujZ6Lk1QMtsjLiuznMUBeCi
+         +NYgjP6lEOYYQ049knBLk7JyPquY8edLJ3N4dYoag/we0MJkeRlIwwtv0Yj9Cgiq/Fy1
+         tjJaKi3ViiDvBanZByFaW56oYO/Mp1jgIB0n+I2B57VIY1A1DryXtJdWAUCPiDxg7n32
+         UyDeK833AyrZHFv6+gKjbY7m/RE7QUGm6xlsf/+0/1ll5fFptPOYXhXuF8GU4kdanCOB
+         Swgg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=cc:to:from:subject:date:message-id:references:reply-to:mime-version
+         :dkim-signature;
+        bh=fxomL0Qo8Or+zFZ37t7qdhZoPu4xNYy19ppYZSiC4So=;
+        fh=Lx/cV5scX53x1xl7czoL6FHXz6YrRj7OvqzAEMEVffA=;
+        b=ZFZoI/chok15mBoReb1Ho7qLcYonB+IXhBi91qcP54iU8aTLHMKoh/3XhD3M254CBJ
+         DLFahw7AxeM8mi3E2++ASegPvE9Gp66be9M3ZGFeLsPu1CXVCB2mywYKY0h/mmLAAWQZ
+         RSoO9hhTUqukLFUvJhDR9pOldzcEpFm09B2MmrUWL/TaDMoPP+85xhAnlqeksgU9ZxMn
+         KRxc66wywalqUIIM+dO00iy30E0LoCJlujm8aYx1mxINhkUx/4WkJzHCNJPFJmWE4ib4
+         MBck5qVFRGMgZ3CdyH1elLJdnBB8nHFLppDsTYYJSDEpAB0jpAZp5JdHVi86JGGbHJzP
+         SgZA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@google.com header.s=20230601 header.b=AWKKRusG;
+       spf=pass (google.com: domain of 3po77abckal8iwn0j-xmfwjx-ir-stwjuq3lttlqj.htr@doclist.bounces.google.com designates 209.85.220.69 as permitted sender) smtp.mailfrom=3pO77aBcKAL8iwn0j-xmfwjx-ir-stwjuq3lttlqj.htr@doclist.bounces.google.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=google.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <3pO77aBcKAL8iwn0j-xmfwjx-ir-stwjuq3lttlqj.htr@doclist.bounces.google.com>
+Received: from mail-sor-f69.google.com (mail-sor-f69.google.com. [209.85.220.69])
+        by mx.google.com with SMTPS id ada2fe7eead31-5db4d7f96e2sor133049137.9.2025.10.24.14.24.52
+        for <agenciatdx@gmail.com>
+        (Google Transport Security);
+        Fri, 24 Oct 2025 14:24:52 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 3po77abckal8iwn0j-xmfwjx-ir-stwjuq3lttlqj.htr@doclist.bounces.google.com designates 209.85.220.69 as permitted sender) client-ip=209.85.220.69;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@google.com header.s=20230601 header.b=AWKKRusG;
+       spf=pass (google.com: domain of 3po77abckal8iwn0j-xmfwjx-ir-stwjuq3lttlqj.htr@doclist.bounces.google.com designates 209.85.220.69 as permitted sender) smtp.mailfrom=3pO77aBcKAL8iwn0j-xmfwjx-ir-stwjuq3lttlqj.htr@doclist.bounces.google.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=google.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=google.com; s=20230601; t=1761341092; x=1761945892; dara=google.com;
+        h=cc:to:from:subject:date:message-id:references:reply-to:mime-version
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=fxomL0Qo8Or+zFZ37t7qdhZoPu4xNYy19ppYZSiC4So=;
+        b=AWKKRusGCNj7owAIuzkOZ6cWG/MY1vu8Wm9PVNpNtbmyw6MHo1H+VkD22laB/nBVO3
+         8wmwg1XePdknAkRmfadzDhpGc/HBl7XiR9MYj1cdXUKj2a+V3N+/7d5xUi6J0sUEMJ6z
+         D8HwzoSV/qd2xOsINQtsMGOpceU4Nx6lXgQKHWrBL/NWfQ0SWJJi/rVzwZCtajKY4dpz
+         MjcXVKgeFyi+U/v/z/5PvQ9S8tQVFzOGmu7rWBHeXhMkyeHdJX+dDWo+2vm/d+ED66kW
+         VEAuulAcqwS6at9JnzZjyc7Eab2nmayl+2wPnpS1WwTsfuxCslv/C2QUmhp7UeBXFgLg
+         EXjw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1761341092; x=1761945892;
+        h=cc:to:from:subject:date:message-id:references:reply-to:mime-version
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=fxomL0Qo8Or+zFZ37t7qdhZoPu4xNYy19ppYZSiC4So=;
+        b=FX3lYC6VrcIz7xqXWTyHEuGTvZ7qzpiVr1+W/4d6sGdkefJrhZwSW+sQdV7hH1KOE6
+         LT+5dPWn+RJI+XG+0IYwhsww2jwMuXTvmCknggF229C6tQbsJNRZuktf+nEM5LYOEqoI
+         e88WHJSSJrbe+c4hIR8hTwLSA+9oF6SGgCyIpbGzk4Ceo7j93wMDHmDMO5/i5VUY9Hbm
+         +8B9R/k9rtisV77kAiWjVL/yYRkoIAJ+KhDqA6JotfMeShECcZvjI1/E+tuNEJ8ZP17h
+         IsaJWPrpjYsyqF3t5Xx8lHkl9/ocYbk67EOZpDB7M40/cBwm4FXB0JMJsUeW1TQ+Hwg7
+         P0PA==
+X-Gm-Message-State: AOJu0YyMHFQiZSIkahLJUIRcP8ikDPc6F/FEbfH+mXnjlFlkz4awH8aA
+	jrNsxgkXduF7jL6gB3B9v58JB6kn+VnSK5TH1BzDLAc046xkv02YRYFFbyxS6G68PoRmiCoXImJ
+	HI5oCya/yWAZGJKVftYas1cFJbw==
+X-Google-Smtp-Source: AGHT+IF3TeILp5RV2SUTDyuy2CQTo9fVtG7JDaTLdxypTPNmEqCgC2A5YQSnstCngBulv/en6CeqH0953NE=
+MIME-Version: 1.0
+X-Received: by 2002:a05:6102:6219:10b0:5db:423f:5654 with SMTP id
+ ada2fe7eead31-5db423f58a5mr948290137.41.1761341092065; Fri, 24 Oct 2025
+ 14:24:52 -0700 (PDT)
+Reply-To: Arthur Melo <arthurmelo@grupoaid.com.br>
+X-No-Auto-Attachment: 1
+References: <4a6e7e3c-24f6-43a1-860a-d3acb38a2dc4@docs-share.google.com>
+Message-ID: <autogen-java-a71a985b-56da-4fe1-b3c7-ebc692e6aa2b@google.com>
+Date: Fri, 24 Oct 2025 21:24:52 +0000
+Subject: =?UTF-8?Q?Documento_compartilhado_com_voc=C3=AA=3A_=22BLACK_NOVEMBER_=2D?=
+	=?UTF-8?Q?_CONAES=22?=
+From: "Arthur Melo (via Documentos Google)" <drive-shares-dm-noreply@google.com>
+To: agenciatdx@gmail.com
+Cc: manurodriguesav@gmail.com, nunes.clau1994@gmail.com
+Content-Type: multipart/alternative; boundary="0000000000001efd9d0641ee2ed1"
+
+--0000000000001efd9d0641ee2ed1
+Content-Type: text/plain; charset="UTF-8"; format=flowed; delsp=yes
+Content-Transfer-Encoding: base64
+
+Q29tcGFydGlsaGVpIHVtIGl0ZW0gY29tIHZvY8OqOg0KDQpCTEFDSyBOT1ZFTUJFUiAtIENPTkFF
+Uw0KaHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vZG9jdW1lbnQvZC8xUE9INng0VlRuSkUtaWpEbDVH
+WUFFT1JBUEVRaVc2Q01QcUtRYUdRbFBIVS9lZGl0P3VzcD1zaGFyaW5nJnRzPTY4ZmJlZWE0DQoN
+Ck7Do28gw6kgdW0gYW5leG87IGVzdMOhIGFybWF6ZW5hZG8gb24tbGluZS4gUGFyYSBhYnJpciBl
+c3RlIGl0ZW0sIGJhc3RhIGNsaWNhciAgDQpubyBsaW5rIGFjaW1hLg0K
+--0000000000001efd9d0641ee2ed1
+Content-Type: text/x-amp-html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html><html amp4email><head><meta charset=3D"utf-8"><script async =
+src=3D"https://cdn.ampproject.org/v0.js"></script><script async custom-elem=
+ent=3D"amp-list" src=3D"https://cdn.ampproject.org/v0/amp-list-0.1.js"></sc=
+ript><script async custom-template=3D"amp-mustache" src=3D"https://cdn.ampp=
+roject.org/v0/amp-mustache-0.2.js"></script><script async custom-element=3D=
+"amp-form" src=3D"https://cdn.ampproject.org/v0/amp-form-0.1.js"></script><=
+script async custom-element=3D"amp-bind" src=3D"https://cdn.ampproject.org/=
+v0/amp-bind-0.1.js"></script><script async custom-element=3D"amp-timeago" s=
+rc=3D"https://cdn.ampproject.org/v0/amp-timeago-0.1.js"></script><style amp=
+4email-boilerplate>body{visibility:hidden}</style><style amp-custom>.materi=
+al-button-filled{background-color: #0B57D0; color: #fff;}.material-button-f=
+illed:hover{background-color: #1f64d4; box-shadow: 0 1px 2px 0 rgba(0,0,0,0=
+.3), 0 1px 3px 1px rgba(0,0,0,0.15);}.material-button-filled:focus{backgrou=
+nd-color: #276bd6;}.material-button-filled:active{background-color: #276bd6=
+;}.material-button-filled:disabled{background-color: rgba(31,31,31,.12); co=
+lor: rgba(31,31,31,.38);}.material-button{-webkit-appearance: none; cursor:=
+ pointer; outline: none;}.material-button:focus {outline: 1px solid transpa=
+rent;}.material-button:disabled{cursor: initial; outline: none;}.material-b=
+utton-transparent {background-color: transparent; color: #0B57D0;}.material=
+-button-transparent:hover {background-color: rgba(11, 87, 208, .08);}.mater=
+ial-button-transparent:focus {background-color: rgba(11, 87, 208, .10);}.ma=
+terial-button-transparent:active {background-color: rgba(11, 87, 208, .10);=
+ box-shadow: 0 1px 3px 1px rgba(60, 64, 67, .15);}.material-button-transpar=
+ent:disabled{background-color: transparent; color: #3c4043; opacity: 0.38;}=
+@media screen and (max-width: 600px){.content-spacer{height: 24px;}.content=
+-spacer-small{height: 12px;}}@media screen and (min-width: 601px){.content-=
+spacer{height: 32px;}.content-spacer-small{height: 20px;}}.dynamic-content-=
+container-wrapper {margin-left: -6px; table-layout: fixed; width: calc(100%=
+ + 12px);}.dynamic-content-container-wrapper * {hyphens: auto; overflow-wra=
+p: break-word; word-wrap: break-word; word-break: break-word;}#dynamic-cont=
+ent-container {border-radius: 8px; border: 1px solid #DADCE0;box-sizing: bo=
+rder-box;}.thumbnail-link {border-radius: 8px; border: 1px solid #DADCE0;bo=
+x-sizing: border-box;}#dynamic-content-container {display: inline-block; ma=
+x-width: 100%; padding: 20px; width: 405px;}#dynamic-content-container > * =
++ * {margin-top: 18px;}.dynamic-content-heading {display: flex; flex-direct=
+ion: row;}.dynamic-content-heading > * + * {margin-left: 10px;}#star-form, =
+#star-button {height: 22px; position: relative; width: 22px;}#star-button {=
+background: none; border: none; display: block; outline: none; z-index: 1;}=
+#star-button[disabled] {opacity: 0.4;}#star-button:not([disabled]) {cursor:=
+ pointer;}#star-button:not([disabled]):hover + .star-button-circle, #star-b=
+utton:not([disabled]):focus + .star-button-circle{display: block; outline: =
+1px solid transparent;}.star-button-circle {background-color: #dde3ea; bord=
+er-radius: 50%; display: none; height: 32px; left: 50%; position: absolute;=
+ top: 50%; transform: translate(-50%, -50%); width: 32px;}.unstarred-icon, =
+.starred-icon {bottom: 0; left: 0; position: absolute; right: 0; top: 0; vi=
+sibility: hidden;}#star-button.starred > .starred-icon, #star-button.unstar=
+red > .unstarred-icon {visibility: visible;}#star-error-message {color: #D9=
+3025; font: 400 14px/16px Roboto, Arial, Helvetica, sans-serif; margin-top:=
+ 5px;}.display-none {display: none;}.thumbnail-link {display: block; overfl=
+ow: hidden; position: relative;}.thumbnail-open {align-items: center; backg=
+round-color: #202124; bottom: 0; color: white; display: none; font: 400 14p=
+x/16px Google Sans, Roboto, Arial, Helvetica, sans-serif; justify-content: =
+center; left: 0; letter-spacing: 0.15px; opacity: 65%; position: absolute; =
+right: 0; top: 0; z-index: 1;}.thumbnail-link:hover > .thumbnail-open, .thu=
+mbnail-link:focus > .thumbnail-open {display: flex;}amp-img.cover img {obje=
+ct-fit: cover; object-position: 0 0;}.large-icon-container {align-items: ce=
+nter; display: flex; height: 100%; justify-content: center;}.dynamic-messag=
+e {align-items: center; display: flex; flex-direction: row;}.dynamic-messag=
+e > amp-img {flex-shrink: 0;}.dynamic-message > span {color: #5F6368;font: =
+400 14px/18px Roboto, Arial, Helvetica, sans-serif; letter-spacing: 0; marg=
+in-left: 18px;}.dynamic-message-summary {margin-left: 16px; margin-top: 4px=
+;}.blue-text-header {color: #1a73e8; font-weight: 500;}.horizontal-rule-wra=
+pper {margin-top: 16px;}#amp-timeago {display: inline;}</style></head><body=
+><amp-list diffable binding=3D"refresh-evaluate" src=3D"https://drive.googl=
+e.com/sharing/boq/dynamicmail/fetchinvite?ts=3D68fbeea4&amp;shareService=3D=
+kix&amp;hl=3Dpt-BR&amp;id=3D1POH6x4VTnJE-ijDl5GYAEORAPEQiW6CMPqKQaGQlPHU&am=
+p;dynamicEmailToken=3DAZfwrNhU0GSK6m62LMD7p4nGbPIuu1xwhN67DzC8uwEQrtUlkJIbl=
+49HDXGPitaAepYC1QUv8-P1tFhFQ4DkmNwKbgFo2tcy-ZaFDq3ZAA4l-rUQphzx9VxBUyh9oCMQ=
+YJ4gr2V7vE5atg%3D%3D&amp;resourcekey&amp;buildLabel=3Ddrive.explorer_202510=
+17.01_p0" single-item items=3D"." layout=3D"container"><template type=3D"am=
+p-mustache"><table style=3D"border-collapse: collapse; width: 100%; backgro=
+und-color: white; text-align: center;" role=3D"presentation"><tr><td style=
+=3D"padding: 24px 0 16px 0;"><table style=3D"border-collapse: collapse;font=
+-family: Roboto, Arial, Helvetica, sans-serif;hyphens: auto; overflow-wrap:=
+ break-word; word-wrap: break-word; word-break: break-word;width: 90%; marg=
+in: auto;max-width: 700px;min-width: 280px; text-align: left;" role=3D"pres=
+entation"><tr><td style=3D"padding: 0;"><table style=3D"width:100%; border:=
+ 1px solid #dadce0; border-radius: 8px; border-spacing: 0; table-layout:fix=
+ed; border-collapse: separate;" role=3D"presentation"><tr><td style=3D"padd=
+ing: 4.5%;" dir=3D"ltr"><div style=3D"margin-bottom:32px;font-family: Googl=
+e Sans, Roboto, Arial, Helvetica, sans-serif; font-style: normal; font-size=
+: 28px; line-height: 36px; color: #3c4043;">Arthur Melo compartilhou um doc=
+umento</div><table style=3D"border-collapse: collapse;font-family: Roboto, =
+Arial, Helvetica, sans-serif; font-size:16px; line-height:24px; color:#2021=
+24; letter-spacing:0.1px; table-layout:fixed; width:100%; overflow-wrap: br=
+eak-word;" role=3D"presentation"><tr><td style=3D"padding: 0; vertical-alig=
+n:top; width:50px;"><div><amp-img style=3D"border-radius:50%; display:block=
+;" width=3D"50" height=3D"50" src=3D"https://lh3.googleusercontent.com/a-/A=
+LV-UjVw9yIkOKsuXD_TuQKNi4pqYXDAj6U9tNNWYCzCyCPY1pkGy4vmG2OkgIgp5LplXRiKmta6=
+nW1O5AqIjm9h4zRNLu-zoJjthuakfhi5Umot6qU3hQL4NhqPhJTJgr_FZ8t8sWPVZ9J76eFTq5X=
+09ERKPNdkYA_zxmNICB9N3P1VeOXD70TpgD7u6MxAmEA5nOz01q6YW_RAbkLVuuVsBWG3E7hSnf=
+DbKD8-M8l7BhdwHhILvzWl_zW6MBINVUxVZsD__8-RPG7ukpluL3jcxLTMJdbaHOyjntmrRnY8v=
+vj3F54k5wbVM_O3Dp7K6Ws2GONBdsLozcoe5KbnsTaScIi8-Umvauqjog0Hlatc4NfUaI7d0mZ-=
+lgNoaUfibB83fSDR8ZOPkjHX68vtszKoPAfQ8-yJ03ImQhmFQnv12bzOBcXfjV8EhFFur_kIRRO=
+R2jNtPfH_5jAnQe8MMrfn2mmjyRrE_7QF1xd94JV4qkmne00sismjKpR02-3X34YYYyeo1b82pt=
+RyGOI02ZIWy4ut1CKKmyULSIG-ygBIWtuTHiW0An7Ac_5I8CPbYUimPGuX9OVc0eRO_8Zx34C08=
+tz1vfHi7M9gA0WZqFIMiSHArHENwwoFcYMc5jBOvBX-p0yrfE8DpRXbi4LpKrUVi2_KfXePjns-=
+vPsVppBqlRgzsE5AuLa2T_Lqgf50MbetdN3F5WaDyijcG8DRI3Qfebv-xG-afivBkOuvNr8bX_6=
+h9d-5QDj1Lj3YYreRKLmjo_yLI6INbsg5X1xDMPtA4AkYsYIaiYvyc-ul3mbdH47H8VLSE_94oU=
+89qU8oHU35ILttuESjLL70sTz1qTzgOo2I1TkO6Hr1rBrPwc8h2SxqJMoFpaSTG2wuLumGFWrEa=
+M113elMhyr8Wz7mIN5U_1sSqsQgf0cTmYwPOMn5D-8WZF7QAtVcToNTFbiMWrT5zbObGHDYSUmO=
+plI5LWxCMjT6ttCKaM8KFEddC5amvayaEuzCBCz3tooJs2XSrrbhEsNpb2h2RmWgr-abzk-b7xR=
+W1PKv71rgys-M7DdwL_akyFlXaP7_Hw=3Ds64" alt=3D"Foto do perfil no cabe=C3=A7a=
+lho"></amp-img></div></td><td style=3D"padding: 0; vertical-align:top; padd=
+ing-left:12px;"><div style=3D"padding-top:12px;">Arthur Melo (<a href=3D"ma=
+ilto:arthurmelo@grupoaid.com.br" style=3D"color:inherit;text-decoration:non=
+e">arthurmelo@grupoaid.com.br</a>) convidou voc=C3=AA para <b>editar</b> o =
+seguinte documento:</div></td></tr></table><table class=3D"dynamic-content-=
+container-wrapper" role=3D"presentation"><tr style=3D"height: 20px;"></tr><=
+tr><td id=3D"dynamic-content-container" role=3D"presentation" tabindex=3D"0=
+"><div class=3D"dynamic-content-heading"><a href=3D"https://docs.google.com=
+/document/d/1POH6x4VTnJE-ijDl5GYAEORAPEQiW6CMPqKQaGQlPHU/edit?usp=3Dsharing=
+_eil_se_dm&amp;ts=3D68fbeea4" target=3D"_blank" style=3D"color: #3c4043; di=
+splay: inline-block; max-width: 100%; text-decoration: none; vertical-align=
+: top;display: flex; flex-direction: column; justify-content: center;"><div=
+ style=3D"line-height: 18px; overflow: hidden; text-overflow: ellipsis;disp=
+lay: flex;"><span style=3D"display: inline-block; vertical-align: top; min-=
+width: 26px; width: 26px;"><amp-img src=3D"https://ssl.gstatic.com/docs/doc=
+list/images/mediatype/icon_1_document_x64.png" width=3D"18" height=3D"18" s=
+tyle=3D"vertical-align: top;" role=3D"presentation"></amp-img></span><span =
+style=3D"font: 500 14px/18px Google Sans, Roboto, Arial, Helvetica, sans-se=
+rif; display: inline; letter-spacing: 0.2px;">BLACK NOVEMBER - CONAES</span=
+></div></a><form id=3D"star-form" action-xhr=3D"https://drive.google.com/sh=
+aring/boq/dynamicmail/star?ts=3D68fbeea4&amp;shareService=3Dkix&amp;hl=3Dpt=
+-BR&amp;id=3D1POH6x4VTnJE-ijDl5GYAEORAPEQiW6CMPqKQaGQlPHU&amp;dynamicEmailT=
+oken=3DAZfwrNhU0GSK6m62LMD7p4nGbPIuu1xwhN67DzC8uwEQrtUlkJIbl49HDXGPitaAepYC=
+1QUv8-P1tFhFQ4DkmNwKbgFo2tcy-ZaFDq3ZAA4l-rUQphzx9VxBUyh9oCMQYJ4gr2V7vE5atg%=
+3D%3D&amp;resourcekey&amp;buildLabel=3Ddrive.explorer_20251017.01_p0" metho=
+d=3D"post" on=3D"submit: dynamic-content-container.focus, AMP.setState({sta=
+rButton: {value: starButton =3D=3D null ? {{starredByRequester}} : starButt=
+on.value, inProgress: true, error: false}}); submit-success: AMP.setState({=
+starButton: {value: !starButton.value, inProgress: false, error: false}}); =
+submit-error: AMP.setState({starButton: {inProgress: false, error: true}});=
+"><input type=3D"hidden" name=3D"starred" value=3D"{{#starredByRequester}}f=
+alse{{/starredByRequester}}{{^starredByRequester}}true{{/starredByRequester=
+}}" data-amp-bind-value=3D"starButton.value ? 'false' : 'true'"><button id=
+=3D"star-button" class=3D"{{#starredByRequester}}starred{{/starredByRequest=
+er}}{{^starredByRequester}}unstarred{{/starredByRequester}}" data-amp-bind-=
+class=3D"starButton.value ? 'starred' : 'unstarred'" type=3D"submit" aria-l=
+ive=3D"polite" aria-label=3D"{{#starredByRequester}}Com estrela{{/starredBy=
+Requester}}{{^starredByRequester}}Sem estrela{{/starredByRequester}}" data-=
+amp-bind-aria-label=3D"starButton.value ? 'Com estrela' : 'Sem estrela'" ti=
+tle=3D"Marcar com estrela no Google Drive" data-amp-bind-disabled=3D"starBu=
+tton.inProgress"><amp-img src=3D"https://fonts.gstatic.com/s/i/googlemateri=
+alicons/star_border/v8/gm_grey-48dp/1x/gm_star_border_gm_grey_48dp.png" lay=
+out=3D"fixed" width=3D"22" height=3D"22" role=3D"presentation" aria-hidden=
+=3D"true" class=3D"unstarred-icon"></amp-img><amp-img src=3D"https://fonts.=
+gstatic.com/s/i/googlematerialicons/star/v8/gm_grey-48dp/1x/gm_star_gm_grey=
+_48dp.png" layout=3D"fixed" width=3D"22" height=3D"22" role=3D"presentation=
+" aria-hidden=3D"true" class=3D"starred-icon"></amp-img></button><div class=
+=3D"star-button-circle"></div></form></div><div id=3D"star-error-message" c=
+lass=3D"display-none" data-amp-bind-class=3D"starButton.error ? '' : 'displ=
+ay-none'">Ocorreu um erro. Tentar novamente</div><a href=3D"https://docs.go=
+ogle.com/document/d/1POH6x4VTnJE-ijDl5GYAEORAPEQiW6CMPqKQaGQlPHU/edit?usp=
+=3Dsharing_eil_se_dm&amp;ts=3D68fbeea4" target=3D"_blank" class=3D"thumbnai=
+l-link"><amp-layout layout=3D"responsive" width=3D"386" height=3D"202">{{#t=
+humbnailUrl}}<amp-img class=3D"cover" src=3D"{{thumbnailUrl}}" layout=3D"fi=
+ll"><div class=3D"large-icon-container" fallback><amp-img src=3D"https://dr=
+ive-thirdparty.googleusercontent.com/256/type/application/vnd.google-apps.d=
+ocument" width=3D"80" height=3D"80"></amp-img></div></amp-img>{{/thumbnailU=
+rl}}{{^thumbnailUrl}}<div class=3D"large-icon-container"><amp-img src=3D"ht=
+tps://drive-thirdparty.googleusercontent.com/256/type/application/vnd.googl=
+e-apps.document" width=3D"80" height=3D"80"></amp-img></div>{{/thumbnailUrl=
+}}</amp-layout><div class=3D"thumbnail-open">Abrir</div></a>{{#summaryDescr=
+iption}}<div><div class=3D"dynamic-message"><amp-img src=3D"https://www.gst=
+atic.com/docs/documents/share/images/smart_summary.png" layout=3D"fixed" wi=
+dth=3D"16" height=3D"16" role=3D"presentation" aria-hidden=3D"true"></amp-i=
+mg><span><span class=3D"blue-text-header">Resumo</span></span></div><div cl=
+ass=3D"dynamic-message dynamic-message-summary"><span>{{summaryDescription}=
+}</span></div><div class=3D"horizontal-rule-wrapper"><div style=3D"height: =
+1px; background-color: #DADCE0;"></div></div></div>{{/summaryDescription}}{=
+{#ownerOrCreatorMessage}}<div class=3D"dynamic-message"><amp-img src=3D"htt=
+ps://www.gstatic.com/docs/documents/share/images/person_with_whitespace_128=
+_128.png" layout=3D"fixed" width=3D"16" height=3D"16" role=3D"presentation"=
+ aria-hidden=3D"true"></amp-img><span>{{ownerOrCreatorMessage}}</span></div=
+>{{/ownerOrCreatorMessage}}{{#lastEdited}}<div class=3D"dynamic-message"><a=
+mp-img src=3D"https://www.gstatic.com/docs/documents/share/images/clock_wit=
+h_whitespace_128_128.png" layout=3D"fixed" width=3D"16" height=3D"16" role=
+=3D"presentation" aria-hidden=3D"true"></amp-img><span>{{#lastEdited.editor=
+}}=C3=9Altima edi=C3=A7=C3=A3o por {{lastEdited.editor}} <amp-timeago id=3D=
+"amp-timeago" layout=3D"fixed-height" height=3D"1" datetime=3D"{{lastEdited=
+.datetime}}" locale=3D"pt-BR">{{lastEdited.datetime}}</amp-timeago>.{{/last=
+Edited.editor}}{{^lastEdited.editor}}=C3=9Altima edi=C3=A7=C3=A3o: <amp-tim=
+eago id=3D"amp-timeago" layout=3D"fixed-height" height=3D"1" datetime=3D"{{=
+lastEdited.datetime}}" locale=3D"pt-BR">{{lastEdited.datetime}}</amp-timeag=
+o>{{/lastEdited.editor}}</span></div>{{/lastEdited}}</td></tr></table><tabl=
+e style=3D"border-collapse: collapse;" role=3D"presentation"><tr style=3D"h=
+eight: 32px"><td></td></tr></table><div><a href=3D"https://docs.google.com/=
+document/d/1POH6x4VTnJE-ijDl5GYAEORAPEQiW6CMPqKQaGQlPHU/edit?usp=3Dsharing_=
+eip_se_dm&amp;ts=3D68fbeea4" class=3D"material-button material-button-fille=
+d" target=3D"_blank" tabindex=3D"0" role=3D"button" style=3D"padding: 0 24p=
+x;font: 500 14px/36px Google Sans, Roboto, Arial, Helvetica, sans-serif; bo=
+rder: none; border-radius: 18px; box-sizing: border-box; display: inline-bl=
+ock; letter-spacing: .25px; min-height: 36px; text-align: center; text-deco=
+ration: none;">Abrir</a></div></td></tr></table><table style=3D"border-coll=
+apse: collapse; width: 100%;" role=3D"presentation"><tr><td style=3D"paddin=
+g: 24px 4.5%"><table style=3D"border-collapse: collapse; width: 100%;" dir=
+=3D"ltr"><tr><td style=3D"padding: 0;font-family: Roboto, Arial, Helvetica,=
+ sans-serif; color: #5F6368; width: 100%; font-size: 12px; line-height: 16p=
+x; min-height: 40px; letter-spacing: .3px;"><div>Este item parece suspeito?=
+ <a href=3D"https://drive.google.com/drive/blockuser?blockerEmail=3Dagencia=
+tdx@gmail.com&amp;blockeeEmail=3Darthurmelo@grupoaid.com.br&amp;usp=3Dshari=
+ng_eib_se_dm" target=3D"_blank" style=3D"color: #0B57D0; text-decoration: u=
+nderline;;">Bloquear o remetente</a></div> <br/>Google LLC, 1600 Amphitheat=
+re Parkway, Mountain View, CA 94043, USA<br/> Voc=C3=AA recebeu este e-mail=
+ porque <a href=3D"mailto:arthurmelo@grupoaid.com.br" style=3D"color:inheri=
+t;text-decoration:none">arthurmelo@grupoaid.com.br</a> compartilhou com voc=
+=C3=AA um arquivo do Google Documentos.</td><td style=3D"padding: 0;padding=
+-left: 20px; min-width: 96px"><a href=3D"https://workspace.google.com/" tar=
+get=3D"_blank" style=3D"text-decoration: none"><amp-img src=3D"https://www.=
+gstatic.com/docs/documents/share/images/googleworkspace_logo_192x80.png" wi=
+dth=3D"96" height=3D"40" alt=3D"Google" style=3D"font-size:16px;font-weight=
+:500;color:#5F6368"></amp-img></a></td></tr></table></td></tr></table></td>=
+</tr></table></td></tr></table></template><div role=3D"list"><table style=
+=3D"border-collapse: collapse; width: 100%; background-color: white; text-a=
+lign: center;" role=3D"presentation"><tr><td style=3D"padding: 24px 0 16px =
+0;"><table style=3D"border-collapse: collapse;font-family: Roboto, Arial, H=
+elvetica, sans-serif;hyphens: auto; overflow-wrap: break-word; word-wrap: b=
+reak-word; word-break: break-word;width: 90%; margin: auto;max-width: 700px=
+;min-width: 280px; text-align: left;" role=3D"presentation"><tr><td style=
+=3D"padding: 0;"><table style=3D"width:100%; border: 1px solid #dadce0; bor=
+der-radius: 8px; border-spacing: 0; table-layout:fixed; border-collapse: se=
+parate;" role=3D"presentation"><tr><td style=3D"padding: 4.5%;" dir=3D"ltr"=
+><div style=3D"margin-bottom:32px;font-family: Google Sans, Roboto, Arial, =
+Helvetica, sans-serif; font-style: normal; font-size: 28px; line-height: 36=
+px; color: #3c4043;">Arthur Melo compartilhou um documento</div><table styl=
+e=3D"border-collapse: collapse;font-family: Roboto, Arial, Helvetica, sans-=
+serif; font-size:16px; line-height:24px; color:#202124; letter-spacing:0.1p=
+x; table-layout:fixed; width:100%; overflow-wrap: break-word;" role=3D"pres=
+entation"><tr><td style=3D"padding: 0; vertical-align:top; width:50px;"><di=
+v><amp-img style=3D"border-radius:50%; display:block;" width=3D"50" height=
+=3D"50" src=3D"https://lh3.googleusercontent.com/a-/ALV-UjVw9yIkOKsuXD_TuQK=
+Ni4pqYXDAj6U9tNNWYCzCyCPY1pkGy4vmG2OkgIgp5LplXRiKmta6nW1O5AqIjm9h4zRNLu-zoJ=
+jthuakfhi5Umot6qU3hQL4NhqPhJTJgr_FZ8t8sWPVZ9J76eFTq5X09ERKPNdkYA_zxmNICB9N3=
+P1VeOXD70TpgD7u6MxAmEA5nOz01q6YW_RAbkLVuuVsBWG3E7hSnfDbKD8-M8l7BhdwHhILvzWl=
+_zW6MBINVUxVZsD__8-RPG7ukpluL3jcxLTMJdbaHOyjntmrRnY8vvj3F54k5wbVM_O3Dp7K6Ws=
+2GONBdsLozcoe5KbnsTaScIi8-Umvauqjog0Hlatc4NfUaI7d0mZ-lgNoaUfibB83fSDR8ZOPkj=
+HX68vtszKoPAfQ8-yJ03ImQhmFQnv12bzOBcXfjV8EhFFur_kIRROR2jNtPfH_5jAnQe8MMrfn2=
+mmjyRrE_7QF1xd94JV4qkmne00sismjKpR02-3X34YYYyeo1b82ptRyGOI02ZIWy4ut1CKKmyUL=
+SIG-ygBIWtuTHiW0An7Ac_5I8CPbYUimPGuX9OVc0eRO_8Zx34C08tz1vfHi7M9gA0WZqFIMiSH=
+ArHENwwoFcYMc5jBOvBX-p0yrfE8DpRXbi4LpKrUVi2_KfXePjns-vPsVppBqlRgzsE5AuLa2T_=
+Lqgf50MbetdN3F5WaDyijcG8DRI3Qfebv-xG-afivBkOuvNr8bX_6h9d-5QDj1Lj3YYreRKLmjo=
+_yLI6INbsg5X1xDMPtA4AkYsYIaiYvyc-ul3mbdH47H8VLSE_94oU89qU8oHU35ILttuESjLL70=
+sTz1qTzgOo2I1TkO6Hr1rBrPwc8h2SxqJMoFpaSTG2wuLumGFWrEaM113elMhyr8Wz7mIN5U_1s=
+SqsQgf0cTmYwPOMn5D-8WZF7QAtVcToNTFbiMWrT5zbObGHDYSUmOplI5LWxCMjT6ttCKaM8KFE=
+ddC5amvayaEuzCBCz3tooJs2XSrrbhEsNpb2h2RmWgr-abzk-b7xRW1PKv71rgys-M7DdwL_aky=
+FlXaP7_Hw=3Ds64" alt=3D"Foto do perfil no cabe=C3=A7alho"></amp-img></div><=
+/td><td style=3D"padding: 0; vertical-align:top; padding-left:12px;"><div s=
+tyle=3D"padding-top:12px;">Arthur Melo (<a href=3D"mailto:arthurmelo@grupoa=
+id.com.br" style=3D"color:inherit;text-decoration:none">arthurmelo@grupoaid=
+.com.br</a>) convidou voc=C3=AA para <b>editar</b> o seguinte documento:</d=
+iv></td></tr></table><table style=3D"border-spacing:0 4px; table-layout:fix=
+ed; width:100%; overflow-wrap: break-word;" role=3D"presentation"><tr style=
+=3D"height:28px;"></tr><tr><td style=3D"padding: 0;"><a href=3D"https://doc=
+s.google.com/document/d/1POH6x4VTnJE-ijDl5GYAEORAPEQiW6CMPqKQaGQlPHU/edit?u=
+sp=3Dsharing_eil_se_dm&amp;ts=3D68fbeea4" target=3D"_blank" style=3D"color:=
+ #3c4043; display: inline-block; max-width: 100%; text-decoration: none; ve=
+rtical-align: top;border: 1px solid #DADCE0; border-radius: 16px; white-spa=
+ce: nowrap;"><div style=3D"line-height: 18px; overflow: hidden; text-overfl=
+ow: ellipsis;padding: 6px 12px;"><span style=3D"display: inline-block; vert=
+ical-align: top; min-width: 26px; width: 26px;"><amp-img src=3D"https://ssl=
+.gstatic.com/docs/doclist/images/mediatype/icon_1_document_x64.png" width=
+=3D"18" height=3D"18" style=3D"vertical-align: top;" role=3D"presentation">=
+</amp-img></span><span style=3D"font: 500 14px/18px Google Sans, Roboto, Ar=
+ial, Helvetica, sans-serif; display: inline; letter-spacing: 0.2px;">BLACK =
+NOVEMBER - CONAES</span></div></a></td></tr></table><table style=3D"border-=
+collapse: collapse;" role=3D"presentation"><tr style=3D"height: 32px"><td><=
+/td></tr></table><div><a href=3D"https://docs.google.com/document/d/1POH6x4=
+VTnJE-ijDl5GYAEORAPEQiW6CMPqKQaGQlPHU/edit?usp=3Dsharing_eip_se_dm&amp;ts=
+=3D68fbeea4" class=3D"material-button material-button-filled" target=3D"_bl=
+ank" tabindex=3D"0" role=3D"button" style=3D"padding: 0 24px;font: 500 14px=
+/36px Google Sans, Roboto, Arial, Helvetica, sans-serif; border: none; bord=
+er-radius: 18px; box-sizing: border-box; display: inline-block; letter-spac=
+ing: .25px; min-height: 36px; text-align: center; text-decoration: none;">A=
+brir</a></div></td></tr></table><table style=3D"border-collapse: collapse; =
+width: 100%;" role=3D"presentation"><tr><td style=3D"padding: 24px 4.5%"><t=
+able style=3D"border-collapse: collapse; width: 100%;" dir=3D"ltr"><tr><td =
+style=3D"padding: 0;font-family: Roboto, Arial, Helvetica, sans-serif; colo=
+r: #5F6368; width: 100%; font-size: 12px; line-height: 16px; min-height: 40=
+px; letter-spacing: .3px;"><div>Este item parece suspeito? <a href=3D"https=
+://drive.google.com/drive/blockuser?blockerEmail=3Dagenciatdx@gmail.com&amp=
+;blockeeEmail=3Darthurmelo@grupoaid.com.br&amp;usp=3Dsharing_eib_se_dm" tar=
+get=3D"_blank" style=3D"color: #0B57D0; text-decoration: underline;;">Bloqu=
+ear o remetente</a></div> <br/>Google LLC, 1600 Amphitheatre Parkway, Mount=
+ain View, CA 94043, USA<br/> Voc=C3=AA recebeu este e-mail porque <a href=
+=3D"mailto:arthurmelo@grupoaid.com.br" style=3D"color:inherit;text-decorati=
+on:none">arthurmelo@grupoaid.com.br</a> compartilhou com voc=C3=AA um arqui=
+vo do Google Documentos.</td><td style=3D"padding: 0;padding-left: 20px; mi=
+n-width: 96px"><a href=3D"https://workspace.google.com/" target=3D"_blank" =
+style=3D"text-decoration: none"><amp-img src=3D"https://www.gstatic.com/doc=
+s/documents/share/images/googleworkspace_logo_192x80.png" width=3D"96" heig=
+ht=3D"40" alt=3D"Google" style=3D"font-size:16px;font-weight:500;color:#5F6=
+368"></amp-img></a></td></tr></table></td></tr></table></td></tr></table></=
+td></tr></table></div></amp-list></body></html>
+--0000000000001efd9d0641ee2ed1
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><head></head><body><table style=3D"border-collapse: collapse; width: =
+100%; background-color: white; text-align: center;" role=3D"presentation"><=
+tr><td style=3D"padding: 24px 0 16px 0;"><table style=3D"border-collapse: c=
+ollapse;font-family: Roboto, Arial, Helvetica, sans-serif;hyphens: auto; ov=
+erflow-wrap: break-word; word-wrap: break-word; word-break: break-word;widt=
+h: 90%; margin: auto;max-width: 700px;min-width: 280px; text-align: left;" =
+role=3D"presentation"><tr><td style=3D"padding: 0;"><table style=3D"width:1=
+00%; border: 1px solid #dadce0; border-radius: 8px; border-spacing: 0; tabl=
+e-layout:fixed; border-collapse: separate;" role=3D"presentation"><tr><td s=
+tyle=3D"padding: 4.5%;" dir=3D"ltr"><div style=3D"margin-bottom:32px;font-f=
+amily: Google Sans, Roboto, Arial, Helvetica, sans-serif; font-style: norma=
+l; font-size: 28px; line-height: 36px; color: #3c4043;">Arthur Melo compart=
+ilhou um documento</div><table style=3D"border-collapse: collapse;font-fami=
+ly: Roboto, Arial, Helvetica, sans-serif; font-size:16px; line-height:24px;=
+ color:#202124; letter-spacing:0.1px; table-layout:fixed; width:100%; overf=
+low-wrap: break-word;" role=3D"presentation"><tr><td style=3D"padding: 0; v=
+ertical-align:top; width:50px;"><!--[if mso]><v:oval xmlns:v=3D"urn:schemas=
+-microsoft-com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" style=
+=3D"height:50px;width:50px;" fill=3D"t" stroke=3D"f"><v:fill type=3D"frame"=
+ src=3D"https://lh3.googleusercontent.com/a-/ALV-UjVw9yIkOKsuXD_TuQKNi4pqYX=
+DAj6U9tNNWYCzCyCPY1pkGy4vmG2OkgIgp5LplXRiKmta6nW1O5AqIjm9h4zRNLu-zoJjthuakf=
+hi5Umot6qU3hQL4NhqPhJTJgr_FZ8t8sWPVZ9J76eFTq5X09ERKPNdkYA_zxmNICB9N3P1VeOXD=
+70TpgD7u6MxAmEA5nOz01q6YW_RAbkLVuuVsBWG3E7hSnfDbKD8-M8l7BhdwHhILvzWl_zW6MBI=
+NVUxVZsD__8-RPG7ukpluL3jcxLTMJdbaHOyjntmrRnY8vvj3F54k5wbVM_O3Dp7K6Ws2GONBds=
+Lozcoe5KbnsTaScIi8-Umvauqjog0Hlatc4NfUaI7d0mZ-lgNoaUfibB83fSDR8ZOPkjHX68vts=
+zKoPAfQ8-yJ03ImQhmFQnv12bzOBcXfjV8EhFFur_kIRROR2jNtPfH_5jAnQe8MMrfn2mmjyRrE=
+_7QF1xd94JV4qkmne00sismjKpR02-3X34YYYyeo1b82ptRyGOI02ZIWy4ut1CKKmyULSIG-ygB=
+IWtuTHiW0An7Ac_5I8CPbYUimPGuX9OVc0eRO_8Zx34C08tz1vfHi7M9gA0WZqFIMiSHArHENww=
+oFcYMc5jBOvBX-p0yrfE8DpRXbi4LpKrUVi2_KfXePjns-vPsVppBqlRgzsE5AuLa2T_Lqgf50M=
+betdN3F5WaDyijcG8DRI3Qfebv-xG-afivBkOuvNr8bX_6h9d-5QDj1Lj3YYreRKLmjo_yLI6IN=
+bsg5X1xDMPtA4AkYsYIaiYvyc-ul3mbdH47H8VLSE_94oU89qU8oHU35ILttuESjLL70sTz1qTz=
+gOo2I1TkO6Hr1rBrPwc8h2SxqJMoFpaSTG2wuLumGFWrEaM113elMhyr8Wz7mIN5U_1sSqsQgf0=
+cTmYwPOMn5D-8WZF7QAtVcToNTFbiMWrT5zbObGHDYSUmOplI5LWxCMjT6ttCKaM8KFEddC5amv=
+ayaEuzCBCz3tooJs2XSrrbhEsNpb2h2RmWgr-abzk-b7xRW1PKv71rgys-M7DdwL_akyFlXaP7_=
+Hw=3Ds64" alt=3D"Foto do perfil no cabe=C3=A7alho" style=3D"height:50px;wid=
+th:50px;"/></v:oval><![endif]--><div style=3D"mso-hide:all;"><img style=3D"=
+border-radius:50%; display:block;" width=3D"50" height=3D"50" src=3D"https:=
+//lh3.googleusercontent.com/a-/ALV-UjVw9yIkOKsuXD_TuQKNi4pqYXDAj6U9tNNWYCzC=
+yCPY1pkGy4vmG2OkgIgp5LplXRiKmta6nW1O5AqIjm9h4zRNLu-zoJjthuakfhi5Umot6qU3hQL=
+4NhqPhJTJgr_FZ8t8sWPVZ9J76eFTq5X09ERKPNdkYA_zxmNICB9N3P1VeOXD70TpgD7u6MxAmE=
+A5nOz01q6YW_RAbkLVuuVsBWG3E7hSnfDbKD8-M8l7BhdwHhILvzWl_zW6MBINVUxVZsD__8-RP=
+G7ukpluL3jcxLTMJdbaHOyjntmrRnY8vvj3F54k5wbVM_O3Dp7K6Ws2GONBdsLozcoe5KbnsTaS=
+cIi8-Umvauqjog0Hlatc4NfUaI7d0mZ-lgNoaUfibB83fSDR8ZOPkjHX68vtszKoPAfQ8-yJ03I=
+mQhmFQnv12bzOBcXfjV8EhFFur_kIRROR2jNtPfH_5jAnQe8MMrfn2mmjyRrE_7QF1xd94JV4qk=
+mne00sismjKpR02-3X34YYYyeo1b82ptRyGOI02ZIWy4ut1CKKmyULSIG-ygBIWtuTHiW0An7Ac=
+_5I8CPbYUimPGuX9OVc0eRO_8Zx34C08tz1vfHi7M9gA0WZqFIMiSHArHENwwoFcYMc5jBOvBX-=
+p0yrfE8DpRXbi4LpKrUVi2_KfXePjns-vPsVppBqlRgzsE5AuLa2T_Lqgf50MbetdN3F5WaDyij=
+cG8DRI3Qfebv-xG-afivBkOuvNr8bX_6h9d-5QDj1Lj3YYreRKLmjo_yLI6INbsg5X1xDMPtA4A=
+kYsYIaiYvyc-ul3mbdH47H8VLSE_94oU89qU8oHU35ILttuESjLL70sTz1qTzgOo2I1TkO6Hr1r=
+BrPwc8h2SxqJMoFpaSTG2wuLumGFWrEaM113elMhyr8Wz7mIN5U_1sSqsQgf0cTmYwPOMn5D-8W=
+ZF7QAtVcToNTFbiMWrT5zbObGHDYSUmOplI5LWxCMjT6ttCKaM8KFEddC5amvayaEuzCBCz3too=
+Js2XSrrbhEsNpb2h2RmWgr-abzk-b7xRW1PKv71rgys-M7DdwL_akyFlXaP7_Hw=3Ds64" alt=
+=3D"Foto do perfil no cabe=C3=A7alho"></div></td><td style=3D"padding: 0; v=
+ertical-align:top; padding-left:12px;"><div style=3D"padding-top:12px;">Art=
+hur Melo (<a href=3D"mailto:arthurmelo@grupoaid.com.br" style=3D"color:inhe=
+rit;text-decoration:none">arthurmelo@grupoaid.com.br</a>) convidou voc=C3=
+=AA para <b>editar</b> o seguinte documento:</div></td></tr></table><table =
+style=3D"border-spacing:0 4px; table-layout:fixed; width:100%; overflow-wra=
+p: break-word;" role=3D"presentation"><tr style=3D"height:28px;"></tr><tr><=
+td style=3D"padding: 0;"><a href=3D"https://docs.google.com/document/d/1POH=
+6x4VTnJE-ijDl5GYAEORAPEQiW6CMPqKQaGQlPHU/edit?usp=3Dsharing_eil&amp;ts=3D68=
+fbeea4" target=3D"_blank" style=3D"color: #3c4043; display: inline-block; m=
+ax-width: 100%; text-decoration: none; vertical-align: top;border: 1px soli=
+d #DADCE0; border-radius: 16px; white-space: nowrap;"><div style=3D"line-he=
+ight: 18px; overflow: hidden; text-overflow: ellipsis;padding: 6px 12px;"><=
+span style=3D"display: inline-block; vertical-align: top; min-width: 26px; =
+width: 26px;"><img src=3D"https://ssl.gstatic.com/docs/doclist/images/media=
+type/icon_1_document_x64.png" width=3D"18" height=3D"18" style=3D"vertical-=
+align: top;" role=3D"presentation"></span><span style=3D"font: 500 14px/18p=
+x Google Sans, Roboto, Arial, Helvetica, sans-serif; display: inline; lette=
+r-spacing: 0.2px;">BLACK NOVEMBER - CONAES</span></div></a></td></tr></tabl=
+e><table style=3D"border-collapse: collapse;" role=3D"presentation"><tr sty=
+le=3D"height: 32px"><td></td></tr></table><div><!--[if mso]><v:roundrect xm=
+lns:v=3D"urn:schemas-microsoft-com:vml" xmlns:w=3D"urn:schemas-microsoft-co=
+m:office:word" href=3D"https://docs.google.com/document/d/1POH6x4VTnJE-ijDl=
+5GYAEORAPEQiW6CMPqKQaGQlPHU/edit?usp=3Dsharing_eip&amp;ts=3D68fbeea4" style=
+=3D"height:36px; width:100px; v-text-anchor:middle;" arcsize=3D"50%" stroke=
+=3D"f" fillcolor=3D"#1a73e8"><w:anchorlock/><center style=3D"color:#ffffff;=
+font-family:Arial,Helvetica,sans-serif;font-weight:500;font-size:14px;">Abr=
+ir </center></v:roundrect><![endif]--><a href=3D"https://docs.google.com/do=
+cument/d/1POH6x4VTnJE-ijDl5GYAEORAPEQiW6CMPqKQaGQlPHU/edit?usp=3Dsharing_ei=
+p&amp;ts=3D68fbeea4" class=3D"material-button material-button-filled" targe=
+t=3D"_blank" tabindex=3D"0" role=3D"button" style=3D"mso-hide:all;padding: =
+0 24px;font: 500 14px/36px Google Sans, Roboto, Arial, Helvetica, sans-seri=
+f; border: none; border-radius: 18px; box-sizing: border-box; display: inli=
+ne-block; letter-spacing: .25px; min-height: 36px; text-align: center; text=
+-decoration: none;background-color: #0B57D0; color: #fff; cursor: pointer;"=
+>Abrir</a></div></td></tr></table><table style=3D"border-collapse: collapse=
+; width: 100%;" role=3D"presentation"><tr><td style=3D"padding: 24px 4.5%">=
+<table style=3D"border-collapse: collapse; width: 100%;" dir=3D"ltr"><tr><t=
+d style=3D"padding: 0;font-family: Roboto, Arial, Helvetica, sans-serif; co=
+lor: #5F6368; width: 100%; font-size: 12px; line-height: 16px; min-height: =
+40px; letter-spacing: .3px;"><div>Este item parece suspeito? <a href=3D"htt=
+ps://drive.google.com/drive/blockuser?blockerEmail=3Dagenciatdx@gmail.com&a=
+mp;blockeeEmail=3Darthurmelo@grupoaid.com.br&amp;usp=3Dsharing_eib" target=
+=3D"_blank" style=3D"color: #0B57D0; text-decoration: underline;;">Bloquear=
+ o remetente</a></div> <br/>Google LLC, 1600 Amphitheatre Parkway, Mountain=
+ View, CA 94043, USA<br/> Voc=C3=AA recebeu este e-mail porque <a href=3D"m=
+ailto:arthurmelo@grupoaid.com.br" style=3D"color:inherit;text-decoration:no=
+ne">arthurmelo@grupoaid.com.br</a> compartilhou com voc=C3=AA um arquivo do=
+ Google Documentos.</td><td style=3D"padding: 0;padding-left: 20px; min-wid=
+th: 96px"><a href=3D"https://workspace.google.com/" target=3D"_blank" style=
+=3D"text-decoration: none"><img src=3D"https://www.gstatic.com/docs/documen=
+ts/share/images/googleworkspace_logo_192x80.png" width=3D"96" height=3D"40"=
+ alt=3D"Google" style=3D"font-size:16px;font-weight:500;color:#5F6368"></a>=
+</td></tr></table></td></tr></table></td></tr></table></td></tr></table></b=
+ody></html>
+--0000000000001efd9d0641ee2ed1--

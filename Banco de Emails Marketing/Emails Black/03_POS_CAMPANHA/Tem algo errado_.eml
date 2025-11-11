@@ -1,0 +1,345 @@
+Delivered-To: agenciatdx@gmail.com
+Received: by 2002:a05:6674:138f:b0:670:f42f:46e5 with SMTP id qw15csp1116142pxc;
+        Thu, 30 Oct 2025 14:35:55 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IEU+iBUVXZA42nCRFWdxm55bR/GjcCI/T23oWSCNfhcvfAV0y7OYoxW1Q5Y5dMAytWwc5NF
+X-Received: by 2002:ac8:5954:0:b0:4ec:f0b1:60a6 with SMTP id d75a77b69052e-4ed310e6a6dmr13341881cf.62.1761860155267;
+        Thu, 30 Oct 2025 14:35:55 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1761860155; cv=none;
+        d=google.com; s=arc-20240605;
+        b=gHHXxHuTSnY4zISHqADvRCvPCVdh05DlOu1PhxI8HV+f+2A5nbz9lhcTJT2E9WzZ2o
+         j+wJiwhD4MEBCSfNvgpixOmASEGqCmONtBusU/ML/lNMiHzGDycwN9+zs6rtqpVVa61M
+         tmfAEmYuBrK6LNAdYtdqFoXg8z9nvMEjgetKEcFbsbsfwta+lVbTYJtWXT9Ro74IKdxK
+         sZ3WctRAmIh81XaWfRMy1YXgCnjoNB+VPssHWyMYWtoKES9D+22laqx+Fc35EOWlx8DW
+         ImaJ2ybuASqASsFlnVKA6lFRp2/IkSEjz4KMUukZUaxOy0UAvzmWZ9bnOFrzqixfv+Pt
+         35lQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=message-id:feedback-id:subject:reply-to:from:to:date
+         :content-transfer-encoding:mime-version:dkim-signature;
+        bh=CehxcLimtleRU6V3SeVBKkweamrOM5eE+7WdULYh8ls=;
+        fh=GlYIzNwyPNYx3J3Bt42EQdCP85Bw8gKuKgGnvR2q7ZI=;
+        b=aX61JurRa/JsdeG1QVoKDl3+4A4pfvWUso013xp9716wBWXioVay77bFXEVCGrc/vO
+         eNYso4aP26Hjt2hcS8Uv123NgMo65SKzYm5MtAZhRfBFQbZNzDWeSZOyRhHHnPJ+LspO
+         dFF46P2ITNOi+vrx89ZvD9eYyFI2Z3rBqFeV0EbyRuYRxbzPkdyTfTw5/9SXqCWRxYBQ
+         /w7iUgwUCQsaHpf33bZWgRjzJR8nkktbtZvfW6uGaRzntNMy3CaesEQ4CfvqCJ6VA2FM
+         9AW4JdduWqfVYVRXRS/s58wgk49b/reeFZKXclWWIMd5CqxXlsJjoCHe6HVkhOYdFXcm
+         jMGw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@mkt.reclameaqui.com.br header.s=obviobras-20240205 header.b=ZVsUdILr;
+       spf=pass (google.com: domain of reclameaqui@mkt.reclameaqui.com.br designates 129.157.116.129 as permitted sender) smtp.mailfrom=reclameaqui@mkt.reclameaqui.com.br;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=mkt.reclameaqui.com.br
+Return-Path: <reclameaqui@mkt.reclameaqui.com.br>
+Received: from omp.mkt.reclameaqui.com.br (omp.mkt.reclameaqui.com.br. [129.157.116.129])
+        by mx.google.com with ESMTPS id 6a1803df08f44-88025eccb93si6776416d6.149.2025.10.30.14.35.55
+        for <agenciatdx@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Thu, 30 Oct 2025 14:35:55 -0700 (PDT)
+Received-SPF: pass (google.com: domain of reclameaqui@mkt.reclameaqui.com.br designates 129.157.116.129 as permitted sender) client-ip=129.157.116.129;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@mkt.reclameaqui.com.br header.s=obviobras-20240205 header.b=ZVsUdILr;
+       spf=pass (google.com: domain of reclameaqui@mkt.reclameaqui.com.br designates 129.157.116.129 as permitted sender) smtp.mailfrom=reclameaqui@mkt.reclameaqui.com.br;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=mkt.reclameaqui.com.br
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=obviobras-20240205;
+ d=mkt.reclameaqui.com.br;
+ h=MIME-Version:Content-Type:Content-Transfer-Encoding:Date:To:From:Reply-To:
+ Subject:Feedback-ID:Message-ID; i=reclameaqui@mkt.reclameaqui.com.br;
+ bh=CehxcLimtleRU6V3SeVBKkweamrOM5eE+7WdULYh8ls=;
+ b=ZVsUdILr/2ojTVcAjS8gt1jYqHzxbF2yG8bABsrWcaOMlq0HiXsdbyHOgPot+xKZGEpC8Ho+x9lr
+   mHlg0qe5zK5L78aTnHqEF+hR7QBZOnDTMQGIjpDSDOYxXGYSMKH4aaVA/Wlel8WBDahpsjYjMsKb
+   JSNnJM4MPsa3bA/0kHl03wiNkzQEYwVjIK+fRcP00zERLKMjY+EaNFuE7DWs83puq19IEthS+qDJ
+   CSme5o5yVzwCNdN6TD9ws3bWteDDgolqupAhkEhzpP770gvaJuwFCM7/ci6f9s9qiGmyAYo7ezx0
+   uDLV8A/pRdy03CRTf2/XWWNZ1OBbC0xNErPDIA==
+MIME-Version: 1.0
+Content-Type: text/html;
+	charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+Date: Thu, 30 Oct 2025 21:35:53 +0000
+To: agenciatdx@gmail.com
+From: =?UTF-8?B?RmVsaXBlIFBhbmlhZ28=?= <reclameaqui@mkt.reclameaqui.com.br>
+Reply-To: =?UTF-8?B?RmVsaXBlIFBhbmlhZ28=?= <falecomreclameaqui@reclameaqui.com.br>
+Subject: Tem algo errado?
+Feedback-ID: 80891:1936269:oraclersys
+X-sgxh1: HnLgJpHlKzfxnuHptQJhu
+X-rext: 7.rsys113.EQ3UZRUYoZTkPBLd4AjpIpXVWtXlMXvL54uiJllutDGNc_rdaG7gRg
+X-cid: obviobras.2070089
+X-ei: ENCAH2puiHCq-m7hTdDm-dOV3JmSoP929k1HtQmJ1w
+Message-ID: <0.1.C.784.1DC49E52B625894.0@omp.mkt.reclameaqui.com.br>
+
+<=21DOCTYPE HTML PUBLIC =22-//W3C//DTD HTML 4=2E01 Transitional//EN=22 =22h=
+ttp://www=2Ew3=2Eorg/TR/html4/loose=2Edtd=22>
+<html>
+  <head><meta name=3D=22ROBOTS=22 content=3D=22INDEX,FOLLOW=22><meta name=
+=3D=22keywords=22 content=3D=22=22><meta name=3D=22description=22 content=
+=3D=22=22>
+    <meta name=3D=22viewport=22 content=3D=22width=3Ddevice-width, initial-=
+scale=3D1=22 />
+    <meta http-equiv=3D=22Content-Type=22 content=3D=22text/html; charset=
+=3DUTF-8=22 />
+    <style type=3D=22text/css=22>
+      ReadMsgBody=7B width: 100%;=7D
+      =2EExternalClass =7Bwidth: 100%;=7D
+      =2EExternalClass, =2EExternalClass p, =2EExternalClass span, =2EExter=
+nalClass font, =2EExternalClass td, =2EExternalClass div =7Bline-height: 10=
+0%;=7D
+      body =7B-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%;marg=
+in:10px =21important;=7D
+      p =7B margin: 1em 0;=7D
+      table td =7B border-collapse: collapse;=7D
+      img =7Boutline:0;=7D
+      a img =7Bborder:none;=7D
+      =40-ms-viewport=7B width: device-width;=7D
+    </style>
+    <style type=3D=22text/css=22>
+      =40media only screen and (max-width: 480px) =7B
+        =2Econtainer =7Bwidth: 100% =21important;=7D
+        =2Efooter =7B width:auto =21important; margin-left:0; =7D
+        =2Emobile-hidden =7B display:none =21important; =7D
+        =2Elogo =7B display:block =21important; padding:0 =21important; =7D
+        img =7B max-width:100% =21important; height:auto =21important; max-=
+height:auto =21important;=7D
+        =2Eheader img=7Bmax-width:100% =21important;height:auto =21importan=
+t; max-height:auto =21important;=7D
+        =2Ephoto img =7B width:100% =21important; max-width:100% =21importa=
+nt; height:auto =21important;=7D
+        =2Edrop =7B display:block =21important; width: 100% =21important; f=
+loat:left; clear:both;=7D
+        =2Efooterlogo =7B display:block =21important; width: 100% =21import=
+ant; padding-top:15px; float:left; clear:both;=7D
+        =2Enav4, =2Enav5, =2Enav6 =7B display: none =21important; =7D
+        =2EtableBlock =7Bwidth:100% =21important;=7D
+        =2Eresponsive-td =7Bwidth:100% =21important; display:block =21impor=
+tant; padding:0 =21important; =7D
+        =2Efluid, =2Efluid-centered =7B
+          width: 100% =21important;
+          max-width: 100% =21important;
+          height: auto =21important;
+          margin-left: auto =21important;
+          margin-right: auto =21important;
+        =7D
+        =2Efluid-centered =7B
+          margin-left: auto =21important;
+          margin-right: auto =21important;
+        =7D
+        /* MOBILE GLOBAL STYLES - DO NOT CHANGE */
+        body =7B padding: 0px =21important; font-size: 16px =21important; l=
+ine-height: 150% =21important;=7D
+        h1 =7B font-size: 22px =21important; line-height: normal =21importa=
+nt;=7D
+        h2 =7B font-size: 20px =21important; line-height: normal =21importa=
+nt;=7D
+        h3 =7B font-size: 18px =21important; line-height: normal =21importa=
+nt;=7D
+        =2Ebuttonstyles =7B
+          font-family:arial,helvetica,sans-serif =21important;
+          font-size: 16px =21important;
+          color: =23FFFFFF =21important;
+          padding: 10px =21important;
+        =7D
+        /* END OF MOBILE GLOBAL STYLES - DO NOT CHANGE */
+      =7D
+      =40media only screen and (max-width: 640px) =7B
+        =2Econtainer =7B width:100% =21important; =7D
+        =2Emobile-hidden =7B display:none =21important; =7D
+        =2Elogo =7B display:block =21important; padding:0 =21important; =7D
+        =2Ephoto img =7B width:100% =21important; height:auto =21important;=
+=7D
+        =2Enav5, =2Enav6 =7B display: none =21important;=7D
+        =2Efluid, =2Efluid-centered =7B
+          width: 100% =21important;
+          max-width: 100% =21important;
+          height: auto =21important;
+          margin-left: auto =21important;
+          margin-right: auto =21important;
+        =7D
+        =2Efluid-centered =7B
+          margin-left: auto =21important;
+          margin-right: auto =21important;
+        =7D
+      =7D
+    </style>
+    </head>
+  <body bgcolor=3D=22=23ffffff=22 text=3D=22=23000000=22 style=3D=22backgro=
+und-color: =23ffffff; color: =23000000; padding: 0px; -webkit-text-size-adj=
+ust:none; font-size: 16px; font-family:arial,helvetica,sans-serif;=22><tabl=
+e cellpadding=3D=220=22 cellspacing=3D=220=22 style=3D=22border: 0px; paddi=
+ng: 0px; margin: 0px; position: absolute; display: none; float: left=22>
+<tr>
+<td height=3D=221=22 style=3D=22font-size: 1px; line-height: 1px; padding: =
+0px;=22>
+<img src=3D=22https://mkt=2Ereclameaqui=2Ecom=2Ebr/pub/as?_ri_=3DX0Gzc2X%3D=
+BQjkPkSSUQGzaU3zd035hzd2sy7eKW6ribizcze4lzctfzcNeYWmpcttml9EvJXjKHEBn0nVXHk=
+MX%3Dw&_ei_=3DEUlaGGF4SNMvxFF7KucKuWMJM00Kr5cVgwhLMvh-z0e-7Px5ZQpzrDbJ-puC1=
+h44Va-a_i-bmydzG1rxDZOsqcb2A0=2E&_di_=3D1a56tk1tmi48h0ahssscb4ibhqqo36f4k5u=
+9khqnoudspuamhphg=22></img>
+</td>
+</tr>
+</table>
+
+    <div style=3D=22font-size:0; line-height:0;=22><custom name=3D=22openco=
+unter=22 type=3D=22tracking=22><custom name=3D=22usermatch=22 type=3D=22tra=
+cking=22 /></div>
+    <table width=3D=22100%=22 border=3D=220=22 cellpadding=3D=220=22 cellsp=
+acing=3D=220=22 align=3D=22center=22>
+      <tr>
+        <td align=3D=22center=22 valign=3D=22top=22>
+          <custom type=3D=22header=22/>
+        </td>
+      </tr>
+      <tr>
+        <td align=3D=22center=22>
+          <table cellspacing=3D=220=22 cellpadding=3D=220=22 border=3D=220=
+=22 width=3D=22100%=22 class=3D=22container=22 align=3D=22center=22>
+            <tr>
+              <td>
+                <table class=3D=22tb_properties border_style=22 style=3D=22=
+background-color:=23FFFFFF;=22 cellspacing=3D=220=22 cellpadding=3D=220=22 =
+bgcolor=3D=22=23ffffff=22 width=3D=22100%=22>
+                  <tr>
+                    <td align=3D=22center=22 valign=3D=22top=22>
+                      <table align=3D=22left=22 border=3D=220=22 cellpaddin=
+g=3D=220=22 cellspacing=3D=220=22 width=3D=22100%=22>
+                        <tr>
+                          <td class=3D=22content_padding=22 style=3D=22=22>
+                            <table border=3D=220=22 cellpadding=3D=220=22 c=
+ellspacing=3D=220=22 width=3D=22100%=22>
+                              <tr> <td align=3D=22center=22 class=3D=22head=
+er=22 valign=3D=22top=22>
+                                  <table align=3D=22left=22 border=3D=220=
+=22 cellpadding=3D=220=22 cellspacing=3D=220=22 width=3D=22100%=22>
+                                    <tbody>
+                                        <tr>
+                                          <td align=3D=22left=22 valign=3D=
+=22top=22>
+                                            <table cellspacing=3D=220=22 ce=
+llpadding=3D=220=22 style=3D=22width:100%=22>
+                                              <tbody>
+                                              <tr>
+                                                <td class=3D=22responsive-t=
+d=22 valign=3D=22top=22 style=3D=22width: 100%;=22>
+                                                  <table cellpadding=3D=220=
+=22 cellspacing=3D=220=22 width=3D=22100%=22 role=3D=22presentation=22 styl=
+e=3D=22background-color: transparent; min-width: 100%; =22 class=3D=22styli=
+ngblock-content-wrapper=22>
+                                                   =20
+                                                    <tr>
+                                                      <td style=3D=22paddin=
+g: 0px 0px 20px; =22 class=3D=22stylingblock-content-wrapper camarker-inner=
+=22><p dir=3D=22ltr=22>
+=20
+                                                        Ol=C3=A1,<br><br><b=
+>Aqui =C3=A9 o Felipe Paniago, CMO e Cofundador do Reclame AQUI=2E</b><br><=
+br>Outubro est=C3=A1 acabando e a Black Friday Reclame AQUI tamb=C3=A9m=2E<=
+br><br>Mas voc=C3=AA ainda n=C3=A3o garantiu a sua oferta de RAV Anual com =
+<b>25% de desconto=21</b><br><br>E isso me preocupa=2E<br><br>Sua empresa p=
+assou por um <b>longo processo de avalia=C3=A7=C3=A3o</b> para ter o selo d=
+e RAV Pr=C3=A9-Aprovado=2E Algumas empresas jamais alcan=C3=A7ar=C3=A3o ess=
+a valida=C3=A7=C3=A3o, mas a sua tem, e mesmo com a melhor condi=C3=A7=C3=
+=A3o do ano na Black Friday=2E=2E=2E <br><br>ainda n=C3=A3o ativou=2E<br><b=
+r>Deixa eu ser sincero com voc=C3=AA:<br><br><b>Essa =C3=A9 uma oferta limi=
+tada para pouqu=C3=ADssimas empresas selecionadas=2E </b><br><br>Quando a B=
+lack Friday terminar, o pre=C3=A7o voltar=C3=A1 ao normal=2E<br><br>N=C3=A3=
+o perca o m=C3=A9rito que sua empresa conquistou=2E <br><br>Clique no bot=
+=C3=A3o e garanta agora o seu SELO DE VERIFICA=C3=87=C3=83O RA para passar =
+mais confian=C3=A7a aos seus futuros clientes:<br>
+
+                                                    <br>
+                                                        <a href=3D=22https:=
+//mkt=2Ereclameaqui=2Ecom=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3DBQjkPkSSUQGzaU3zd035=
+hzd2sy7eKW6ribizcze4lzctfzcNeYWmpcttml9EvJXjKHEBn0nVXtpKX%3DDDTYTD&amp;_ei_=
+=3DEW2tf9zs59idfPO1Sc_9BbkE0CqBcni4fHdCsE5afnVU77mrN3wNOnxu6UIN2uWqnzdrAq06=
+xQqGMSgXJcWoLFsj5idswWzHfPkRcwiMv_3uK1E3Aw9B9BivQJxnIclQTbIZ_bY2IRnQGsB4ln-=
+QWakw2kWmaKACw6TummodmsGE=2E&amp;_di_=3D25ietqul2dplqdktir5j7hql2qiom3apon5=
+qslj229qs1hnkl2g0=22 style=3D=22text-decoration: none; display: inline-bloc=
+k; font-family:'Open Sans', Arial, Helvetica, sans-serif; font-size: 17px; =
+font-weight:bold;color:=23ffffff;background-color:=2302793E; padding: 12px =
+40px; border-radius: 50px;=22>Ativar meu Selo Reclame AQUI=2E</a>
+                                                        <br>
+                                                      </td>
+                                                    </tr>
+                                                  </table>
+
+                                                  <table cellpadding=3D=220=
+=22 cellspacing=3D=220=22 width=3D=22100%=22 role=3D=22presentation=22 styl=
+e=3D=22background-color: transparent; min-width: 100%; =22 class=3D=22styli=
+ngblock-content-wrapper=22>
+                                                      <tr>
+                                                          <td style=3D=22pa=
+dding: 0px; =22 class=3D=22stylingblock-content-wrapper camarker-inner=22>
+                                                              <table width=
+=3D=22100%=22 cellspacing=3D=220=22 cellpadding=3D=220=22 role=3D=22present=
+ation=22>
+                                                                  <tr>
+                                                                  <td align=
+=3D=22left=22>
+                                                                    <img sr=
+c=3D=22https://blog=2Ereclameaqui=2Ecom=2Ebr/wp-content/uploads/2025/04/ass=
+inatura-paniago=2Epng=22 alt=3D=22Assinatura=22 width=3D=22300=22 style=3D=
+=22display: block; padding: 0px 0px 80px; text-align: left; width: 300px; b=
+order: 0px;=22>
+                                                                  </td>
+                                                                  </tr>
+                                                              </table>
+                                                          </td>
+                                                      </tr>
+                                                  </table>
+                                                  </td>
+                                              </tr>
+                                              </tbody>
+                                            </table>
+                                          </td>
+                                        </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td valign=3D=22top=22>
+          <custom type=3D=22footer=22 />
+        </td>
+      </tr>
+    </table><tr>
+        <td valign=3D=22top=22>
+          <table style=3D=22width:550=22 border=3D=220=22 cellspacing=3D=22=
+0=22 cellpadding=3D=220=22 width=3D=22100%=22 align=3D=22center=22>
+	<tbody><tr>
+	</tr>
+	<tr>
+		<td style=3D=22FONT-FAMILY:Arial;WHITE-SPACE:normal;FONT-SIZE:9px=22 vali=
+gn=3D=22middle=22 align=3D=22center=22><font color=3D=22=23606060=22>Se voc=
+&ecirc; n&atilde;o quer mais receber nossos e-mails <a style=3D=22COLOR:=23=
+606060;TEXT-DECORATION:underline=22 href=3D=22https://mkt=2Ereclameaqui=2Ec=
+om=2Ebr/pub/cc?_ri_=3DX0Gzc2X%3DBQjkPkSSUQGzaU3zd035hzd2sy7eKW6ribizcze4lzc=
+tfzcNeYWmpcttml9EvJXjKHEBn0nVXtpKX%3DDDTYRD&_ei_=3DEW2tf9zs59idfPO1Sc_9BbkE=
+0CqBcni4fHdCsE5afnVUh9QsfqvdVyQLMmElUv7KIOBTyHEaIft2JpkifyZRKkzp4WBOkkhEl0X=
+q=2E&_di_=3Dv9jakdr4mb0sl7lrot08s8ack9f2pngo7d4iipmjk3bcnvhnol00=22 target=
+=3D=22_blank=22><b>clique aqui</b></a>=2E</font>
+		</td>
+	</tr>
+	<tr>
+		<td style=3D=22FONT-FAMILY:Arial;WHITE-SPACE:normal;FONT-SIZE:9px=22 vali=
+gn=3D=22middle=22 align=3D=22center=22><font face=3D=22verdana=22 color=3D=
+=22=23606060=22>Este e&=2345;mail foi enviado por: <b>Reclame AQUI</b><br>P=
+ra&ccedil;a Gen=2E Gentil Falc&atilde;o, 108, Cidade Mon&ccedil;&otilde;es =
+S&atilde;o Paulo, SP, 04571150, BR<br><br></font>
+			<br><br>
+		</td>
+	</tr>
+</tbody></table>
+        </td>
+      </tr>
+  </body>
+</html>
+
+
