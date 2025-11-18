@@ -1,0 +1,25 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ==================== REGRAS MASTER - ACESSO TOTAL ====================
+    // IMPORTANTE: Qualquer usuário autenticado tem acesso COMPLETO a TUDO
+    // A segurança depende apenas de estar logado no sistema
+
+    // Função simples: apenas verifica autenticação
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // ==================== TODAS AS COLEÇÕES ====================
+    // Regra única e universal para TODAS as coleções
+
+    match /{document=**} {
+      // Qualquer usuário autenticado pode fazer QUALQUER operação
+      // read: ler documentos
+      // write: criar, atualizar e deletar documentos
+      allow read, write: if isAuthenticated();
+    }
+  }
+}

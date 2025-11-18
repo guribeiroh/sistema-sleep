@@ -1,0 +1,231 @@
+📁 ESTRUTURA COMPLETA DO PROJETO INJECTAPP
+═══════════════════════════════════════════════════════════════════
+
+InjectAPP/
+│
+├── 📄 DOCUMENTAÇÃO
+│   ├── README.md                    → Visão geral do projeto e features
+│   ├── ARCHITECTURE.md              → Arquitetura técnica detalhada
+│   ├── DEVELOPMENT.md               → Guia completo de desenvolvimento
+│   ├── PROJECT_SUMMARY.md           → Resumo executivo do projeto
+│   ├── GETTING_STARTED.md           → Guia rápido de início (10 min)
+│   └── STRUCTURE.txt                → Este arquivo (visão da estrutura)
+│
+├── ⚙️ CONFIGURAÇÃO
+│   ├── package.json                 → Dependências e scripts npm
+│   ├── tsconfig.json                → Configuração TypeScript
+│   ├── next.config.mjs              → Configuração Next.js
+│   ├── tailwind.config.ts           → Configuração Tailwind CSS
+│   ├── postcss.config.mjs           → Configuração PostCSS
+│   ├── .eslintrc.json               → Regras ESLint
+│   ├── .prettierrc                  → Configuração Prettier
+│   ├── .gitignore                   → Arquivos ignorados pelo Git
+│   ├── .env.example                 → Exemplo de variáveis de ambiente
+│   └── .env.local                   → Variáveis de ambiente (NÃO COMITAR!)
+│
+├── 🔥 FIREBASE
+│   ├── firebase.json                → Configuração geral Firebase
+│   ├── firestore.rules              → Regras de segurança Firestore
+│   ├── firestore.indexes.json       → Índices Firestore
+│   └── storage.rules                → Regras de segurança Storage
+│
+├── 📂 src/
+│   │
+│   ├── 📱 app/                      → Next.js App Router (Páginas)
+│   │   ├── layout.tsx               → Layout raiz da aplicação
+│   │   ├── page.tsx                 → Página inicial (landing page)
+│   │   │
+│   │   ├── auth/                    → 🔐 Autenticação
+│   │   │   ├── login/               → Página de login
+│   │   │   ├── registro/            → Página de registro
+│   │   │   └── recuperar-senha/     → Recuperação de senha
+│   │   │
+│   │   ├── dashboard/               → 📊 Dashboard Principal
+│   │   │   └── page.tsx             → Visão geral, métricas, alertas
+│   │   │
+│   │   ├── pacientes/               → 👥 Gestão de Pacientes
+│   │   │   ├── page.tsx             → Lista de pacientes
+│   │   │   ├── [id]/                → Detalhes do paciente
+│   │   │   └── novo/                → Cadastrar novo paciente
+│   │   │
+│   │   ├── estoque/                 → 📦 Controle de Estoque
+│   │   │   ├── medicamentos/        → Lista de medicamentos
+│   │   │   ├── lotes/               → Controle de lotes
+│   │   │   └── movimentacoes/       → Movimentações de estoque
+│   │   │
+│   │   ├── aplicacoes/              → 💉 Aplicações de Injetáveis
+│   │   │   ├── page.tsx             → Lista de aplicações
+│   │   │   ├── nova/                → Nova aplicação (Checklist 5C)
+│   │   │   └── [id]/                → Detalhes da aplicação
+│   │   │
+│   │   └── relatorios/              → 📈 Relatórios e Analytics
+│   │       ├── consumo/             → Relatório de consumo
+│   │       ├── seguranca/           → Relatório de segurança
+│   │       └── auditoria/           → Logs de auditoria
+│   │
+│   ├── 🧩 components/               → Componentes React
+│   │   │
+│   │   ├── ui/                      → Componentes base (shadcn/ui)
+│   │   │   ├── button.tsx           → Botão
+│   │   │   ├── card.tsx             → Card
+│   │   │   ├── badge.tsx            → Badge
+│   │   │   ├── input.tsx            → (A CRIAR)
+│   │   │   ├── select.tsx           → (A CRIAR)
+│   │   │   ├── dialog.tsx           → (A CRIAR)
+│   │   │   └── ...                  → Outros componentes UI
+│   │   │
+│   │   ├── forms/                   → Formulários
+│   │   │   ├── PacienteForm.tsx     → (A CRIAR)
+│   │   │   ├── MedicamentoForm.tsx  → (A CRIAR)
+│   │   │   ├── PrescricaoForm.tsx   → (A CRIAR)
+│   │   │   └── ...
+│   │   │
+│   │   ├── layout/                  → Componentes de layout
+│   │   │   ├── Sidebar.tsx          → (A CRIAR)
+│   │   │   ├── Header.tsx           → (A CRIAR)
+│   │   │   ├── Footer.tsx           → (A CRIAR)
+│   │   │   └── ...
+│   │   │
+│   │   └── modules/                 → Componentes específicos por módulo
+│   │       ├── pacientes/           → (A CRIAR)
+│   │       ├── estoque/             → (A CRIAR)
+│   │       ├── aplicacoes/          → (A CRIAR)
+│   │       └── ...
+│   │
+│   ├── 🛠️ lib/                      → Bibliotecas e utilidades
+│   │   │
+│   │   ├── firebase/                → Firebase helpers
+│   │   │   ├── collections.ts       → ✅ Nomes das collections
+│   │   │   └── firestore-helpers.ts → ✅ CRUD genérico Firestore
+│   │   │
+│   │   ├── validations/             → Validações Zod
+│   │   │   └── schemas.ts           → ✅ Todos os schemas de validação
+│   │   │
+│   │   └── utils.ts                 → ✅ Funções utilitárias
+│   │
+│   ├── 🪝 hooks/                    → Custom React Hooks
+│   │   ├── useAuth.ts               → (A CRIAR)
+│   │   ├── usePacientes.ts          → (A CRIAR)
+│   │   ├── useMedicamentos.ts       → (A CRIAR)
+│   │   └── ...
+│   │
+│   ├── 📦 store/                    → Zustand stores (estado cliente)
+│   │   ├── useAuthStore.ts          → (A CRIAR)
+│   │   ├── useUIStore.ts            → (A CRIAR)
+│   │   └── ...
+│   │
+│   ├── 🏷️ types/                    → TypeScript types e interfaces
+│   │   └── index.ts                 → ✅ Todos os tipos do sistema
+│   │
+│   ├── ⚙️ config/                   → Configurações
+│   │   ├── firebase.ts              → ✅ Inicialização Firebase
+│   │   └── constants.ts             → (A CRIAR) Constantes da app
+│   │
+│   └── 🎨 styles/                   → Estilos globais
+│       └── globals.css              → ✅ CSS global + Tailwind
+│
+├── 📂 public/                       → Arquivos públicos (static)
+│   ├── manifest.json                → ✅ PWA Manifest
+│   ├── icons/                       → Ícones PWA (A ADICIONAR)
+│   ├── images/                      → Imagens
+│   └── screenshots/                 → Screenshots para PWA
+│
+└── 📂 node_modules/                 → Dependências (gerado por npm install)
+
+
+═══════════════════════════════════════════════════════════════════
+📊 ESTATÍSTICAS DO PROJETO
+═══════════════════════════════════════════════════════════════════
+
+✅ Arquivos criados:        24
+✅ Tipos definidos:         15+ interfaces
+✅ Schemas de validação:    10+
+✅ Collections Firestore:   9
+✅ Regras de segurança:     Completas
+✅ Documentação:            6 arquivos
+✅ Configurações:           10 arquivos
+
+═══════════════════════════════════════════════════════════════════
+🎯 MÓDULOS IMPLEMENTADOS
+═══════════════════════════════════════════════════════════════════
+
+✅ COMPLETO:
+  • Estrutura base do projeto
+  • Configuração TypeScript + Next.js + Tailwind
+  • Configuração Firebase (Firestore, Auth, Storage)
+  • Sistema de tipos completo (15+ interfaces)
+  • Schemas de validação Zod (10+ schemas)
+  • Helpers do Firestore (CRUD genérico)
+  • Funções utilitárias (formatação, validação)
+  • Componentes UI base (Button, Card, Badge)
+  • Regras de segurança Firestore e Storage
+  • Índices Firestore otimizados
+  • PWA Manifest
+  • Documentação completa
+
+📋 A IMPLEMENTAR (MVP):
+  • Autenticação (login, registro, recuperar senha)
+  • CRUD de Pacientes
+  • CRUD de Medicamentos
+  • CRUD de Estoque/Lotes
+  • Prescrições Eletrônicas
+  • Fluxo de Aplicação (Checklist 5 Certos)
+  • Dashboard com métricas
+  • Agendamentos
+
+═══════════════════════════════════════════════════════════════════
+🔧 PRÓXIMOS PASSOS
+═══════════════════════════════════════════════════════════════════
+
+1. Configure o Firebase:
+   - Criar projeto no Firebase Console
+   - Ativar Authentication, Firestore e Storage
+   - Copiar credenciais para .env.local
+
+2. Instale dependências:
+   npm install
+
+3. Inicie o desenvolvimento:
+   npm run dev
+
+4. Comece implementando (nesta ordem):
+   a) Autenticação (useAuth hook + pages)
+   b) Layout do Dashboard (Sidebar, Header)
+   c) CRUD de Pacientes
+   d) CRUD de Medicamentos
+   e) Fluxo de Prescrição
+   f) Checklist 5 Certos (Aplicação)
+   g) Dashboard com métricas
+
+═══════════════════════════════════════════════════════════════════
+📚 DOCUMENTAÇÃO RECOMENDADA
+═══════════════════════════════════════════════════════════════════
+
+Para começar:           GETTING_STARTED.md (10 minutos)
+Visão geral:            README.md
+Arquitetura:            ARCHITECTURE.md
+Desenvolvimento:        DEVELOPMENT.md
+Resumo executivo:       PROJECT_SUMMARY.md
+
+═══════════════════════════════════════════════════════════════════
+🎓 STACK RESUMIDA
+═══════════════════════════════════════════════════════════════════
+
+Frontend:    Next.js 14 + React 18 + TypeScript
+Styling:     Tailwind CSS + shadcn/ui
+Backend:     Firebase (Firestore + Auth + Storage + Functions)
+State:       TanStack Query + Zustand
+Forms:       React Hook Form + Zod
+Icons:       Lucide React
+Charts:      Recharts
+QR/Barcode:  html5-qrcode + qrcode.react
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 PROJETO PRONTO PARA DESENVOLVIMENTO!
+
+Status: ✅ Estrutura completa
+Próximo: 🔧 Implementar autenticação e módulos
+Meta:    📱 MVP funcional em 4-6 semanas
+
+═══════════════════════════════════════════════════════════════════

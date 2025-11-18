@@ -1,0 +1,68 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+
+    function isImage() {
+      return request.resource.contentType.matches('image/.*');
+    }
+
+    function isSizeValid() {
+      // Max 5MB
+      return request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // User profile photos
+    match /users/{userId}/profile/{fileName} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() &&
+                    isOwner(userId) &&
+                    isImage() &&
+                    isSizeValid();
+    }
+
+    // Patient photos
+    match /pacientes/{pacienteId}/foto/{fileName} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() &&
+                    isImage() &&
+                    isSizeValid();
+    }
+
+    // Adverse event photos
+    match /eventos-adversos/{eventoId}/{fileName} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() &&
+                    isImage() &&
+                    isSizeValid();
+    }
+
+    // Application site photos (local da aplicação)
+    match /aplicacoes/{aplicacaoId}/local/{fileName} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() &&
+                    isImage() &&
+                    isSizeValid();
+    }
+
+    // Medicine package inserts (bulas)
+    match /medicamentos/{medicamentoId}/bula/{fileName} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated(); // PDF ou imagem
+    }
+
+    // Documents and reports
+    match /documentos/{tipo}/{documentId}/{fileName} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated();
+    }
+  }
+}

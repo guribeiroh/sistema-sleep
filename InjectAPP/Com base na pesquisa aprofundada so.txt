@@ -1,0 +1,61 @@
+Com base na pesquisa aprofundada sobre as melhores práticas para segurança e eficiência na gestão de injetáveis, estruturei uma lista completa de funcionalidades que seu sistema deve ter. Dividi os recursos em módulos para facilitar o entendimento do fluxo de trabalho, desde o paciente até a gestão da clínica.
+
+### Módulo 1: Gestão de Pacientes e Prescrições
+
+Este módulo é o ponto de partida e foca no paciente e no plano de tratamento.
+
+*   **Cadastro Completo do Paciente:** Incluindo dados demográficos, foto, e campos críticos como **alergias conhecidas** e comorbidades relevantes.
+*   **Prescrição Eletrônica Detalhada:** Permite ao médico prescrever o injetável com campos obrigatórios: nome do fármaco, dose, via de administração, frequência e duração do tratamento.
+*   **Criação de Protocolos de Tratamento:** Funcionalidade para criar e salvar templates de tratamentos comuns (ex: escalonamento de dose para Mounjaro, protocolos de toxina botulínica, ciclos de hormônios). Isso padroniza e acelera o processo.
+*   **Histórico Unificado do Paciente:** Acesso rápido a todas as aplicações já realizadas, incluindo data, hora, fármaco, lote, local da aplicação e profissional responsável.
+*   **Alertas de Segurança na Prescrição:** O sistema deve cruzar informações do paciente com o medicamento prescrito e alertar sobre possíveis **alergias ou interações medicamentosas** críticas.
+
+### Módulo 2: Controle de Estoque Inteligente
+
+Focado em garantir a integridade e disponibilidade dos medicamentos, um ponto crucial de segurança.
+
+*   **Cadastro de Medicamentos com Código de Barras:** Use a câmera do dispositivo para cadastrar medicamentos, puxando automaticamente informações como nome, laboratório e apresentação. 
+*   **Rastreabilidade por Lote e Validade:** Registro obrigatório do número do lote e da data de validade na entrada do estoque. O sistema deve emitir **alertas automáticos** para produtos próximos ao vencimento.
+*   **Controle de Temperatura:** Campo para registro (manual ou, idealmente, integrado a sensores) da temperatura de armazenamento, com alertas caso saia da faixa recomendada pelo fabricante.
+*   **Gestão de Estoque Mínimo:** Alertas automáticos quando um medicamento atinge um nível de estoque pré-definido, evitando a falta do produto.
+*   **Identificação Visual de Medicamentos LASA (Look-Alike, Sound-Alike):** O sistema deve usar alertas visuais (ex: etiquetas vermelhas, fontes diferentes) para medicamentos com nomes ou embalagens parecidas, reduzindo o risco de troca.
+
+### Módulo 3: Preparo e Administração Segura (O Coração do App)
+
+Este é o módulo mais crítico, onde a tecnologia previne ativamente os erros, seguindo as melhores práticas baseadas em evidências.
+
+*   **Checklist de Segurança "Os 5 Certos" (Fluxo de Trabalho Obrigatório):**
+    1.  **Paciente Certo:** Confirmação via leitura de QR Code do prontuário ou verificação dupla (ex: nome completo + data de nascimento).
+    2.  **Medicamento Certo:** Leitura obrigatória do código de barras do frasco/ampola, validando contra a prescrição do paciente. O sistema impede o avanço se houver divergência.
+    3.  **Dose Certa:** O sistema exibe a dose prescrita. Para medicamentos que exigem diluição, deve haver uma **calculadora de diluição integrada** para evitar erros de cálculo.
+    4.  **Via Certa:** Exibição clara da via de administração (IM, SC, IV, etc.) com suporte visual (ícones ou diagramas) para a técnica correta.
+    5.  **Hora Certa:** O sistema registra automaticamente a data e hora, verificando se está dentro da janela terapêutica programada.
+*   **Mapa Corporal para Registro do Local da Aplicação:** Uma interface gráfica onde o profissional pode marcar o local exato da injeção. Essencial para o rodízio de aplicações (ex: insulinas, análogos de GLP-1) e para procedimentos estéticos.
+*   **Funcionalidade de Dupla Checagem:** (Configurável pela clínica) para medicamentos de alto risco, o sistema pode exigir que um segundo profissional autentique (com senha ou biometria) a conferência do medicamento e da dose antes da aplicação.
+*   **Acesso Rápido à Bula:** Link direto para a bula digital do medicamento ou um resumo com informações cruciais sobre preparo e administração.
+
+### Módulo 4: Pós-Aplicação e Acompanhamento
+
+O cuidado não termina com a aplicação. Este módulo garante o seguimento e a segurança do paciente.
+
+*   **Registro de Eventos Adversos:** Formulário padronizado para registrar qualquer reação adversa, local ou sistêmica, com opção de anexar fotos.
+*   **Agendamento Automatizado:** Ao final de uma aplicação, o sistema sugere o agendamento da próxima dose com base no protocolo prescrito.
+*   **Comunicação com o Paciente:** Envio de lembretes automáticos para a próxima aplicação e orientações pós-procedimento (via Push, SMS ou integração com WhatsApp).
+
+### Módulo 5: Gestão e Relatórios (Visão do Administrador)
+
+Funcionalidades para o gestor da clínica otimizar processos e garantir a qualidade.
+
+*   **Dashboard Gerencial:** Visão geral com métricas chave: aplicações agendadas para o dia, estoque crítico, alertas de validade, etc.
+*   **Relatórios de Consumo:** Análise de quais medicamentos e insumos são mais utilizados, auxiliando nas compras.
+*   **Relatórios de Segurança:** Consolidação dos eventos adversos registrados, permitindo identificar tendências e melhorar os protocolos internos.
+*   **Log de Auditoria:** Rastreabilidade completa de todas as ações realizadas no sistema (quem prescreveu, quem aplicou, quem deu baixa no estoque, etc.).
+
+### Módulo 6: Infraestrutura e Segurança
+
+Recursos que garantem o funcionamento, a segurança e a usabilidade do sistema.
+
+*   **Perfis de Acesso com Permissões:** Diferentes níveis de acesso (Médico, Enfermeiro, Administrador) para garantir que cada profissional só possa realizar as ações pertinentes à sua função.
+*   **Conformidade com a LGPD:** Todos os dados do paciente devem ser criptografados e armazenados de forma segura.
+*   **Funcionamento Offline:** Capacidade de registrar aplicações mesmo sem conexão com a internet, sincronizando os dados assim que a conexão for restabelecida.
+*   **Integração com Prontuários Eletrônicos (API):** Capacidade de se conectar a outros sistemas que a clínica já utiliza para evitar a duplicação de cadastros de pacientes.
