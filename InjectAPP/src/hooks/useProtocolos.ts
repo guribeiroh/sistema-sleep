@@ -14,10 +14,11 @@ import {
   serverTimestamp,
 } from "firebase/firestore";
 import { db } from "@/config/firebase";
+import { COLLECTIONS } from "@/lib/firebase/collections";
 import { ProtocoloTratamento } from "@/types";
 import { toast } from "sonner";
 
-const COLLECTION = "protocolos";
+const COLLECTION = COLLECTIONS.PROTOCOLOS;
 
 // ==================== QUERIES ====================
 

@@ -10,23 +10,86 @@ import { Calendar, AlertCircle } from "lucide-react";
 import { agendamentoSchema, AgendamentoInput } from "@/lib/validations/schemas";
 import { usePacientes } from "@/hooks/usePacientes";
 import { usePrescricoes } from "@/hooks/usePrescricoes";
+import { useProtocolos } from "@/hooks/useProtocolos";
 import { useCreateAgendamento } from "@/hooks/useAgendamentos";
+import { useGatewaysPagamento, useMeiosPagamentoDireto } from "@/hooks/useConfiguracaoFinanceira";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Select } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import { Alert, AlertDescription } from "@/components/ui/alert";
+import { Switch } from "@/components/ui/switch";
+import { FormaPagamento, GatewayPagamento, MeioPagamentoDireto, FormaPagamentoGateway } from "@/types";
+
+// Componente Select nativo para compatibilidade com react-hook-form
+import React from "react";
+
+const NativeSelect = React.forwardRef<
+  HTMLSelectElement,
+  React.SelectHTMLAttributes<HTMLSelectElement>
+>(({ children, className, ...props }, ref) => (
+  <select
+    ref={ref}
+    className={`flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${className || ""}`}
+    {...props}
+  >
+    {children}
+  </select>
+));
+NativeSelect.displayName = "NativeSelect";
 
 const dateToInputValue = (value?: Date) => (value ? format(value, "yyyy-MM-dd'T'HH:mm") : "");
+
+type TipoAgendamento = "consulta" | "protocolo" | "prescricao";
+
+const tipoLabels: Record<FormaPagamento, string> = {
+  [FormaPagamento.DINHEIRO]: "Dinheiro",
+  [FormaPagamento.PIX]: "PIX",
+  [FormaPagamento.CARTAO_CREDITO]: "Cartão de Crédito",
+  [FormaPagamento.CARTAO_DEBITO]: "Cartão de Débito",
+  [FormaPagamento.TRANSFERENCIA]: "Transferência",
+  [FormaPagamento.BOLETO]: "Boleto",
+};
 
 export default function NovoAgendamentoPage() {
   const router = useRouter();
   const { data: pacientes } = usePacientes(true);
   const { data: prescricoes } = usePrescricoes();
+  const { data: protocolos } = useProtocolos();
+  const { data: gateways } = useGatewaysPagamento(true); // Apenas ativos
+  const { data: meiosDiretos } = useMeiosPagamentoDireto(true); // Apenas ativos
   const createAgendamento = useCreateAgendamento();
   const [formError, setFormError] = useState("");
+  const [tipoAgendamento, setTipoAgendamento] = useState<TipoAgendamento>("consulta");
+  const [protocoloSelecionado, setProtocoloSelecionado] = useState("");
+  const [gerarDebito, setGerarDebito] = useState(true);
+  const [valorDebito, setValorDebito] = useState("");
+
+  // Seleção de pagamento
+  const [tipoPagamento, setTipoPagamento] = useState<"gateway" | "direto">("gateway");
+  const [gatewayId, setGatewayId] = useState("");
+  const [formaPagamentoTipo, setFormaPagamentoTipo] = useState<FormaPagamento | "">("");
+  const [meioDiretoId, setMeioDiretoId] = useState("");
+  const [numeroParcelas, setNumeroParcelas] = useState(1);
+
+  // Obter gateway e forma de pagamento selecionados
+  const gatewaySelecionado = gateways?.find(g => g.id === gatewayId);
+  const formaPagamentoSelecionada = gatewaySelecionado?.formasPagamento?.find(
+    f => f.tipo === formaPagamentoTipo && f.ativo
+  );
+
+  // Atualizar valor quando protocolo é selecionado
+  const handleProtocoloChange = (protocoloId: string) => {
+    setProtocoloSelecionado(protocoloId);
+    if (protocoloId) {
+      const protocolo = protocolos?.find(p => p.id === protocoloId);
+      if (protocolo?.precificacao?.precoVenda) {
+        setValorDebito(protocolo.precificacao.precoVenda.toString());
+        setGerarDebito(true);
+      }
+    }
+  };
 
   const {
     register,
@@ -47,7 +110,50 @@ export default function NovoAgendamentoPage() {
   const onSubmit = async (data: AgendamentoInput) => {
     try {
       setFormError("");
-      await createAgendamento.mutateAsync(data);
+
+      // Definir título baseado no tipo
+      let titulo = data.titulo;
+      if (!titulo) {
+        if (tipoAgendamento === "consulta") {
+          titulo = "Consulta";
+        } else if (tipoAgendamento === "protocolo" && protocoloSelecionado) {
+          const protocolo = protocolos?.find(p => p.id === protocoloSelecionado);
+          titulo = protocolo?.nome || "Protocolo";
+        } else if (tipoAgendamento === "prescricao" && data.prescricaoId) {
+          titulo = "Aplicação - Prescrição";
+        }
+      }
+
+      // Construir objeto sem campos undefined
+      const agendamentoData: Record<string, unknown> = {
+        ...data,
+        titulo,
+      };
+
+      // Adicionar campos opcionais apenas se tiverem valor
+      if (tipoAgendamento === "protocolo" && protocoloSelecionado) {
+        agendamentoData.protocoloId = protocoloSelecionado;
+      }
+
+      if (gerarDebito && valorDebito) {
+        agendamentoData.valorDebito = parseFloat(valorDebito);
+        agendamentoData.descricaoDebito = titulo;
+
+        if (tipoPagamento === "gateway" && gatewayId) {
+          agendamentoData.gatewayId = gatewayId;
+          if (formaPagamentoTipo) {
+            agendamentoData.formaPagamentoTipo = formaPagamentoTipo;
+          }
+        } else if (tipoPagamento === "direto" && meioDiretoId) {
+          agendamentoData.meioDiretoId = meioDiretoId;
+        }
+
+        if (numeroParcelas > 1) {
+          agendamentoData.numeroParcelas = numeroParcelas;
+        }
+      }
+
+      await createAgendamento.mutateAsync(agendamentoData as any);
       router.push("/agendamentos");
     } catch (error: any) {
       setFormError(error.message || "Não foi possível registrar o agendamento.");
@@ -87,7 +193,7 @@ export default function NovoAgendamentoPage() {
               <div className="grid gap-4 md:grid-cols-2">
                 <div className="space-y-2">
                   <Label htmlFor="pacienteId">Paciente</Label>
-                  <Select id="pacienteId" {...register("pacienteId")} defaultValue="">
+                  <NativeSelect id="pacienteId" {...register("pacienteId")} defaultValue="">
                     <option value="" disabled>
                       Escolha o paciente...
                     </option>
@@ -96,16 +202,50 @@ export default function NovoAgendamentoPage() {
                         {paciente.nome} {paciente.sobrenome}
                       </option>
                     ))}
-                  </Select>
+                  </NativeSelect>
                   {errors.pacienteId && (
                     <p className="text-xs text-destructive">{errors.pacienteId.message}</p>
                   )}
                 </div>
 
                 <div className="space-y-2">
-                  <Label htmlFor="prescricaoId">Prescrição (opcional)</Label>
-                  <Select id="prescricaoId" {...register("prescricaoId")} defaultValue="">
-                    <option value="">Sem vínculo</option>
+                  <Label htmlFor="tipoAgendamento">Tipo de Agendamento</Label>
+                  <NativeSelect
+                    id="tipoAgendamento"
+                    value={tipoAgendamento}
+                    onChange={(e) => setTipoAgendamento(e.target.value as TipoAgendamento)}
+                  >
+                    <option value="consulta">Consulta</option>
+                    <option value="protocolo">Protocolo</option>
+                    <option value="prescricao">Prescrição</option>
+                  </NativeSelect>
+                </div>
+              </div>
+
+              {/* Campo condicional baseado no tipo */}
+              {tipoAgendamento === "protocolo" && (
+                <div className="space-y-2">
+                  <Label htmlFor="protocoloId">Protocolo</Label>
+                  <NativeSelect
+                    id="protocoloId"
+                    value={protocoloSelecionado}
+                    onChange={(e) => handleProtocoloChange(e.target.value)}
+                  >
+                    <option value="">Selecione o protocolo...</option>
+                    {protocolos?.map((protocolo) => (
+                      <option key={protocolo.id} value={protocolo.id}>
+                        {protocolo.nome} - R$ {protocolo.precificacao?.precoVenda?.toFixed(2) || "0,00"}
+                      </option>
+                    ))}
+                  </NativeSelect>
+                </div>
+              )}
+
+              {tipoAgendamento === "prescricao" && (
+                <div className="space-y-2">
+                  <Label htmlFor="prescricaoId">Prescrição</Label>
+                  <NativeSelect id="prescricaoId" {...register("prescricaoId")} defaultValue="">
+                    <option value="">Selecione a prescrição...</option>
                     {prescricoes
                       ?.filter((prescricao) => (selectedPaciente ? prescricao.pacienteId === selectedPaciente : true))
                       .map((prescricao) => (
@@ -113,12 +253,12 @@ export default function NovoAgendamentoPage() {
                           {prescricao.dose} · {prescricao.frequencia}
                         </option>
                       ))}
-                  </Select>
+                  </NativeSelect>
                   {errors.prescricaoId && (
                     <p className="text-xs text-destructive">{errors.prescricaoId.message}</p>
                   )}
                 </div>
-              </div>
+              )}
 
               <div className="grid gap-4 md:grid-cols-2">
                 <div className="space-y-2">
@@ -161,6 +301,235 @@ export default function NovoAgendamentoPage() {
                   placeholder="Orientações específicas, particularidades do paciente ou preferências."
                   {...register("observacoes")}
                 />
+              </div>
+
+              {/* Seção Financeira */}
+              <div className="border-t pt-4 mt-4">
+                <div className="flex items-center justify-between mb-4">
+                  <div>
+                    <Label>Gerar Débito</Label>
+                    <p className="text-xs text-muted-foreground">
+                      Criar cobrança para este agendamento
+                    </p>
+                  </div>
+                  <Switch
+                    checked={gerarDebito}
+                    onCheckedChange={setGerarDebito}
+                  />
+                </div>
+
+                {gerarDebito && (
+                  <div className="space-y-4">
+                    <div className="space-y-2">
+                      <Label htmlFor="valorDebito">Valor (R$)</Label>
+                      <Input
+                        id="valorDebito"
+                        type="number"
+                        step="0.01"
+                        min="0"
+                        value={valorDebito}
+                        onChange={(e) => setValorDebito(e.target.value)}
+                        placeholder="0,00"
+                      />
+                    </div>
+
+                    {/* Tipo de Pagamento */}
+                    <div className="space-y-2">
+                      <Label>Tipo de Pagamento</Label>
+                      <div className="flex gap-2">
+                        <Button
+                          type="button"
+                          variant={tipoPagamento === "gateway" ? "default" : "outline"}
+                          size="sm"
+                          onClick={() => {
+                            setTipoPagamento("gateway");
+                            setMeioDiretoId("");
+                          }}
+                        >
+                          Gateway
+                        </Button>
+                        <Button
+                          type="button"
+                          variant={tipoPagamento === "direto" ? "default" : "outline"}
+                          size="sm"
+                          onClick={() => {
+                            setTipoPagamento("direto");
+                            setGatewayId("");
+                            setFormaPagamentoTipo("");
+                            setNumeroParcelas(1);
+                          }}
+                        >
+                          Pagamento Direto
+                        </Button>
+                      </div>
+                    </div>
+
+                    {/* Gateway */}
+                    {tipoPagamento === "gateway" && (
+                      <div className="space-y-4">
+                        <div className="grid gap-4 md:grid-cols-2">
+                          <div className="space-y-2">
+                            <Label htmlFor="gateway">Gateway</Label>
+                            <NativeSelect
+                              id="gateway"
+                              value={gatewayId}
+                              onChange={(e) => {
+                                setGatewayId(e.target.value);
+                                setFormaPagamentoTipo("");
+                                setNumeroParcelas(1);
+                              }}
+                            >
+                              <option value="">Selecione o gateway...</option>
+                              {gateways?.map((gateway) => (
+                                <option key={gateway.id} value={gateway.id}>
+                                  {gateway.nome}
+                                </option>
+                              ))}
+                            </NativeSelect>
+                          </div>
+
+                          <div className="space-y-2">
+                            <Label htmlFor="formaPagamento">Forma de Pagamento</Label>
+                            <NativeSelect
+                              id="formaPagamento"
+                              value={formaPagamentoTipo}
+                              onChange={(e) => {
+                                setFormaPagamentoTipo(e.target.value as FormaPagamento);
+                                setNumeroParcelas(1);
+                              }}
+                              disabled={!gatewayId}
+                            >
+                              <option value="">Selecione...</option>
+                              {gatewaySelecionado?.formasPagamento
+                                ?.filter((f) => f.ativo)
+                                .map((forma) => (
+                                  <option key={forma.tipo} value={forma.tipo}>
+                                    {tipoLabels[forma.tipo]}
+                                  </option>
+                                ))}
+                            </NativeSelect>
+                          </div>
+                        </div>
+
+                        {/* Parcelas - apenas se forma permite */}
+                        {formaPagamentoSelecionada?.permiteParcelamento && (
+                          <div className="space-y-4">
+                            <div className="space-y-2">
+                              <Label htmlFor="parcelas">Parcelas</Label>
+                              <NativeSelect
+                                id="parcelas"
+                                value={numeroParcelas}
+                                onChange={(e) => setNumeroParcelas(parseInt(e.target.value))}
+                              >
+                                {Array.from({ length: formaPagamentoSelecionada.maxParcelas || 12 }, (_, i) => i + 1).map((num) => {
+                                  const parcelasSemJuros = formaPagamentoSelecionada.parcelasSemJuros || 1;
+                                  const valorBase = parseFloat(valorDebito || "0");
+                                  const taxaParcela = formaPagamentoSelecionada.taxasPorParcela?.[num] || 0;
+
+                                  let valorParcela = valorBase / num;
+                                  let indicadorJuros = "";
+
+                                  if (taxaParcela > 0) {
+                                    const valorComJuros = valorBase * (1 + taxaParcela / 100);
+                                    valorParcela = valorComJuros / num;
+                                    indicadorJuros = ` (+${taxaParcela}%)`;
+                                  } else if (num > 1 && num <= parcelasSemJuros) {
+                                    indicadorJuros = " (sem juros)";
+                                  }
+
+                                  return (
+                                    <option key={num} value={num}>
+                                      {num}x {num === 1 ? "à vista" : `de R$ ${valorParcela.toFixed(2)}${indicadorJuros}`}
+                                    </option>
+                                  );
+                                })}
+                              </NativeSelect>
+                              {formaPagamentoSelecionada.parcelasSemJuros && formaPagamentoSelecionada.parcelasSemJuros > 1 && (
+                                <p className="text-xs text-muted-foreground">
+                                  Até {formaPagamentoSelecionada.parcelasSemJuros}x sem juros
+                                </p>
+                              )}
+                            </div>
+
+                            {(() => {
+                              const taxaParcela = formaPagamentoSelecionada.taxasPorParcela?.[numeroParcelas] || 0;
+                              if (taxaParcela > 0) {
+                                return (
+                                  <div className="rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm">
+                                    <p className="font-medium text-amber-800">Parcelamento com juros</p>
+                                    <p className="text-amber-700 text-xs mt-1">
+                                      Taxa de {taxaParcela}% para {numeroParcelas}x
+                                    </p>
+                                  </div>
+                                );
+                              }
+                              return null;
+                            })()}
+                          </div>
+                        )}
+
+                        {/* Resumo de taxas */}
+                        {formaPagamentoSelecionada && valorDebito && (
+                          <div className="rounded-lg bg-slate-50 p-3 text-sm">
+                            <p className="font-medium mb-1">Resumo:</p>
+                            <div className="text-muted-foreground space-y-1">
+                              {(() => {
+                                const valorBase = parseFloat(valorDebito);
+                                const taxaParcela = formaPagamentoSelecionada.taxasPorParcela?.[numeroParcelas] || 0;
+
+                                let valorFinal = valorBase;
+                                if (taxaParcela > 0) {
+                                  valorFinal = valorBase * (1 + taxaParcela / 100);
+                                }
+
+                                return (
+                                  <>
+                                    <p>Valor bruto: R$ {valorBase.toFixed(2)}</p>
+                                    {taxaParcela > 0 && (
+                                      <p className="text-amber-600">
+                                        Juros ({taxaParcela}%): R$ {(valorFinal - valorBase).toFixed(2)}
+                                      </p>
+                                    )}
+                                    {taxaParcela > 0 && (
+                                      <p className="font-medium text-slate-900">
+                                        Total: R$ {valorFinal.toFixed(2)} ({numeroParcelas}x de R$ {(valorFinal / numeroParcelas).toFixed(2)})
+                                      </p>
+                                    )}
+                                    {(formaPagamentoSelecionada.taxaPercentual > 0 || formaPagamentoSelecionada.taxaFixa > 0) && (
+                                      <p>
+                                        Taxa operadora: {formaPagamentoSelecionada.taxaPercentual}% + R$ {formaPagamentoSelecionada.taxaFixa.toFixed(2)}
+                                      </p>
+                                    )}
+                                    <p>Recebimento em: {formaPagamentoSelecionada.diasParaRecebimento} dia(s)</p>
+                                  </>
+                                );
+                              })()}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {/* Pagamento Direto */}
+                    {tipoPagamento === "direto" && (
+                      <div className="space-y-2">
+                        <Label htmlFor="meioDireto">Meio de Pagamento</Label>
+                        <NativeSelect
+                          id="meioDireto"
+                          value={meioDiretoId}
+                          onChange={(e) => setMeioDiretoId(e.target.value)}
+                        >
+                          <option value="">Selecione...</option>
+                          {meiosDiretos?.map((meio) => (
+                            <option key={meio.id} value={meio.id}>
+                              {meio.nome}
+                            </option>
+                          ))}
+                        </NativeSelect>
+                      </div>
+                    )}
+                  </div>
+                )}
               </div>
 
               <Button type="submit" className="w-full rounded-[999px]" disabled={createAgendamento.isPending}>

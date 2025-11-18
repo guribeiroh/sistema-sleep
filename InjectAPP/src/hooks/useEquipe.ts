@@ -136,7 +136,7 @@ export function useConvidarMembro() {
       permissions?: Permission[];
     }) => {
       // Criar documento de convite
-      const conviteRef = await addDoc(collection(db, "convites"), {
+      const conviteRef = await addDoc(collection(db, COLLECTIONS.CONVITES), {
         email,
         nome,
         role,
@@ -163,7 +163,7 @@ export function useConvitesPendentes() {
   return useQuery({
     queryKey: ["convites"],
     queryFn: async () => {
-      const snapshot = await getDocs(collection(db, "convites"));
+      const snapshot = await getDocs(collection(db, COLLECTIONS.CONVITES));
       const convites = snapshot.docs
         .map((doc) => ({
           id: doc.id,
@@ -182,7 +182,7 @@ export function useCancelarConvite() {
 
   return useMutation({
     mutationFn: async (conviteId: string) => {
-      await deleteDoc(doc(db, "convites", conviteId));
+      await deleteDoc(doc(db, COLLECTIONS.CONVITES, conviteId));
       return conviteId;
     },
     onSuccess: () => {

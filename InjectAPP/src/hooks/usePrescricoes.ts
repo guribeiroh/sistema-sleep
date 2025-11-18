@@ -85,11 +85,15 @@ const syncCronogramaAgendamentos = async ({
   pacienteId,
   aplicacoesPlanejadas,
   createdBy,
+  protocoloId,
+  valorTotal,
 }: {
   prescricaoId: string;
   pacienteId: string;
   aplicacoesPlanejadas: PrescricaoAplicacaoPlanejada[];
   createdBy?: string;
+  protocoloId?: string;
+  valorTotal?: number;
 }) => {
   if (!prescricaoId || !pacienteId || !aplicacoesPlanejadas?.length) {
     return;
@@ -148,6 +152,92 @@ const syncCronogramaAgendamentos = async ({
   });
 
   await batch.commit();
+
+  // Gerar UM débito para a prescrição completa (não por agendamento)
+  if (valorTotal && valorTotal > 0) {
+    // Verificar se já existe débito para esta prescrição
+    const debitosRef = collection(db, COLLECTIONS.DEBITOS);
+    const debitosSnapshot = await getDocs(
+      query(debitosRef, where("prescricaoId", "==", prescricaoId))
+    );
+
+    // Só criar se não existir débito para esta prescrição
+    if (debitosSnapshot.empty) {
+      // Pegar a primeira data de vencimento (primeiro agendamento)
+      const primeiraAplicacao = aplicacoesPlanejadas[0];
+      const dataVencimento = primeiraAplicacao.dataPrevista instanceof Date
+        ? primeiraAplicacao.dataPrevista
+        : new Date(primeiraAplicacao.dataPrevista as Date);
+
+      // Criar débito único para a prescrição
+      const debitoData = {
+        pacienteId,
+        prescricaoId,
+        protocoloId,
+        descricao: `Protocolo - ${aplicacoesPlanejadas.length} aplicação(ões)`,
+        valorTotal: parseFloat(valorTotal.toFixed(2)),
+        valorPago: 0,
+        valorPendente: parseFloat(valorTotal.toFixed(2)),
+        formaPagamento: "pix",
+        parcelado: false,
+        status: "pendente",
+        dataVencimento: Timestamp.fromDate(dataVencimento),
+        observacoes: `Débito gerado automaticamente pela prescrição`,
+        comprovantes: [],
+        createdBy: createdBy || "system",
+        createdAt: serverTimestamp(),
+        updatedAt: serverTimestamp(),
+      };
+
+      const debitoRef = doc(collection(db, COLLECTIONS.DEBITOS));
+      await setDoc(debitoRef, debitoData);
+
+      // Atualizar saldo do paciente
+      const saldoRef = doc(db, COLLECTIONS.SALDOS_PACIENTES, pacienteId);
+      const saldoSnap = await getDoc(saldoRef);
+
+      const saldoData = saldoSnap.exists()
+        ? saldoSnap.data()
+        : {
+            pacienteId,
+            totalOrcamentos: 0,
+            totalPendente: 0,
+            totalPago: 0,
+            totalCancelado: 0,
+            quantidadeOrcamentos: 0,
+            quantidadePendentes: 0,
+            quantidadePagos: 0,
+          };
+
+      const saldoPendenteAnterior = saldoData.totalPendente || 0;
+
+      // Registrar movimentação financeira
+      const movimentacaoRef = doc(collection(db, COLLECTIONS.MOVIMENTACOES_FINANCEIRAS));
+      await setDoc(movimentacaoRef, {
+        pacienteId,
+        tipo: "agendamento",
+        status: "pendente",
+        valor: valorTotal,
+        saldoAnterior: saldoPendenteAnterior,
+        saldoAtual: saldoPendenteAnterior + valorTotal,
+        prescricaoId,
+        debitoId: debitoRef.id,
+        descricao: `Prescrição - ${aplicacoesPlanejadas.length} aplicação(ões)`,
+        createdBy: createdBy || "system",
+        createdAt: serverTimestamp(),
+      });
+
+      // Atualizar saldo
+      await setDoc(saldoRef, {
+        ...saldoData,
+        totalPendente: saldoPendenteAnterior + valorTotal,
+        quantidadePendentes: (saldoData.quantidadePendentes || 0) + 1,
+        ultimaMovimentacao: serverTimestamp(),
+        updatedAt: serverTimestamp(),
+        createdAt: saldoData.createdAt || serverTimestamp(),
+      }, { merge: true });
+    }
+  }
 };
 
 export function usePrescricoes(pacienteId?: string) {
@@ -255,11 +345,25 @@ export function useCreatePrescricao() {
       });
 
       await setDoc(docRef, prescricao);
+
+      // Buscar valor do protocolo se existir
+      let valorTotal = 0;
+      if (data.protocoloId) {
+        const protocoloRef = doc(db, COLLECTIONS.PROTOCOLOS_TRATAMENTO, data.protocoloId);
+        const protocoloSnap = await getDoc(protocoloRef);
+        if (protocoloSnap.exists()) {
+          const protocoloData = protocoloSnap.data();
+          valorTotal = protocoloData.precificacao?.precoVenda || 0;
+        }
+      }
+
       await syncCronogramaAgendamentos({
         prescricaoId,
         pacienteId: data.pacienteId,
         aplicacoesPlanejadas,
         createdBy: user?.id,
+        protocoloId: data.protocoloId,
+        valorTotal,
       });
 
       // Log de auditoria
@@ -280,6 +384,9 @@ export function useCreatePrescricao() {
       queryClient.invalidateQueries({ queryKey: ["prescricoes"] });
       queryClient.invalidateQueries({ queryKey: ["prescricoes-ativas"] });
       queryClient.invalidateQueries({ queryKey: ["lotes"] });
+      queryClient.invalidateQueries({ queryKey: ["debitos"] });
+      queryClient.invalidateQueries({ queryKey: ["saldo-paciente"] });
+      queryClient.invalidateQueries({ queryKey: ["agendamentos"] });
     },
   });
 }

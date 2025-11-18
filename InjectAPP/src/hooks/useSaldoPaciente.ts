@@ -14,6 +14,7 @@ import {
   writeBatch,
 } from "firebase/firestore";
 import { db } from "@/config/firebase";
+import { COLLECTIONS } from "@/lib/firebase/collections";
 import {
   SaldoFinanceiroPaciente,
   MovimentacaoFinanceiraPaciente,
@@ -25,8 +26,8 @@ import {
 } from "@/types";
 import { toast } from "sonner";
 
-const SALDOS_COLLECTION = "saldos_pacientes";
-const MOVIMENTACOES_COLLECTION = "movimentacoes_financeiras";
+const SALDOS_COLLECTION = COLLECTIONS.SALDOS_PACIENTES;
+const MOVIMENTACOES_COLLECTION = COLLECTIONS.MOVIMENTACOES_FINANCEIRAS;
 
 // ==================== QUERIES ====================
 
@@ -105,7 +106,7 @@ export function useResumoFinanceiroPaciente(pacienteId: string | null) {
 
       // Buscar débitos pendentes do paciente
       const debitosQuery = query(
-        collection(db, "debitos"),
+        collection(db, COLLECTIONS.DEBITOS),
         where("pacienteId", "==", pacienteId),
         where("status", "in", ["pendente", "vencido", "parcial"]),
         orderBy("dataVencimento", "asc")
@@ -563,7 +564,7 @@ export function useRecalcularSaldo() {
     mutationFn: async (pacienteId: string) => {
       // Buscar todos os débitos do paciente
       const debitosQuery = query(
-        collection(db, "debitos"),
+        collection(db, COLLECTIONS.DEBITOS),
         where("pacienteId", "==", pacienteId)
       );
 
@@ -661,7 +662,7 @@ export function useSincronizarAgendamentos() {
     mutationFn: async (createdBy: string) => {
       // Buscar todos os agendamentos confirmados ou realizados que não têm débito
       const agendamentosQuery = query(
-        collection(db, "agendamentos"),
+        collection(db, COLLECTIONS.AGENDAMENTOS),
         where("status", "in", ["confirmado", "realizado", "agendado"])
       );
 
@@ -672,7 +673,7 @@ export function useSincronizarAgendamentos() {
       }));
 
       // Buscar débitos existentes para não duplicar
-      const debitosSnapshot = await getDocs(collection(db, "debitos"));
+      const debitosSnapshot = await getDocs(collection(db, COLLECTIONS.DEBITOS));
       const agendamentosComDebito = new Set(
         debitosSnapshot.docs
           .map((doc) => doc.data().agendamentoId)
@@ -680,7 +681,7 @@ export function useSincronizarAgendamentos() {
       );
 
       // Buscar todos os protocolos para pegar os preços
-      const protocolosSnapshot = await getDocs(collection(db, "protocolos"));
+      const protocolosSnapshot = await getDocs(collection(db, COLLECTIONS.PROTOCOLOS));
       const protocolosMap = new Map(
         protocolosSnapshot.docs.map((doc) => [
           doc.id,
@@ -689,7 +690,7 @@ export function useSincronizarAgendamentos() {
       );
 
       // Buscar todas as prescrições para pegar os protocolos associados
-      const prescricoesSnapshot = await getDocs(collection(db, "prescricoes"));
+      const prescricoesSnapshot = await getDocs(collection(db, COLLECTIONS.PRESCRICOES));
       const prescricoesMap = new Map(
         prescricoesSnapshot.docs.map((doc) => [
           doc.id,
@@ -742,7 +743,7 @@ export function useSincronizarAgendamentos() {
 
         try {
           // Criar débito
-          const debitoRef = await addDoc(collection(db, "debitos"), {
+          const debitoRef = await addDoc(collection(db, COLLECTIONS.DEBITOS), {
             pacienteId,
             agendamentoId: agendamento.id,
             prescricaoId: prescricaoId || null,

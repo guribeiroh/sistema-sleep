@@ -18,6 +18,16 @@ import {
   DialogFooter,
 } from "@/components/ui/dialog";
 import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+} from "@/components/ui/alert-dialog";
+import {
   Select,
   SelectContent,
   SelectItem,
@@ -87,6 +97,7 @@ export default function DespesasFixasPage() {
 
   const [showModal, setShowModal] = useState(false);
   const [editingId, setEditingId] = useState<string | null>(null);
+  const [despesaParaExcluir, setDespesaParaExcluir] = useState<{ id: string; nome: string } | null>(null);
   const [formData, setFormData] = useState({
     nome: "",
     descricao: "",
@@ -137,9 +148,8 @@ export default function DespesasFixasPage() {
       return;
     }
 
-    const data = {
+    const data: Record<string, unknown> = {
       nome: formData.nome,
-      descricao: formData.descricao || undefined,
       categoria: formData.categoria,
       valor: parseFloat(formData.valor),
       frequencia: formData.frequencia,
@@ -148,6 +158,11 @@ export default function DespesasFixasPage() {
       gerarAutomaticamente: formData.gerarAutomaticamente,
       createdBy: user.id,
     };
+
+    // Só adiciona descricao se tiver valor
+    if (formData.descricao) {
+      data.descricao = formData.descricao;
+    }
 
     try {
       if (editingId) {
@@ -162,9 +177,14 @@ export default function DespesasFixasPage() {
     }
   };
 
-  const handleDelete = async (id: string) => {
-    if (confirm("Tem certeza que deseja remover esta despesa fixa?")) {
-      await deleteDespesa.mutateAsync(id);
+  const handleDelete = (id: string, nome: string) => {
+    setDespesaParaExcluir({ id, nome });
+  };
+
+  const confirmarExclusao = async () => {
+    if (despesaParaExcluir) {
+      await deleteDespesa.mutateAsync(despesaParaExcluir.id);
+      setDespesaParaExcluir(null);
     }
   };
 
@@ -284,7 +304,7 @@ export default function DespesasFixasPage() {
                         <Button
                           variant="ghost"
                           size="sm"
-                          onClick={() => handleDelete(despesa.id)}
+                          onClick={() => handleDelete(despesa.id, despesa.nome)}
                         >
                           <Trash2 className="h-4 w-4 text-red-500" />
                         </Button>
@@ -428,7 +448,15 @@ export default function DespesasFixasPage() {
               <div className="space-y-0.5">
                 <Label>Gerar Automaticamente</Label>
                 <p className="text-xs text-muted-foreground">
-                  Criar lançamento todo mês
+                  Criar lançamento {formData.frequencia === FrequenciaDespesa.MENSAL
+                    ? "todo mês"
+                    : formData.frequencia === FrequenciaDespesa.SEMANAL
+                    ? "toda semana"
+                    : formData.frequencia === FrequenciaDespesa.QUINZENAL
+                    ? "a cada quinzena"
+                    : formData.frequencia === FrequenciaDespesa.ANUAL
+                    ? "todo ano"
+                    : "automaticamente"}
                 </p>
               </div>
               <Switch
@@ -456,6 +484,28 @@ export default function DespesasFixasPage() {
           </DialogFooter>
         </DialogContent>
       </Dialog>
+
+      {/* Modal de Confirmação de Exclusão */}
+      <AlertDialog open={!!despesaParaExcluir} onOpenChange={() => setDespesaParaExcluir(null)}>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>Excluir Despesa Fixa</AlertDialogTitle>
+            <AlertDialogDescription>
+              Tem certeza que deseja excluir a despesa "{despesaParaExcluir?.nome}"?
+              Esta ação não pode ser desfeita.
+            </AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel>Cancelar</AlertDialogCancel>
+            <AlertDialogAction
+              onClick={confirmarExclusao}
+              className="bg-red-600 hover:bg-red-700"
+            >
+              Excluir
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
     </div>
   );
 }

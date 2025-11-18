@@ -225,7 +225,7 @@ export function useDashboardFinanceiro(mes: Date) {
       const transacoes = transacoesSnapshot.docs.map(toTransacao);
 
       // Buscar débitos do mês (baseado na data de vencimento)
-      const debitosRef = collection(db, "debitos");
+      const debitosRef = collection(db, COLLECTIONS.DEBITOS);
       const debitosSnapshot = await getDocs(debitosRef);
       const debitos = debitosSnapshot.docs.map((doc) => ({
         id: doc.id,

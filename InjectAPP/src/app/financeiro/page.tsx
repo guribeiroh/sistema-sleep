@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -20,17 +20,28 @@ import {
   Settings,
   Receipt,
   CreditCard,
+  Trash2,
 } from "lucide-react";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
-  DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { useTransacoesMes, useDashboardFinanceiro } from "@/hooks/useFinanceiro";
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+} from "@/components/ui/alert-dialog";
+import { useTransacoesMes, useDashboardFinanceiro, useDeleteTransacao } from "@/hooks/useFinanceiro";
 import { useTodosDebitos, useDebitosVencidos } from "@/hooks/useDebitos";
 import { useSincronizarAgendamentos } from "@/hooks/useSaldoPaciente";
+import { useGerarDespesasFixasMes } from "@/hooks/useConfiguracaoFinanceira";
 import { useAuth } from "@/hooks/useAuth";
 import { format, addMonths, subMonths } from "date-fns";
 import { ptBR } from "date-fns/locale";
@@ -53,12 +64,26 @@ const statusColors: Record<StatusPagamento, string> = {
 
 export default function FinanceiroPage() {
   const [mesAtual, setMesAtual] = useState(new Date());
+  const [transacaoParaExcluir, setTransacaoParaExcluir] = useState<{ id: string; descricao: string } | null>(null);
   const { user } = useAuth();
   const { data: transacoes, isLoading } = useTransacoesMes(mesAtual);
   const { data: dashboard } = useDashboardFinanceiro(mesAtual);
   const { data: debitosVencidos = [] } = useDebitosVencidos();
   const { data: todosDebitos = [] } = useTodosDebitos({ status: ["pendente", "parcial", "vencido"] });
   const sincronizarAgendamentos = useSincronizarAgendamentos();
+  const gerarDespesasFixas = useGerarDespesasFixasMes();
+  const deleteTransacao = useDeleteTransacao();
+
+  const handleDeleteTransacao = (id: string, descricao: string) => {
+    setTransacaoParaExcluir({ id, descricao });
+  };
+
+  const confirmarExclusao = () => {
+    if (transacaoParaExcluir) {
+      deleteTransacao.mutate(transacaoParaExcluir.id);
+      setTransacaoParaExcluir(null);
+    }
+  };
 
   const mesAnterior = () => setMesAtual(subMonths(mesAtual, 1));
   const proximoMes = () => setMesAtual(addMonths(mesAtual, 1));
@@ -68,6 +93,13 @@ export default function FinanceiroPage() {
       sincronizarAgendamentos.mutate(user.id);
     }
   };
+
+  // Gerar despesas fixas automaticamente quando o mês mudar
+  useEffect(() => {
+    if (user?.id && !gerarDespesasFixas.isPending && !gerarDespesasFixas.isSuccess) {
+      gerarDespesasFixas.mutate({ mes: mesAtual, createdBy: user.id });
+    }
+  }, [mesAtual.getMonth(), mesAtual.getFullYear(), user?.id]);
 
   const formatCurrency = (value: number) => {
     return new Intl.NumberFormat("pt-BR", {
@@ -294,13 +326,23 @@ export default function FinanceiroPage() {
                             Vencimento: {format(transacao.dataVencimento, "dd/MM/yyyy")}
                           </p>
                         </div>
-                        <div className="text-right">
-                          <p className="font-bold text-green-600">
-                            {formatCurrency(transacao.valor)}
-                          </p>
-                          <Badge className={`mt-1 text-xs ${statusColors[transacao.status]}`}>
-                            {statusLabels[transacao.status]}
-                          </Badge>
+                        <div className="text-right flex items-start gap-2">
+                          <div>
+                            <p className="font-bold text-green-600">
+                              {formatCurrency(transacao.valor)}
+                            </p>
+                            <Badge className={`mt-1 text-xs ${statusColors[transacao.status]}`}>
+                              {statusLabels[transacao.status]}
+                            </Badge>
+                          </div>
+                          <Button
+                            variant="ghost"
+                            size="sm"
+                            className="h-6 w-6 p-0"
+                            onClick={() => handleDeleteTransacao(transacao.id, transacao.descricao)}
+                          >
+                            <Trash2 className="h-3 w-3 text-red-500" />
+                          </Button>
                         </div>
                       </div>
                     </div>
@@ -346,13 +388,23 @@ export default function FinanceiroPage() {
                             Vencimento: {format(transacao.dataVencimento, "dd/MM/yyyy")}
                           </p>
                         </div>
-                        <div className="text-right">
-                          <p className="font-bold text-red-600">
-                            {formatCurrency(transacao.valor)}
-                          </p>
-                          <Badge className={`mt-1 text-xs ${statusColors[transacao.status]}`}>
-                            {statusLabels[transacao.status]}
-                          </Badge>
+                        <div className="text-right flex items-start gap-2">
+                          <div>
+                            <p className="font-bold text-red-600">
+                              {formatCurrency(transacao.valor)}
+                            </p>
+                            <Badge className={`mt-1 text-xs ${statusColors[transacao.status]}`}>
+                              {statusLabels[transacao.status]}
+                            </Badge>
+                          </div>
+                          <Button
+                            variant="ghost"
+                            size="sm"
+                            className="h-6 w-6 p-0"
+                            onClick={() => handleDeleteTransacao(transacao.id, transacao.descricao)}
+                          >
+                            <Trash2 className="h-3 w-3 text-red-500" />
+                          </Button>
                         </div>
                       </div>
                     </div>
@@ -447,6 +499,28 @@ export default function FinanceiroPage() {
           </CardContent>
         </Card>
       </div>
+
+      {/* Modal de Confirmação de Exclusão */}
+      <AlertDialog open={!!transacaoParaExcluir} onOpenChange={() => setTransacaoParaExcluir(null)}>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>Excluir Transação</AlertDialogTitle>
+            <AlertDialogDescription>
+              Tem certeza que deseja excluir a transação "{transacaoParaExcluir?.descricao}"?
+              Esta ação não pode ser desfeita.
+            </AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel>Cancelar</AlertDialogCancel>
+            <AlertDialogAction
+              onClick={confirmarExclusao}
+              className="bg-red-600 hover:bg-red-700"
+            >
+              Excluir
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
     </div>
   );
 }

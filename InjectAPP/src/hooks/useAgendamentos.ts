@@ -82,7 +82,13 @@ export function useCreateAgendamento() {
   const { user } = useAuth();
 
   return useMutation({
-    mutationFn: async (data: AgendamentoInput) => {
+    mutationFn: async (data: AgendamentoInput & {
+      valorDebito?: number;
+      descricaoDebito?: string;
+      protocoloId?: string;
+    }) => {
+      const { addDoc, collection: firestoreCollection } = await import("firebase/firestore");
+
       const docRef = doc(collection(db, COLLECTIONS.AGENDAMENTOS));
       const payload = {
         ...data,
@@ -98,6 +104,92 @@ export function useCreateAgendamento() {
 
       if (user) {
         await createAuditLog(user.id, "criar", "Agendamento", docRef.id, undefined, payload);
+      }
+
+      // Gerar débito automaticamente se tiver valor
+      if (data.valorDebito && data.valorDebito > 0 && data.pacienteId) {
+        const debitoData: Record<string, unknown> = {
+          pacienteId: data.pacienteId,
+          agendamentoId: docRef.id,
+          descricao: data.descricaoDebito || data.titulo || "Procedimento",
+          valorTotal: parseFloat(data.valorDebito.toFixed(2)),
+          valorPago: 0,
+          valorPendente: parseFloat(data.valorDebito.toFixed(2)),
+          formaPagamento: "pix",
+          parcelado: false,
+          status: "pendente",
+          dataVencimento: Timestamp.fromDate(data.dataHora),
+          observacoes: `Débito gerado automaticamente pelo agendamento`,
+          comprovantes: [],
+          createdBy: user?.id || "",
+          createdAt: serverTimestamp(),
+          updatedAt: serverTimestamp(),
+        };
+
+        // Adicionar campos opcionais apenas se tiverem valor
+        if (data.prescricaoId) {
+          debitoData.prescricaoId = data.prescricaoId;
+        }
+        if (data.protocoloId) {
+          debitoData.protocoloId = data.protocoloId;
+        }
+
+        const debitoRef = await addDoc(firestoreCollection(db, COLLECTIONS.DEBITOS), debitoData);
+
+        // Atualizar saldo do paciente
+        const saldoRef = doc(db, COLLECTIONS.SALDOS_PACIENTES, data.pacienteId);
+        const saldoSnap = await getDoc(saldoRef);
+
+        const saldoData = saldoSnap.exists()
+          ? saldoSnap.data()
+          : {
+              pacienteId: data.pacienteId,
+              totalOrcamentos: 0,
+              totalPendente: 0,
+              totalPago: 0,
+              totalCancelado: 0,
+              quantidadeOrcamentos: 0,
+              quantidadePendentes: 0,
+              quantidadePagos: 0,
+            };
+
+        const saldoPendenteAnterior = saldoData.totalPendente || 0;
+
+        // Registrar movimentação financeira
+        const movimentacaoData: Record<string, unknown> = {
+          pacienteId: data.pacienteId,
+          tipo: "agendamento",
+          status: "pendente",
+          valor: data.valorDebito,
+          saldoAnterior: saldoPendenteAnterior,
+          saldoAtual: saldoPendenteAnterior + data.valorDebito,
+          agendamentoId: docRef.id,
+          debitoId: debitoRef.id,
+          descricao: data.descricaoDebito || data.titulo || "Agendamento criado",
+          createdBy: user?.id || "",
+          createdAt: serverTimestamp(),
+        };
+
+        // Adicionar campos opcionais
+        if (data.prescricaoId) {
+          movimentacaoData.prescricaoId = data.prescricaoId;
+        }
+
+        await addDoc(firestoreCollection(db, COLLECTIONS.MOVIMENTACOES_FINANCEIRAS), movimentacaoData);
+
+        // Atualizar saldo
+        await setDoc(saldoRef, {
+          ...saldoData,
+          totalPendente: saldoPendenteAnterior + data.valorDebito,
+          quantidadePendentes: (saldoData.quantidadePendentes || 0) + 1,
+          ultimaMovimentacao: serverTimestamp(),
+          updatedAt: serverTimestamp(),
+          createdAt: saldoData.createdAt || serverTimestamp(),
+        }, { merge: true });
+
+        // Invalidar queries de débitos
+        queryClient.invalidateQueries({ queryKey: ["debitos"] });
+        queryClient.invalidateQueries({ queryKey: ["saldo-paciente"] });
       }
 
       queryClient.invalidateQueries({ queryKey: ["agendamentos"] });
@@ -178,10 +270,10 @@ export function useUpdateAgendamentoStatus() {
           updatedAt: serverTimestamp(),
         };
 
-        const debitoRef = await addDoc(firestoreCollection(db, "debitos"), debitoData);
+        const debitoRef = await addDoc(firestoreCollection(db, COLLECTIONS.DEBITOS), debitoData);
 
         // Atualizar saldo do paciente
-        const saldoRef = doc(db, "saldos_pacientes", agendamento.pacienteId);
+        const saldoRef = doc(db, COLLECTIONS.SALDOS_PACIENTES, agendamento.pacienteId);
         const saldoSnap = await getDoc(saldoRef);
 
         const saldoData = saldoSnap.exists()
@@ -215,7 +307,7 @@ export function useUpdateAgendamentoStatus() {
           createdAt: serverTimestamp(),
         };
 
-        await addDoc(firestoreCollection(db, "movimentacoes_financeiras"), movimentacaoData);
+        await addDoc(firestoreCollection(db, COLLECTIONS.MOVIMENTACOES_FINANCEIRAS), movimentacaoData);
 
         // Atualizar saldo
         await setDoc(saldoRef, {

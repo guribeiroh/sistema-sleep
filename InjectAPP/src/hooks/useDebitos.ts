@@ -13,10 +13,11 @@ import {
   Timestamp,
 } from "firebase/firestore";
 import { db } from "@/config/firebase";
+import { COLLECTIONS } from "@/lib/firebase/collections";
 import { DebitoPaciente, ParcelaDebito, StatusDebito } from "@/types";
 import { toast } from "sonner";
 
-const COLLECTION = "debitos";
+const COLLECTION = COLLECTIONS.DEBITOS;
 
 // ==================== QUERIES ====================
 

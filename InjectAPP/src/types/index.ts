@@ -819,6 +819,58 @@ export interface DespesaFixa {
   updatedAt: Timestamp;
 }
 
+// Forma de pagamento dentro de um gateway
+export interface FormaPagamentoGateway {
+  tipo: FormaPagamento;
+  ativo: boolean;
+
+  // Taxas
+  taxaPercentual: number;
+  taxaFixa: number;
+  diasParaRecebimento: number;
+
+  // Parcelamento (para cartão de crédito)
+  permiteParcelamento: boolean;
+  maxParcelas?: number;
+  parcelasSemJuros?: number;
+  taxasPorParcela?: Record<number, number>;
+}
+
+// Gateway de pagamento (Stone, PagSeguro, Cielo, etc)
+export interface GatewayPagamento {
+  id: string;
+  nome: string; // Ex: "Stone", "PagSeguro"
+  ativo: boolean;
+
+  // Formas de pagamento disponíveis neste gateway
+  formasPagamento: FormaPagamentoGateway[];
+
+  // Informações adicionais
+  observacoes?: string;
+
+  // Auditoria
+  createdBy: string;
+  createdAt: Timestamp;
+  updatedAt: Timestamp;
+}
+
+// Meio de pagamento direto (Dinheiro, Transferência) - sem gateway
+export interface MeioPagamentoDireto {
+  id: string;
+  nome: string;
+  tipo: "dinheiro" | "transferencia" | "cheque";
+  ativo: boolean;
+
+  // Informações adicionais
+  observacoes?: string;
+
+  // Auditoria
+  createdBy: string;
+  createdAt: Timestamp;
+  updatedAt: Timestamp;
+}
+
+// Mantido para compatibilidade (legado)
 export interface MeioPagamento {
   id: string;
   nome: string;
@@ -835,7 +887,8 @@ export interface MeioPagamento {
   // Parcelamento (para cartão)
   permiteParcelamento: boolean;
   maxParcelas?: number;
-  taxaParcelamento?: number; // Taxa adicional por parcela
+  parcelasSemJuros?: number; // Até quantas parcelas sem juros (ex: 3)
+  taxasPorParcela?: Record<number, number>; // Taxa específica por número de parcela (ex: { 2: 2.5, 3: 3.5, 4: 4.5 })
 
   // Informações adicionais
   observacoes?: string;
